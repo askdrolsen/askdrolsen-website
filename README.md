@@ -4,7 +4,9 @@ The new website for OC Integrative Health (Dr. Greg Olsen, D.C., Lake Forest, CA
 
 - **Built with:** [Astro](https://astro.build), a static site generator.
 - **Hosting (planned):** Cloudflare Pages, deployed automatically from this repository.
-- **Design system:** "askdrolsen.com Website" (https://claude.ai/artifact/TD79yHuGNn3Wh5mQ8WPveo). Its tokens live in `src/styles/tokens.css`.
+- **Design rules:** [`DESIGN.md`](DESIGN.md) (source of truth), with exact values in `src/styles/tokens.css`.
+- **Decisions and open questions:** [`DECISIONS.md`](DECISIONS.md).
+- When the design changes, update both files in the same commit as the code.
 
 ## Where things are
 

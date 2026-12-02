@@ -1,0 +1,20 @@
+# Working on askdrolsen.com
+
+The new website for OC Integrative Health (Dr. Greg Olsen, D.C., Lake Forest, CA). Astro static site, planned for Cloudflare Pages.
+
+## Source of truth
+
+- **This repository is the source of truth** for the design and for project decisions, not the claude.ai canvases or design-system artifacts.
+- `DESIGN.md`: the design rules (writing guidelines, color, type, patterns, mobile, accessibility). Read it before building or changing any page.
+- `DECISIONS.md`: what was decided and why, plus open questions.
+- `src/styles/tokens.css`: the exact design values.
+- **Whenever the design changes, update `DESIGN.md` and add a dated entry to `DECISIONS.md` in the same commit** as the code change. Resolve or add open questions there too.
+
+## Conventions
+
+- Practice facts (phone, address, hours, booking link, menu) come from `src/data/site.ts`.
+- Use the shared components in `src/components/` and the templates in `src/layouts/`.
+- Service pages: one content file in `src/data/services/` plus a two-line page in `src/pages/<slug>/index.astro`.
+- Photos as WebP in `public/images/` with width and height set.
+- Check new or changed pages with Playwright screenshots at 360, 390 and 1440px (no sideways scroll) before committing.
+- `npm run build` must pass.

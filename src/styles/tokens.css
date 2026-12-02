@@ -1,6 +1,6 @@
-/* askdrolsen.com Website design system: tokens.
-   Source of truth: the "askdrolsen.com Website" design system
-   (https://claude.ai/artifact/TD79yHuGNn3Wh5mQ8WPveo). Keep names in sync. */
+/* askdrolsen.com design tokens: the exact values.
+   How to use them: DESIGN.md (this repo is the source of truth).
+   Change a value here -> update DESIGN.md and DECISIONS.md in the same commit. */
 :root {
   /* Text */
   --navy-900: #1c2b33;

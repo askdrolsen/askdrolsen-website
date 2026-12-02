@@ -1,0 +1,153 @@
+# askdrolsen.com design system
+
+The rules for the new askdrolsen.com: OC Integrative Health, Dr. Greg Olsen's integrative health and functional neurology practice in Lake Forest, CA.
+
+**This file is the source of truth for the design.** Exact values live in `src/styles/tokens.css`; this file says how to use them. When the design changes, update this file (and `DECISIONS.md`) in the same commit as the code. The "askdrolsen.com Website" design system on claude.ai (https://claude.ai/artifact/TD79yHuGNn3Wh5mQ8WPveo) is an earlier snapshot; where it differs, this file wins.
+
+**Origin:** built from Dr. Olsen's own Our Approach page (v5), the version he liked best, with the $99 offer band added and the orange in "The usual path" changed to gray. The reference page is `src/pages/our-approach/index.astro`.
+
+**The feel:** calm, established, clinical but warm. Serif headlines (a doctor with 30+ years), clean sans text, plenty of white space, crisp blues, flat surfaces with hairlines, and one deep slate band for weight.
+
+---
+
+## 1. Writing guidelines
+
+- **Plain and specific.** Short sentences, everyday words. Explain how care works ("A thorough history — what you feel, what you have tried, and what has been ruled out") rather than promising outcomes.
+- **One message everywhere:** one doctor trained in four disciplines (functional medicine, functional neurology, chiropractic, applied kinesiology) who sees the whole picture and coordinates one plan.
+- **Names.** "Dr. Olsen" in running copy. "Dr. Greg Olsen, D.C." in headings, captions, attributions, meta titles and the footer.
+- **Price and process up front.** "$99 New Patient Consultation & Exam" and "Self-pay", stated plainly (the offer band does this on every page).
+- **Health claims.** Describe the service and invite a conversation. Avoid "cure", "guaranteed", "#1" and "best". Say "results vary" near expectations, and keep "Individual results vary." next to testimonials (the Reviews section and footer already do). Exception: the Our Approach headline "life-changing care" is the owner's choice and stays (see `DECISIONS.md`).
+- **Honesty lines are on-brand.** "Dr. Olsen will tell you honestly if…" and "we will tell you straight" are part of the voice.
+- **Case.** Headings, buttons and body text in sentence case. Eyebrows, form labels, "sees" lines and the cyan CTA buttons are uppercase **via CSS**; write them in sentence case in the markup.
+- **Page titles (SEO):** `<Service> in Lake Forest, CA | OC Integrative Health`. Meta descriptions: one or two sentences naming the service, "Lake Forest, CA" and Dr. Greg Olsen, D.C.
+- **Forms and privacy.** Always show "Not for medical emergencies — call 911. Your information stays private." The "What's been going on?" field may only go live on a HIPAA-compliant form service (signed BAA, no ad or analytics tracking on that page). See `DECISIONS.md`.
+- **Practice facts** live in `src/data/site.ts` (phone, address, booking link, hours, menu). Never hard-code them in pages.
+
+## 2. Color
+
+All values are CSS variables in `src/styles/tokens.css`. Use the variable, never the hex.
+
+| Role | Token | Notes |
+| --- | --- | --- |
+| Body text | `--ink` | Also the h1. |
+| Headings, quotes, FAQ questions | `--navy-900` | |
+| Secondary paragraphs | `--ink-2` | Section body copy. |
+| Ledes, card copy, captions | `--ink-3` | |
+| Meta text, labels, "usual path" gray | `--ink-muted` | |
+| Primary button | `--blue-700` (hover `--blue-800`) | "Schedule an evaluation", "Book online". |
+| Links | `--blue-600` | |
+| Eyebrows, header Schedule button, active nav | `--teal-600` (hover `--teal-800`) | ⚠ contrast flag, below. |
+| "One integrative doctor" accents, initials | `--teal-700` | |
+| Accent CTA on dark bands, step numerals, FAQ plus, focus | `--cyan-500` (hover `--cyan-400`) with `--cyan-ink` text | Never as text on white. |
+| Labels, numbers, links on dark | `--cyan-300` | |
+| Dark section, footer CTA | `--slate-700` | |
+| Offer band, footer columns | `--slate-800` | |
+| Text on dark | `--on-dark`, `--on-dark-2`, `--on-dark-muted` | |
+| Grounds | `--surface` (white), `--sky-50` (soft blue), `--surface-alt` (light gray) | |
+| Hairlines | `--line`, `--line-soft`, `--line-strong` | |
+| Form fields | `--field-border`, `--field-bg` | |
+| Hero outline button, hero rule | `--outline-warm`, `--rule-warm` | |
+| Review stars | `--star` | Decorative; always with a text label. |
+
+Rules: no gradients; no green or orange in the UI (the logo keeps its own colors); one or two dark bands per page at most (plus the footer).
+
+**Section rhythm** (top to bottom): white hero → sky quote or white content → alternate white / `bg-alt` / `bg-sky` → one `bg-slate` feature band → `bg-offer` $99 band → white reviews → contact on `bg-sky` → white FAQ → slate footer.
+
+## 3. Type
+
+Three Google Fonts, loaded once in `src/layouts/Base.astro`.
+
+| Style | Font | Size | Use |
+| --- | --- | --- | --- |
+| `.h1` | Source Serif 4, 500, −0.015em | `clamp(40px, 5.2vw, 64px)`, lh 1.05 | One per page. |
+| `.h2` | Lora 500 | `clamp(28px, 3.2vw, 40px)`, lh 1.2 | Section headings (44px max on dark feature bands). |
+| Pull quote | Lora italic 400 | `clamp(28px, 3.8vw, 46px)`, lh 1.3 | Dr. Olsen quotes. |
+| Hook line | Lora 400 | `clamp(20px, 1.9vw, 23px)` | One line under a service h1. |
+| h3 (cards, steps, values) | Lora 500/600 | 20–23px | |
+| Step numerals | Lora 400 | 44px, `--cyan-500` | |
+| FAQ question, review quote | Lora 400 | 19px | |
+| Body | Lato 400 | 17px, lh 1.7 | |
+| `.lede` | Lato 400 | 18–20px, lh 1.5 | |
+| Card / FAQ text | Lato 400 | 16–16.5px | |
+| Buttons | Lato 600 | 15–16px | Sentence case. |
+| `.btn--cta` | Lato 900, 0.09em, uppercase | 15px | Cyan, square. |
+| `.eyebrow` | Lato 700, 0.24em, uppercase | 13px | Above every h2. |
+| Labels, "sees" lines | Lato 700, 0.12em, uppercase | 13px | |
+| Fine print | Lato 400 | 13.5px | Nothing smaller than 13px anywhere. |
+
+Headings use `text-wrap: balance`; paragraphs use `text-wrap: pretty`.
+
+## 4. Shape, depth and layout
+
+- **Radius:** buttons `--radius-btn` (6px); photos `--radius-photo` (10px); cards `--radius-card` (12px); review cards `--radius-review` (14px); the cyan CTA buttons, form panel and inputs are deliberately **square**; discs and dots are round.
+- **Depth:** flat with hairlines. Shadows only on review cards and the desktop dropdown (`--shadow-review`), focused inputs (`--shadow-focus`) and the mobile call bar (`--shadow-callbar`).
+- **Widths:** content `--content-max` (1120px, class `.wrap`); header and hero 1200px (`.wrap--wide`); FAQ 860px (`.wrap--narrow`); intros `--prose-max` (760px).
+- **Sections:** full-width color bands, class `.section` (padding `clamp(56px, 7vw, 96px)`).
+- **Two columns:** `.two-col` (`repeat(auto-fit, minmax(min(100%, 380px), 1fr))`) stacks on its own on phones. A long intro beside a list is sticky on desktop (`.sticky-intro`, from 880px).
+
+## 5. Patterns and components
+
+Shared pieces live in `src/components/`; use them rather than rebuilding.
+
+| Pattern | Where | Notes |
+| --- | --- | --- |
+| Header | `Header.astro` | Sticky, white, 1px `--line` rule. Logo 44px tall, six dropdown menus from `site.ts`, phone number (hidden below 1240px), teal Schedule button. Active section in `--teal-600`. Dropdowns open on hover (mouse) and click/tap; Escape closes. |
+| Footer | `Footer.astro` | Slate closing CTA ("Care that sees the whole picture.", address, big phone, Schedule here), then `--slate-800` columns: logo + address + directions, hours, About, Integrative care, Patients; legal row with Privacy Policy, Notice of Privacy Practices, Accessibility and "Individual results vary." |
+| Mobile call bar | `CallBar.astro` | See Mobile. |
+| Eyebrow + heading | `.eyebrow` + `.h2` | Every section starts this way. |
+| Hero (Our Approach) | page | Breadcrumb in `--blue-700` uppercase, h1, lede, primary + outline buttons, three stats over a `--rule-warm` line, 300px portrait. |
+| Hero (Service) | `ServicePage.astro` | Breadcrumb "Home · Services · Name", h1, serif hook line, lede, buttons, 3:2 photo; four quick facts below. |
+| Pull quote band | page | `bg-sky`, centered eyebrow, italic quote, uppercase attribution. |
+| Comparison graphic | Our Approach | Two stacked cards, three steps in a row joined by a line. "The usual path": white card, `--line-strong` discs, dashed line, circular-arrow icon, all gray. "With one integrative doctor": `--sky-50` card, `--sky-300` border, solid `--teal-700` discs, line and check. |
+| Specialty grid / conditions grid | page / template | `bg-slate`, cells separated by 2px `--on-dark-divider` gaps. Specialty cells: Lora number and uppercase "sees" line in `--cyan-300`. Condition cells: `--cyan-300` check + white text. |
+| Value list | page / template | Lora 600 titles with `--line` rules between rows, beside a sticky intro. |
+| Steps | `Steps.astro` | `bg-alt`, big cyan numerals, Lora titles, three columns that stack. Optional intro line. |
+| Expectation note | template | `--sky-50` card with `--sky-300` border, uppercase `--teal-700` title. |
+| $99 offer band | `OfferBand.astro` | `bg-offer`, eyebrow "Now accepting new patients", h2 "$99 New Patient Consultation & Exam", "Self-pay · Call or text … · address", square cyan "Schedule here". On every page. |
+| Reviews | `Reviews.astro` | White cards, `--shadow-review`, five stars with an accessible label, Lora quote, initials disc, name and source; "Read more patient reviews →" and "Reviews are from real patients. Individual results vary." Real reviews only. |
+| Related services | template | White cards on `bg-alt` with Lora title, one line, "Learn more →". |
+| FAQ | `Faq.astro` | Native `<details>`, first one open, Lora question, light cyan plus that turns into ×. Each item has plain text `a` (used for Google's FAQ markup) and optional `html` with links. |
+| Contact | `ContactSection.astro` | `bg-sky`, text left, square white form right: Name, Phone, Email, "What's been going on?", cyan submit, emergency/privacy line. Not connected yet. |
+
+**Page templates**
+- **Service / Therapy:** `src/layouts/ServicePage.astro`, content in `src/data/services/<slug>.ts` (shape in `types.ts`). Order: hero → what it is → steps → conditions → benefits → $99 band → reviews → related → FAQ → contact.
+- **Still to design:** Home, Condition, Integrative Care discipline, About pages, Patients' Talk, Contact/utility.
+
+## 6. Imagery and icons
+
+- Real photos of Dr. Olsen, the team and the office only. No stock "patients"; no patient photos without written permission.
+- Save photos as **WebP** in `public/images/`, at about 2× the largest display size; always set `width` and `height`; `loading="lazy"` below the first screen, `fetchpriority="high"` on the hero image.
+- The portrait (`dr-olsen-portrait.webp`) is only 300px wide: never show it wider. A larger original is needed.
+- Logos: `ocih-logo.png` (light grounds), `ocih-logo-reversed.png` (dark grounds). Never redraw, recolor or crop; keep clear space equal to the "O".
+- Icons: simple inline SVG strokes on a 24px grid, 2–2.6px, round caps, `currentColor` (check, circular arrow, phone, calendar, menu, close, chevron). Stars filled. No emoji, no icon fonts.
+
+## 7. Mobile
+
+Most visitors, and most ad clicks, are on phones. Design for a 390px screen first.
+
+- **Test widths:** 360, 390, 430, 768, 1280 and 1440px. No sideways scrolling at any width.
+- **Header below 1100px:** logo (38px tall), tap-to-call icon, menu button. The menu opens a full-screen panel with each section as an expandable group plus "Book online" and "Call or text" buttons. Between 1100 and 1239px the desktop header hides the phone number.
+- **Sticky call bar below 1100px:** fixed to the bottom, white with `--shadow-callbar`, "Call or text" (outline) and "Book online" (blue), 50px tall, respects the iPhone safe area, hidden while the menu is open. The footer leaves room for it.
+- **Tap targets:** at least 44 × 44px (`--tap-min`).
+- **Type on phones:** h1 40px, h2 28px, body 17px, form inputs 16px (prevents iPhone zoom), nothing under 13px.
+- **Layout on phones:** one column; hero buttons full width; service quick facts in a 2 × 2 grid; the comparison graphic keeps three steps in a row down to 360px.
+- **Hover:** nothing important is hover-only.
+- **Speed:** WebP images with set dimensions, lazy loading below the fold, fonts with `display=swap`, no heavy scripts. Target good mobile Core Web Vitals (LCP under 2.5s).
+
+## 8. Accessibility
+
+- Text contrast at least 4.5:1 (3:1 at 24px+). Three inherited pairs fall short and are kept by choice, flagged here: `--teal-600` eyebrow text and white on the `--teal-600` header button (4.39:1), `--fine` (4.44:1, avoid for new text; use `--ink-muted`), and `--cyan-500` step numerals on `--surface-alt` (2.4:1, decorative numbers with text titles). Fixes if needed: `--teal-700`, `--ink-muted`, `--blue-600`.
+- Real `<a href>`, `<button>`, `<label>` and `<details>`. Icon-only buttons get `aria-label`; decorative SVGs `aria-hidden="true"`; star rows `role="img"` with "Rated 5 out of 5 stars".
+- Visible focus ring (`:focus-visible`, 3px `--cyan-500`); a "Skip to content" link; the menu closes on Escape.
+- One h1 per page; headings in order.
+
+## 9. Checklist for a new page
+
+1. Uses `Base.astro` (or a template built on it) with a page title and meta description.
+2. Starts each section with an eyebrow + h2; follows the section rhythm.
+3. Includes the `$99` offer band and a way to call or book.
+4. Uses tokens and shared components, no new colors or fonts.
+5. Facts from `site.ts`; links to unbuilt pages are fine (they 404 until built).
+6. Structured data where it applies (FAQ, MedicalTherapy, breadcrumb).
+7. Checked with screenshots at 360px, 390px and 1440px; no sideways scroll.
+8. `DESIGN.md` and `DECISIONS.md` updated in the same commit if anything about the design changed.
