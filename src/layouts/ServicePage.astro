@@ -7,40 +7,29 @@ import OfferBand from '../components/OfferBand.astro';
 import Reviews from '../components/Reviews.astro';
 import ContactSection from '../components/ContactSection.astro';
 import Faq from '../components/Faq.astro';
-import { site } from '../data/site';
+import { site, ids } from '../data/site';
+import { faqSchema, breadcrumbSchema } from '../data/schema';
 import type { Service } from '../data/services/types';
 
 interface Props { service: Service }
 const { service: s } = Astro.props;
 const url = `https://www.askdrolsen.com/${s.slug}/`;
 
-const schema = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'MedicalTherapy',
-      name: s.name,
-      description: s.meta.description,
-      url,
-      provider: {
-        '@type': ['MedicalBusiness', 'Chiropractor'],
-        name: site.name,
-        telephone: '+1-949-859-5192',
-        address: { '@type': 'PostalAddress', streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.zip, addressCountry: 'US' },
-      },
-    },
-    {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.askdrolsen.com/' },
-        { '@type': 'ListItem', position: 2, name: s.name, item: url },
-      ],
-    },
-    { '@type': 'FAQPage', mainEntity: s.faqs.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
-  ],
-};
+const graph = [
+  {
+    '@type': 'MedicalTherapy',
+    '@id': `${url}#therapy`,
+    name: s.name,
+    description: s.meta.description,
+    url,
+    image: `https://www.askdrolsen.com${s.hero.image.src}`,
+    provider: { '@id': ids.practice },
+  },
+  breadcrumbSchema([['Services', null], [s.name, `/${s.slug}/`]]),
+  faqSchema(s.faqs.items),
+];
 ---
-<Base title={s.meta.title} description={s.meta.description} schema={schema}>
+<Base title={s.meta.title} description={s.meta.description} pageType="MedicalWebPage" graph={graph}>
   <!-- Hero -->
   <section class="hero bg-sky">
     <div class="wrap wrap--wide hero-grid">

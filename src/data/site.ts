@@ -12,13 +12,82 @@ export const site = {
     zip: '92630',
   },
   mapUrl: 'https://maps.google.com/?q=22691+Lambert+St+%23503+Lake+Forest+CA+92630',
-  // TODO: confirm current office hours before launch.
+  // TODO: confirm current office hours before launch. Keep `hours` (shown in
+  // the footer) and `hoursSchema` (read by Google) in sync.
   hours: [
     { days: 'Mon, Wed, Fri', time: '8:30–5:30' },
     { days: 'Tue, Thu', time: '8:30–5:00' },
     { days: 'Sat–Sun', time: 'Closed' },
   ],
+  hoursSchema: [
+    { days: ['Monday', 'Wednesday', 'Friday'], opens: '08:30', closes: '17:30' },
+    { days: ['Tuesday', 'Thursday'], opens: '08:30', closes: '17:00' },
+  ],
+  // Profiles that should be linked to the practice in search results
+  // (Google Business Profile, Facebook, Instagram, YouTube...). Add the real URLs.
+  sameAs: [] as string[],
 };
+
+const ORIGIN = 'https://www.askdrolsen.com';
+export const ids = {
+  practice: `${ORIGIN}/#practice`,
+  doctor: `${ORIGIN}/#dr-greg-olsen`,
+  website: `${ORIGIN}/#website`,
+};
+
+/** Structured data describing the practice, Dr. Olsen and the website.
+ *  Added to every page by Base.astro; pages reference these by @id. */
+export const siteSchema = [
+  {
+    '@type': ['MedicalBusiness', 'Chiropractor'],
+    '@id': ids.practice,
+    name: site.name,
+    url: `${ORIGIN}/`,
+    logo: `${ORIGIN}/images/ocih-logo.png`,
+    image: `${ORIGIN}/images/og-default.jpg`,
+    telephone: '+1-949-859-5192',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: site.address.street,
+      addressLocality: site.address.city,
+      addressRegion: site.address.region,
+      postalCode: site.address.zip,
+      addressCountry: 'US',
+    },
+    areaServed: ['Lake Forest, CA', 'Orange County, CA'],
+    openingHoursSpecification: site.hoursSchema.map((h) => ({
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: h.days,
+      opens: h.opens,
+      closes: h.closes,
+    })),
+    medicalSpecialty: ['Chiropractic', 'Functional Medicine', 'Functional Neurology', 'Integrative Medicine'],
+    founder: { '@id': ids.doctor },
+    employee: { '@id': ids.doctor },
+    ...(site.sameAs.length ? { sameAs: site.sameAs } : {}),
+  },
+  {
+    '@type': 'Person',
+    '@id': ids.doctor,
+    name: 'Greg Olsen',
+    honorificPrefix: 'Dr.',
+    honorificSuffix: 'D.C.',
+    jobTitle: 'Doctor of Chiropractic',
+    image: `${ORIGIN}/images/dr-olsen-portrait.webp`,
+    url: `${ORIGIN}/dr-greg-olsen/`,
+    alumniOf: { '@type': 'CollegeOrUniversity', name: 'Los Angeles College of Chiropractic' },
+    knowsAbout: ['Functional Medicine', 'Functional Neurology', 'Chiropractic', 'Applied Kinesiology', 'Integrative Medicine'],
+    worksFor: { '@id': ids.practice },
+    address: { '@type': 'PostalAddress', addressLocality: site.address.city, addressRegion: site.address.region, addressCountry: 'US' },
+  },
+  {
+    '@type': 'WebSite',
+    '@id': ids.website,
+    name: site.name,
+    url: `${ORIGIN}/`,
+    publisher: { '@id': ids.practice },
+  },
+];
 
 export type NavLink = { label: string; href: string };
 export type NavGroup = { label: string; links: NavLink[] };
@@ -57,14 +126,14 @@ export const nav: NavGroup[] = [
   {
     label: 'Services',
     links: [
-      { label: 'PEMF Therapy', href: '/pemf-therapy/' },
-      { label: 'Biofeedback / Neurofeedback', href: '/biofeedback-neurofeedback/' },
+      { label: 'PEMF Therapy', href: '/pemf/' },
+      { label: 'Biofeedback / Neurofeedback', href: '/neurofeedback-biofeedback/' },
       { label: 'Laser Therapy', href: '/laser-therapy/' },
       { label: 'Cranial Facial Release', href: '/cranial-facial-release/' },
       { label: 'Spinal Traction Therapy', href: '/spinal-traction-therapy/' },
       { label: 'Root Cause Lab Testing', href: '/root-cause-lab-testing/' },
       { label: 'Stress Response Evaluation', href: '/stress-response-evaluation/' },
-      { label: 'Brain Tap Therapy', href: '/brain-tap-therapy/' },
+      { label: 'Brain Tap Therapy', href: '/braintap-therapy/' },
       { label: 'Carotid Ultrasound', href: '/carotid-ultrasound/' },
       { label: 'Shockwave Therapy', href: '/shockwave-therapy/' },
     ],
@@ -81,7 +150,7 @@ export const nav: NavGroup[] = [
     label: 'Contact',
     links: [
       { label: 'Schedule an Appointment', href: '/contact-us/' },
-      { label: 'Insurance and Payment', href: '/insurance-payment/' },
+      { label: 'Insurance and Payment', href: '/insurance/' },
       { label: 'Patient Forms', href: '/patient-forms/' },
     ],
   },

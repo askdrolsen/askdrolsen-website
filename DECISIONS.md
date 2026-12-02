@@ -10,12 +10,17 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Office hours | Footer uses Mon/Wed/Fri 8:30–5:30, Tue/Thu 8:30–5:00, weekends closed (from an earlier design system). Needs confirmation. |
 | Larger portrait | `dr-olsen-portrait` is 300 × 346px. Need a 1000px+ original. |
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
-| Old WordPress URL redirects | To build from the current site's page list before launch. |
+| Old WordPress URL redirects | Page list pulled into `docs/current-site-urls.md` with a planned target for each. Redirect file still to write. |
+| **Blog (129 posts)** | The current site has 129 blog posts plus category/tag archives; the new sitemap has no blog. Options: migrate them (best for search traffic), merge the best into service/condition pages, or redirect. Not decided. |
+| Current pages with no place in the new sitemap | Acupressure, Massage Therapy, Personal & Auto Accident Chiropractor, Survey, About landing page, Integrative Health, Chiropractor, Brain-Based Therapy. Suggested targets in `docs/current-site-urls.md`; needs a decision. |
+| Practice profile links | Google Business Profile and social URLs for `site.sameAs` (structured data). |
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
 
 ## Design
+
+**2026-12-02 · Bigger desktop header.** Logo 44 → 52px (the ring words on the emblem were too small), menu text 15 → 16px, header about 84px, Schedule button 48px. Fits without wrapping from 1100px up; the phone header is unchanged.
 
 **2026-12-02 · Service hero on soft blue; photos capped at 420px.** The white Shockwave hero felt bare next to Our Approach (whose quote band adds blue early), so service heroes use `bg-sky`. The current site's photos are only 600px wide and looked soft at full column width, so hero and section photos are capped at 420px until higher-resolution originals arrive.
 
@@ -54,6 +59,12 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Not yet placed in the sitemap:** drafted pages for Clinical Thermography, RightEye, CNS Vital Signs, SinusKey and the Healthspan Program. Suggested home: a "Diagnostic Testing" group under Services.
 
 ## Technical
+
+**2026-12-02 · SEO and GEO foundation.** Site-wide structured data (practice with hours, Dr. Olsen as `Person`, website) on every page, linked by `@id` to page-level FAQ, breadcrumb, `AboutPage`/`MedicalWebPage` and `MedicalTherapy` markup; generated `sitemap-index.xml`; `robots.txt`; 1200×630 share image; titles and descriptions trimmed to length; 404 page `noindex`. AI crawlers are allowed: being cited in AI answers is a way for patients to find the practice.
+
+**2026-12-02 · Keep the current site's exact URLs.** Menu links changed to match existing addresses: `/pemf/`, `/neurofeedback-biofeedback/`, `/braintap-therapy/`, `/insurance/`, `/privacy/` (instead of new names).
+
+**2026-12-02 · Pulled the current site's images and page list.** 168 images from its sitemaps: 28 real practice photos and diagrams converted to WebP in `public/images/library/`; stock photos, banners and blog images not imported. Most are 600px or smaller, so they're shown small until originals arrive. Inventory: `docs/image-inventory.md`. Page and blog URLs: `docs/current-site-urls.md`. A personal environment allowing `www.askdrolsen.com` was created for this.
 
 **2026-12-02 · Photos as WebP.** Photos from the current site converted to WebP (roughly 40KB instead of 420–450KB).
 

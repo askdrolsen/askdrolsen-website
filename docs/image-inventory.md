@@ -1,0 +1,48 @@
+# Image inventory
+
+Images pulled from the current askdrolsen.com on 2026-12-02 (from its sitemaps: 168 images).
+
+**Sharpness rule:** show a photo at most **half its pixel width** for crisp phones and Retina screens (a 600px photo at 300px, never above 420px). Photos marked 600px or smaller need higher-resolution originals before they can be shown large.
+
+## Saved to `public/images/library/` (real practice photos and diagrams)
+
+| File | Pixels | Sharp up to | Description (alt text) | Source on current site |
+| --- | --- | --- | --- | --- |
+| `biofeedback-neurofeedback-session.webp` | 1200×959 | 600px | Dr. Greg Olsen guiding a patient through a biofeedback / neurofeedback session | `2025_05_Biofeedback-Neurofeedback-scaled-e1747693660364.jpg` |
+| `functional-neurology-patient-session.webp` | 1200×1600 | 600px | Patient relaxing in a reclined chair during a functional neurology session | `2025_04_Functional-Neurology-Dr-Olsen-scaled.jpg` |
+| `red-light-therapy-session.webp` | 1200×1600 | 600px | Patient wearing eye protection under a red light therapy panel | `2025_04_Red-Light-Dr-Olsen-scaled.jpg` |
+| `spinal-traction-session.webp` | 1200×1357 | 600px | Patient on the spinal traction table at OC Integrative Health | `2025_04_Traction-Dr-Olsen-resized.jpg` |
+| `team-oc-integrative-health.webp` | 796×462 | 398px | Dr. Greg Olsen with two team members outside the OC Integrative Health office (banner text baked into the image) | `2024_08_OC-Integrative-2024.png` |
+| `stress-response-evaluation-diagram.webp` | 676×177 | 338px | Stress response evaluation diagram: challenge, then recovery | `2026_08_SRE-diagram.png` |
+| `pemf-therapy-session.webp` | 600×400 | 300px | Patient seated in the PEMF therapy chair with Dr. Olsen | `2023_03_Pulsed-Electromagnetic-Field-Therapy.png` |
+| `dr-olsen-with-patient-handheld-device.webp` | 600×400 | 300px | Dr. Greg Olsen treating a seated patient with a handheld device | `2018_03_Lake-Forest-CA-Functional-Medicine.jpg` |
+| `dr-olsen-patient-on-table.webp` | 600×400 | 300px | Dr. Greg Olsen with a patient lying on a treatment table | `2018_03_Lake-Forest-Functional-Medicine.jpg` |
+| `dr-olsen-treating-patient-back.webp` | 600×400 | 300px | Dr. Greg Olsen treating a patient lying face down | `2018_03_Lake-Forest-Functional-Medicine-Clinic-1.jpg` |
+| `dr-olsen-community-event.webp` | 600×400 | 300px | Dr. Greg Olsen in a white coat at a community health event | `2018_03_Functional-Medicine-Practitioner-Lake-Forest-CA.jpg` |
+| `chiropractic-adjustment.webp` | 600×400 | 300px | Dr. Greg Olsen performing a chiropractic adjustment | `2025_02_OC-Integrative-chiropractic-adjustment.png` |
+| `chiropractic-adjustment-neck.webp` | 600×400 | 300px | Dr. Greg Olsen adjusting a patient’s neck | `2025_02_greg-olsen-adjusting-chiropractic-patient.png` |
+| `laser-therapy-session.webp` | 600×400 | 300px | Dr. Greg Olsen performing laser therapy on a patient’s neck | `2025_02_dr-olsen-performing-laser-therapy.png` |
+| `dr-olsen-consultation-standing.webp` | 600×400 | 300px | Dr. Greg Olsen talking with a patient seated in a treatment chair | `2023_03_integrative-health.png` |
+| `dr-olsen-consultation-desk.webp` | 600×400 | 300px | Dr. Greg Olsen in consultation with a patient at his desk | `2023_03_OC-Integrative-Health-chiropractor.png` |
+| `dr-olsen-holistic-care.webp` | 600×400 | 300px | Dr. Greg Olsen with a seated patient holding her head | `2023_03_greg-olsen-holistic-care.png` |
+| `circle-of-health-diagram.webp` | 600×600 | 300px | The Circle of Health: nervous system, hormonal signaling, immune and inflammation, emotions, structural patterns, gut health and toxic load | `2026_06_Circle-of-Health-Diagram-Lake-Forest-Functional-Medicine.png` |
+| `normal-brain-function-diagram.webp` | 547×413 | 273px | Diagram of normal brain function | `2018_03_Normal-Brain-Function.jpg` |
+| `abnormal-brain-function-diagram.webp` | 547×433 | 273px | Diagram of abnormal brain function | `2018_03_Abnormal-Brain-Function.jpg` |
+| `pemf-therapy-chair.webp` | 375×500 | 187px | The PEMF therapy chair in the treatment room | `2021_08_PEMF.png` |
+| `cranial-facial-release.webp` | 350×350 | 175px | Dr. Greg Olsen performing cranial facial release | `2025_02_cranial-facial-release.png` |
+| `chronic-pain-treatment.webp` | 350×350 | 175px | Dr. Greg Olsen treating a patient’s leg with a therapy device | `2025_02_chronic-pain.png` |
+| `chiropractic-office-treatment.webp` | 350×350 | 175px | Dr. Greg Olsen treating a patient on the table | `2025_02_best-chiropractic-office-in-lake-forest-CA.png` |
+| `functional-nutrition-supplements.webp` | 350×466 | 175px | Team member holding supplements in the nutrition dispensary | `2025_04_Functional-Nutrition-Dr-Olsen-350.jpg` |
+| `thermography-feet-neuropathy.webp` | 350×350 | 175px | Thermal image of feet used in peripheral neuropathy evaluation | `2025_02_peripheral-neuropathy.png` |
+| `brain-based-therapy-consultation.webp` | 350×350 | 175px | Dr. Greg Olsen reviewing results with a young patient | `2025_02_brain-based-therapy.png` |
+| `integrative-health-therapy-device.webp` | 350×350 | 175px | Dr. Greg Olsen with a patient beside a therapy device | `2025_02_integrative-health.png` |
+
+Already in `public/images/` before this pull: `shockwave-dr-olsen.webp`, `dr-olsen-treating-patient.webp`, `dr-olsen-portrait.webp`, logos.
+
+## Not imported
+
+- **Stock photos** (models, not the practice): massage therapy, acupressure shoulder, auto-accident neck pain, woman with headache (thyroid page), patient-special banner.
+- **Banners and backgrounds:** dark gray slider background, reviews banner.
+- **Logo duplicate** (`2019_04_OC-Integrative-Health.png`).
+- **Survey icon** (100×100).
+- **Blog post images:** 128 featured images from the 129 blog posts. Waiting on the blog decision (see `DECISIONS.md`). Originals are listed in `docs/current-site-urls.md` by post.

@@ -20,7 +20,8 @@ The new website for OC Integrative Health (Dr. Greg Olsen, D.C., Lake Forest, CA
 | `src/data/services/` | One content file per service page (see `shockwave-therapy.ts`). |
 | `src/layouts/Base.astro` | The page shell every page uses. |
 | `src/pages/` | One folder per page. `our-approach/index.astro` becomes `/our-approach/`. |
-| `public/images/` | Logo and photos. |
+| `public/images/` | Logo, photos and the share image; `library/` holds practice photos from the current site. |
+| `docs/` | `image-inventory.md` (every photo, size, alt text), `current-site-urls.md` (current pages and blog posts with redirect plan). |
 
 ## Run it locally
 

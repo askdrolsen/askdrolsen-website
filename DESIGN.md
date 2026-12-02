@@ -91,7 +91,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 
 | Pattern | Where | Notes |
 | --- | --- | --- |
-| Header | `Header.astro` | Sticky, white, 1px `--line` rule. Logo 44px tall, six dropdown menus from `site.ts`, phone number (hidden below 1240px), teal Schedule button. Active section in `--teal-600`. Dropdowns open on hover (mouse) and click/tap; Escape closes. |
+| Header | `Header.astro` | Sticky, white, 1px `--line` rule, about 84px tall. Logo 52px tall (`--logo-height`), six dropdown menus in 16px text from `site.ts`, phone number in 16px bold (hidden below 1240px), 48px teal Schedule button. Active section in `--teal-600`. Dropdowns open on hover (mouse) and click/tap; Escape closes. |
 | Footer | `Footer.astro` | Slate closing CTA ("Care that sees the whole picture.", address, big phone, Schedule here), then `--slate-800` columns: logo + address + directions, hours, About, Integrative care, Patients; legal row with Privacy Policy, Notice of Privacy Practices, Accessibility and "Individual results vary." |
 | Mobile call bar | `CallBar.astro` | See Mobile. |
 | Eyebrow + heading | `.eyebrow` + `.h2` | Every section starts this way. |
@@ -116,12 +116,26 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 ## 6. Imagery and icons
 
 - Real photos of Dr. Olsen, the team and the office only. No stock "patients"; no patient photos without written permission.
+- **Photo library:** practice photos pulled from the current site live in `public/images/library/`, listed with size, sharp display width and alt text in `docs/image-inventory.md`. Check that list before using a photo, and add new photos to it.
 - Save photos as **WebP** in `public/images/`, at about 2× the largest display size. Never display a photo wider than its file allows: the 600px photos from the current site are capped at 420px wide; always set `width` and `height`; `loading="lazy"` below the first screen, `fetchpriority="high"` on the hero image.
 - The portrait (`dr-olsen-portrait.webp`) is only 300px wide: never show it wider. A larger original is needed.
 - Logos: `ocih-logo.png` (light grounds), `ocih-logo-reversed.png` (dark grounds). Never redraw, recolor or crop; keep clear space equal to the "O".
 - Icons: simple inline SVG strokes on a 24px grid, 2–2.6px, round caps, `currentColor` (check, circular arrow, phone, calendar, menu, close, chevron). Stars filled. No emoji, no icon fonts.
 
-## 7. Mobile
+## 7. SEO and AI search (GEO)
+
+Built into `Base.astro`, `src/data/site.ts` and `src/data/schema.ts`; every page gets it automatically.
+
+- **One `<h1>` per page**, headings in order (h2 → h3), descriptive alt text on every image.
+- **Title** about 50–60 characters, pattern `<Topic> in Lake Forest, CA | OC Integrative Health`. **Meta description** about 140–160 characters: what it is, Lake Forest, CA, Dr. Greg Olsen, D.C., one concrete detail.
+- **Canonical URL** on every page; trailing slash; existing WordPress URLs kept (see `docs/current-site-urls.md`).
+- **Share image:** `public/images/og-default.jpg` (1200 × 630) unless a page passes its own `ogImage`.
+- **Structured data (JSON-LD):** every page carries the practice (`MedicalBusiness` + `Chiropractor`, with address, hours, specialties), Dr. Olsen (`Person`, D.C., Los Angeles College of Chiropractic) and the `WebSite`, plus a `WebPage` of the right type (`AboutPage`, `MedicalWebPage`…). Pages add `FAQPage`, `BreadcrumbList` and, for services, `MedicalTherapy`, all linked by `@id`. Do not mark up reviews as star ratings on our own site (Google ignores self-serving review markup).
+- **Sitemap and robots:** `sitemap-index.xml` is generated on build (the 404 page excluded); `public/robots.txt` allows all crawlers, including AI assistants.
+- **Writing for AI answers (GEO):** answer the obvious questions plainly near the top and in the FAQ; use specific, quotable facts (session length, number of visits, since 1994); name Dr. Greg Olsen, D.C. and his training; keep the practice name, address and phone identical everywhere (site, Google Business Profile, directories).
+- **Practice profiles:** add Google Business Profile and social URLs to `site.sameAs` when known.
+
+## 8. Mobile
 
 Most visitors, and most ad clicks, are on phones. Design for a 390px screen first.
 
@@ -134,20 +148,20 @@ Most visitors, and most ad clicks, are on phones. Design for a 390px screen firs
 - **Hover:** nothing important is hover-only.
 - **Speed:** WebP images with set dimensions, lazy loading below the fold, fonts with `display=swap`, no heavy scripts. Target good mobile Core Web Vitals (LCP under 2.5s).
 
-## 8. Accessibility
+## 9. Accessibility
 
 - Text contrast at least 4.5:1 (3:1 at 24px+). Three inherited pairs fall short and are kept by choice, flagged here: `--teal-600` eyebrow text and white on the `--teal-600` header button (4.39:1), `--fine` (4.44:1, avoid for new text; use `--ink-muted`), and `--cyan-500` step numerals on `--surface-alt` (2.4:1, decorative numbers with text titles). Fixes if needed: `--teal-700`, `--ink-muted`, `--blue-600`.
 - Real `<a href>`, `<button>`, `<label>` and `<details>`. Icon-only buttons get `aria-label`; decorative SVGs `aria-hidden="true"`; star rows `role="img"` with "Rated 5 out of 5 stars".
 - Visible focus ring (`:focus-visible`, 3px `--cyan-500`); a "Skip to content" link; the menu closes on Escape.
 - One h1 per page; headings in order.
 
-## 9. Checklist for a new page
+## 10. Checklist for a new page
 
 1. Uses `Base.astro` (or a template built on it) with a page title and meta description.
 2. Starts each section with an eyebrow + h2; follows the section rhythm.
 3. Includes the `$99` offer band and a way to call or book.
 4. Uses tokens and shared components, no new colors or fonts.
 5. Facts from `site.ts`; links to unbuilt pages are fine (they 404 until built).
-6. Structured data where it applies (FAQ, MedicalTherapy, breadcrumb).
+6. Title and description lengths right; structured data where it applies (FAQ, MedicalTherapy, breadcrumb); photos from the library with alt text.
 7. Checked with screenshots at 360px, 390px and 1440px; no sideways scroll.
 8. `DESIGN.md` and `DECISIONS.md` updated in the same commit if anything about the design changed.

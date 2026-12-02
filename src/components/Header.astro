@@ -81,8 +81,8 @@ const groupHasCurrent = (g: (typeof nav)[number]) => g.links.some((l) => isCurre
     display: flex;
     align-items: center;
     gap: 28px;
-    min-height: 72px;
-    padding-block: 10px;
+    min-height: 84px;
+    padding-block: 12px;
   }
   .logo img { height: var(--logo-height); width: auto; }
 
@@ -94,7 +94,7 @@ const groupHasCurrent = (g: (typeof nav)[number]) => g.links.some((l) => isCurre
     display: inline-flex; align-items: center; gap: 5px;
     min-height: var(--tap-min); padding: 0 10px;
     background: none; border: 0; cursor: pointer;
-    font: 500 15px/1.4 var(--font-sans); color: var(--ink);
+    font: 500 16px/1.4 var(--font-sans); color: var(--ink);
     border-radius: var(--radius-btn);
   }
   .nav-top:hover, .nav-top[aria-expanded='true'] { color: var(--teal-600); }
@@ -123,8 +123,8 @@ const groupHasCurrent = (g: (typeof nav)[number]) => g.links.some((l) => isCurre
   }
 
   .actions { display: flex; align-items: center; gap: 16px; margin-left: auto; }
-  .phone-text { color: var(--ink); font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; }
-  .schedule { min-height: var(--tap-min); }
+  .phone-text { color: var(--ink); font-weight: 700; font-size: 16px; text-decoration: none; white-space: nowrap; }
+  .schedule { min-height: 48px; font-size: 16px; padding: 12px 22px; }
   .icon-btn {
     display: none; align-items: center; justify-content: center;
     width: var(--tap-min); height: var(--tap-min);

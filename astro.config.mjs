@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
 // Static site, hosted on Cloudflare Pages.
 // trailingSlash 'always' keeps the same URL shape as the current WordPress site
@@ -7,4 +8,9 @@ export default defineConfig({
   site: 'https://www.askdrolsen.com',
   trailingSlash: 'always',
   build: { format: 'directory' },
+  integrations: [
+    sitemap({
+      filter: (page) => !page.includes('/404'),
+    }),
+  ],
 });

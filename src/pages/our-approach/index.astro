@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { site } from '../../data/site';
+import { faqSchema, breadcrumbSchema } from '../../data/schema';
 import Steps from '../../components/Steps.astro';
 import OfferBand from '../../components/OfferBand.astro';
 import Reviews from '../../components/Reviews.astro';
@@ -39,27 +40,13 @@ const faqs = [
   { q: 'What training does Dr. Olsen have?', html: 'Dr. Olsen graduated from the Los Angeles College of Chiropractic in 1994 and pursued postgraduate training in functional medicine, <a href="/functional-neurology/">functional neurology</a>, applied kinesiology and neuro-endocrine assessment. He has practiced in Lake Forest, CA ever since.', a: 'Dr. Olsen graduated from the Los Angeles College of Chiropractic in 1994 and pursued postgraduate training in functional medicine, functional neurology, applied kinesiology and neuro-endocrine assessment. He has practiced in Lake Forest, CA ever since.' },
 ];
 
-const schema = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': ['MedicalBusiness', 'Chiropractor'],
-      name: site.name,
-      url: 'https://www.askdrolsen.com/',
-      telephone: '+1-949-859-5192',
-      address: { '@type': 'PostalAddress', streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.zip, addressCountry: 'US' },
-      founder: { '@type': 'Person', name: site.doctor, jobTitle: 'Doctor of Chiropractic', knowsAbout: ['Functional Medicine', 'Functional Neurology', 'Chiropractic', 'Applied Kinesiology', 'Integrative Medicine'] },
-      medicalSpecialty: ['Chiropractic', 'Functional Medicine', 'Functional Neurology', 'Integrative Medicine'],
-    },
-    { '@type': 'WebPage', name: 'Our Approach — Integrative Care in Lake Forest, CA' },
-    { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
-  ],
-};
+const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approach', '/our-approach/']])];
 ---
 <Base
-  title="Integrative Care in Lake Forest, CA | Our Approach | Dr. Greg Olsen, D.C."
-  description="Integrative care led by one doctor trained in functional medicine, functional neurology, chiropractic and applied kinesiology. Dr. Greg Olsen, D.C., Lake Forest, CA."
-  schema={schema}
+  title="Our Approach to Integrative Care | OC Integrative Health"
+  description="One doctor, four specialties: Dr. Greg Olsen, D.C. combines functional medicine, functional neurology, chiropractic and applied kinesiology in Lake Forest, CA."
+  pageType="AboutPage"
+  graph={graph}
 >
   <!-- Hero -->
   <section class="hero">

@@ -1,0 +1,7 @@
+# askdrolsen.com
+# Search engines and AI assistants (ChatGPT, Claude, Perplexity, Google AI)
+# are welcome: being cited in AI answers helps patients find the practice.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.askdrolsen.com/sitemap-index.xml

@@ -7,7 +7,7 @@ export const shockwave: Service = {
   meta: {
     title: 'Shockwave Therapy in Lake Forest, CA | OC Integrative Health',
     description:
-      'Non-invasive, drug-free shockwave therapy in Lake Forest, CA with Dr. Greg Olsen, D.C. Focused acoustic waves stimulate blood flow and tissue repair for stubborn soft-tissue pain.',
+      'Drug-free, non-invasive shockwave therapy in Lake Forest, CA with Dr. Greg Olsen, D.C. for stubborn tendon, heel, shoulder and back pain. No downtime.',
   },
   hero: {
     h1: 'Shockwave Therapy in Lake Forest, CA',
@@ -99,7 +99,7 @@ export const shockwave: Service = {
     items: [
       { label: 'Chiropractic Care', href: '/chiropractic-care/', body: 'Restores joint and spinal mechanics that load injured tissue.' },
       { label: 'Laser Therapy', href: '/laser-therapy/', body: 'Light energy that supports cell repair and calms inflammation.' },
-      { label: 'PEMF Therapy', href: '/pemf-therapy/', body: 'Pulsed magnetic fields that support circulation and recovery.' },
+      { label: 'PEMF Therapy', href: '/pemf/', body: 'Pulsed magnetic fields that support circulation and recovery.' },
       { label: 'Spinal Traction Therapy', href: '/spinal-traction-therapy/', body: 'Gentle decompression for back and neck pain.' },
     ],
   },
@@ -113,7 +113,7 @@ export const shockwave: Service = {
       {
         q: 'Is it covered by insurance?',
         a: 'Coverage for shockwave therapy varies and is often out of pocket. Our team will walk you through exact costs before you begin, so there are no surprises. See our insurance and payment page for details.',
-        html: 'Coverage for shockwave therapy varies and is often out of pocket. Our team will walk you through exact costs before you begin, so there are no surprises. See our <a href="/insurance-payment/">insurance and payment page</a> for details.',
+        html: 'Coverage for shockwave therapy varies and is often out of pocket. Our team will walk you through exact costs before you begin, so there are no surprises. See our <a href="/insurance/">insurance and payment page</a> for details.',
       },
       { q: 'Can I combine it with my other care?', a: 'Yes, and we usually do. Shockwave pairs well with chiropractic adjustments, laser therapy, PEMF, spinal traction and nutritional support to reduce inflammation while the tissue rebuilds.' },
     ],
