@@ -17,6 +17,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-02 · Service hero on soft blue; photos capped at 420px.** The white Shockwave hero felt bare next to Our Approach (whose quote band adds blue early), so service heroes use `bg-sky`. The current site's photos are only 600px wide and looked soft at full column width, so hero and section photos are capped at 420px until higher-resolution originals arrive.
+
 **2026-12-02 · The repo is the source of truth for the design.** `DESIGN.md` holds the rules, `src/styles/tokens.css` the values, this file the reasons. The claude.ai design system artifacts are snapshots. Every design change updates `DESIGN.md` / `DECISIONS.md` in the same commit.
 
 **2026-12-02 · Shared section components.** Offer band, reviews, steps, FAQ and contact form are components used by every page, so one change updates the whole site.

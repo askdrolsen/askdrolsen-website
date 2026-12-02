@@ -51,7 +51,7 @@ All values are CSS variables in `src/styles/tokens.css`. Use the variable, never
 
 Rules: no gradients; no green or orange in the UI (the logo keeps its own colors); one or two dark bands per page at most (plus the footer).
 
-**Section rhythm** (top to bottom): white hero → sky quote or white content → alternate white / `bg-alt` / `bg-sky` → one `bg-slate` feature band → `bg-offer` $99 band → white reviews → contact on `bg-sky` → white FAQ → slate footer.
+**Section rhythm** (top to bottom): open with soft blue in the first screen (a `bg-sky` hero, or a white hero followed straight away by a `bg-sky` band) → white content → alternate white / `bg-alt` / `bg-sky` → one `bg-slate` feature band → `bg-offer` $99 band → white reviews → contact on `bg-sky` → white FAQ → slate footer.
 
 ## 3. Type
 
@@ -96,7 +96,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 | Mobile call bar | `CallBar.astro` | See Mobile. |
 | Eyebrow + heading | `.eyebrow` + `.h2` | Every section starts this way. |
 | Hero (Our Approach) | page | Breadcrumb in `--blue-700` uppercase, h1, lede, primary + outline buttons, three stats over a `--rule-warm` line, 300px portrait. |
-| Hero (Service) | `ServicePage.astro` | Breadcrumb "Home · Services · Name", h1, serif hook line, lede, buttons, 3:2 photo; four quick facts below. |
+| Hero (Service) | `ServicePage.astro` | On `bg-sky` (soft blue) so the page opens with color. Breadcrumb "Home · Services · Name", h1, serif hook line, lede, buttons, 3:2 photo at most 420px wide; four quick facts below a `--sky-300` rule. |
 | Pull quote band | page | `bg-sky`, centered eyebrow, italic quote, uppercase attribution. |
 | Comparison graphic | Our Approach | Two stacked cards, three steps in a row joined by a line. "The usual path": white card, `--line-strong` discs, dashed line, circular-arrow icon, all gray. "With one integrative doctor": `--sky-50` card, `--sky-300` border, solid `--teal-700` discs, line and check. |
 | Specialty grid / conditions grid | page / template | `bg-slate`, cells separated by 2px `--on-dark-divider` gaps. Specialty cells: Lora number and uppercase "sees" line in `--cyan-300`. Condition cells: `--cyan-300` check + white text. |
@@ -116,7 +116,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 ## 6. Imagery and icons
 
 - Real photos of Dr. Olsen, the team and the office only. No stock "patients"; no patient photos without written permission.
-- Save photos as **WebP** in `public/images/`, at about 2× the largest display size; always set `width` and `height`; `loading="lazy"` below the first screen, `fetchpriority="high"` on the hero image.
+- Save photos as **WebP** in `public/images/`, at about 2× the largest display size. Never display a photo wider than its file allows: the 600px photos from the current site are capped at 420px wide; always set `width` and `height`; `loading="lazy"` below the first screen, `fetchpriority="high"` on the hero image.
 - The portrait (`dr-olsen-portrait.webp`) is only 300px wide: never show it wider. A larger original is needed.
 - Logos: `ocih-logo.png` (light grounds), `ocih-logo-reversed.png` (dark grounds). Never redraw, recolor or crop; keep clear space equal to the "O".
 - Icons: simple inline SVG strokes on a 24px grid, 2–2.6px, round caps, `currentColor` (check, circular arrow, phone, calendar, menu, close, chevron). Stars filled. No emoji, no icon fonts.
