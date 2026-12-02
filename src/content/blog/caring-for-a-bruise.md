@@ -3,7 +3,7 @@ title: "Caring For A Bruise"
 description: "A bruise forms when the blood vessels under the skin break. Bruises are typically the result of a fall, blow, or other impact that exerts sudden high…"
 date: 2024-11-04
 updated: 2024-09-18
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/caring-for-a-bruise.webp"
 imageAlt: "Caring For A Bruise"

@@ -3,7 +3,7 @@ title: "Sleep Drive"
 description: "It’s so important to get adequate sleep every night for good physical and mental health. Sleep significantly impacts brain function, hormone levels,…"
 date: 2025-05-05
 updated: 2024-12-06
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/sleep-matters.webp"
 imageAlt: "Sleep Drive"

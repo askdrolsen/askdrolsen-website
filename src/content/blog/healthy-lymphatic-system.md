@@ -3,7 +3,7 @@ title: "Healthy Lymphatic System"
 description: "Dr. Olsen treats every person as an individual to get to the root cause of their pain and inflammation. We use a variety of modalities to help your lymphatic system including vibration therapy and PEMF (pulsed electromagnetic field therapy)."
 date: 2025-03-03
 updated: 2025-03-28
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/healthy-lymphatic-system.webp"
 imageAlt: "Healthy Lymphatic System"

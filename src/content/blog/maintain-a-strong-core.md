@@ -3,7 +3,7 @@ title: "Maintain A Strong Core"
 description: "There are many benefits to having a strong core including but not limited to prevention of pain and injury, improved sports performance, and improved posture."
 date: 2025-02-03
 updated: 2025-03-13
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/maintain-a-strong-core.webp"
 imageAlt: "Maintain A Strong Core"

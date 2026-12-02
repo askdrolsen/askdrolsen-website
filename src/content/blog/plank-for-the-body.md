@@ -3,7 +3,7 @@ title: "Plank For The Body"
 description: "Our “core” is more than just our abs. The core is an interconnected group of back, hip, pelvic, glute, abdominal, and diaphragm muscles. A strong core can…"
 date: 2024-01-08
 updated: 2023-10-05
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/plank-for-the-body.webp"
 imageAlt: "Plank For The Body"

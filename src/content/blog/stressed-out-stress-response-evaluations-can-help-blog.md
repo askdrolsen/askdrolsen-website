@@ -3,7 +3,7 @@ title: "Stressed Out? Stress Response Evaluations Can Help!"
 description: "Olsen Chiropractic in Lake Forest, CA uses the results of stress response evaluations to rebalance the body's stress response to reduce anxiety and stress."
 date: 2018-11-06
 updated: 2018-11-05
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Anxiety", "Stress"]
 image: "/images/blog/anxiety-google-images.webp"
 imageAlt: "Stressed Out? Stress Response Evaluations Can Help!"

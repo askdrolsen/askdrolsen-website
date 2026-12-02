@@ -3,7 +3,7 @@ title: "Concussion: Diagnosis and Recovery with Functional Neurology"
 description: "Olsen Chiropractic, APC in Lake Forest, CA uses functional neurology to treat patients suffering from concussions to help them recover."
 date: 2018-06-05
 updated: 2018-06-05
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Concussion", "Functional Medicine"]
 image: "/images/blog/concussion-and-diagnosis-featured-image.webp"
 imageAlt: "Concussion: Diagnosis and Recovery with Functional Neurology"

@@ -3,7 +3,7 @@ title: "Safety First – Know The Heimlich Maneuver"
 description: "The forkful looks so good! You can’t wait to sink your teeth into it. Uh oh…too much, too quickly. Most of us have experienced this and can relate!…"
 date: 2021-03-08
 updated: 2020-06-24
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/heimlich-maneuver.webp"
 imageAlt: "Safety First – Know The Heimlich Maneuver"

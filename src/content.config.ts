@@ -10,7 +10,7 @@ const blog = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
-    author: z.string().default('OC Integrative Health'),
+    author: z.string().default('Dr. Greg Olsen, D.C.'),
     categories: z.array(z.string()).default([]),
     image: z.string().optional(),
     imageAlt: z.string().optional(),

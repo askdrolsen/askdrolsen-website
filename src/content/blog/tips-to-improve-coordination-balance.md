@@ -3,7 +3,7 @@ title: "Tips To Improve Coordination & Balance"
 description: "Coordination and balance are two essential conditions in the performance of any action that involves movement and requires adequate body control.…"
 date: 2023-10-10
 updated: 2023-06-01
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/coordination-and-balance.webp"
 imageAlt: "Tips To Improve Coordination & Balance"

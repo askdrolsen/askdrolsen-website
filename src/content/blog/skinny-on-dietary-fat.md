@@ -3,7 +3,7 @@ title: "Skinny on Dietary Fat"
 description: "Believe it or not, you shouldn’t try to eliminate all fat from your diet. Some fats actually promote good health. Fat is a major source of energy and it…"
 date: 2019-12-19
 updated: 2019-12-19
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/rqb0q0.webp"
 imageAlt: "Skinny on Dietary Fat"

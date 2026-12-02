@@ -3,7 +3,7 @@ title: "Bone Health"
 description: "Building healthy bones is a very important component of health.Your bones are continuously changing — new bone is made and old bone is broken down. This…"
 date: 2024-10-07
 updated: 2025-03-31
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/bone-health.webp"
 imageAlt: "Bone Health"

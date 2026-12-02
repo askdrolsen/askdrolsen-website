@@ -3,7 +3,7 @@ title: "Stretch, Stretch, Stretch!"
 description: "Clearly, there are countless benefits to maintaining and improving the body’s flexibility. Flexibility is the ability to stretch or extend and the term is…"
 date: 2025-07-07
 updated: 2025-04-08
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/flexibility.webp"
 imageAlt: "Stretching for flexibility"

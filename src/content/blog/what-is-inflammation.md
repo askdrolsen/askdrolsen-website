@@ -3,7 +3,7 @@ title: "What Is Inflammation?"
 description: "Inflammation refers to your body’s process of fighting against things that harm it – such as infections, injuries and toxins – in an attempt to heal…"
 date: 2020-09-07
 updated: 2020-03-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/inflammation.webp"
 imageAlt: "What Is Inflammation?"

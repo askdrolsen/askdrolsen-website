@@ -3,7 +3,7 @@ title: "Lifestyle Diseases"
 description: "Making smart lifestyle choices can positively influence your health."
 date: 2025-01-06
 updated: 2025-03-28
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/lifestyle-diseases.webp"
 imageAlt: "Lifestyle Diseases"

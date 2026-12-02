@@ -3,7 +3,7 @@ title: "Hashimoto’s – The Cause of 90% of Low Thyroid"
 description: "Olsen Chiropractic in Lake Forest, CA explains how Hashimoto's is an autoimmune disorder that can cause low thyroid and how it is linked to food and diet."
 date: 2019-01-16
 updated: 2019-01-16
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Autoimmunity", "Thyroid"]
 image: "/images/blog/hashimotos-featured-image.webp"
 imageAlt: "Hashimoto’s – The Cause of 90% of Low Thyroid"

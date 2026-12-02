@@ -3,7 +3,7 @@ title: "Microplastics Are Everywhere"
 description: "Microplastics are tiny plastic particles less than 5 millimeters in diameter that can enter the human body through inhalation, ingestion, and skin…"
 date: 2025-10-06
 updated: 2025-04-08
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/microplastics.webp"
 imageAlt: "Microplastics can be found in the food we eat and drink."

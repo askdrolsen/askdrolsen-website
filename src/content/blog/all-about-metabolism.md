@@ -3,7 +3,7 @@ title: "All About Metabolism"
 description: "We all have a friend who can eat or drink whatever they want and never gain an ounce. Some, on the other hand, can’t even look at a piece of cake without…"
 date: 2020-03-04
 updated: 2020-03-04
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/metabolism.webp"
 imageAlt: "All About Metabolism"

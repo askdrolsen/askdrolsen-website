@@ -3,7 +3,7 @@ title: "Sleep Deprivation"
 description: "Far too many Americans don’t get enough sleep. When we feel pressed for time and have too much to do, we often sacrifice hours of sleep in order to cope.…"
 date: 2020-01-18
 updated: 2020-01-18
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/bdmmvj.webp"
 imageAlt: "Sleep Deprivation"

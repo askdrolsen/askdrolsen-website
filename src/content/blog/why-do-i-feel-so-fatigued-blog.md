@@ -3,7 +3,7 @@ title: "Why Do I Feel so Fatigued?"
 description: "Olsen Chiropractic in Lake Forest, CA outlines the steps taken to identify the cause of fatigue including analyzing blood work, sleep habits and diet."
 date: 2018-11-20
 updated: 2018-11-19
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Fatigue"]
 image: "/images/blog/headache-bigstockphoto.webp"
 imageAlt: "Why Do I Feel so Fatigued?"

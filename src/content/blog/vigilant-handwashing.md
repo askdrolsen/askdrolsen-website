@@ -3,7 +3,7 @@ title: "Vigilant Handwashing"
 description: "One thing for sure that the coronavirus health crisis has taught us, is the importance of washing our hands. Consistent handwashing kills germs and helps…"
 date: 2020-12-07
 updated: 2020-04-20
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/washing-hands-4940148-1280.webp"
 imageAlt: "Vigilant Handwashing"

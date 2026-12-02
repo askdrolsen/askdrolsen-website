@@ -3,7 +3,7 @@ title: "Curb Your Appetite"
 description: "It is astonishing how easy it can be for the extra pounds to creep up on us, especially as we age. Putting on a few extra pounds here and there may not…"
 date: 2020-05-04
 updated: 2020-03-04
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/appetite.webp"
 imageAlt: "Curb Your Appetite"

@@ -3,7 +3,7 @@ title: "Get Healthy with a Cellular Detox"
 description: "Olsen Chiropractic in Lake Forest, CA explains why going through a cellular detox can rid the body of toxins, improve diet and restore whole-body health."
 date: 2019-02-25
 updated: 2019-02-13
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Anxiety", "Functional Medicine", "Nutrition", "Fatigue", "Weight Loss", "Health Tips"]
 image: "/images/blog/dental-smile.webp"
 imageAlt: "Get Healthy with a Cellular Detox"

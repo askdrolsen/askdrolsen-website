@@ -3,7 +3,7 @@ title: "A Functional Medicine Approach to Weight Loss"
 description: "Olsen Chiropractic in Lake Forest, CA explains the process of starting a weight loss program using functional medicine assessments and strategies."
 date: 2019-02-06
 updated: 2019-02-07
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Nutrition", "Functional Medicine", "Weight Loss"]
 image: "/images/blog/diet-weight-loss.webp"
 imageAlt: "A Functional Medicine Approach to Weight Loss"

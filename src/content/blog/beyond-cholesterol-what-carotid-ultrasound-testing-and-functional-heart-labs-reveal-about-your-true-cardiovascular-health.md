@@ -3,7 +3,7 @@ title: "Beyond Cholesterol: What Carotid Ultrasound Testing and Functional Heart
 description: "Discover how advanced CIMT carotid ultrasound testing and functional heart labs at OC Integrative Health catch hidden cardiovascular risk factors years before symptoms appear."
 date: 2026-07-16
 updated: 2026-07-15
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic", "Functional Medicine", "Health Tips"]
 image: "/images/blog/carotid-ultrasound-testing-dr-olsen.webp"
 imageAlt: "Graphic depicting Carotid Ultrasound Testing and Functional Heart Labs at OC Integrative Health in Lake Forest, CA"

@@ -3,7 +3,7 @@ title: "Foods to Avoid if you Have Leaky Gut Syndrome"
 description: "Olsen Chiropractic in Lake Forest, CA advises people with leaky gut syndrome to avoid foods containing gluten, food dyes, and genetically modified foods."
 date: 2019-01-09
 updated: 2019-01-07
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Functional Medicine"]
 image: "/images/blog/digestive-problems.webp"
 imageAlt: "Foods to Avoid if you Have Leaky Gut Syndrome"

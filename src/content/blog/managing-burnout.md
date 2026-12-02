@@ -3,7 +3,7 @@ title: "Managing Burnout"
 description: "Burnout has been officially classified by the World Health Organization as a syndrome resulting from unmanaged workplace stress. It calls burnout “an…"
 date: 2020-02-17
 updated: 2020-02-17
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/o7s0eb.webp"
 imageAlt: "Managing Burnout"

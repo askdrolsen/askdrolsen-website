@@ -3,7 +3,7 @@ title: "Uncovering the True Root Cause of Chronic Pain: From Structural Stabilit
 description: "Discover how OC Integrative Health helps you uncover the true root cause of chronic pain. Move beyond symptom management with structural stability and cellular healing."
 date: 2026-07-29
 updated: 2026-07-29
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chronic Pain", "Health Tips"]
 image: "/images/blog/chronic-pain-relief-blog.webp"
 imageAlt: "Graphic of a man running pain-free showing all internal organs and spine"

@@ -3,7 +3,7 @@ title: "Declaring Your Independence from Chronic Pain and Symptom Management"
 description: "This Independence Day, learn how OC Integrative Health helps you declare independence from chronic pain by addressing the underlying root causes."
 date: 2026-06-29
 updated: 2026-06-29
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/dr-greg-olsen-chronic-pain-blog.webp"
 imageAlt: "Senior man running and smiling in a backyard with a little boy and girl"

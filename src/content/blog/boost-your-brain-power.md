@@ -3,7 +3,7 @@ title: "Boost Your Brain Power"
 description: "Can’t find your keys? Having trouble remembering the name of the restaurant you were at at last month? Perhaps you need to improve your brain power.…"
 date: 2019-10-20
 updated: 2019-10-20
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/1zvzdw.webp"
 imageAlt: "Boost Your Brain Power"

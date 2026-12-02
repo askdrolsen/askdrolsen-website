@@ -3,7 +3,7 @@ title: "Spring into Action: Treat Allergy Symptoms with Chiropractic Care"
 description: "When spring rolls around many people get excited over the thought of warmer weather and longer days. However, those who suffer from allergies mainly dread…"
 date: 2017-04-07
 updated: 2017-04-07
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Allergies", "Chiropractic", "Health Tips"]
 image: "/images/blog/allergy-relief.webp"
 imageAlt: "Spring into Action: Treat Allergy Symptoms with Chiropractic Care"

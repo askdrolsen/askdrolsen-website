@@ -3,7 +3,7 @@ title: "What Are Natural Flavors?"
 description: "Many packaged foods may contain ‘natural flavors’ in the ingredient list. The FDA doesn’t require food labels to say what the ingredients are for ‘natural…"
 date: 2024-04-08
 updated: 2023-10-05
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/what-are-natural-flavors.webp"
 imageAlt: "What Are Natural Flavors?"

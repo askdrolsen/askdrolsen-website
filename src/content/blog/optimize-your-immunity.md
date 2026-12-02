@@ -3,7 +3,7 @@ title: "Optimize Your Immunity"
 description: "Your body’s nervous system controls and optimizes your immunity. Your nervous system is like an air traffic controller that directs the army of the immune…"
 date: 2020-07-06
 updated: 2020-03-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/optimize-your-immunity.webp"
 imageAlt: "Optimize Your Immunity"

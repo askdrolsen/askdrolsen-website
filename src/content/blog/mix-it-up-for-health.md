@@ -3,7 +3,7 @@ title: "Mix It Up For Health!"
 description: "When it comes to working out, a lot of us are creatures of habit. We head for the same pilates class, do the same circuit while weight training, or run…"
 date: 2022-04-04
 updated: 2021-08-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/mix-it-up.webp"
 imageAlt: "Mix It Up For Health!"

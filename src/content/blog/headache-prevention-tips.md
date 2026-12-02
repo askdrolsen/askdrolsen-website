@@ -3,7 +3,7 @@ title: "Headache Prevention Tips"
 description: "There are ways to effectively treat headaches naturally. Of course, preventing the initial onset of a headache is key. Though you can’t prevent every…"
 date: 2019-09-20
 updated: 2019-09-20
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/8kfzhg.webp"
 imageAlt: "Headache Prevention Tips"

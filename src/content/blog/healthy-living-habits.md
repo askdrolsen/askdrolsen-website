@@ -3,7 +3,7 @@ title: "Healthy Living Habits"
 description: "Simple lifestyle habits can improve health and stamina for long term benefits."
 date: 2016-09-29
 updated: 2017-01-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic", "Health Tips"]
 image: "/images/blog/healthy-living.webp"
 imageAlt: "Healthy Living"

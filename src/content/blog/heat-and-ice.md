@@ -3,7 +3,7 @@ title: "Heat and Ice"
 description: "Ever wondered if you should ice that sprain or use a heat pack instead? Treating pain with hot and cold can be very effective for a lot of different…"
 date: 2022-01-03
 updated: 2021-08-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/heat-ice.webp"
 imageAlt: "Heat and Ice"

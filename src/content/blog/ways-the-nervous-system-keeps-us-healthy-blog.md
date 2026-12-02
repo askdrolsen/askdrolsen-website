@@ -3,7 +3,7 @@ title: "Ways the Nervous System Keeps Us Healthy"
 description: "Olsen Chiropractic in Lake Forest, CA lists some ways that the nervous system keeps us mentally and physically healthy through brain health and function."
 date: 2019-03-20
 updated: 2019-03-13
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function", "Health Tips", "Nervous System"]
 image: "/images/blog/workout-recovery.webp"
 imageAlt: "Ways the Nervous System Keeps Us Healthy"

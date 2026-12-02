@@ -3,7 +3,7 @@ title: "Cellular Detox"
 description: "Olsen Chiropractic in Lake Forest, CA explains how a cellular detox can identify the toxins in our body and use diet and vitamins to purge the toxins."
 date: 2019-02-13
 updated: 2019-02-12
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Functional Medicine"]
 image: "/images/blog/cellular-detox-featured-image.webp"
 imageAlt: "Cellular Detox"

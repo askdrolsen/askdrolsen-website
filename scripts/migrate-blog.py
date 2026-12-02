@@ -33,7 +33,8 @@ os.makedirs(OUT, exist_ok=True)
 os.makedirs(IMG_OUT, exist_ok=True)
 os.makedirs(cache, exist_ok=True)
 
-AUTHORS = {2: 'OC Integrative Health', 3: 'Dr. Greg Olsen, D.C.'}
+# All posts are bylined to Dr. Olsen (he writes or reviews them; decided 2026-12-02).
+AUTHORS = {2: 'Dr. Greg Olsen, D.C.', 3: 'Dr. Greg Olsen, D.C.'}
 
 # Merge near-duplicate WordPress categories.
 CAT_MAP = {

@@ -3,7 +3,7 @@ title: "Change Your Brain For The Better"
 description: "Exercise is fantastic for your mind. Studies show that exercise changes the brain in ways that protect memory and thinking skills. Sure, the obvious…"
 date: 2020-10-05
 updated: 2020-04-20
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/change-brain.webp"
 imageAlt: "Change Your Brain For The Better"

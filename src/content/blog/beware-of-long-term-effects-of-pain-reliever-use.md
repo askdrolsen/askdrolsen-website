@@ -3,7 +3,7 @@ title: "Beware of Long-Term Effects of Pain Reliever Use"
 description: "Many people manage common aches and pains, fevers, and other minor health concerns by reaching for over-the-counter meds such as acetaminophen or…"
 date: 2024-03-04
 updated: 2023-10-05
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/beware-of-the-long-term-effects-of-pain-reliever-use.webp"
 imageAlt: "Beware of Long-Term Effects of Pain Reliever Use"

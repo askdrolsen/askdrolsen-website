@@ -3,7 +3,7 @@ title: "The Most Effective Treatments for Hashimoto’s Disease"
 description: "Olsen Chiropractic in Lake Forest, CA describes the most effective methods of treating Hashimoto's disease starting with restoring gut health."
 date: 2019-01-23
 updated: 2019-01-21
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Thyroid"]
 image: "/images/blog/healthy-couple.webp"
 imageAlt: "The Most Effective Treatments for Hashimoto’s Disease"

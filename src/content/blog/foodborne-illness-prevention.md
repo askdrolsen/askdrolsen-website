@@ -3,7 +3,7 @@ title: "Foodborne Illness Prevention"
 description: "The Federal government estimates that there are about 48 million cases of foodborne illness annually – that’s about 1 in 6 Americans each year. How can…"
 date: 2025-09-08
 updated: 2025-04-08
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/foodborne-illness-prevention.webp"
 imageAlt: "Safe grilling of cooked chicken and raw vegetables"

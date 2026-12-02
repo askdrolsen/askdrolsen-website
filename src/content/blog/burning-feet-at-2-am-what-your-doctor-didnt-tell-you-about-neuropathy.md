@@ -3,7 +3,7 @@ title: "Burning Feet at 2 AM? What Your Doctor Didn’t Tell You About Neuropath
 description: "Tired of being told to just manage your neuropathy pain? Discover the root causes of nerve damage and how OC Integrative Health helps you heal."
 date: 2026-08-31
 updated: 2026-08-31
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips", "Nervous System", "Chronic Pain"]
 image: "/images/blog/neuropathy-in-lake-forest-ca.webp"
 imageAlt: "Digital graphic of 2 feet with labels pointing to tingling, burning sensation and numbness indicating neuropathy."

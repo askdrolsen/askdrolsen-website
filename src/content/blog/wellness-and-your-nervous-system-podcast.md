@@ -3,7 +3,7 @@ title: "Wellness and Your Nervous System"
 description: "Olsen Chiropractic in Lake Forest, CA explains how the nervous system works to keep the body functioning properly and how to identify and resolve issues."
 date: 2019-03-06
 updated: 2019-03-06
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function", "Nervous System", "Health Tips"]
 image: "/images/blog/wellness-and-your-nervous-system-featured-image.webp"
 imageAlt: "Wellness and Your Nervous System"

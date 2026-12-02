@@ -3,7 +3,7 @@ title: "Leaky Gut – Finding the Cause"
 description: "Olsen Chiropractic in Lake Forest, CA explains what leaky gut syndrome is, what some of the causes are and how to identify them through testing."
 date: 2019-01-02
 updated: 2018-12-18
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Functional Medicine"]
 image: "/images/blog/leaky-gut-finding-the-cause-featured-image.webp"
 imageAlt: "Leaky Gut – Finding the Cause"

@@ -3,7 +3,7 @@ title: "Chronic Stress Can Cause an Autoimmune Disorder"
 description: "Olsen Chiropractic in Lake Forest, CA explains how chronic stress triggers an immune system response that leads to development of an autoimmune disorder."
 date: 2018-12-18
 updated: 2018-12-18
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Autoimmunity", "Stress"]
 image: "/images/blog/stress-man-at-desk-pixabay.webp"
 imageAlt: "Chronic Stress Can Cause an Autoimmune Disorder"

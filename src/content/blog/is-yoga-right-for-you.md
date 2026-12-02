@@ -3,7 +3,7 @@ title: "Is Yoga Right For You?"
 description: "Yoga is a spiritual discipline based on an extremely subtle science which focuses on bringing harmony between mind and body. It is an art and science of…"
 date: 2022-02-07
 updated: 2021-08-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/yoga.webp"
 imageAlt: "Is Yoga Right For You?"

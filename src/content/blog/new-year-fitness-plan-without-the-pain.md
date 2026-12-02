@@ -3,7 +3,7 @@ title: "New Year Fitness Plan Without The Pain"
 description: "Year after year, we find ourselves indulging during the holiday season and then we are left to make New Year’s resolutions. One of the more popular…"
 date: 2017-12-15
 updated: 2017-12-15
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/new-year-goals.webp"
 imageAlt: "New Year Fitness Plan Without The Pain"

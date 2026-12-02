@@ -3,7 +3,7 @@ title: "Brain Based Therapy Helps Many Conditions"
 description: "Olsen Chiropractic, APC in Lake Forest, California performs brain based therapy, or BBT, to help people with common conditions like chronic pain, sciatica and attention deficit disorder."
 date: 2018-05-24
 updated: 2018-05-24
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function"]
 image: "/images/blog/neck-pain-and-x-ray.webp"
 imageAlt: "Brain Based Therapy Helps Many Conditions"

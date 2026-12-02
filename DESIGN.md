@@ -113,7 +113,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 
 **Page templates**
 - **Service / Therapy:** `src/layouts/ServicePage.astro`, content in `src/data/services/<slug>.ts` (shape in `types.ts`). Order: hero → what it is → steps → conditions → benefits → $99 band → reviews → related → FAQ → contact.
-- **Blog post:** `src/layouts/BlogPost.astro`, content in `src/content/blog/<slug>.md` (URL `/<slug>/`, same as WordPress). Order: `bg-sky` header (breadcrumb, first category as eyebrow, title in Source Serif 4, byline with date) → featured image (skipped on video posts) → article text in a 760px column → about-the-author card → education disclaimer → $99 band → three related articles. Byline is the WordPress author: "Dr. Greg Olsen, D.C." or "OC Integrative Health".
+- **Blog post:** `src/layouts/BlogPost.astro`, content in `src/content/blog/<slug>.md` (URL `/<slug>/`, same as WordPress). Order: `bg-sky` header (breadcrumb, first category as eyebrow, title in Source Serif 4, byline with date) → featured image (skipped on video posts) → article text in a 760px column → about-the-author card → education disclaimer → $99 band → three related articles. Byline: "Dr. Greg Olsen, D.C." on every post (he writes or reviews them).
 - **Blog index:** `/blog/`, 12 posts per page, newest first, `bg-sky` header, card grid, Newer/Older buttons.
 - **Still to design:** Home, Condition, Integrative Care discipline, About pages, Patients' Talk, Contact/utility.
 

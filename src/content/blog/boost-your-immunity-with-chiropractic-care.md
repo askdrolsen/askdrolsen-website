@@ -3,7 +3,7 @@ title: "Boost Your Immunity With Chiropractic Care"
 description: "Studies have shown that chiropractic care can have a positive effect on the immune system. A study found that people under chiropractic care had a 200%…"
 date: 2017-03-16
 updated: 2017-03-16
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/immunity-and-chiro.webp"
 imageAlt: "Boost Your Immunity With Chiropractic Care"

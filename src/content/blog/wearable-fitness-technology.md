@@ -3,7 +3,7 @@ title: "Wearable Fitness Technology"
 description: "Fitness technology has become increasingly popular. Wearable technology has evolved from simple pedometers and wrist watches to devices that connect to…"
 date: 2019-06-22
 updated: 2019-06-22
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/n5h2xg.webp"
 imageAlt: "Wearable Fitness Technology"

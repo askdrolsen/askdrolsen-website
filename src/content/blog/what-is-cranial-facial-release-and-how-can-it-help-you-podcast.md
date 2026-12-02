@@ -3,7 +3,7 @@ title: "What is Cranial Facial Release and How Can it Help You?"
 description: "Cranial Facial Release in Lake Forest, CA | Dr. Greg Olsen provides cranial facial release to adjust the cranial bone to improve brain function."
 date: 2018-11-27
 updated: 2018-11-27
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Cranial Facial Release"]
 image: "/images/blog/cranial-facial-release-featured-image.webp"
 imageAlt: "What is Cranial Facial Release and How Can it Help You?"

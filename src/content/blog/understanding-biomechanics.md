@@ -3,7 +3,7 @@ title: "Understanding Biomechanics"
 description: "Broadly speaking, biomechanics refers to the mechanics of biological and especially musculoskeletal activity, as in movement or exercise. The science of…"
 date: 2023-12-04
 updated: 2023-06-01
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/understanding-biomechanics.webp"
 imageAlt: "Understanding Biomechanics"

@@ -3,7 +3,7 @@ title: "Breathing Free: How Cranial Facial Release Restores Clear Airways"
 description: "Tired of constant restricted breathing and head pressure? Discover how Cranial Facial Release at OC Integrative Health addresses the structural root cause."
 date: 2026-07-09
 updated: 2026-07-07
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic", "Health Tips"]
 image: "/images/blog/cranial-facial-release-with-dr-olsen.webp"
 imageAlt: "Dr Olsen performing cranial facial release on a female patient at OC Integrative Health in Lake Forest, CA."

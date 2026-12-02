@@ -3,7 +3,7 @@ title: "Are You Getting Enough Vitamin D?"
 description: "A large percentage of Americans are found to be deficient in Vitamin D. It’s an incredibly important vitamin yet it can be hard to obtain through just…"
 date: 2022-03-07
 updated: 2021-08-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/vitamin-d.webp"
 imageAlt: "Are You Getting Enough Vitamin D?"

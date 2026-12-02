@@ -3,7 +3,7 @@ title: "Conditions That Benefit from Cranial Facial Release Treatments"
 description: "Olsen Chiropractic in Lake Forest, CA uses cranial facial release treatments on patients suffering from sleep apnea, thyroid disorders and other conditions."
 date: 2018-12-04
 updated: 2018-11-28
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Cranial Facial Release", "Thyroid"]
 image: "/images/blog/man-sitting-at-desk.webp"
 imageAlt: "Conditions That Benefit from Cranial Facial Release Treatments"

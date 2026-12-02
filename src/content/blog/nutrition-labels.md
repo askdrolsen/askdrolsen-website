@@ -3,7 +3,7 @@ title: "Nutrition Labels"
 description: "If you have a clear understanding of the nutritional value of packaged food that you are considering, you can make healthier choices. Here are a few tips…"
 date: 2019-08-21
 updated: 2019-08-21
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/m8bfna.webp"
 imageAlt: "Nutrition Labels"

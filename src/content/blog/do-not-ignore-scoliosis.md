@@ -3,7 +3,7 @@ title: "Do Not Ignore Scoliosis"
 description: "It is estimated that 5 to 7 million people in the United States are affected by scoliosis. Although there are many common back conditions, scoliosis has…"
 date: 2017-01-27
 updated: 2017-01-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Back Pain", "Chiropractic"]
 image: "/images/blog/healthy-family.webp"
 imageAlt: "Healthy Family"

@@ -3,7 +3,7 @@ title: "Thyroid Medication Isn’t Always the Answer"
 description: "Olsen Chiropractic, APC in Lake Forest, CA explains why thyroid medication isn't always the best solution for managing thyroid disorders for people with autoimmune hypothyroid."
 date: 2018-04-30
 updated: 2018-04-25
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Thyroid"]
 image: "/images/blog/pain-depressed-man.webp"
 imageAlt: "Thyroid Medication Isn’t Always the Answer"

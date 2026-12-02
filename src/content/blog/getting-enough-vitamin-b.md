@@ -3,7 +3,7 @@ title: "Getting Enough Vitamin B?"
 description: "Are you feeling more tired than usual? Do you have bouts of lightheadedness? Are you suffering from tingling or numbness in your hands and feet? You may…"
 date: 2020-06-08
 updated: 2020-03-04
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/b-vitamin-blog.webp"
 imageAlt: "Getting Enough Vitamin B?"

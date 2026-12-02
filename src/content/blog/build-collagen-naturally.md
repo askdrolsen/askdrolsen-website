@@ -3,7 +3,7 @@ title: "Build Collagen Naturally"
 description: "Collagen is a protein responsible for healthy joints and skin elasticity. It’s in your bones, muscles, and blood, comprising three-quarters of your skin…"
 date: 2024-02-05
 updated: 2023-10-05
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/build-collagen-naturally.webp"
 imageAlt: "Build Collagen Naturally"

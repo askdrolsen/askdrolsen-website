@@ -3,7 +3,7 @@ title: "Be Proactive For Better Health"
 description: "See a chiropractor to keep the nervous system free from subluxations, to maintain good structure and to avoid pain and so many chronic conditions."
 date: 2016-07-28
 updated: 2017-01-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Back Pain", "Chronic Pain", "Health Tips"]
 image: "/images/blog/joint-pain.webp"
 imageAlt: "Joint Pain"

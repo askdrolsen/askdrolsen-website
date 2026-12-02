@@ -3,7 +3,7 @@ title: "Functional Neurology Helps Concussion Recovery"
 description: "Olsen Chiropractic, APC in Lake Forest, California practices functional neurology to help people recover from concussions with laser therapy and rehab."
 date: 2018-06-20
 updated: 2018-06-20
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function", "Concussion", "Functional Medicine", "Functional Neurology"]
 image: "/images/blog/sports-football.webp"
 imageAlt: "Functional Neurology Helps Concussion Recovery"

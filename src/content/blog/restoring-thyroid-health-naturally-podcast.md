@@ -3,7 +3,7 @@ title: "Restoring Thyroid Health Naturally"
 description: "Olsen Chiropractic, APC in Lake Forest, CA explains the symptoms of thyroid disorders and the factors that should be considered when treating them."
 date: 2018-05-02
 updated: 2018-05-02
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Thyroid"]
 image: "/images/blog/restoring-thyroid-health-featured-image.webp"
 imageAlt: "Restoring Thyroid Health Naturally"

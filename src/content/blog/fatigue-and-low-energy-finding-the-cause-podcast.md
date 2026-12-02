@@ -3,7 +3,7 @@ title: "Fatigue and Low Energy – Finding the Cause"
 description: "Olsen Chiropractic in Lake Forest, CA discusses the symptoms of fatigue and the various tests used to determine its cause such as thyroid issues and diet."
 date: 2018-11-13
 updated: 2018-11-12
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Fatigue"]
 image: "/images/blog/fatigue-podcast.webp"
 imageAlt: "Fatigue and Low Energy – Finding the Cause"

@@ -3,7 +3,7 @@ title: "Power Of Positive Thinking"
 description: "Most of us have probably been urged, at some point in our lives, to “Think Positive!” Well, you would have just received some very good advice. That old…"
 date: 2024-09-09
 updated: 2024-05-16
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/power-of-positive-thinking.webp"
 imageAlt: "Power Of Positive Thinking"

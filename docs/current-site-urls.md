@@ -7,7 +7,7 @@ Pulled from the current site's sitemaps on 2026-12-02. Used to keep URLs and pla
 | Current URL | New site |
 | --- | --- |
 | `/` | / (new Home) |
-| `/about/` | /our-approach/ (About section; or build an About landing page) |
+| `/about/` | **undecided** (owner will decide): redirect to `/our-approach/` or build an About landing page |
 | `/acupressure/` | no longer a page → redirect `/chiropractor/` (in `public/_redirects`) |
 | `/book-appointment/` | redirect `/contact-us/` (in `public/_redirects`) |
 | `/brain-based-therapy/` | same URL (Brain-Based Therapy, its own page under Services) |
@@ -37,7 +37,7 @@ Pulled from the current site's sitemaps on 2026-12-02. Used to keep URLs and pla
 | `/search-results-page/` | redirect `/` (in `public/_redirects`) |
 | `/spinal-traction-therapy/` | same URL |
 | `/stress-response-evaluation/` | same URL |
-| `/survey/` | decide: keep if still used, else redirect to / |
+| `/survey/` | no longer needed → redirect `/` (in `public/_redirects`) |
 | `/thyroid-transformation/` | same URL |
 | `/video-testimonials/` | same URL |
 | `/written-testimonials/` | same URL |

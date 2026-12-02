@@ -3,7 +3,7 @@ title: "Soluble & Insoluble Fiber"
 description: "When we think about dietary fiber, most of us think primarily about digestive functions. However, consuming foods high in fiber can do a lot more than…"
 date: 2019-07-22
 updated: 2019-07-22
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/ghydkd.webp"
 imageAlt: "Soluble & Insoluble Fiber"

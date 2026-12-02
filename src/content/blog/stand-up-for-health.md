@@ -3,7 +3,7 @@ title: "Stand Up For Health"
 description: "For many students and people in the workplace, it may require sitting at a desk often working on a computer for long stretches of time. The negative…"
 date: 2017-06-21
 updated: 2017-06-21
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/workplace-ergonomics.webp"
 imageAlt: "Stand Up For Health"

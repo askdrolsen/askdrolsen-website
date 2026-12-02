@@ -3,7 +3,7 @@ title: "Stress and the Stress Response Evaluation"
 description: "Olsen Chiropractic in Lake Forest, CA explains how a stress response evaluation measures the way the body reacts to stress so we can help manage it."
 date: 2018-10-30
 updated: 2018-10-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Stress"]
 image: "/images/blog/stress-podcast.webp"
 imageAlt: "Stress and the Stress Response Evaluation"

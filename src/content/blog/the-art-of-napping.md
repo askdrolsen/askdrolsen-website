@@ -3,7 +3,7 @@ title: "The Art of Napping"
 description: "It has been found that incorporating a 10-15 minute nap into your afternoon schedule can improve your overall focus and productivity, thus leading to…"
 date: 2019-05-23
 updated: 2019-05-23
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/sdwqlu.webp"
 imageAlt: "The Art of Napping"

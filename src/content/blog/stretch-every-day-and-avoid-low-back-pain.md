@@ -3,7 +3,7 @@ title: "Stretch Every Day And Avoid Low Back Pain"
 description: "A great way to prepare for your day is with three simple stretches in the morning. Exercises to reduce low back pain are not complicated and can be done…"
 date: 2016-08-30
 updated: 2017-01-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Back Pain", "Chiropractic"]
 image: "/images/blog/stretching.webp"
 imageAlt: "Stretching"

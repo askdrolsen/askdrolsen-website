@@ -3,7 +3,7 @@ title: "Why Your Brain Holds the Key to Healing"
 description: "Discover how your brain dictates organ function and why addressing the root cause—not just symptoms—is essential for lasting health. Learn from the expertise of Dr. Greg Olsen."
 date: 2026-07-23
 updated: 2026-07-22
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Functional Medicine", "Health Tips"]
 image: "/images/blog/brain-connection.webp"
 imageAlt: "Graphic of human head showing a brain and connection to organs"

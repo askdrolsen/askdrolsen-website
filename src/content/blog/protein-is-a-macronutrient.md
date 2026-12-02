@@ -3,7 +3,7 @@ title: "Protein Is A Macronutrient"
 description: "Protein is considered a “macronutrient,” meaning that we need relatively large amounts of it to stay healthy. Children need more protein than usual during…"
 date: 2020-11-09
 updated: 2020-04-20
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/protein.webp"
 imageAlt: "Protein Is A Macronutrient"

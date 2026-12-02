@@ -3,7 +3,7 @@ title: "Magnesium and Your Health"
 description: "Magnesium is an essential micronutrient that the human body requires in significant amounts. Magnesium helps over 300 enzymes perform critical functions…"
 date: 2025-06-02
 updated: 2024-12-06
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/magnesium-and-your-health.webp"
 imageAlt: "Magnesium and Your Health"

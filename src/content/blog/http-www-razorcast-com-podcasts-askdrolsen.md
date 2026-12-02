@@ -3,7 +3,7 @@ title: "Weight Loss and Functional Medicine"
 description: "Olsen Chiropractic in Lake Forest, CA uses functional medicine to help people lose weight and restore whole body health and wellness."
 date: 2019-01-30
 updated: 2019-01-29
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Nutrition", "Functional Medicine", "Weight Loss"]
 image: "/images/blog/weight-loss-and-functional-medicine-featured-image.webp"
 imageAlt: "Weight Loss and Functional Medicine"

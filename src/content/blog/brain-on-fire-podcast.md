@@ -3,7 +3,7 @@ title: "Brain on Fire"
 description: "Olsen Chiropractic, APC in Lake Forest, CA provides brain-based therapy to test brain function and determine how to treat pain, inflammation and other conditions."
 date: 2018-05-14
 updated: 2018-05-14
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function"]
 image: "/images/blog/brain-on-fire-featured-image.webp"
 imageAlt: "Brain on Fire"

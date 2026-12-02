@@ -3,7 +3,7 @@ title: "Told Your Nerve Damage is Permanent? The Real Science of Healing Neuropa
 description: "Discover the fascinating science of nerve regeneration and how OC Integrative Health utilizes Functional Neurology to address the root cause of neuropathy."
 date: 2026-08-07
 updated: 2026-08-06
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips", "Nervous System"]
 image: "/images/blog/nerve-damage-treatment-in-lake-forest-ca.webp"
 imageAlt: "Graphic showing damaged nerve pathways and new nerve regeneration and nerve healing"

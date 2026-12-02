@@ -3,7 +3,7 @@ title: "Blood Type & Your Health"
 description: "Researchers believe that blood type can have a real influence on your health. In fact, blood type may be linked to a risk of developing certain diseases.…"
 date: 2021-02-08
 updated: 2020-06-24
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/blood-type.webp"
 imageAlt: "Blood Type & Your Health"

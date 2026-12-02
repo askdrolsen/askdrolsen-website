@@ -3,7 +3,7 @@ title: "The Importance of Sunscreen"
 description: "Did you know that skin cancer is the most common form of cancer in the United States? One in five Americans will be diagnosed with skin cancer. The…"
 date: 2020-04-06
 updated: 2020-03-04
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/sunblock.webp"
 imageAlt: "The Importance of Sunscreen"

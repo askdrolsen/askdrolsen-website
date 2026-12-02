@@ -3,7 +3,7 @@ title: "The Hidden Reality of Losing Bladder Control"
 description: "Bladder leaks and pelvic discomfort are often neurological issues, not just weak muscles. Learn how OC Integrative Health treats the root cause for lasting relief."
 date: 2026-09-22
 updated: 2026-09-22
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips", "Nervous System", "Pelvic Floor"]
 image: "/images/blog/the-hidden-reality-of-losing-bladder-control.webp"
 imageAlt: "Elderly woman sitting in a chair and looking out the window at 3 children bouncing on a trampoline."

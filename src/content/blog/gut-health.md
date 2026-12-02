@@ -3,7 +3,7 @@ title: "Gut Health"
 description: "A healthy gut is essential for overall health and well-being, establishing proper digestion, metabolism, and immunity. While good gut health can reduce gastrointestinal issues, it is also key in supporting and regulating body functions and serves as a communication center and disease fighter."
 date: 2024-08-05
 updated: 2025-03-31
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/gut-health.webp"
 imageAlt: "Gut Health"

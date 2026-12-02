@@ -3,7 +3,7 @@ title: "Tips For Stretching"
 description: "Flexibility is the ability to extend or stretch without breaking. Improving your flexibility is important for preventing injury. It can also improve…"
 date: 2019-12-19
 updated: 2019-12-19
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/vhwl4x.webp"
 imageAlt: "Tips For Stretching"

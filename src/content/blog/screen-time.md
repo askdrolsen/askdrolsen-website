@@ -3,7 +3,7 @@ title: "Screen Time"
 description: "The average American spends approximately 7 hours a day in front of a screen and Gen Z averages closer to 9 hours a day, according to data from…"
 date: 2025-04-07
 updated: 2024-12-06
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/screen-time.webp"
 imageAlt: "Screen Time"

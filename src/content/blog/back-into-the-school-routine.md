@@ -3,7 +3,7 @@ title: "Back Into The School Routine"
 description: "As the lazy days of summer draw to a close, we prepare for new routines. For children, this means it is time to return to school. How can we help our…"
 date: 2025-08-04
 updated: 2025-04-08
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/back-to-school.webp"
 imageAlt: "Family transitions from summer schedule to back-to-school routine"

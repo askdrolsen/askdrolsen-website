@@ -3,7 +3,7 @@ title: "5 Foods For A Healthier You"
 description: "Eating foods that are packed with nutrients provides the body with vitamins, minerals, and antioxidants that can help you live your healthiest life.…"
 date: 2023-11-06
 updated: 2023-06-01
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/5-foods-for-healthier-you.webp"
 imageAlt: "5 Foods For A Healthier You"

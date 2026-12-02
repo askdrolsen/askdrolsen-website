@@ -10,9 +10,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Office hours | Now Mon–Fri 8:30 AM–5:00 PM, weekends closed, from the current site's contact page and its Google markup. Google blocks automated reading of the Business Profile, so confirm they match it. |
 | Larger portrait | `dr-olsen-portrait` is 300 × 346px. Need a 1000px+ original. |
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
-| Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. Remaining: `/survey/`, `/about/`. |
-| Blog bylines | 94 posts were published under the office account (byline "OC Integrative Health"), 34 under Dr. Olsen. If Dr. Olsen writes or reviews all posts, switching every byline to him strengthens search and AI credibility. |
-| `/survey/` and `/about/` | Survey: keep or redirect? `/about/`: redirect to Our Approach, or build an About landing page? |
+| Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. Remaining: `/about/`. |
+| `/about/` | Owner will decide later: redirect to Our Approach, or build an About landing page. Until then it has no redirect (blog links to it already point to `/our-approach/`). |
 | Other profiles | Facebook, YouTube, Healthgrades etc. for `site.sameAs`, if any. |
 | Blog share images | Featured images are WebP; some social networks prefer JPG/PNG for link previews. Revisit if previews don't show. |
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
@@ -52,6 +51,12 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-02 · Every blog post is bylined to Dr. Greg Olsen, D.C.** He writes or reviews them; a single named, credentialed author strengthens search and AI-answer credibility. (WordPress had 94 under the office account.)
+
+**2026-12-02 · `/survey/` is no longer needed.** Redirects to the home page.
+
+**2026-12-02 · Blog images stay as they are for now.** Many older featured images are stock or AI-generated graphics from the current site; fine for launch, replace over time.
 
 **2026-12-02 · Blog kept and migrated.** All 128 WordPress posts (2016–2026) moved into `src/content/blog/` with their original URLs (`/<slug>/`), dates, categories (near-duplicates merged), featured and inline images (WebP), and 12 Vimeo videos. `/blog/` lists them 12 per page; old category, tag and author archives redirect to `/blog/`. "Health Blog" added to the About menu. Posts end with an about-the-author card and an education disclaimer.
 

@@ -3,7 +3,7 @@ title: "Do You Snore?"
 description: "Have you been waking up feeling tired? Do you have trouble concentrating during the day due to fatigue? Does your spouse complain that you are raising the…"
 date: 2019-04-23
 updated: 2019-04-23
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
 image: "/images/blog/fikdgr.webp"
 imageAlt: "Do You Snore?"

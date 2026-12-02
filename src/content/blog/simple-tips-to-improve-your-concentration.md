@@ -3,7 +3,7 @@ title: "Simple Tips to Improve Your Concentration"
 description: "Do you often forget a person’s name minutes after meeting them? Are you easily distracted? In the digital age we now live in, it can be difficult to stay…"
 date: 2020-08-03
 updated: 2020-03-30
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/concentration.webp"
 imageAlt: "Simple Tips to Improve Your Concentration"

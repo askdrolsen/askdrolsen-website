@@ -3,7 +3,7 @@ title: "Artificial Intelligence & Healthcare"
 description: "Artificial Intelligence (AI) is a major topic of discussion in regard to how it may affect all facets of modern life. When it comes to healthcare, AI is…"
 date: 2024-12-02
 updated: 2024-09-18
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/artificial-intelligence-and-health-care.webp"
 imageAlt: "Artificial Intelligence & Healthcare"

@@ -3,7 +3,7 @@ title: "Patient Empowerment"
 description: "Patients are automatically empowered when they are respected as being people who are entitled to understand and know about their care. There is ample…"
 date: 2021-01-04
 updated: 2020-06-24
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/patient-empowerment.webp"
 imageAlt: "Patient Empowerment"

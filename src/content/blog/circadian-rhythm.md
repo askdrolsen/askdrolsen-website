@@ -3,7 +3,7 @@ title: "Circadian Rhythm"
 description: "Do you notice that you tend to feel energetic or sleepy around the same times each day? That’s because your circadian rhythm is at work. What is a…"
 date: 2021-04-05
 updated: 2020-06-24
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/circadian-rhythm.webp"
 imageAlt: "Circadian Rhythm"

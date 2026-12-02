@@ -3,7 +3,7 @@ title: "Walk Your Way To Health"
 description: "Exercising is important for overall health. And it doesn’t need to be complicated! Simply walking for 30 minutes a day can provide lots of benefits for…"
 date: 2023-09-05
 updated: 2023-06-01
-author: "OC Integrative Health"
+author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 image: "/images/blog/walk-your-way-to-health.webp"
 imageAlt: "Walk Your Way To Health"
