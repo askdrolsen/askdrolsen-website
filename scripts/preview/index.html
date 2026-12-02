@@ -1,0 +1,71 @@
+<title>askdrolsen.com Preview</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Lato:wght@400;700;900&family=Source+Serif+4:wght@500&display=swap">
+<style>
+/* VOICE work: a review hub for a clinic's new website
+   IDEA the site's own sitemap, printed as a contents card
+   PICTURE the sitemap itself, built pages linked, the rest listed as coming
+   COLOUR the site's palette: white, navy ink, slate band, blue links
+   TYPE Source Serif 4 / Lora headings + Lato, as on the site
+   LAYOUT slate title band, then the built pages as large links, then the sitemap in columns */
+:root{color-scheme:light;--ink:#243038;--navy:#1c2b33;--ink2:#41525b;--muted:#5b6a72;--blue:#0a6d9c;--link:#0077a8;--slate:#2f3b42;--ondark:#d3dee3;--cyan:#7fd8f9;--line:#e0e7eb;--sky:#eef6f9;--sky3:#bfdde7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Lato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.inner{max-width:1080px;margin:0 auto}
+.top{background:var(--slate);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 44px);padding-bottom:40px}
+.top h1{margin:0 0 10px;font:500 clamp(32px,4.4vw,48px)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.015em}
+.top p{margin:0;color:var(--ondark);max-width:40em}
+.built{padding-block:36px 8px}
+h2{margin:0 0 16px;font:500 24px/1.25 Lora,Georgia,serif;color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:6px;padding:22px 22px 20px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink2);background:#fff}
+.card:hover{border-color:var(--link)}
+.card .t{font:500 21px/1.3 Lora,Georgia,serif;color:var(--navy)}
+.card .go{margin-top:6px;font-weight:900;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--link)}
+.tip{margin:18px 0 0;padding:14px 16px;background:var(--sky);border:1px solid var(--sky3);border-radius:12px;color:var(--ink2);font-size:15px}
+.map{padding-block:32px 48px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px 28px}
+.cols h3{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--navy)}
+.cols ul{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:15px;color:var(--muted)}
+.cols a{color:var(--link);font-weight:700}
+.legend{margin:20px 0 0;font-size:14px;color:var(--muted)}
+</style>
+
+<header class="band top">
+  <div class="inner">
+    <h1>askdrolsen.com preview</h1>
+    <p>The new OC Integrative Health website as it’s being built. Pages open exactly as they will on the live site, with working menus and links. Try them on your phone too.</p>
+  </div>
+</header>
+
+<main>
+  <section class="band built">
+    <div class="inner">
+      <h2>Ready to review</h2>
+      <div class="cards">
+        <a class="card" href="site/our-approach/index.html"><span class="t">Our Approach</span><span>About section. Your v5 design with the $99 offer.</span><span class="go">Open page →</span></a>
+        <a class="card" href="site/shockwave-therapy/index.html"><span class="t">Shockwave Therapy</span><span>The new Service page template, filled with your Shockwave draft.</span><span class="go">Open page →</span></a>
+        <a class="card" href="site/blog/index.html"><span class="t">Health Blog</span><span>All 128 posts from the current site, migrated with their original addresses.</span><span class="go">Open blog →</span></a>
+        <a class="card" href="site/index.html"><span class="t">Home (placeholder)</span><span>A simple stand-in until the Home page is designed.</span><span class="go">Open page →</span></a>
+      </div>
+      <p class="tip">Menu links to pages that aren’t built yet open the site’s “page not found” page. The contact form shows a thank-you message but doesn’t send anything yet. Some blog videos may not play inside this preview.</p>
+    </div>
+  </section>
+
+  <section class="band map">
+    <div class="inner">
+      <h2>Sitemap progress</h2>
+      <div class="cols">
+        <div><h3>About</h3><ul><li><a href="site/our-approach/index.html">Our Approach</a></li><li>New Patient Experience</li><li>Meet Dr. Greg Olsen</li><li><a href="site/blog/index.html">Health Blog</a></li></ul></div>
+        <div><h3>Integrative Care</h3><ul><li>Functional Neurology</li><li>Functional Nutrition</li><li>Functional Medicine</li><li>Chiropractic Care</li><li>Pelvic Floor Therapy</li></ul></div>
+        <div><h3>Conditions</h3><ul><li>Cognitive Decline</li><li>Thyroid Transformation</li><li>Peripheral Neuropathy</li><li>Chronic Pain</li><li>Concussion</li><li>Vertigo &amp; Dizziness</li></ul></div>
+        <div><h3>Services</h3><ul><li>PEMF Therapy</li><li>Biofeedback / Neurofeedback</li><li>Brain-Based Therapy</li><li>Laser Therapy</li><li>Cranial Facial Release</li><li>Spinal Traction Therapy</li><li>Root Cause Lab Testing</li><li>Stress Response Evaluation</li><li>Brain Tap Therapy</li><li>Carotid Ultrasound</li><li><a href="site/shockwave-therapy/index.html">Shockwave Therapy</a></li></ul></div>
+        <div><h3>Patients’ Talk</h3><ul><li>Online Reviews</li><li>Video Testimonials</li><li>Written Testimonials</li></ul></div>
+        <div><h3>Contact</h3><ul><li>Schedule an Appointment</li><li>Insurance and Payment</li><li>Patient Forms</li></ul></div>
+      </div>
+      <p class="legend">Linked = built. Everything else is still to come.</p>
+    </div>
+  </section>
+</main>

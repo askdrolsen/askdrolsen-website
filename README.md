@@ -44,7 +44,7 @@ Posts are Markdown files in `src/content/blog/` (front matter: title, descriptio
 
 ## Private preview link
 
-`npm run build && python3 scripts/make-preview.py <folder>` packages the site for a claude.ai preview page (links rewritten to work there).
+`npm run build && python3 scripts/make-preview.py <folder>` packages the site for a claude.ai preview page (links rewritten to work there). Copy `scripts/preview/index.html` (the preview's start page) and `public/images/og-default.jpg` (as `thumb.jpg`) into `<folder>`, then republish to the same preview link: https://claude.ai/artifact/GkCH4k2txC4in7wbMRH3gj (over 255 files, so publish in batches).
 
 ## Cloudflare Pages settings (when ready)
 
