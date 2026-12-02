@@ -1,0 +1,42 @@
+---
+// q: question. a: plain-text answer (also used for Google's FAQ markup).
+// html: optional answer with links, shown on the page instead of `a`.
+export type FaqItem = { q: string; a: string; html?: string };
+interface Props {
+  items: FaqItem[];
+  title: string;
+  eyebrow?: string;
+}
+const { items, title, eyebrow = 'Frequently asked questions' } = Astro.props;
+---
+<section class="section bg-white">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow">{eyebrow}</p>
+    <h2 class="h2 faq-h">{title}</h2>
+    <div class="faq">
+      {items.map((f, i) => (
+        <details open={i === 0}>
+          <summary><h3>{f.q}</h3><span class="plus" aria-hidden="true">+</span></summary>
+          {f.html ? <p set:html={f.html} /> : <p>{f.a}</p>}
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .faq-h { margin-bottom: 32px; }
+  .faq { border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary {
+    list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: flex-start; gap: 20px;
+    padding: 22px 0; color: var(--navy-900);
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary:hover { color: var(--blue-600); }
+  .faq summary h3 { font: 400 19px/1.4 var(--font-serif); }
+  .plus { font-size: 24px; line-height: 1; color: var(--cyan-500); font-weight: 300; transition: transform 0.2s; flex: none; }
+  .faq details[open] .plus { transform: rotate(45deg); }
+  .faq details p { padding: 0 40px 24px 0; color: var(--ink-3); font-size: 16.5px; }
+  @media (max-width: 600px) { .faq details p { padding-right: 0; } }
+</style>

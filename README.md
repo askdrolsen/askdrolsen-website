@@ -13,7 +13,9 @@ The new website for OC Integrative Health (Dr. Greg Olsen, D.C., Lake Forest, CA
 | `src/data/site.ts` | Phone, address, hours, booking link and the full menu (sitemap). Change practice details here once. |
 | `src/styles/tokens.css` | Colors, fonts, spacing and sizes from the design system. |
 | `src/styles/global.css` | Shared styles: sections, headings, buttons. |
-| `src/components/` | Header (desktop dropdowns and mobile menu), Footer, and the phone call bar. |
+| `src/components/` | Header (desktop dropdowns and mobile menu), Footer, phone call bar, and shared sections: OfferBand ($99), Reviews, Steps, Faq, ContactSection. |
+| `src/layouts/ServicePage.astro` | The Service / Therapy page template. |
+| `src/data/services/` | One content file per service page (see `shockwave-therapy.ts`). |
 | `src/layouts/Base.astro` | The page shell every page uses. |
 | `src/pages/` | One folder per page. `our-approach/index.astro` becomes `/our-approach/`. |
 | `public/images/` | Logo and photos. |
@@ -26,6 +28,16 @@ npm run dev
 ```
 
 Then open http://localhost:4321/our-approach/.
+
+## Adding a service page
+
+1. Copy `src/data/services/shockwave-therapy.ts` to a new file and replace the content.
+2. Create `src/pages/<slug>/index.astro` that renders `<ServicePage service={...} />` (copy `src/pages/shockwave-therapy/index.astro`).
+3. Put photos in `public/images/` as `.webp`.
+
+## Private preview link
+
+`npm run build && python3 scripts/make-preview.py <folder>` packages the site for a claude.ai preview page (links rewritten to work there).
 
 ## Cloudflare Pages settings (when ready)
 

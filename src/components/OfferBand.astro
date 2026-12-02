@@ -1,0 +1,23 @@
+---
+import { site } from '../data/site';
+---
+<section class="bg-offer offer" aria-label="Schedule an appointment">
+  <div class="wrap offer-row">
+    <div>
+      <p class="eyebrow">Now accepting new patients</p>
+      <h2 class="offer-title">$99 New Patient Consultation &amp; Exam</h2>
+      <p class="offer-sub">Self-pay · Call or text <a href={site.phoneHref}>{site.phone}</a> · {site.address.street}, {site.address.city}, {site.address.region} {site.address.zip}</p>
+    </div>
+    <a class="btn btn--cta" href={site.bookingUrl}>Schedule here</a>
+  </div>
+</section>
+
+<style>
+  .offer { padding-block: clamp(36px, 5vw, 56px); }
+  .offer-row { display: flex; flex-wrap: wrap; gap: 22px 40px; align-items: center; justify-content: space-between; }
+  .offer .eyebrow { margin-bottom: 10px; }
+  .offer-title { font-family: var(--font-serif); font-weight: 500; font-size: clamp(26px, 3vw, 38px); line-height: 1.2; margin-bottom: 8px; }
+  .offer-sub { color: var(--on-dark-muted); font-size: 16px; }
+  .offer-sub a { color: var(--cyan-300); text-decoration: none; font-weight: 700; white-space: nowrap; }
+  @media (max-width: 600px) { .offer .btn--cta { width: 100%; } }
+</style>

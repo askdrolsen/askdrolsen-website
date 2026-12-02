@@ -1,0 +1,75 @@
+---
+import { site } from '../data/site';
+interface Props {
+  eyebrow?: string;
+  title?: string;
+  intro?: string;
+}
+const {
+  eyebrow = 'Start with a conversation',
+  title = 'Tell us what’s going on. We’ll tell you honestly if we can help.',
+  intro = 'A real person on our team reads every message and will follow up — usually the same business day. No pressure, no obligation.',
+} = Astro.props;
+---
+<section class="section bg-sky" id="contact">
+  <div class="wrap two-col contact">
+    <div>
+      <p class="eyebrow">{eyebrow}</p>
+      <h2 class="h2">{title}</h2>
+      <p class="body-2">{intro}</p>
+      <p class="body-2">Prefer to talk? Call or text <a class="strong-link" href={site.phoneHref}>{site.phone}</a></p>
+    </div>
+    <!-- NOTE: not connected to anything yet. Before launch, send this to a
+         HIPAA-compliant form service (signed BAA, no tracking on this page),
+         or remove the "What's been going on?" field. -->
+    <form class="form" data-callback-form novalidate>
+      <div class="form-fields">
+        <label>Name<input name="name" type="text" required autocomplete="name" /></label>
+        <div class="form-row">
+          <label>Phone<input name="phone" type="tel" required autocomplete="tel" /></label>
+          <label>Email<input name="email" type="email" autocomplete="email" /></label>
+        </div>
+        <label>What’s been going on?<textarea name="message" rows="4" placeholder="Symptoms, how long, and what you’ve tried"></textarea></label>
+        <button type="submit" class="btn btn--cta">Request a call back</button>
+        <p class="form-fine">Not for medical emergencies — call 911. Your information stays private.</p>
+      </div>
+      <div class="form-thanks" hidden>
+        <h3>Thank you — we’ll be in touch soon.</h3>
+        <p>If you’d like to be seen sooner, call or text <a href={site.phoneHref}>{site.phone}</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-callback-form]').forEach((form) => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      form.querySelector<HTMLElement>('.form-fields')!.hidden = true;
+      form.querySelector<HTMLElement>('.form-thanks')!.hidden = false;
+    });
+  });
+</script>
+
+<style>
+  .contact { align-items: start; }
+  .contact .body-2 + .body-2 { margin-top: 22px; }
+  .strong-link { font-weight: 900; text-decoration: none; white-space: nowrap; }
+  .form { background: var(--surface); padding: clamp(24px, 3vw, 38px); }
+  .form-fields { display: grid; gap: 18px; }
+  .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 18px; }
+  .form label { display: grid; gap: 7px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); font-weight: 700; line-height: 1.4; }
+  .form input, .form textarea {
+    font: 400 16px/1.5 var(--font-sans); padding: 13px 15px; border: 1px solid var(--field-border);
+    background: var(--field-bg); color: var(--ink); text-transform: none; letter-spacing: normal;
+    border-radius: var(--radius-none); width: 100%;
+  }
+  .form textarea { resize: vertical; }
+  .form input:focus, .form textarea:focus { outline: none; border-color: var(--cyan-500); box-shadow: var(--shadow-focus); }
+  .form .btn--cta { width: 100%; }
+  .form-fine { font-size: 13.5px; color: var(--ink-muted); line-height: 1.5; }
+  .form-thanks { text-align: center; padding: 24px 0; display: grid; gap: 12px; }
+  .form-thanks h3 { font-family: var(--font-serif); font-weight: 600; font-size: 24px; color: var(--navy-900); }
+  .form-thanks[hidden], .form-fields[hidden] { display: none; }
+</style>

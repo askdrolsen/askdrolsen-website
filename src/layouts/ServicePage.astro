@@ -1,0 +1,239 @@
+---
+// The Service / Therapy page template. Each service page passes one
+// `service` object (see src/data/services/) and gets the full page.
+import Base from './Base.astro';
+import Steps from '../components/Steps.astro';
+import OfferBand from '../components/OfferBand.astro';
+import Reviews from '../components/Reviews.astro';
+import ContactSection from '../components/ContactSection.astro';
+import Faq from '../components/Faq.astro';
+import { site } from '../data/site';
+import type { Service } from '../data/services/types';
+
+interface Props { service: Service }
+const { service: s } = Astro.props;
+const url = `https://www.askdrolsen.com/${s.slug}/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'MedicalTherapy',
+      name: s.name,
+      description: s.meta.description,
+      url,
+      provider: {
+        '@type': ['MedicalBusiness', 'Chiropractor'],
+        name: site.name,
+        telephone: '+1-949-859-5192',
+        address: { '@type': 'PostalAddress', streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.zip, addressCountry: 'US' },
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.askdrolsen.com/' },
+        { '@type': 'ListItem', position: 2, name: s.name, item: url },
+      ],
+    },
+    { '@type': 'FAQPage', mainEntity: s.faqs.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  ],
+};
+---
+<Base title={s.meta.title} description={s.meta.description} schema={schema}>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap wrap--wide hero-grid">
+      <div class="hero-text">
+        <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Services · {s.name}</nav>
+        <h1 class="h1">{s.hero.h1}</h1>
+        <p class="hook">{s.hero.hook}</p>
+        <p class="lede">{s.hero.lede}</p>
+        <div class="hero-btns">
+          <a class="btn btn--primary" href={site.bookingUrl}>Schedule an evaluation</a>
+          <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+      </div>
+      <figure class="hero-img">
+        <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} fetchpriority="high" />
+      </figure>
+    </div>
+    <div class="wrap wrap--wide">
+      <dl class="facts">
+        {s.hero.facts.map((f) => (
+          <div><dt>{f.value}</dt><dd>{f.label}</dd></div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <!-- What it is -->
+  <section class="section bg-white">
+    <div class="wrap two-col about">
+      <div>
+        <p class="eyebrow">{s.about.eyebrow}</p>
+        <h2 class="h2">{s.about.title}</h2>
+        {s.about.paragraphs.map((p) => <p class="body-2">{p}</p>)}
+      </div>
+      <div class="about-side">
+        {s.about.image && (
+          <img class="about-img" src={s.about.image.src} alt={s.about.image.alt} width={s.about.image.width} height={s.about.image.height} loading="lazy" />
+        )}
+        {s.about.note && (
+          <div class="note">
+            <p class="note-title">{s.about.note.title}</p>
+            <p>{s.about.note.body}</p>
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} />
+
+  <!-- Conditions -->
+  <section class="section bg-slate">
+    <div class="wrap">
+      <div class="cond-intro">
+        <p class="eyebrow">{s.conditions.eyebrow}</p>
+        <h2 class="h2">{s.conditions.title}</h2>
+        <p class="on-dark-p">{s.conditions.intro}</p>
+      </div>
+      <ul class="cond-grid">
+        {s.conditions.items.map((c) => (
+          <li>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span>{c}</span>
+          </li>
+        ))}
+      </ul>
+      {s.conditions.note && (
+        <p class="cond-note">{s.conditions.note} <a href={site.phoneHref}>{site.phone}</a></p>
+      )}
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="section bg-white">
+    <div class="wrap two-col benefits">
+      <div class="sticky-intro">
+        <p class="eyebrow">{s.benefits.eyebrow}</p>
+        <h2 class="h2">{s.benefits.title}</h2>
+        {s.benefits.intro && <p class="body-2">{s.benefits.intro}</p>}
+      </div>
+      <div class="values">
+        {s.benefits.items.map((v) => (
+          <div class="value">
+            <h3>{v.title}</h3>
+            <p>{v.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <OfferBand />
+
+  <Reviews reviews={s.reviews} />
+
+  <!-- Related services -->
+  <section class="section bg-alt">
+    <div class="wrap">
+      <p class="eyebrow">Integrative care</p>
+      <h2 class="h2 related-h">{s.related.title}</h2>
+      <ul class="related">
+        {s.related.items.map((r) => (
+          <li>
+            <a href={r.href}>
+              <span class="r-title">{r.label}</span>
+              <span class="r-body">{r.body}</span>
+              <span class="r-more" aria-hidden="true">Learn more →</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <Faq title={s.faqs.title} items={s.faqs.items} />
+
+  <ContactSection title={s.contactTitle} />
+</Base>
+
+<style>
+  /* Hero */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: clamp(32px, 5vw, 64px);
+    align-items: center;
+    padding-block: clamp(40px, 6vw, 72px) 0;
+  }
+  .hero-text { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .hook { font-family: var(--font-serif); font-size: clamp(20px, 1.9vw, 23px); line-height: 1.45; color: var(--navy-900); max-width: 34em; }
+  .hero .lede { max-width: 36em; font-size: 18px; line-height: 1.6; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+  .hero-img { margin: 0; }
+  .hero-img img { width: 100%; border-radius: var(--radius-photo); aspect-ratio: 3 / 2; object-fit: cover; }
+  .facts {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px;
+    margin: clamp(36px, 5vw, 56px) 0 0; padding: 24px 0 clamp(40px, 5vw, 64px);
+    border-top: 1px solid var(--rule-warm);
+  }
+  .facts dt { font-family: var(--font-serif); font-weight: 500; font-size: 22px; line-height: 1.25; color: var(--navy-900); }
+  .facts dd { margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: var(--ink-3); }
+
+  /* What it is */
+  .about { align-items: start; }
+  .about .body-2 + .body-2 { margin-top: var(--space-gap-sm); }
+  .about-side { display: grid; gap: 20px; }
+  .about-img { width: 100%; border-radius: var(--radius-photo); aspect-ratio: 3 / 2; object-fit: cover; }
+  .note { background: var(--sky-50); border: 1px solid var(--sky-300); border-radius: var(--radius-card); padding: 22px 24px; color: var(--ink-2); font-size: 16px; line-height: 1.65; }
+  .note-title { margin-bottom: 6px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 900; color: var(--teal-700); }
+
+  /* Conditions */
+  .cond-intro { max-width: var(--prose-max); margin-bottom: clamp(28px, 4vw, 44px); }
+  .on-dark-p { color: var(--on-dark); font-size: clamp(17px, 1.4vw, 19px); }
+  .cond-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 2px; margin: 0; padding: 0; list-style: none; background: var(--on-dark-divider);
+  }
+  .cond-grid li { display: flex; align-items: center; gap: 14px; background: var(--slate-700); padding: 18px 20px; font-size: 17px; line-height: 1.4; color: #fff; }
+  .cond-grid svg { flex: none; color: var(--cyan-300); }
+  .cond-note { margin-top: 28px; color: var(--on-dark); font-size: 16.5px; }
+  .cond-note a { color: var(--cyan-300); font-weight: 700; text-decoration: none; white-space: nowrap; }
+
+  /* Benefits */
+  .benefits { align-items: start; }
+  @media (min-width: 880px) { .sticky-intro { position: sticky; top: 112px; } }
+  .values { border-top: 1px solid var(--line); }
+  .value { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .value h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--navy-900); margin-bottom: 6px; }
+  .value p { color: var(--ink-3); font-size: 16.5px; }
+
+  /* Related */
+  .related-h { margin-bottom: clamp(24px, 3vw, 36px); }
+  .related { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+  .related a {
+    display: flex; flex-direction: column; gap: 8px; height: 100%;
+    padding: 22px 22px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card);
+    text-decoration: none; color: var(--ink-2);
+  }
+  .related a:hover { border-color: var(--blue-600); }
+  .r-title { font-family: var(--font-serif); font-weight: 600; font-size: 20px; color: var(--navy-900); line-height: 1.3; }
+  .r-body { font-size: 15.5px; line-height: 1.55; }
+  .r-more { margin-top: auto; padding-top: 6px; font-size: 13px; font-weight: 900; letter-spacing: 0.09em; text-transform: uppercase; color: var(--blue-600); }
+
+  /* Phones and tablets */
+  @media (max-width: 900px) {
+    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+  }
+  @media (max-width: 600px) {
+    .hero-btns .btn { width: 100%; }
+    .facts dt { font-size: 19px; }
+    .facts dd { font-size: 14px; }
+    .cond-grid li { padding: 15px 16px; font-size: 16px; }
+  }
+</style>
