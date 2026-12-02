@@ -1,0 +1,121 @@
+---
+import { site, nav } from '../data/site';
+const year = new Date().getFullYear();
+const about = nav.find((g) => g.label === 'About')!;
+const care = nav.find((g) => g.label === 'Integrative Care')!;
+const patients = [
+  ...nav.find((g) => g.label === 'Contact')!.links,
+  { label: 'Online Reviews', href: '/reviews/' },
+];
+---
+<footer class="site-footer">
+  <!-- Closing call to action (from the Our Approach page) -->
+  <div class="cta wrap">
+    <h2 class="cta-title">Care that sees the whole picture.</h2>
+    <p class="cta-addr">{site.name} · {site.doctor}<br />{site.address.street}, {site.address.city}, {site.address.region} {site.address.zip}</p>
+    <a class="cta-phone" href={site.phoneHref}>{site.phone}</a>
+    <a class="btn btn--cta" href={site.bookingUrl}>Schedule here</a>
+  </div>
+
+  <div class="cols-band">
+    <div class="wrap cols">
+      <div class="col col--brand">
+        <img src="/images/ocih-logo-reversed.png" alt="OC Integrative Health" width="448" height="144" class="flogo" loading="lazy" />
+        <p>{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.zip}</p>
+        <p><a href={site.mapUrl}>Get directions</a></p>
+        <p><a href={site.phoneHref}>{site.phone}</a> · call or text</p>
+      </div>
+      <div class="col">
+        <h3>Hours</h3>
+        <ul>
+          {site.hours.map((h) => <li><span>{h.days}</span> <span>{h.time}</span></li>)}
+        </ul>
+      </div>
+      <nav class="col" aria-label="About">
+        <h3>About</h3>
+        <ul>{about.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+      </nav>
+      <nav class="col" aria-label="Integrative care">
+        <h3>Integrative care</h3>
+        <ul>{care.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+      </nav>
+      <nav class="col" aria-label="Patients">
+        <h3>Patients</h3>
+        <ul>{patients.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+      </nav>
+    </div>
+    <div class="wrap legal">
+      <p>© {year} {site.name}. Individual results vary.</p>
+      <ul>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/notice-of-privacy-practices/">Notice of Privacy Practices</a></li>
+        <li><a href="/accessibility/">Accessibility</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: var(--slate-700); color: #fff; }
+  .cta {
+    max-width: calc(var(--prose-max) + 2 * var(--space-gutter));
+    text-align: center;
+    padding-block: clamp(56px, 7vw, 88px);
+  }
+  .cta-title {
+    font-family: var(--font-serif); font-weight: 500;
+    font-size: clamp(28px, 3.4vw, 42px); line-height: 1.2; margin-bottom: 12px;
+  }
+  .cta-addr { color: var(--on-dark); margin-bottom: 24px; }
+  .cta-phone {
+    display: block; width: fit-content; margin: 0 auto 26px;
+    font-family: var(--font-serif); font-size: clamp(28px, 3.4vw, 40px);
+    color: var(--cyan-300); text-decoration: none; line-height: 1.3;
+  }
+  .cta-phone:hover { color: #fff; }
+
+  .cols-band { background: var(--slate-800); border-top: 1px solid var(--on-dark-divider); }
+  .cols {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) repeat(4, minmax(0, 1fr));
+    gap: 32px;
+    padding-block: 56px 40px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--on-dark);
+  }
+  .col h3 {
+    margin: 0 0 12px;
+    font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase;
+    font-weight: 700; color: var(--cyan-300);
+  }
+  .col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .col li span:first-child { color: #fff; }
+  .col a { color: var(--on-dark); text-decoration: none; }
+  .col a:hover { color: var(--cyan-300); text-decoration: underline; }
+  .col p + p { margin-top: 8px; }
+  .flogo { width: 170px; height: auto; margin-bottom: 18px; }
+
+  .legal {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px;
+    padding-block: 20px calc(24px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid var(--on-dark-divider);
+    font-size: 13.5px; color: var(--on-dark-muted);
+  }
+  .legal ul { display: flex; flex-wrap: wrap; gap: 4px 20px; list-style: none; margin: 0; padding: 0; }
+  .legal a { color: var(--on-dark-muted); }
+  .legal a:hover { color: #fff; }
+
+  @media (max-width: 1000px) {
+    .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .col--brand { grid-column: 1 / -1; }
+  }
+  @media (max-width: 1099px) {
+    /* room for the sticky call bar */
+    .legal { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+  }
+  @media (max-width: 480px) {
+    .cols { grid-template-columns: 1fr; gap: 28px; }
+    .col a, .col li { min-height: 32px; }
+  }
+</style>

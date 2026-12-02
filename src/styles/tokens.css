@@ -1,0 +1,83 @@
+/* askdrolsen.com Website design system: tokens.
+   Source of truth: the "askdrolsen.com Website" design system
+   (https://claude.ai/artifact/TD79yHuGNn3Wh5mQ8WPveo). Keep names in sync. */
+:root {
+  /* Text */
+  --navy-900: #1c2b33;
+  --ink: #243038;
+  --ink-strong: #1f2a33;
+  --ink-2: #41525b;
+  --ink-3: #4a5661;
+  --ink-muted: #5b6a72;
+  --fine: #6b7a82;
+
+  /* Blues */
+  --blue-700: #0a6d9c;
+  --blue-800: #084f72;
+  --blue-600: #0077a8;
+  --teal-600: #00849c;
+  --teal-700: #00768b;
+  --teal-800: #006a7d;
+  --cyan-500: #00adef;
+  --cyan-400: #5fd0f7;
+  --cyan-300: #7fd8f9;
+  --cyan-ink: #062430;
+
+  /* Dark bands */
+  --slate-700: #2f3b42;
+  --slate-800: #243038;
+  --on-dark: #d3dee3;
+  --on-dark-2: #c6d4db;
+  --on-dark-muted: #b9c8d0;
+  --on-dark-divider: rgba(255, 255, 255, 0.12);
+
+  /* Grounds and lines */
+  --surface: #ffffff;
+  --surface-alt: #f5f8fa;
+  --sky-50: #eef6f9;
+  --sky-100: #e3f2f7;
+  --sky-200: #d3e8ef;
+  --sky-300: #bfdde7;
+  --line: #e0e7eb;
+  --line-soft: #edf1f3;
+  --line-strong: #b9c6cc;
+  --field-border: #cdd9df;
+  --field-bg: #fbfdfe;
+  --outline-warm: #c9c3b8;
+  --rule-warm: #ece8e1;
+  --star: #c27c00;
+
+  /* Type */
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-serif: Lora, Georgia, serif;
+  --font-sans: Lato, "Helvetica Neue", Arial, sans-serif;
+
+  /* Spacing */
+  --space-gap-sm: 14px;
+  --space-gap-md: 22px;
+  --space-gap-lg: 40px;
+  --space-columns: clamp(32px, 5vw, 72px);
+  --space-gutter: 24px;
+  --space-section: clamp(56px, 7vw, 96px);
+  --space-section-quote: clamp(64px, 9vw, 120px);
+
+  /* Radius */
+  --radius-none: 0;
+  --radius-btn: 6px;
+  --radius-photo: 10px;
+  --radius-card: 12px;
+  --radius-review: 14px;
+  --radius-full: 999px;
+
+  /* Shadow */
+  --shadow-review: 0 1px 2px rgba(16, 40, 50, 0.04), 0 10px 28px rgba(16, 40, 50, 0.07);
+  --shadow-focus: 0 0 0 3px rgba(0, 173, 239, 0.18);
+  --shadow-callbar: 0 -6px 20px rgba(16, 40, 50, 0.1);
+
+  /* Size */
+  --content-max: 1120px;
+  --header-max: 1200px;
+  --prose-max: 760px;
+  --logo-height: 44px;
+  --tap-min: 44px;
+}
