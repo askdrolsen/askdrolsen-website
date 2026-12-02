@@ -1,0 +1,17 @@
+# Cloudflare Pages redirects: old WordPress URLs -> new pages.
+# Plan and status: docs/current-site-urls.md. Keep this file and that doc in sync.
+
+# Pages that are no longer on the site
+/acupressure/                               /chiropractor/        301
+/massage-therapy/                           /chiropractor/        301
+/personal-and-auto-accident-chiropractor/   /chiropractor/        301
+/book-appointment/                          /contact-us/          301
+/search-results-page/                       /                     301
+/integrative-health/                        /functional-medicine/ 301
+
+# WordPress blog archives
+/blog/page/:n/        /blog/:n/   301
+/category/*           /blog/      301
+/tag/*                /blog/      301
+/author/*             /blog/      301
+/us_testimonial_category/*  /reviews/  301

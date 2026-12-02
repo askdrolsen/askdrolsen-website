@@ -1,0 +1,108 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Base from './Base.astro';
+import OfferBand from '../components/OfferBand.astro';
+import PostCard from '../components/PostCard.astro';
+import { site, ids } from '../data/site';
+import { breadcrumbSchema } from '../data/schema';
+
+interface Props {
+  post: CollectionEntry<'blog'>;
+  related: CollectionEntry<'blog'>[];
+}
+const { post, related } = Astro.props;
+const d = post.data;
+const url = `https://www.askdrolsen.com/${post.id}/`;
+const byDoctor = d.author.startsWith('Dr.');
+const fmt = (dt: Date) => dt.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+// Video posts: the featured image is usually a "click to play" poster, so skip it above the real video.
+const hasVideo = (post.body ?? '').includes('class="video"');
+const showUpdated = d.updated && d.updated.getTime() - d.date.getTime() > 30 * 864e5;
+
+const graph = [
+  {
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
+    headline: d.title,
+    description: d.description,
+    datePublished: d.date.toISOString().slice(0, 10),
+    dateModified: (d.updated ?? d.date).toISOString().slice(0, 10),
+    ...(d.image ? { image: `https://www.askdrolsen.com${d.image}` } : {}),
+    author: byDoctor ? { '@id': ids.doctor } : { '@id': ids.practice },
+    publisher: { '@id': ids.practice },
+    mainEntityOfPage: { '@id': `${url}#webpage` },
+    articleSection: d.categories,
+  },
+  breadcrumbSchema([['Blog', '/blog/'], [d.title, `/${post.id}/`]]),
+];
+---
+<Base title={d.title.length > 40 ? d.title : `${d.title} | OC Integrative Health`} description={d.description} graph={graph} ogImage={d.image}>
+  <article>
+    <header class="post-hero bg-sky">
+      <div class="wrap post-wrap">
+        <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · <a href="/blog/">Health blog</a></nav>
+        {d.categories[0] && <p class="eyebrow">{d.categories[0]}</p>}
+        <h1 class="post-title">{d.title}</h1>
+        <p class="byline">
+          By {d.author} · <time datetime={d.date.toISOString().slice(0, 10)}>{fmt(d.date)}</time>
+          {showUpdated && <> · Updated <time datetime={d.updated!.toISOString().slice(0, 10)}>{fmt(d.updated!)}</time></>}
+        </p>
+      </div>
+    </header>
+
+    <div class="wrap post-wrap post-body">
+      {d.image && !hasVideo && (
+        <img class="feature" src={d.image} alt={d.imageAlt ?? ''} width={d.imageWidth} height={d.imageHeight} fetchpriority="high" />
+      )}
+      <div class="prose">
+        <slot />
+      </div>
+
+      <aside class="author-box" aria-label="About the author">
+        <img src="/images/dr-olsen-portrait.webp" alt="" width="300" height="346" loading="lazy" />
+        <div>
+          <p class="ab-title">{byDoctor ? 'About the author' : 'About our practice'}</p>
+          <p>
+            {byDoctor ? 'Dr. Greg Olsen, D.C.' : 'OC Integrative Health is led by Dr. Greg Olsen, D.C., who'}
+            {byDoctor ? ' has practiced' : ' has practiced'} integrative care in Lake Forest, CA since 1994, combining functional medicine, functional neurology, chiropractic and applied kinesiology. <a href="/our-approach/">Our approach</a>
+          </p>
+        </div>
+      </aside>
+      <p class="disclaimer">This article is for general education and is not a substitute for medical advice. Talk with a qualified provider about your own health.</p>
+    </div>
+  </article>
+
+  <OfferBand />
+
+  {related.length > 0 && (
+    <section class="section bg-alt">
+      <div class="wrap">
+        <p class="eyebrow">Keep reading</p>
+        <h2 class="h2">Related articles</h2>
+        <ul class="cards">
+          {related.map((r) => <li><PostCard post={r} /></li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+</Base>
+
+<style>
+  .post-hero { padding-block: clamp(36px, 5vw, 64px) clamp(28px, 4vw, 44px); }
+  .post-wrap { max-width: calc(760px + 2 * var(--space-gutter)); }
+  .crumbs { margin-bottom: 18px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .post-title { font-family: var(--font-display); font-weight: 500; font-size: clamp(32px, 4.2vw, 50px); line-height: 1.1; letter-spacing: -0.015em; color: var(--ink); }
+  .byline { margin-top: 16px; font-size: 15px; color: var(--ink-muted); }
+  .post-body { padding-block: clamp(28px, 4vw, 44px) var(--space-section); }
+  .feature { width: 100%; border-radius: var(--radius-photo); margin-bottom: 32px; }
+  .author-box {
+    display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 18px; align-items: start;
+    margin-top: 48px; padding: 22px; background: var(--sky-50); border: 1px solid var(--sky-300); border-radius: var(--radius-card);
+    font-size: 16px; line-height: 1.6; color: var(--ink-2);
+  }
+  .author-box img { width: 72px; height: 72px; object-fit: cover; object-position: 50% 20%; border-radius: 50%; }
+  .ab-title { margin-bottom: 4px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 900; color: var(--teal-700); }
+  .disclaimer { margin-top: 18px; font-size: 13.5px; color: var(--ink-muted); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px; margin: 8px 0 0; padding: 0; list-style: none; }
+</style>

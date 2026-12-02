@@ -38,6 +38,10 @@ Then open http://localhost:4321/our-approach/.
 2. Create `src/pages/<slug>/index.astro` that renders `<ServicePage service={...} />` (copy `src/pages/shockwave-therapy/index.astro`).
 3. Put photos in `public/images/` as `.webp`.
 
+## Blog
+
+Posts are Markdown files in `src/content/blog/` (front matter: title, description, date, author, categories, image). The file name is the URL: `my-post.md` → `/my-post/`. Images go in `public/images/blog/`.
+
 ## Private preview link
 
 `npm run build && python3 scripts/make-preview.py <folder>` packages the site for a claude.ai preview page (links rewritten to work there).

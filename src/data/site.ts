@@ -12,20 +12,24 @@ export const site = {
     zip: '92630',
   },
   mapUrl: 'https://maps.google.com/?q=22691+Lambert+St+%23503+Lake+Forest+CA+92630',
-  // TODO: confirm current office hours before launch. Keep `hours` (shown in
-  // the footer) and `hoursSchema` (read by Google) in sync.
+  // Hours from the current askdrolsen.com contact page (Dec 2026); confirm they
+  // match the Google Business Profile. Keep `hours` (footer) and `hoursSchema`
+  // (read by Google) in sync.
   hours: [
-    { days: 'Mon, Wed, Fri', time: '8:30–5:30' },
-    { days: 'Tue, Thu', time: '8:30–5:00' },
+    { days: 'Mon–Fri', time: '8:30–5:00' },
     { days: 'Sat–Sun', time: 'Closed' },
   ],
   hoursSchema: [
-    { days: ['Monday', 'Wednesday', 'Friday'], opens: '08:30', closes: '17:30' },
-    { days: ['Tuesday', 'Thursday'], opens: '08:30', closes: '17:00' },
+    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:30', closes: '17:00' },
   ],
   // Profiles that should be linked to the practice in search results
   // (Google Business Profile, Facebook, Instagram, YouTube...). Add the real URLs.
-  sameAs: [] as string[],
+  googleProfileUrl: 'https://share.google/eV9DBW3V4Ey69nqGn',
+  instagramUrl: 'https://www.instagram.com/askdrolsen/',
+  sameAs: [
+    'https://www.google.com/search?kgmid=/g/1tfdz4l3', // Google Business Profile
+    'https://www.instagram.com/askdrolsen/',
+  ] as string[],
 };
 
 const ORIGIN = 'https://www.askdrolsen.com';
@@ -100,6 +104,7 @@ export const nav: NavGroup[] = [
       { label: 'Our Approach', href: '/our-approach/' },
       { label: 'New Patient Experience', href: '/new-patient-experience/' },
       { label: 'Meet Dr. Greg Olsen', href: '/dr-greg-olsen/' },
+      { label: 'Health Blog', href: '/blog/' },
     ],
   },
   {
@@ -108,7 +113,7 @@ export const nav: NavGroup[] = [
       { label: 'Functional Neurology', href: '/functional-neurology/' },
       { label: 'Functional Nutrition', href: '/functional-nutrition/' },
       { label: 'Functional Medicine', href: '/functional-medicine/' },
-      { label: 'Chiropractic Care', href: '/chiropractic-care/' },
+      { label: 'Chiropractic Care', href: '/chiropractor/' },
       { label: 'Pelvic Floor Therapy', href: '/pelvic-floor-therapy/' },
     ],
   },
@@ -128,6 +133,7 @@ export const nav: NavGroup[] = [
     links: [
       { label: 'PEMF Therapy', href: '/pemf/' },
       { label: 'Biofeedback / Neurofeedback', href: '/neurofeedback-biofeedback/' },
+      { label: 'Brain-Based Therapy', href: '/brain-based-therapy/' },
       { label: 'Laser Therapy', href: '/laser-therapy/' },
       { label: 'Cranial Facial Release', href: '/cranial-facial-release/' },
       { label: 'Spinal Traction Therapy', href: '/spinal-traction-therapy/' },

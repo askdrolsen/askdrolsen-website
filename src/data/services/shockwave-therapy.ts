@@ -97,7 +97,7 @@ export const shockwave: Service = {
   related: {
     title: 'Often paired with shockwave',
     items: [
-      { label: 'Chiropractic Care', href: '/chiropractic-care/', body: 'Restores joint and spinal mechanics that load injured tissue.' },
+      { label: 'Chiropractic Care', href: '/chiropractor/', body: 'Restores joint and spinal mechanics that load injured tissue.' },
       { label: 'Laser Therapy', href: '/laser-therapy/', body: 'Light energy that supports cell repair and calms inflammation.' },
       { label: 'PEMF Therapy', href: '/pemf/', body: 'Pulsed magnetic fields that support circulation and recovery.' },
       { label: 'Spinal Traction Therapy', href: '/spinal-traction-therapy/', body: 'Gentle decompression for back and neck pain.' },

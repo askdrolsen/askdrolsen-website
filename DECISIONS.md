@@ -7,13 +7,14 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Question | Status / default until decided |
 | --- | --- |
 | Contact form backend | Form shows a thank-you but sends nothing. Before launch: connect to a HIPAA-compliant form service (signed BAA, no tracking on the page) **or** remove the "What's been going on?" field. |
-| Office hours | Footer uses Mon/Wed/Fri 8:30–5:30, Tue/Thu 8:30–5:00, weekends closed (from an earlier design system). Needs confirmation. |
+| Office hours | Now Mon–Fri 8:30 AM–5:00 PM, weekends closed, from the current site's contact page and its Google markup. Google blocks automated reading of the Business Profile, so confirm they match it. |
 | Larger portrait | `dr-olsen-portrait` is 300 × 346px. Need a 1000px+ original. |
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
-| Old WordPress URL redirects | Page list pulled into `docs/current-site-urls.md` with a planned target for each. Redirect file still to write. |
-| **Blog (129 posts)** | The current site has 129 blog posts plus category/tag archives; the new sitemap has no blog. Options: migrate them (best for search traffic), merge the best into service/condition pages, or redirect. Not decided. |
-| Current pages with no place in the new sitemap | Acupressure, Massage Therapy, Personal & Auto Accident Chiropractor, Survey, About landing page, Integrative Health, Chiropractor, Brain-Based Therapy. Suggested targets in `docs/current-site-urls.md`; needs a decision. |
-| Practice profile links | Google Business Profile and social URLs for `site.sameAs` (structured data). |
+| Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. Remaining: `/survey/`, `/about/`. |
+| Blog bylines | 94 posts were published under the office account (byline "OC Integrative Health"), 34 under Dr. Olsen. If Dr. Olsen writes or reviews all posts, switching every byline to him strengthens search and AI credibility. |
+| `/survey/` and `/about/` | Survey: keep or redirect? `/about/`: redirect to Our Approach, or build an About landing page? |
+| Other profiles | Facebook, YouTube, Healthgrades etc. for `site.sameAs`, if any. |
+| Blog share images | Featured images are WebP; some social networks prefer JPG/PNG for link previews. Revisit if previews don't show. |
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
@@ -52,6 +53,16 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-02 · Blog kept and migrated.** All 128 WordPress posts (2016–2026) moved into `src/content/blog/` with their original URLs (`/<slug>/`), dates, categories (near-duplicates merged), featured and inline images (WebP), and 12 Vimeo videos. `/blog/` lists them 12 per page; old category, tag and author archives redirect to `/blog/`. "Health Blog" added to the About menu. Posts end with an about-the-author card and an education disclaimer.
+
+**2026-12-02 · Acupressure, Massage Therapy and Personal & Auto Accident Chiropractor are no longer pages.** Their URLs redirect to `/chiropractor/`.
+
+**2026-12-02 · Chiropractic Care stays at `/chiropractor/`; Brain-Based Therapy gets its own page at `/brain-based-therapy/`** (distinct from Functional Neurology), listed under Services.
+
+**2026-12-02 · Office hours: Mon–Fri 8:30–5:00, weekends closed** (from the current site; earlier draft hours were wrong).
+
+**2026-12-02 · Profiles linked.** Google Business Profile (`/g/1tfdz4l3`, share link https://share.google/eV9DBW3V4Ey69nqGn) and Instagram @askdrolsen added to structured data and the footer.
+
 **2026-12-02 · Shockwave copy edits.** Removed "in Lake Forest, CA" from the intro (already in the headline); "pleasant soreness" became "mild soreness". The hero photo's original filename says laser therapy but shows the shockwave device, so it is named and described as shockwave.
 
 **2026-12-01 · Sitemap.** Home; About (Our Approach, New Patient Experience, Meet Dr. Greg Olsen); Integrative Care (Functional Neurology, Functional Nutrition, Functional Medicine, Chiropractic Care, Pelvic Floor Therapy); Conditions (Cognitive Decline, Thyroid Transformation, Peripheral Neuropathy, Chronic Pain, Concussion, Vertigo & Dizziness); Services (PEMF, Biofeedback/Neurofeedback, Laser, Cranial Facial Release, Spinal Traction, Root Cause Lab Testing, Stress Response Evaluation, Brain Tap, Carotid Ultrasound, Shockwave); Patients' Talk (Online Reviews, Video Testimonials, Written Testimonials); Contact (Schedule an Appointment, Insurance and Payment, Patient Forms). Lives in `src/data/site.ts`.
@@ -59,6 +70,10 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Not yet placed in the sitemap:** drafted pages for Clinical Thermography, RightEye, CNS Vital Signs, SinusKey and the Healthspan Program. Suggested home: a "Diagnostic Testing" group under Services.
 
 ## Technical
+
+**2026-12-02 · Redirects file.** `public/_redirects` (Cloudflare Pages format) holds every old-URL redirect decided so far; `docs/current-site-urls.md` tracks the plan.
+
+**2026-12-02 · Blog migration script.** `scripts/migrate-blog.py` converts WordPress REST API output (cleans markup, maps changed internal links, downloads and compresses images). Kept for reference or a re-run before launch to pick up new posts.
 
 **2026-12-02 · SEO and GEO foundation.** Site-wide structured data (practice with hours, Dr. Olsen as `Person`, website) on every page, linked by `@id` to page-level FAQ, breadcrumb, `AboutPage`/`MedicalWebPage` and `MedicalTherapy` markup; generated `sitemap-index.xml`; `robots.txt`; 1200×630 share image; titles and descriptions trimmed to length; 404 page `noindex`. AI crawlers are allowed: being cited in AI answers is a way for patients to find the practice.
 

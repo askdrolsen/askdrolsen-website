@@ -92,7 +92,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 | Pattern | Where | Notes |
 | --- | --- | --- |
 | Header | `Header.astro` | Sticky, white, 1px `--line` rule, about 84px tall. Logo 52px tall (`--logo-height`), six dropdown menus in 16px text from `site.ts`, phone number in 16px bold (hidden below 1240px), 48px teal Schedule button. Active section in `--teal-600`. Dropdowns open on hover (mouse) and click/tap; Escape closes. |
-| Footer | `Footer.astro` | Slate closing CTA ("Care that sees the whole picture.", address, big phone, Schedule here), then `--slate-800` columns: logo + address + directions, hours, About, Integrative care, Patients; legal row with Privacy Policy, Notice of Privacy Practices, Accessibility and "Individual results vary." |
+| Footer | `Footer.astro` | Slate closing CTA ("Care that sees the whole picture.", address, big phone, Schedule here), then `--slate-800` columns: logo + address + directions, hours, About, Integrative care, Patients; Instagram and Google profile links under the address; legal row with Privacy Policy, Notice of Privacy Practices, Accessibility and "Individual results vary." |
 | Mobile call bar | `CallBar.astro` | See Mobile. |
 | Eyebrow + heading | `.eyebrow` + `.h2` | Every section starts this way. |
 | Hero (Our Approach) | page | Breadcrumb in `--blue-700` uppercase, h1, lede, primary + outline buttons, three stats over a `--rule-warm` line, 300px portrait. |
@@ -107,10 +107,14 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 | Reviews | `Reviews.astro` | White cards, `--shadow-review`, five stars with an accessible label, Lora quote, initials disc, name and source; "Read more patient reviews →" and "Reviews are from real patients. Individual results vary." Real reviews only. |
 | Related services | template | White cards on `bg-alt` with Lora title, one line, "Learn more →". |
 | FAQ | `Faq.astro` | Native `<details>`, first one open, Lora question, light cyan plus that turns into ×. Each item has plain text `a` (used for Google's FAQ markup) and optional `html` with links. |
+| Post card | `PostCard.astro` | White card, 16:9 image, uppercase `--teal-700` category, Lora title, three-line description, date. Used on `/blog/` and for related articles. |
+| Article text | `.prose` (global.css) | 18px Lato at 1.75 (17px on phones), Lora h2/h3, teal list markers, rounded images, 16:9 responsive `.video` embeds. |
 | Contact | `ContactSection.astro` | `bg-sky`, text left, square white form right: Name, Phone, Email, "What's been going on?", cyan submit, emergency/privacy line. Not connected yet. |
 
 **Page templates**
 - **Service / Therapy:** `src/layouts/ServicePage.astro`, content in `src/data/services/<slug>.ts` (shape in `types.ts`). Order: hero → what it is → steps → conditions → benefits → $99 band → reviews → related → FAQ → contact.
+- **Blog post:** `src/layouts/BlogPost.astro`, content in `src/content/blog/<slug>.md` (URL `/<slug>/`, same as WordPress). Order: `bg-sky` header (breadcrumb, first category as eyebrow, title in Source Serif 4, byline with date) → featured image (skipped on video posts) → article text in a 760px column → about-the-author card → education disclaimer → $99 band → three related articles. Byline is the WordPress author: "Dr. Greg Olsen, D.C." or "OC Integrative Health".
+- **Blog index:** `/blog/`, 12 posts per page, newest first, `bg-sky` header, card grid, Newer/Older buttons.
 - **Still to design:** Home, Condition, Integrative Care discipline, About pages, Patients' Talk, Contact/utility.
 
 ## 6. Imagery and icons
@@ -133,7 +137,9 @@ Built into `Base.astro`, `src/data/site.ts` and `src/data/schema.ts`; every page
 - **Structured data (JSON-LD):** every page carries the practice (`MedicalBusiness` + `Chiropractor`, with address, hours, specialties), Dr. Olsen (`Person`, D.C., Los Angeles College of Chiropractic) and the `WebSite`, plus a `WebPage` of the right type (`AboutPage`, `MedicalWebPage`…). Pages add `FAQPage`, `BreadcrumbList` and, for services, `MedicalTherapy`, all linked by `@id`. Do not mark up reviews as star ratings on our own site (Google ignores self-serving review markup).
 - **Sitemap and robots:** `sitemap-index.xml` is generated on build (the 404 page excluded); `public/robots.txt` allows all crawlers, including AI assistants.
 - **Writing for AI answers (GEO):** answer the obvious questions plainly near the top and in the FAQ; use specific, quotable facts (session length, number of visits, since 1994); name Dr. Greg Olsen, D.C. and his training; keep the practice name, address and phone identical everywhere (site, Google Business Profile, directories).
-- **Practice profiles:** add Google Business Profile and social URLs to `site.sameAs` when known.
+- **Practice profiles:** the Google Business Profile and Instagram are in `site.sameAs` (structured data) and linked in the footer. Add others there.
+- **Blog posts** carry `BlogPosting` markup with the author (Dr. Olsen or the practice), dates and image; long titles drop the "| OC Integrative Health" suffix.
+- **Redirects:** old URLs that change go in `public/_redirects` (Cloudflare Pages) and `docs/current-site-urls.md` in the same commit.
 
 ## 8. Mobile
 

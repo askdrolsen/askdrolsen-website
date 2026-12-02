@@ -1,0 +1,64 @@
+---
+// Blog index: /blog/, /blog/2/, /blog/3/ ... (12 posts per page, newest first).
+import type { GetStaticPaths, Page } from 'astro';
+import type { CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import OfferBand from '../../components/OfferBand.astro';
+import { breadcrumbSchema } from '../../data/schema';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const posts = (await getCollection('blog')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+  return paginate(posts, { pageSize: 12 });
+}) satisfies GetStaticPaths;
+
+interface Props { page: Page<CollectionEntry<'blog'>> }
+const { page } = Astro.props;
+const first = page.currentPage === 1;
+const title = first ? 'Health Blog | OC Integrative Health' : `Health Blog, Page ${page.currentPage} | OC Integrative Health`;
+const graph = [breadcrumbSchema([['Blog', '/blog/']])];
+---
+<Base
+  title={title}
+  description="Articles from OC Integrative Health in Lake Forest, CA on chronic pain, brain health, thyroid, nutrition, chiropractic care and functional medicine."
+  pageType="CollectionPage"
+  graph={graph}
+>
+  <section class="blog-hero bg-sky">
+    <div class="wrap">
+      <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Health blog</nav>
+      <h1 class="h1 blog-h1">Health blog</h1>
+      <p class="lede">Practical articles on chronic pain, brain health, thyroid, nutrition and whole-body care from Dr. Greg Olsen’s practice in Lake Forest, CA.</p>
+    </div>
+  </section>
+
+  <section class="section bg-white">
+    <div class="wrap">
+      <ul class="cards">
+        {page.data.map((p) => <li><PostCard post={p} /></li>)}
+      </ul>
+
+      {page.lastPage > 1 && (
+        <nav class="pager" aria-label="Blog pages">
+          {page.url.prev ? <a class="btn btn--outline" href={page.url.prev}>← Newer</a> : <span />}
+          <span class="pg">Page {page.currentPage} of {page.lastPage}</span>
+          {page.url.next ? <a class="btn btn--outline" href={page.url.next}>Older →</a> : <span />}
+        </nav>
+      )}
+    </div>
+  </section>
+
+  <OfferBand />
+</Base>
+
+<style>
+  .blog-hero { padding-block: clamp(40px, 6vw, 72px) clamp(32px, 4vw, 48px); }
+  .crumbs { margin-bottom: 18px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .blog-h1 { margin-bottom: 16px; }
+  .blog-hero .lede { max-width: 38em; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
+  .pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 48px; }
+  .pg { font-size: 15px; color: var(--ink-muted); }
+</style>

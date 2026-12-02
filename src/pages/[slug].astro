@@ -1,0 +1,23 @@
+---
+// Blog posts live at the site root (/<slug>/) to keep their WordPress URLs.
+import { getCollection, render } from 'astro:content';
+import BlogPost from '../layouts/BlogPost.astro';
+
+export async function getStaticPaths() {
+  const posts = (await getCollection('blog')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+  return posts.map((post) => {
+    const cats = new Set(post.data.categories.filter((c) => c !== 'Health Tips'));
+    const scored = posts
+      .filter((p) => p.id !== post.id)
+      .map((p) => ({ p, score: p.data.categories.filter((c) => cats.has(c)).length }))
+      .sort((a, b) => b.score - a.score || b.p.data.date.getTime() - a.p.data.date.getTime());
+    return { params: { slug: post.id }, props: { post, related: scored.slice(0, 3).map((x) => x.p) } };
+  });
+}
+
+const { post, related } = Astro.props;
+const { Content } = await render(post);
+---
+<BlogPost post={post} related={related}>
+  <Content />
+</BlogPost>

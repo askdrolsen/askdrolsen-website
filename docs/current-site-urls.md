@@ -8,11 +8,11 @@ Pulled from the current site's sitemaps on 2026-12-02. Used to keep URLs and pla
 | --- | --- |
 | `/` | / (new Home) |
 | `/about/` | /our-approach/ (About section; or build an About landing page) |
-| `/acupressure/` | decide: no page in new sitemap → redirect to /chiropractic-care/ or keep |
-| `/book-appointment/` | /contact-us/ — redirect |
-| `/brain-based-therapy/` | /functional-neurology/ — redirect |
+| `/acupressure/` | no longer a page → redirect `/chiropractor/` (in `public/_redirects`) |
+| `/book-appointment/` | redirect `/contact-us/` (in `public/_redirects`) |
+| `/brain-based-therapy/` | same URL (Brain-Based Therapy, its own page under Services) |
 | `/braintap-therapy/` | same URL (Brain Tap Therapy) |
-| `/chiropractor/` | /chiropractic-care/ — redirect |
+| `/chiropractor/` | same URL (Chiropractic Care) |
 | `/chronic-pain/` | same URL |
 | `/cognitive-decline/` | same URL |
 | `/concussion-care/` | same URL |
@@ -22,19 +22,19 @@ Pulled from the current site's sitemaps on 2026-12-02. Used to keep URLs and pla
 | `/functional-neurology/` | same URL |
 | `/functional-nutrition/` | same URL |
 | `/insurance/` | same URL (Insurance and Payment) |
-| `/integrative-health/` | /functional-medicine/ (Functional Medicine) — redirect |
+| `/integrative-health/` | redirect `/functional-medicine/` (in `public/_redirects`) |
 | `/laser-therapy/` | same URL |
-| `/massage-therapy/` | decide: no page in new sitemap → redirect or keep |
+| `/massage-therapy/` | no longer a page → redirect `/chiropractor/` (in `public/_redirects`) |
 | `/neurofeedback-biofeedback/` | same URL (Biofeedback / Neurofeedback) |
 | `/our-approach/` | same URL (built) |
 | `/patient-forms/` | same URL |
 | `/pelvic-floor-therapy/` | same URL |
 | `/pemf/` | same URL (PEMF Therapy) |
 | `/peripheral-neuropathy/` | same URL |
-| `/personal-and-auto-accident-chiropractor/` | decide: no page in new sitemap → redirect to /chiropractic-care/ or keep |
+| `/personal-and-auto-accident-chiropractor/` | no longer a page → redirect `/chiropractor/` (in `public/_redirects`) |
 | `/privacy/` | same URL (Privacy Policy) |
 | `/reviews/` | same URL (Online Reviews) |
-| `/search-results-page/` | drop → redirect to / |
+| `/search-results-page/` | redirect `/` (in `public/_redirects`) |
 | `/spinal-traction-therapy/` | same URL |
 | `/stress-response-evaluation/` | same URL |
 | `/survey/` | decide: keep if still used, else redirect to / |
@@ -42,11 +42,11 @@ Pulled from the current site's sitemaps on 2026-12-02. Used to keep URLs and pla
 | `/video-testimonials/` | same URL |
 | `/written-testimonials/` | same URL |
 
-New sitemap pages with no current URL (new addresses): `/new-patient-experience/`, `/functional-medicine/`, `/chiropractic-care/`, `/vertigo-dizziness/`, `/root-cause-lab-testing/`, `/carotid-ultrasound/`, `/shockwave-therapy/`.
+New sitemap pages with no current URL (new addresses): `/new-patient-experience/`, `/functional-medicine/`, `/vertigo-dizziness/`, `/root-cause-lab-testing/`, `/carotid-ultrasound/`, `/shockwave-therapy/`.
 
 ## Blog posts (129 URLs incl. `/blog/`)
 
-Not in the new sitemap yet; decision pending in `DECISIONS.md`. Blog posts can carry search traffic and links, so they should be migrated, merged into service/condition pages, or redirected — not dropped.
+**Migrated** (2026-12-02): every post keeps its URL at the site root (`/<slug>/`); the index is `/blog/` with pages `/blog/2/`…; WordPress `/blog/page/N/` redirects to `/blog/N/`. Content in `src/content/blog/`, images in `public/images/blog/`, converted by `scripts/migrate-blog.py`.
 
 - `/blog/`
 - `/do-not-ignore-scoliosis/`
@@ -180,4 +180,4 @@ Not in the new sitemap yet; decision pending in `DECISIONS.md`. Blog posts can c
 
 ## Other WordPress archives
 
-Category (34), tag (153), testimonial-category (2) and author (2) archive pages exist. Plan: redirect to `/blog/` (if kept) or `/`.
+Category (34), tag (153), testimonial-category (2) and author (2) archive pages redirect to `/blog/` (testimonial categories to `/reviews/`) in `public/_redirects`.
