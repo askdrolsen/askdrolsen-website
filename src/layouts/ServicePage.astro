@@ -171,10 +171,10 @@ const graph = [
   @media (min-width: 952px) { .hero-grid { grid-template-columns: minmax(0, 1fr) 420px; } }
   @media (max-width: 951px) { .hero-img { justify-self: start; } }
   /* Portrait hero photos: narrower on desktop so they don't tower over the text;
-     cropped square on phones and tablets so the quick facts stay near the top. */
+     cropped nearly square (10:11) on phones and tablets so the quick facts stay near the top. */
   .hero-img.portrait { max-width: 360px; align-self: center; }
   @media (max-width: 951px) {
-    .hero-img.portrait img { aspect-ratio: 1 / 1 !important; object-position: var(--mobile-pos, 50% 50%); }
+    .hero-img.portrait img { aspect-ratio: 10 / 11 !important; object-position: var(--mobile-pos, 50% 50%); }
   }
   .facts {
     display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px;

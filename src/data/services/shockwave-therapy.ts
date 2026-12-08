@@ -20,7 +20,7 @@ export const shockwave: Service = {
       width: 960,
       height: 1176,
       ratio: '4 / 5', // uncropped portrait
-      mobilePosition: '50% 65%', // square crop on phones keeps his face and the handpiece
+      mobilePosition: '50% 15%', // phone crop keeps his whole head and the handpiece
     },
     facts: [
       { value: 'Non-invasive', label: 'No needles, surgery or medication' },

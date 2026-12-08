@@ -18,7 +18,9 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
-**2026-12-08 · Smaller portrait hero photos.** The 4:5 Shockwave hero photo at 420px wide was taller than the text beside it and, on phones, pushed the quick facts far down. Portrait hero photos are now 360px wide on desktop and cropped square on phones and tablets.
+**2026-12-08 · Reviews swipe on phones; FAQs start closed.** Three stacked review cards were a long scroll on phones, so below 700px they become a sideways swipe carousel with dots (CSS scroll-snap, no library). Every FAQ question now starts closed (the first used to be open). Both apply site-wide.
+
+**2026-12-08 · Smaller portrait hero photos.** The 4:5 Shockwave hero photo at 420px wide was taller than the text beside it and, on phones, pushed the quick facts far down. Portrait hero photos are now 360px wide on desktop and cropped nearly square (10:11) on phones and tablets; a full square cut off either Dr. Olsen's head or the handpiece.
 
 **2026-12-08 · Sleeker expectation note.** The owner found the pale-blue bordered box with an uppercase label dated. Now a white card with a soft shadow that overlaps the photo, with a small icon and a serif sentence-case title.
 

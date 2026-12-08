@@ -16,7 +16,7 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
   <div class="wrap">
     <p class="eyebrow">{eyebrow}</p>
     <h2 class="h2 reviews-h">{title}</h2>
-    <div class:list={['reviews', { single: reviews.length === 1 }]}>
+    <div class:list={['reviews', { single: reviews.length === 1 }]} data-carousel role="region" aria-label="Patient reviews" tabindex="0">
       {reviews.map((r) => (
         <figure class="review">
           <div class="stars" role="img" aria-label="Rated 5 out of 5 stars">
@@ -32,6 +32,11 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
         </figure>
       ))}
     </div>
+    {reviews.length > 1 && (
+      <div class="dots" aria-hidden="true">
+        {reviews.map((_, i) => <span class:list={['dot', { on: i === 0 }]} />)}
+      </div>
+    )}
     <div class="reviews-foot">
       <a class="link-caps" href="/reviews/">Read more patient reviews →</a>
       <span>Reviews are from real patients. Individual results vary.</span>
@@ -57,4 +62,37 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
   .src { font-size: 13.5px; color: var(--ink-muted); }
   .reviews-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 24px; font-size: 13.5px; color: var(--ink-muted); }
   @media (max-width: 600px) { .review { padding: 24px 22px 20px; } }
+
+  /* Phones: one review at a time, swipe sideways (the next card peeks in). */
+  .dots { display: none; }
+  @media (max-width: 700px) {
+    .reviews:not(.single) {
+      display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+      margin-inline: calc(-1 * var(--space-gutter)); padding: 4px var(--space-gutter) 16px;
+      scroll-padding-inline: var(--space-gutter); overscroll-behavior-x: contain;
+    }
+    .reviews:not(.single)::-webkit-scrollbar { display: none; }
+    .reviews:not(.single) .review { flex: 0 0 86%; scroll-snap-align: start; }
+    .reviews:focus-visible { outline-offset: -3px; }
+    .dots { display: flex; justify-content: center; gap: 8px; margin-top: 6px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--sky-300); transition: background 0.2s, transform 0.2s; }
+    .dot.on { background: var(--teal-700); transform: scale(1.15); }
+  }
 </style>
+
+<script>
+  // Light up the dot for the review currently in view (phones only).
+  document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((track) => {
+    const dots = track.parentElement?.querySelectorAll('.dot');
+    if (!dots?.length) return;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          const i = Array.from(track.children).indexOf(e.target);
+          dots.forEach((d, j) => d.classList.toggle('on', j === i));
+        }
+      });
+    }, { root: track, threshold: 0.6 });
+    Array.from(track.children).forEach((c) => io.observe(c));
+  });
+</script>
