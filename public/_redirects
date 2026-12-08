@@ -2,6 +2,7 @@
 # Plan and status: docs/current-site-urls.md. Keep this file and that doc in sync.
 
 # Pages that are no longer on the site
+/about/                                     /our-approach/        301
 /acupressure/                               /chiropractor/        301
 /massage-therapy/                           /chiropractor/        301
 /personal-and-auto-accident-chiropractor/   /chiropractor/        301

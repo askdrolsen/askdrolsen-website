@@ -7,7 +7,7 @@ Pulled from the current site's sitemaps on 2026-12-02. Used to keep URLs and pla
 | Current URL | New site |
 | --- | --- |
 | `/` | / (new Home) |
-| `/about/` | **undecided** (owner will decide): redirect to `/our-approach/` or build an About landing page |
+| `/about/` | 301 → `/our-approach/` (same as the current site) |
 | `/acupressure/` | no longer a page → redirect `/chiropractor/` (in `public/_redirects`) |
 | `/book-appointment/` | redirect `/contact-us/` (in `public/_redirects`) |
 | `/brain-based-therapy/` | same URL (Brain-Based Therapy, its own page under Services) |

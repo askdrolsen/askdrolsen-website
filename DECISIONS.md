@@ -10,8 +10,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Office hours | Now Mon–Fri 8:30 AM–5:00 PM, weekends closed, from the current site's contact page and its Google markup. Google blocks automated reading of the Business Profile, so confirm they match it. |
 | Larger portrait | `dr-olsen-portrait` is 300 × 346px. Need a 1000px+ original. |
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
-| Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. Remaining: `/about/`. |
-| `/about/` | Owner will decide later: redirect to Our Approach, or build an About landing page. Until then it has no redirect (blog links to it already point to `/our-approach/`). |
+| Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. All current pages are decided. |
 | Other profiles | Facebook, YouTube, Healthgrades etc. for `site.sameAs`, if any. |
 | Blog share images | Featured images are WebP; some social networks prefer JPG/PNG for link previews. Revisit if previews don't show. |
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
@@ -51,6 +50,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-08 · `/about/` redirects to Our Approach.** Same as the current site. "About" is a menu heading over Our Approach, New Patient Experience and Meet Dr. Greg Olsen, so no separate About page.
 
 **2026-12-02 · Every blog post is bylined to Dr. Greg Olsen, D.C.** He writes or reviews them; a single named, credentialed author strengthens search and AI-answer credibility. (WordPress had 94 under the office account.)
 
