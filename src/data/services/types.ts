@@ -29,6 +29,7 @@ export type Service = {
   conditions: { eyebrow: string; title: string; intro: string; items: string[]; note?: string };
   benefits: { eyebrow: string; title: string; intro?: string; items: { title: string; body: string }[] };
   reviews: Review[];
+  offerQuote?: Review; // one short review shown in the $99 band
   related: { title: string; items: { label: string; href: string; body: string }[] };
   faqs: { title: string; items: FaqItem[] };
   contactTitle: string;

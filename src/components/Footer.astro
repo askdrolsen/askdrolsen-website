@@ -1,5 +1,6 @@
 ---
 import { site, nav } from '../data/site';
+import RatingBadge from './RatingBadge.astro';
 const year = new Date().getFullYear();
 const about = nav.find((g) => g.label === 'About')!;
 const care = nav.find((g) => g.label === 'Integrative Care')!;
@@ -12,6 +13,7 @@ const patients = [
   <!-- Closing call to action (from the Our Approach page) -->
   <div class="cta wrap">
     <h2 class="cta-title">Care that sees the whole picture.</h2>
+    <div class="cta-rating"><RatingBadge onDark /></div>
     <p class="cta-addr">{site.name} · {site.doctor}<br />{site.address.street}, {site.address.city}, {site.address.region} {site.address.zip}</p>
     <a class="cta-phone" href={site.phoneHref}>{site.phone}</a>
     <a class="btn btn--cta" href={site.bookingUrl}>Schedule here</a>
@@ -80,6 +82,7 @@ const patients = [
     font-family: var(--font-serif); font-weight: 500;
     font-size: clamp(28px, 3.4vw, 42px); line-height: 1.2; margin-bottom: 12px;
   }
+  .cta-rating { display: flex; justify-content: center; margin-bottom: 14px; }
   .cta-addr { color: var(--on-dark); margin-bottom: 24px; }
   .cta-phone {
     display: block; width: fit-content; margin: 0 auto 26px;

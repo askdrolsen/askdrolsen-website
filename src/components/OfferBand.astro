@@ -1,5 +1,9 @@
 ---
 import { site } from '../data/site';
+import type { Review } from './Reviews.astro';
+// quote: optional short review shown beside the offer, where people decide to book.
+interface Props { quote?: Review }
+const { quote } = Astro.props;
 ---
 <section class="bg-offer offer" aria-label="Schedule an appointment">
   <div class="wrap offer-row">
@@ -7,6 +11,15 @@ import { site } from '../data/site';
       <p class="eyebrow">Now accepting new patients</p>
       <h2 class="offer-title">$99 New Patient Consultation &amp; Exam</h2>
       <p class="offer-sub">Self-pay · Call or text <a href={site.phoneHref}>{site.phone}</a> · {site.address.street}, {site.address.city}, {site.address.region} {site.address.zip}</p>
+      {quote && (
+        <figure class="offer-quote">
+          <blockquote>“{quote.quote}”</blockquote>
+          <figcaption>
+            <span class="q-stars" role="img" aria-label="Rated 5 out of 5 stars">★★★★★</span>
+            {quote.name} · {quote.source}
+          </figcaption>
+        </figure>
+      )}
     </div>
     <a class="btn btn--cta" href={site.bookingUrl}>Schedule here</a>
   </div>
@@ -19,5 +32,9 @@ import { site } from '../data/site';
   .offer-title { font-family: var(--font-serif); font-weight: 500; font-size: clamp(26px, 3vw, 38px); line-height: 1.2; margin-bottom: 8px; }
   .offer-sub { color: var(--on-dark-muted); font-size: 16px; }
   .offer-sub a { color: var(--cyan-300); text-decoration: none; font-weight: 700; white-space: nowrap; }
+  .offer-quote { margin: 22px 0 0; padding-left: 18px; border-left: 2px solid var(--cyan-300); max-width: 46em; }
+  .offer-quote blockquote { margin: 0; font-family: var(--font-serif); font-style: italic; font-size: 18px; line-height: 1.55; color: #fff; }
+  .offer-quote figcaption { margin-top: 6px; font-size: 14px; color: var(--on-dark-muted); }
+  .q-stars { color: var(--star-on-dark); letter-spacing: 1px; margin-right: 6px; }
   @media (max-width: 600px) { .offer .btn--cta { width: 100%; } }
 </style>

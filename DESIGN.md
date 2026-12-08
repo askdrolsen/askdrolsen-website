@@ -92,7 +92,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 | Pattern | Where | Notes |
 | --- | --- | --- |
 | Header | `Header.astro` | Sticky, white, 1px `--line` rule, about 84px tall. Logo 52px tall (`--logo-height`), six dropdown menus in 16px text from `site.ts`, phone number in 16px bold (hidden below 1240px), 48px teal Schedule button. Active section in `--teal-600`. Dropdowns open on hover (mouse) and click/tap; Escape closes. |
-| Footer | `Footer.astro` | Slate closing CTA ("Care that sees the whole picture.", address, big phone, Schedule here), then `--slate-800` columns: logo + address + directions, hours, About, Integrative care, Patients; Instagram and Google profile links under the address; legal row with Privacy Policy, Notice of Privacy Practices, Accessibility and "Individual results vary." |
+| Footer | `Footer.astro` | Slate closing CTA ("Care that sees the whole picture.", the Google rating badge, address, big phone, Schedule here), then `--slate-800` columns: logo + address + directions, hours, About, Integrative care, Patients; Instagram and Google profile links under the address; legal row with Privacy Policy, Notice of Privacy Practices, Accessibility and "Individual results vary." |
 | Mobile call bar | `CallBar.astro` | See Mobile. |
 | Eyebrow + heading | `.eyebrow` + `.h2` | Every section starts this way. |
 | Hero (Our Approach) | page | Breadcrumb in `--blue-700` uppercase, h1, lede, primary + outline buttons, three stats over a `--rule-warm` line, 300px portrait. |
@@ -103,7 +103,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 | Value list | page / template | Lora 600 titles with `--line` rules between rows, beside a sticky intro. |
 | Steps | `Steps.astro` | `bg-alt`, big cyan numerals, Lora titles, three columns that stack. Optional intro line. |
 | Expectation note | template | White card with `--shadow-review`, 12px radius, lifted 64px over the bottom of the photo above it (40px on phones). Small info icon in a `--sky-50` circle, title in Lora 20px `--navy-900`, sentence case. No border, no tinted fill. |
-| $99 offer band | `OfferBand.astro` | `bg-offer`, eyebrow "Now accepting new patients", h2 "$99 New Patient Consultation & Exam", "Self-pay · Call or text … · address", square cyan "Schedule here". On every page. |
+| $99 offer band | `OfferBand.astro` | `bg-offer`, eyebrow "Now accepting new patients", h2 "$99 New Patient Consultation & Exam", "Self-pay · Call or text … · address", square cyan "Schedule here". On every page. Optional `quote` prop: one short review under the offer text (italic Lora, cyan rule, `--star-on-dark` stars). Service pages set it with `offerQuote`. |
 | Reviews | `Reviews.astro` | White cards, `--shadow-review`, five stars with an accessible label, Lora quote, initials disc, name and source; "Read more patient reviews →" and "Reviews are from real patients. Individual results vary." Real reviews only, taken from `src/data/reviews/` (first name + last initial; cuts marked with "…"). Show three per page where possible, picked to match the page's topic. Phones (≤700px): a swipe carousel, one card at a time (86% wide, next card peeks in), with dots below. |
 | Rating badge | `RatingBadge.astro` | Five `--star` stars, bold "5.0" and an underlined "129 Google reviews" link to the Google profile, under the hero buttons on every service page and Our Approach. Value and count live in `site.googleRating` (use what Google shows; update the count now and then). On the page only, never as review markup. |
 | Related services | template | White cards on `bg-alt` with Lora title, one line, "Learn more →". |
@@ -113,7 +113,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 | Contact | `ContactSection.astro` | `bg-sky`, text left, square white form right: Name, Phone, Email, "What's been going on?", cyan submit, emergency/privacy line. Not connected yet. |
 
 **Page templates**
-- **Service / Therapy:** `src/layouts/ServicePage.astro`, content in `src/data/services/<slug>.ts` (shape in `types.ts`). Order: hero → what it is → steps → conditions → benefits → $99 band → reviews → related → FAQ → contact.
+- **Service / Therapy:** `src/layouts/ServicePage.astro`, content in `src/data/services/<slug>.ts` (shape in `types.ts`). Order: hero (with Google rating badge) → what it is → steps → reviews → conditions → benefits → $99 band (with one short review) → related → FAQ → contact.
 - **Blog post:** `src/layouts/BlogPost.astro`, content in `src/content/blog/<slug>.md` (URL `/<slug>/`, same as WordPress). Order: `bg-sky` header (breadcrumb, first category as eyebrow, title in Source Serif 4, byline with date) → featured image (skipped on video posts) → article text in a 760px column → about-the-author card → education disclaimer → $99 band → three related articles. Byline: "Dr. Greg Olsen, D.C." on every post (he writes or reviews them).
 - **Blog index:** `/blog/`, 12 posts per page, newest first, `bg-sky` header, card grid, Newer/Older buttons.
 - **Still to design:** Home, Condition, Integrative Care discipline, About pages, Patients' Talk, Contact/utility.

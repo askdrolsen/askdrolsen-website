@@ -46,6 +46,7 @@
   --outline-warm: #c9c3b8;
   --rule-warm: #ece8e1;
   --star: #c27c00;
+  --star-on-dark: #f2b632; /* stars on slate backgrounds */
 
   /* Type */
   --font-display: "Source Serif 4", Georgia, serif;

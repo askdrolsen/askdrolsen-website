@@ -83,6 +83,8 @@ const graph = [
 
   <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} />
 
+  <Reviews reviews={s.reviews} />
+
   <!-- Conditions -->
   <section class="section bg-slate">
     <div class="wrap">
@@ -124,9 +126,7 @@ const graph = [
     </div>
   </section>
 
-  <OfferBand />
-
-  <Reviews reviews={s.reviews} />
+  <OfferBand quote={s.offerQuote} />
 
   <!-- Related services -->
   <section class="section bg-alt">

@@ -106,6 +106,11 @@ export const shockwave: Service = {
       source: 'Google review',
     },
   ],
+  offerQuote: {
+    quote: 'Been coming here roughly a decade for back/shoulder problems as I work construction. Dr. Olsen is second to none… he fixes the root issue.',
+    name: 'Thomas R.',
+    source: 'Google review',
+  },
   related: {
     title: 'Often paired with shockwave',
     items: [
