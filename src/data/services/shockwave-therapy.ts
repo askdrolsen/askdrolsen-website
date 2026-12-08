@@ -13,7 +13,7 @@ export const shockwave: Service = {
     h1: 'Shockwave Therapy in Lake Forest, CA',
     hook: 'Chronic pain or an injury that hasn’t healed on its own? Shockwave therapy helps your body restart the repair.',
     lede:
-      'Shockwave stimulates blood flow and tissue repair using focused acoustic pressure waves. No needles, surgery or downtime. Dr. Olsen makes it one part of a single, coordinated plan, alongside chiropractic care, laser, PEMF and nutrition when your case calls for it.',
+      'Shockwave stimulates blood flow and tissue repair using focused acoustic pressure waves. Dr. Olsen makes it one part of a single, coordinated plan, alongside chiropractic care, laser, PEMF and nutrition when your case calls for it.',
     image: {
       src: '/images/shockwave-knee-dr-olsen.webp',
       alt: 'Dr. Greg Olsen giving shockwave therapy to a patient’s knee at OC Integrative Health in Lake Forest, CA',
