@@ -173,7 +173,7 @@ const graph = [
   /* Portrait hero photos: never cropped. Narrower on desktop so they don't tower
      over the text, and smaller still on phones so the quick facts stay near the top. */
   .hero-img.portrait { max-width: 360px; align-self: center; }
-  @media (max-width: 951px) { .hero-img.portrait { max-width: 280px; } }
+  @media (max-width: 951px) { .hero-img.portrait { max-width: 280px; justify-self: center; } }
   .facts {
     display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px;
     margin: clamp(36px, 5vw, 56px) 0 0; padding: 24px 0 clamp(40px, 5vw, 64px);
