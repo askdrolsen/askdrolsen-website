@@ -18,6 +18,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-08 · Smaller portrait hero photos.** The 4:5 Shockwave hero photo at 420px wide was taller than the text beside it and, on phones, pushed the quick facts far down. Portrait hero photos are now 360px wide on desktop and cropped square on phones and tablets.
+
 **2026-12-08 · Sleeker expectation note.** The owner found the pale-blue bordered box with an uppercase label dated. Now a white card with a soft shadow that overlaps the photo, with a small icon and a serif sentence-case title.
 
 **2026-12-02 · Bigger desktop header.** Logo 44 → 52px (the ring words on the emblem were too small), menu text 15 → 16px, header about 84px, Schedule button 48px. Fits without wrapping from 1100px up; the phone header is unchanged.
