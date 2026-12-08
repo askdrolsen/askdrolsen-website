@@ -19,7 +19,7 @@ export const shockwave: Service = {
       alt: 'Dr. Greg Olsen with the shockwave therapy machine at OC Integrative Health in Lake Forest, CA',
       width: 893,
       height: 690,
-      position: '50% 0%',
+      ratio: '893 / 690', // uncropped
     },
     facts: [
       { value: 'Non-invasive', label: 'No needles, surgery or medication' },

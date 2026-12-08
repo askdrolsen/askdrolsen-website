@@ -44,7 +44,7 @@ const graph = [
         </div>
       </div>
       <figure class="hero-img">
-        <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} style={s.hero.image.position && `object-position: ${s.hero.image.position}`} fetchpriority="high" />
+        <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} style={[s.hero.image.position && `object-position: ${s.hero.image.position}`, s.hero.image.ratio && `aspect-ratio: ${s.hero.image.ratio}`].filter(Boolean).join('; ') || undefined} fetchpriority="high" />
       </figure>
     </div>
     <div class="wrap wrap--wide">
