@@ -89,8 +89,18 @@ export const shockwave: Service = {
   },
   reviews: [
     {
-      quote: 'For the past three years, I’ve been battling a persistent leg and back issue that seemed to resist every treatment I tried… Today, I’m able to jog again, get back to my workouts, and tackle projects I had long abandoned.',
+      quote: 'For the past three years, I’ve been battling persistent leg and back issue that seemed to resist every treatment I tried… Today, I’m able to jog again, get back to my workouts, and tackle housework projects I had long abandoned.',
       name: 'Ty L.',
+      source: 'Google review',
+    },
+    {
+      quote: 'I have been dealing with sciatica pain for over 2 years… nothing worked long term (all short term fixes). Within one session Dr Olsen identified my problem and how to fix it… I can’t recommend him enough and now tell anyone that is dealing with chronic pain to at least get evaluated.',
+      name: 'Brendon G.',
+      source: 'Google review',
+    },
+    {
+      quote: 'He’s been taking care of my brutal lifestyle for over a decade from feet, to back, to shoulders, to jaw. He has quite literally fixed every problem I’ve had the last 10 years down to the root.',
+      name: 'Nick A.',
       source: 'Google review',
     },
   ],

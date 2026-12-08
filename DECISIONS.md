@@ -7,7 +7,6 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Question | Status / default until decided |
 | --- | --- |
 | Contact form backend | Form shows a thank-you but sends nothing. Before launch: connect to a HIPAA-compliant form service (signed BAA, no tracking on the page) **or** remove the "What's been going on?" field. |
-| Office hours | Now Mon–Fri 8:30 AM–5:00 PM, weekends closed, from the current site's contact page and its Google markup. Google blocks automated reading of the Business Profile, so confirm they match it. |
 | Larger portrait | `dr-olsen-portrait` is 300 × 346px. Need a 1000px+ original. |
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
 | Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. All current pages are decided. |
@@ -52,6 +51,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-08 · Reviews saved in the repo; hours from Google.** The owner's Google Business Profile Takeout export gave 129 Google reviews (111 with text) and the real office hours: Mon, Wed, Fri 8:30–5:30; Tue, Thu 8:30–4:00; weekends closed (the old site said Mon–Fri 8:30–5:00). Reviews live in `src/data/reviews/google.json` (from Takeout) and `src/data/reviews/current-site.json` (the 65 Google, Yelp and Facebook reviews on the current Online Reviews page). Names are shortened to first name and last initial. Pages pick excerpts from these files; excerpts keep the reviewer's words, with "…" for cuts. Shockwave now shows three pain-related reviews (none mention shockwave by name yet).
 
 **2026-12-08 · `/about/` redirects to Our Approach.** Same as the current site. "About" is a menu heading over Our Approach, New Patient Experience and Meet Dr. Greg Olsen, so no separate About page.
 
