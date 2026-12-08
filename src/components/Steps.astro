@@ -5,10 +5,11 @@ interface Props {
   eyebrow: string;
   title: string;
   intro?: string;
+  bg?: 'bg-alt' | 'bg-white' | 'bg-sky'; // background class, default bg-alt
 }
-const { steps, eyebrow, title, intro } = Astro.props;
+const { steps, eyebrow, title, intro, bg = 'bg-alt' } = Astro.props;
 ---
-<section class="section bg-alt">
+<section class:list={['section', bg]}>
   <div class="wrap">
     <p class="eyebrow">{eyebrow}</p>
     <h2 class:list={['h2', 'steps-h', { 'no-intro': !intro }]}>{title}</h2>
