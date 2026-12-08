@@ -66,7 +66,7 @@ const graph = [
       </div>
       <div class="about-side">
         {s.about.image && (
-          <img class="about-img" src={s.about.image.src} alt={s.about.image.alt} width={s.about.image.width} height={s.about.image.height} style={s.about.image.position && `object-position: ${s.about.image.position}`} loading="lazy" />
+          <img class="about-img" src={s.about.image.src} alt={s.about.image.alt} width={s.about.image.width} height={s.about.image.height} style={[s.about.image.position && `object-position: ${s.about.image.position}`, s.about.image.ratio && `aspect-ratio: ${s.about.image.ratio}`].filter(Boolean).join('; ') || undefined} loading="lazy" />
         )}
         {s.about.note && (
           <div class="note">

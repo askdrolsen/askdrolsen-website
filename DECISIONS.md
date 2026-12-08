@@ -52,7 +52,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
-**2026-12-08 · Shockwave photos from Google.** Both Shockwave photos now come from the Google Business Profile export (893–894px wide, sharper than the old 600px one) and both show shockwave treatment. The generic adjustment photo is no longer on this page.
+**2026-12-08 · Shockwave photos from Google.** Both Shockwave photos now come from the Google Business Profile export (sharper than the old 600px one). Hero: Dr. Olsen smiling beside the Shock Wave machine. "What it is": Dr. Olsen treating a knee, shown as an uncropped 4:5 portrait. A photo of him hunched over the handpiece was tried in the hero and rejected by the owner as odd.
 
 **2026-12-08 · Reviews saved in the repo; hours from Google.** The owner's Google Business Profile Takeout export gave 129 Google reviews (111 with text) and the real office hours: Mon, Wed, Fri 8:30–5:30; Tue, Thu 8:30–4:00; weekends closed (the old site said Mon–Fri 8:30–5:00). Reviews live in `src/data/reviews/google.json` (from Takeout) and `src/data/reviews/current-site.json` (the 65 Google, Yelp and Facebook reviews on the current Online Reviews page). Names are shortened to first name and last initial. Pages pick excerpts from these files; excerpts keep the reviewer's words, with "…" for cuts. Shockwave now shows three pain-related reviews (none mention shockwave by name yet).
 

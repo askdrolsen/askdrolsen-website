@@ -56,7 +56,7 @@ Used so far:
 
 | File | Source | Size | Used on |
 | --- | --- | --- | --- |
-| `shockwave-treatment-dr-olsen.webp` | profile photo `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` | 894 × 673 | Shockwave hero |
-| `shockwave-dr-olsen-machine.webp` | profile photo `media-CIABIhCQyYcFErm5sREm3eRUMoED` | 893 × 690 | Shockwave "What it is" |
+| `shockwave-dr-olsen-machine.webp` | profile photo `media-CIABIhCQyYcFErm5sREm3eRUMoED` | 893 × 690 | Shockwave hero |
+| `shockwave-knee-dr-olsen.webp` | profile photo `media-CIABIhADydERai_kMGfYcHUAAyHs` | 960 × 1176 | Shockwave "What it is" (shown 4:5) |
 
-Other shockwave photos in the export: `media-CIABIhADydERai_kMGfYcHUAAyHs` (knee, 960 × 1176), `media-CIABIhADydVgTAiII2gG34cABem2` (shoulder, 960 × 1139).
+Other shockwave photos in the export: `media-CIABIhADydVgTAiII2gG34cABem2` (shoulder, 960 × 1139). Rejected by the owner: `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` (Dr. Olsen hunched over the handpiece; "a weird photo").
