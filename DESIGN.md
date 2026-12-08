@@ -15,7 +15,9 @@ The rules for the new askdrolsen.com: OC Integrative Health, Dr. Greg Olsen's in
 - **Plain and specific.** Short sentences, everyday words. Explain how care works ("A thorough history — what you feel, what you have tried, and what has been ruled out") rather than promising outcomes.
 - **One message everywhere:** one doctor trained in four disciplines (functional medicine, functional neurology, chiropractic, applied kinesiology) who sees the whole picture and coordinates one plan.
 - **Names.** "Dr. Olsen" in running copy. "Dr. Greg Olsen, D.C." in headings, captions, attributions, meta titles and the footer.
-- **Price and process up front.** "$99 New Patient Consultation & Exam" and "Self-pay", stated plainly (the offer band does this on every page).
+- **Say who a service is for, early.** Name the common conditions in the hero hook (e.g. "Heel, elbow or shoulder pain…"), not only "pain".
+- **Say what is different here, early.** On service pages the hero lede says the treatment is one part of a single coordinated plan from one doctor.
+- **Price and process up front.** "$99 New Patient Consultation & Exam" and "Self-pay", stated plainly (the offer band does this on every page). The $99 exam is a comprehensive evaluation and does not include a treatment session; treatment prices are not published, so say sessions are separate and the team walks through costs first.
 - **Health claims.** Describe the service and invite a conversation. Avoid "cure", "guaranteed", "#1" and "best". Say "results vary" near expectations, and keep "Individual results vary." next to testimonials (the Reviews section and footer already do). Exception: the Our Approach headline "life-changing care" is the owner's choice and stays (see `DECISIONS.md`).
 - **Honesty lines are on-brand.** "Dr. Olsen will tell you honestly if…" and "we will tell you straight" are part of the voice.
 - **Case.** Headings, buttons and body text in sentence case. Eyebrows, form labels, "sees" lines and the cyan CTA buttons are uppercase **via CSS**; write them in sentence case in the markup.
@@ -34,7 +36,7 @@ All values are CSS variables in `src/styles/tokens.css`. Use the variable, never
 | Secondary paragraphs | `--ink-2` | Section body copy. |
 | Ledes, card copy, captions | `--ink-3` | |
 | Meta text, labels, "usual path" gray | `--ink-muted` | |
-| Primary button | `--blue-700` (hover `--blue-800`) | "Schedule an evaluation", "Book online". |
+| Primary button | `--blue-700` (hover `--blue-800`) | "Schedule your $99 exam" (hero), "Book online". |
 | Links | `--blue-600` | |
 | Eyebrows, header Schedule button, active nav | `--teal-600` (hover `--teal-800`) | ⚠ contrast flag, below. |
 | "One integrative doctor" accents, initials | `--teal-700` | |

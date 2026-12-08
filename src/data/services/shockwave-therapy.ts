@@ -11,9 +11,9 @@ export const shockwave: Service = {
   },
   hero: {
     h1: 'Shockwave Therapy in Lake Forest, CA',
-    hook: 'Stubborn pain that hasn’t healed on its own? Shockwave therapy helps your body finish the job.',
+    hook: 'Heel, elbow or shoulder pain that hasn’t healed on its own? Shockwave therapy helps your body restart the repair.',
     lede:
-      'Dr. Greg Olsen at OC Integrative Health offers shockwave therapy — a non-invasive, drug-free treatment that uses focused acoustic pressure waves to stimulate blood flow and tissue repair. No needles, no surgery, no downtime.',
+      'Focused acoustic pressure waves stimulate blood flow and tissue repair, with no needles, surgery or downtime. Dr. Olsen makes it one part of a single, coordinated plan, alongside chiropractic care, laser, PEMF and nutrition when your case calls for it.',
     image: {
       src: '/images/shockwave-knee-dr-olsen.webp',
       alt: 'Dr. Greg Olsen giving shockwave therapy to a patient’s knee at OC Integrative Health in Lake Forest, CA',
@@ -53,7 +53,7 @@ export const shockwave: Service = {
     title: 'How a session works',
     intro: 'Nothing about this should feel intimidating. Here is the whole process, start to finish.',
     items: [
-      { title: 'We find the real source', body: 'Dr. Olsen evaluates movement, muscle response and the tissue itself to pinpoint what is actually driving your pain — which is often not where you feel it.' },
+      { title: 'We find the real source', body: 'Your first visit is the $99 New Patient Consultation & Exam. Dr. Olsen evaluates movement, muscle response and the tissue itself to pinpoint what is actually driving your pain — which is often not where you feel it — and tells you whether shockwave fits.' },
       { title: 'Treatment, 10–20 minutes', body: 'A conductive gel is applied and the handpiece is moved over the area, delivering rapid acoustic pulses. Intensity is dialed to your comfort the entire time.' },
       { title: 'Back to your day', body: 'No recovery time and no sedation. You may feel a mild soreness for a day, similar to a good workout, while healing gets underway.' },
     ],
@@ -61,7 +61,7 @@ export const shockwave: Service = {
   conditions: {
     eyebrow: 'Who it helps',
     title: 'Conditions we treat with shockwave',
-    intro: 'Most often used for soft-tissue pain that has lingered past the point where rest and stretching should have worked.',
+    intro: 'Most often used for tendon, fascia and other soft-tissue pain that has lingered past the point where rest and stretching should have worked.',
     items: [
       'Plantar fasciitis & heel pain',
       'Achilles tendinopathy',
@@ -69,12 +69,12 @@ export const shockwave: Service = {
       'Rotator cuff & shoulder pain',
       'Knee pain & jumper’s knee',
       'Hip & gluteal tendon pain',
-      'Chronic low back pain',
-      'Peripheral neuropathy',
       'Shin splints',
       'Trigger points & muscle knots',
       'Scar tissue & adhesions',
+      'Chronic low back pain',
       'Osteoarthritis-related pain',
+      'Peripheral neuropathy',
     ],
     note: 'Not sure whether your issue is a fit? Call or text the office and we will tell you straight.',
   },
@@ -128,9 +128,9 @@ export const shockwave: Service = {
       { q: 'How soon will I notice a difference?', a: 'Many patients feel some relief in the first two or three visits, with continued improvement over the weeks after the final session as tissue remodels. Chronic, long-standing injuries generally take longer than recent ones.' },
       { q: 'Is there anyone who shouldn’t have it?', a: 'Shockwave is not appropriate during pregnancy, over a blood clot or open wound, with certain bleeding disorders or blood thinners, over an active infection or tumor, or near implanted devices. We review your full history first.' },
       {
-        q: 'Is it covered by insurance?',
-        a: 'Coverage for shockwave therapy varies and is often out of pocket. Our team will walk you through exact costs before you begin, so there are no surprises. See our insurance and payment page for details.',
-        html: 'Coverage for shockwave therapy varies and is often out of pocket. Our team will walk you through exact costs before you begin, so there are no surprises. See our <a href="/insurance/">insurance and payment page</a> for details.',
+        q: 'What does it cost, and is it covered by insurance?',
+        a: 'Your first visit is the $99 New Patient Consultation & Exam, a comprehensive evaluation (it does not include a shockwave session). Shockwave sessions are separate, and coverage varies; they are often out of pocket. Our team will walk you through exact costs before you begin, so there are no surprises. See our insurance and payment page for details.',
+        html: 'Your first visit is the $99 New Patient Consultation & Exam, a comprehensive evaluation (it does not include a shockwave session). Shockwave sessions are separate, and coverage varies; they are often out of pocket. Our team will walk you through exact costs before you begin, so there are no surprises. See our <a href="/insurance/">insurance and payment page</a> for details.',
       },
       { q: 'Can I combine it with my other care?', a: 'Yes, and we usually do. Shockwave pairs well with chiropractic adjustments, laser therapy, PEMF, spinal traction and nutritional support to reduce inflammation while the tissue rebuilds.' },
     ],
