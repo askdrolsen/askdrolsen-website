@@ -11,7 +11,7 @@ export const shockwave: Service = {
   },
   hero: {
     h1: 'Shockwave Therapy in Lake Forest, CA',
-    hook: 'Heel, elbow or shoulder pain that hasn’t healed on its own? Shockwave therapy helps your body restart the repair.',
+    hook: 'Chronic pain or an injury that hasn’t healed on its own? Shockwave therapy helps your body restart the repair.',
     lede:
       'Shockwave stimulates blood flow and tissue repair using focused acoustic pressure waves. No needles, surgery or downtime. Dr. Olsen makes it one part of a single, coordinated plan, alongside chiropractic care, laser, PEMF and nutrition when your case calls for it.',
     image: {
