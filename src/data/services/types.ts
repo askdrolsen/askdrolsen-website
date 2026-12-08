@@ -11,6 +11,7 @@ export type Service = {
   slug: string; // URL, e.g. 'shockwave-therapy' -> /shockwave-therapy/
   name: string; // short name for breadcrumbs and menus
   meta: { title: string; description: string };
+  kind?: 'therapy' | 'test'; // structured data: MedicalTherapy (default) or DiagnosticProcedure
   hero: {
     h1: string;
     hook: string; // one bold line under the headline
@@ -26,7 +27,8 @@ export type Service = {
     note?: { title: string; body: string }; // "a gentle, honest expectation"
   };
   steps: { eyebrow: string; title: string; intro?: string; items: Step[] };
-  conditions: { eyebrow: string; title: string; intro: string; items: string[]; note?: string };
+  // Either one list (`items`) or titled lists side by side (`groups`, e.g. risk factors and symptoms).
+  conditions: { eyebrow: string; title: string; intro: string; items?: string[]; groups?: { title: string; items: string[] }[]; note?: string };
   benefits: { eyebrow: string; title: string; intro?: string; items: { title: string; body: string }[] };
   reviews: Review[];
   offerQuote?: Review; // one short review shown in the $99 band

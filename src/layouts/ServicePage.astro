@@ -18,8 +18,8 @@ const url = `https://www.askdrolsen.com/${s.slug}/`;
 
 const graph = [
   {
-    '@type': 'MedicalTherapy',
-    '@id': `${url}#therapy`,
+    '@type': s.kind === 'test' ? 'DiagnosticProcedure' : 'MedicalTherapy',
+    '@id': `${url}#${s.kind === 'test' ? 'test' : 'therapy'}`,
     name: s.name,
     description: s.meta.description,
     url,
@@ -93,14 +93,33 @@ const graph = [
         <h2 class="h2">{s.conditions.title}</h2>
         <p class="on-dark-p">{s.conditions.intro}</p>
       </div>
-      <ul class="cond-grid">
-        {s.conditions.items.map((c) => (
-          <li>
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-            <span>{c}</span>
-          </li>
-        ))}
-      </ul>
+      {s.conditions.items && (
+        <ul class="cond-grid">
+          {s.conditions.items.map((c) => (
+            <li>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+              <span>{c}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {s.conditions.groups && (
+        <div class="cond-groups">
+          {s.conditions.groups.map((g) => (
+            <div>
+              <h3 class="cond-group-title">{g.title}</h3>
+              <ul class="cond-grid cond-grid--one">
+                {g.items.map((c) => (
+                  <li>
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                    <span>{c}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      )}
       {s.conditions.note && (
         <p class="cond-note">{s.conditions.note} <a href={site.phoneHref}>{site.phone}</a></p>
       )}
@@ -215,6 +234,9 @@ const graph = [
   }
   .cond-grid li { display: flex; align-items: center; gap: 14px; background: var(--slate-700); padding: 18px 20px; font-size: 17px; line-height: 1.4; color: #fff; }
   .cond-grid svg { flex: none; color: var(--cyan-300); }
+  .cond-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px var(--space-columns); }
+  .cond-group-title { margin-bottom: 16px; font-family: var(--font-serif); font-weight: 500; font-size: 22px; color: #fff; }
+  .cond-grid--one { grid-template-columns: 1fr !important; }
   .cond-note { margin-top: 28px; color: var(--on-dark); font-size: 16.5px; }
   .cond-note a { color: var(--cyan-300); font-weight: 700; text-decoration: none; white-space: nowrap; }
 
