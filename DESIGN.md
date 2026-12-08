@@ -102,7 +102,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 | Specialty grid / conditions grid | page / template | `bg-slate`, cells separated by 2px `--on-dark-divider` gaps. Specialty cells: Lora number and uppercase "sees" line in `--cyan-300`. Condition cells: `--cyan-300` check + white text. |
 | Value list | page / template | Lora 600 titles with `--line` rules between rows, beside a sticky intro. |
 | Steps | `Steps.astro` | `bg-alt`, big cyan numerals, Lora titles, three columns that stack. Optional intro line. |
-| Expectation note | template | `--sky-50` card with `--sky-300` border, uppercase `--teal-700` title. |
+| Expectation note | template | White card with `--shadow-review`, 12px radius, lifted 64px over the bottom of the photo above it (40px on phones). Small info icon in a `--sky-50` circle, title in Lora 20px `--navy-900`, sentence case. No border, no tinted fill. |
 | $99 offer band | `OfferBand.astro` | `bg-offer`, eyebrow "Now accepting new patients", h2 "$99 New Patient Consultation & Exam", "Self-pay · Call or text … · address", square cyan "Schedule here". On every page. |
 | Reviews | `Reviews.astro` | White cards, `--shadow-review`, five stars with an accessible label, Lora quote, initials disc, name and source; "Read more patient reviews →" and "Reviews are from real patients. Individual results vary." Real reviews only. |
 | Related services | template | White cards on `bg-alt` with Lora title, one line, "Learn more →". |

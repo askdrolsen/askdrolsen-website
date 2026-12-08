@@ -19,6 +19,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-08 · Sleeker expectation note.** The owner found the pale-blue bordered box with an uppercase label dated. Now a white card with a soft shadow that overlaps the photo, with a small icon and a serif sentence-case title.
+
 **2026-12-02 · Bigger desktop header.** Logo 44 → 52px (the ring words on the emblem were too small), menu text 15 → 16px, header about 84px, Schedule button 48px. Fits without wrapping from 1100px up; the phone header is unchanged.
 
 **2026-12-02 · Service hero on soft blue; photos capped at 420px.** The white Shockwave hero felt bare next to Our Approach (whose quote band adds blue early), so service heroes use `bg-sky`. The current site's photos are only 600px wide and looked soft at full column width, so hero and section photos are capped at 420px until higher-resolution originals arrive.
