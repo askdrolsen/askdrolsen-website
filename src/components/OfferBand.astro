@@ -10,7 +10,6 @@ const { quote } = Astro.props;
     <div>
       <p class="eyebrow">Now accepting new patients</p>
       <h2 class="offer-title">$99 New Patient Consultation &amp; Exam</h2>
-      <p class="offer-sub">A comprehensive evaluation with {site.doctor} · Self-pay</p>
       {quote && (
         <figure class="offer-quote">
           <blockquote>“{quote.quote}”</blockquote>
@@ -23,7 +22,7 @@ const { quote } = Astro.props;
     </div>
     <div class="offer-cta">
       <a class="btn btn--cta" href={site.bookingUrl}>Schedule here</a>
-      <p class="offer-call">or call or text <a href={site.phoneHref}>{site.phone}</a></p>
+      <p class="offer-call">or call or text<a href={site.phoneHref}>{site.phone}</a></p>
     </div>
   </div>
 </section>
@@ -33,10 +32,9 @@ const { quote } = Astro.props;
   .offer-row { display: flex; flex-wrap: wrap; gap: 22px 40px; align-items: center; justify-content: space-between; }
   .offer .eyebrow { margin-bottom: 10px; }
   .offer-title { font-family: var(--font-serif); font-weight: 500; font-size: clamp(26px, 3vw, 38px); line-height: 1.2; margin-bottom: 8px; }
-  .offer-sub { color: var(--on-dark-muted); font-size: 16px; }
   .offer-cta { display: flex; flex-direction: column; align-items: center; gap: 10px; }
-  .offer-call { font-size: 15px; color: var(--on-dark-muted); }
-  .offer-call a { color: var(--cyan-300); text-decoration: none; font-weight: 700; white-space: nowrap; }
+  .offer-call { display: flex; flex-direction: column; align-items: center; font-size: 14px; color: var(--on-dark-muted); }
+  .offer-call a { font-family: var(--font-serif); font-size: clamp(24px, 2.4vw, 28px); line-height: 1.3; color: var(--cyan-300); text-decoration: none; white-space: nowrap; }
   .offer-call a:hover { color: #fff; }
   .offer-quote { margin: 22px 0 0; padding-left: 18px; border-left: 2px solid var(--cyan-300); max-width: 46em; }
   .offer-quote blockquote { margin: 0; font-family: var(--font-serif); font-style: italic; font-size: 18px; line-height: 1.55; color: #fff; }

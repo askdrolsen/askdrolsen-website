@@ -18,7 +18,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
-**2026-12-08 · Leaner $99 band.** The line under the offer ("Self-pay · Call or text … · full address") was a lot to read. Now it says what the $99 covers ("A comprehensive evaluation with Dr. Greg Olsen, D.C. · Self-pay"), the phone number sits under "Schedule here" as the second action, and the address is left to the footer. Applies on every page.
+**2026-12-08 · Leaner $99 band.** The line under the offer ("Self-pay · Call or text … · full address") was a lot to read. Now the band is just the eyebrow, the $99 title, an optional review and "Schedule here", with "or call or text" and a large phone number under the button. The line under the title is gone (owner: no "Self-pay", no extra subtext), and the address is left to the footer. Applies on every page.
 
 **2026-12-08 · Lead with the Google rating.** With 129 Google reviews, nearly all five-star, the reviews are one of the strongest selling points, so a "5.0 · 129 Google reviews" badge (linking to the Google profile) sits under the hero buttons. 5.0 is what Google shows on the profile, per the owner. Then three more steps: service-page reviews moved up to right after "What is…" (they were 7th, after the $99 band; reviews answer "does it work for people like me?" right after people learn what the treatment is, and the hero already carries the rating badge), on the soft blue background with "How a session works" switched to white to keep the alternation; a short review in the $99 band, where people decide to book; and the rating badge in the footer's closing section on every page. Still to do: a full Online Reviews page with topic filters, and a review strip high on the Home page.
 
