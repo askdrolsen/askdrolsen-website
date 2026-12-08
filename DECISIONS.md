@@ -15,7 +15,6 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
 | Carotid Ultrasound photo | No real photo of a CIMT scan exists; the hero uses a consultation photo. Need a photo of the VasoLabs scan at the office. |
-| Carotid Ultrasound booking | Hero button says "Schedule your $99 exam" (template). Confirm how a CIMT scan is booked: through the $99 exam, or on its own? |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
 
 ## Design
@@ -61,6 +60,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-08 · CIMT scans are booked through the $99 exam.** Confirmed by the owner. The hero button ("Schedule your $99 exam") stays, and the cost FAQ now says to start with the $99 New Patient Consultation & Exam, where Dr. Olsen says whether a scan makes sense.
 
 **2026-12-08 · Carotid Ultrasound page.** Built at `/carotid-ultrasound/` (the menu's address; the owner's draft used `/cimt-testing/`, which was never live) from the owner's CIMT draft: VasoLabs, 5–10 minute scan, no fasting, painless, report within days, not covered by insurance. Hook kept broad ("Family history, high cholesterol, or just want to know where you stand?"). Two condition lists (risk factors, symptoms worth checking). No reviews mention carotid testing, so the page uses reviews about testing, prevention and heart issues. There is no real photo of the scan; the hero uses a consultation photo until one exists (the blog's carotid image is an illustration, not a photo).
 

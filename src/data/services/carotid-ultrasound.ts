@@ -128,9 +128,9 @@ export const carotidUltrasound: Service = {
       { q: 'Does it hurt?', a: 'No. CIMT is completely non-invasive and painless — a technician simply applies gel and moves an ultrasound probe along your neck.' },
       { q: 'When will I get my results?', a: 'Your report is typically available within days. Dr. Olsen reviews it with you and uses it to build your personalized prevention plan.' },
       {
-        q: 'Is CIMT testing covered by insurance?',
-        a: 'No. CIMT testing is not covered by insurance. Our team will go over the cost with you before your appointment so there are no surprises.',
-        html: 'No. CIMT testing is not covered by insurance. Our team will go over the cost with you before your appointment so there are no surprises. See our <a href="/insurance/">insurance and payment page</a> for details.',
+        q: 'How do I get tested, and is it covered by insurance?',
+        a: 'Start with the $99 New Patient Consultation & Exam. Dr. Olsen reviews your history and tells you whether a CIMT scan makes sense for you. CIMT testing is not covered by insurance; our team will go over the cost with you before your appointment so there are no surprises.',
+        html: 'Start with the $99 New Patient Consultation & Exam. Dr. Olsen reviews your history and tells you whether a CIMT scan makes sense for you. CIMT testing is not covered by insurance; our team will go over the cost with you before your appointment so there are no surprises. See our <a href="/insurance/">insurance and payment page</a> for details.',
       },
     ],
   },
