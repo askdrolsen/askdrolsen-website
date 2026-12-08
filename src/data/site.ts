@@ -26,6 +26,10 @@ export const site = {
   // Profiles that should be linked to the practice in search results
   // (Google Business Profile, Facebook, Instagram, YouTube...). Add the real URLs.
   googleProfileUrl: 'https://share.google/eV9DBW3V4Ey69nqGn',
+  // As Google shows it on the Business Profile. Update the count now and then
+  // (Dec 8 2026 Takeout export: 129 reviews). Shown on the page only, never as
+  // review markup (Google ignores self-published star ratings).
+  googleRating: { value: '5.0', count: 129 },
   instagramUrl: 'https://www.instagram.com/askdrolsen/',
   sameAs: [
     'https://www.google.com/search?kgmid=/g/1tfdz4l3', // Google Business Profile

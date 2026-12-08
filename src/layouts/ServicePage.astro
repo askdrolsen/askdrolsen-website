@@ -1,4 +1,5 @@
 ---
+import RatingBadge from '../components/RatingBadge.astro';
 // The Service / Therapy page template. Each service page passes one
 // `service` object (see src/data/services/) and gets the full page.
 import Base from './Base.astro';
@@ -42,6 +43,7 @@ const graph = [
           <a class="btn btn--primary" href={site.bookingUrl}>Schedule an evaluation</a>
           <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
         </div>
+        <RatingBadge />
       </div>
       <figure class:list={['hero-img', { portrait: s.hero.image.height > s.hero.image.width }]}>
         <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} style={[s.hero.image.position && `object-position: ${s.hero.image.position}`, s.hero.image.ratio && `aspect-ratio: ${s.hero.image.ratio}`].filter(Boolean).join('; ') || undefined} fetchpriority="high" />

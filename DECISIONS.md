@@ -18,6 +18,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-08 · Lead with the Google rating.** With 129 Google reviews, nearly all five-star, the reviews are one of the strongest selling points, so a "5.0 · 129 Google reviews" badge (linking to the Google profile) sits under the hero buttons. 5.0 is what Google shows on the profile, per the owner. Still to do: a full Online Reviews page with topic filters, and a review strip high on the Home page.
+
 **2026-12-08 · Reviews swipe on phones; FAQs start closed.** Three stacked review cards were a long scroll on phones, so below 700px they become a sideways swipe carousel with dots (CSS scroll-snap, no library). Every FAQ question now starts closed (the first used to be open). Both apply site-wide.
 
 **2026-12-08 · Smaller portrait hero photos.** The 4:5 Shockwave hero photo at 420px wide was taller than the text beside it and, on phones, pushed the quick facts far down. Portrait hero photos are now 360px wide on desktop and 280px on phones and tablets, never cropped (square crops cut off either Dr. Olsen's head or his hand; the owner preferred a smaller, whole photo).
