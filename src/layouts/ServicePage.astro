@@ -44,7 +44,7 @@ const graph = [
         </div>
       </div>
       <figure class:list={['hero-img', { portrait: s.hero.image.height > s.hero.image.width }]}>
-        <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} style={[s.hero.image.position && `object-position: ${s.hero.image.position}`, s.hero.image.ratio && `aspect-ratio: ${s.hero.image.ratio}`, s.hero.image.mobilePosition && `--mobile-pos: ${s.hero.image.mobilePosition}`].filter(Boolean).join('; ') || undefined} fetchpriority="high" />
+        <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} style={[s.hero.image.position && `object-position: ${s.hero.image.position}`, s.hero.image.ratio && `aspect-ratio: ${s.hero.image.ratio}`].filter(Boolean).join('; ') || undefined} fetchpriority="high" />
       </figure>
     </div>
     <div class="wrap wrap--wide">
@@ -170,12 +170,10 @@ const graph = [
   .hero-img img { width: 100%; border-radius: var(--radius-photo); aspect-ratio: 3 / 2; object-fit: cover; }
   @media (min-width: 952px) { .hero-grid { grid-template-columns: minmax(0, 1fr) 420px; } }
   @media (max-width: 951px) { .hero-img { justify-self: start; } }
-  /* Portrait hero photos: narrower on desktop so they don't tower over the text;
-     cropped nearly square (10:11) on phones and tablets so the quick facts stay near the top. */
+  /* Portrait hero photos: never cropped. Narrower on desktop so they don't tower
+     over the text, and smaller still on phones so the quick facts stay near the top. */
   .hero-img.portrait { max-width: 360px; align-self: center; }
-  @media (max-width: 951px) {
-    .hero-img.portrait img { aspect-ratio: 10 / 11 !important; object-position: var(--mobile-pos, 50% 50%); }
-  }
+  @media (max-width: 951px) { .hero-img.portrait { max-width: 280px; } }
   .facts {
     display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px;
     margin: clamp(36px, 5vw, 56px) 0 0; padding: 24px 0 clamp(40px, 5vw, 64px);
