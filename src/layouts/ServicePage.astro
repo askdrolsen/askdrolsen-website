@@ -44,7 +44,7 @@ const graph = [
         </div>
       </div>
       <figure class="hero-img">
-        <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} fetchpriority="high" />
+        <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} style={s.hero.image.position && `object-position: ${s.hero.image.position}`} fetchpriority="high" />
       </figure>
     </div>
     <div class="wrap wrap--wide">
@@ -66,7 +66,7 @@ const graph = [
       </div>
       <div class="about-side">
         {s.about.image && (
-          <img class="about-img" src={s.about.image.src} alt={s.about.image.alt} width={s.about.image.width} height={s.about.image.height} loading="lazy" />
+          <img class="about-img" src={s.about.image.src} alt={s.about.image.alt} width={s.about.image.width} height={s.about.image.height} style={s.about.image.position && `object-position: ${s.about.image.position}`} loading="lazy" />
         )}
         {s.about.note && (
           <div class="note">

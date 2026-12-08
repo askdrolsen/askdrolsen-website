@@ -15,10 +15,11 @@ export const shockwave: Service = {
     lede:
       'Dr. Greg Olsen at OC Integrative Health offers shockwave therapy — a non-invasive, drug-free treatment that uses focused acoustic pressure waves to stimulate blood flow and tissue repair. No needles, no surgery, no downtime.',
     image: {
-      src: '/images/shockwave-dr-olsen.webp',
-      alt: 'Dr. Greg Olsen with the shockwave therapy device at OC Integrative Health in Lake Forest, CA',
-      width: 600,
-      height: 400,
+      src: '/images/shockwave-treatment-dr-olsen.webp',
+      alt: 'Dr. Greg Olsen giving a shockwave therapy treatment at OC Integrative Health in Lake Forest, CA',
+      width: 894,
+      height: 673,
+      position: '50% 0%',
     },
     facts: [
       { value: 'Non-invasive', label: 'No needles, surgery or medication' },
@@ -36,10 +37,11 @@ export const shockwave: Service = {
       'At OC Integrative Health it is rarely used alone. Dr. Olsen combines shockwave with chiropractic care, laser, PEMF and functional nutrition so the tissue heals and the reason it broke down gets addressed.',
     ],
     image: {
-      src: '/images/dr-olsen-treating-patient.webp',
-      alt: 'Dr. Greg Olsen treating a patient at OC Integrative Health',
-      width: 600,
-      height: 400,
+      src: '/images/shockwave-dr-olsen-machine.webp',
+      alt: 'Dr. Greg Olsen with the shockwave therapy machine',
+      width: 893,
+      height: 690,
+      position: '50% 0%',
     },
     note: {
       title: 'A gentle, honest expectation',

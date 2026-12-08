@@ -2,7 +2,8 @@ import type { FaqItem } from '../../components/Faq.astro';
 import type { Review } from '../../components/Reviews.astro';
 import type { Step } from '../../components/Steps.astro';
 
-export type Img = { src: string; alt: string; width: number; height: number };
+/** `position`: CSS object-position for the 3:2 crop, e.g. '50% 0%' to keep a face in frame. */
+export type Img = { src: string; alt: string; width: number; height: number; position?: string };
 
 /** Everything one Service / Therapy page needs. One file per service. */
 export type Service = {

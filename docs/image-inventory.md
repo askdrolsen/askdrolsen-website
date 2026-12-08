@@ -37,7 +37,7 @@ Images pulled from the current askdrolsen.com on 2026-12-02 (from its sitemaps: 
 | `brain-based-therapy-consultation.webp` | 350×350 | 175px | Dr. Greg Olsen reviewing results with a young patient | `2025_02_brain-based-therapy.png` |
 | `integrative-health-therapy-device.webp` | 350×350 | 175px | Dr. Greg Olsen with a patient beside a therapy device | `2025_02_integrative-health.png` |
 
-Already in `public/images/` before this pull: `shockwave-dr-olsen.webp`, `dr-olsen-treating-patient.webp`, `dr-olsen-portrait.webp`, logos.
+Already in `public/images/` before this pull: `shockwave-dr-olsen.webp` (replaced Dec 8 by sharper Google photos and removed), `dr-olsen-treating-patient.webp`, `dr-olsen-portrait.webp`, logos.
 
 ## Not imported
 
@@ -46,3 +46,17 @@ Already in `public/images/` before this pull: `shockwave-dr-olsen.webp`, `dr-ols
 - **Logo duplicate** (`2019_04_OC-Integrative-Health.png`).
 - **Survey icon** (100×100).
 - **Blog post images:** 128 featured images from the 129 blog posts. Waiting on the blog decision (see `DECISIONS.md`). Originals are listed in `docs/current-site-urls.md` by post.
+
+
+## Google Business Profile photos (Takeout export, Dec 8 2026)
+
+The owner's Takeout export has 91 profile photos and 403 images from Google posts (the export itself is not in the repo). Widths run 344–5712px (median 952px); 28 are 1200px or wider, including office and waiting-room shots at 4032 × 3024 and a 3520 × 1980 photo. These are sharper than the current site's 600px photos, so prefer them.
+
+Used so far:
+
+| File | Source | Size | Used on |
+| --- | --- | --- | --- |
+| `shockwave-treatment-dr-olsen.webp` | profile photo `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` | 894 × 673 | Shockwave hero |
+| `shockwave-dr-olsen-machine.webp` | profile photo `media-CIABIhCQyYcFErm5sREm3eRUMoED` | 893 × 690 | Shockwave "What it is" |
+
+Other shockwave photos in the export: `media-CIABIhADydERai_kMGfYcHUAAyHs` (knee, 960 × 1176), `media-CIABIhADydVgTAiII2gG34cABem2` (shoulder, 960 × 1139).
