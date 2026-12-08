@@ -32,7 +32,7 @@ export const shockwave: Service = {
     eyebrow: 'What it is',
     title: 'What is shockwave therapy?',
     paragraphs: [
-      'Shockwave therapy (also called acoustic wave therapy or EPAT) delivers high-energy sound waves through the skin and into injured tissue. Those waves create a controlled micro-stress in the area — the signal your body needs to start a fresh healing response.',
+      'Shockwave therapy delivers high-energy sound waves through the skin and into injured tissue. Those waves create a controlled micro-stress in the area — the signal your body needs to start a fresh healing response.',
       'When an injury becomes chronic, the tissue often gets stuck: circulation drops, scar tissue builds up, and the repair process stalls months or years after the original injury. Shockwave therapy is designed to interrupt that stall — increasing blood flow, helping break down adhesions and calcification, and stimulating the cells that rebuild tendon, muscle and fascia.',
       'At OC Integrative Health it is rarely used alone. Dr. Olsen combines shockwave with chiropractic care, laser, PEMF and functional nutrition so the tissue heals and the reason it broke down gets addressed.',
     ],
