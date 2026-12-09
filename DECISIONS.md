@@ -64,6 +64,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-09 · Carotid copy review (copywriting-kit).** Fixes: "Symptoms worth checking" contradicted "before symptoms start" and implied the scan explains neuropathy, cognitive decline, fatigue and stiffness, so high blood pressure moved to Risk factors and the rest are now "Also worth discussing with Dr. Olsen" (owner's choice). The 5 reasons section moved up to right after the reviews on test pages (people need "why bother?" before the logistics). The "plaque builds quietly" line, repeated three times, now appears once. Paul P.'s liver-results review was swapped for Rita B.'s (testing and dementia).
+
 **2026-12-09 · Real CIMT images on the Carotid page.** The owner supplied 43 de-identified CIMT ultrasound frames (no patient name, date or ID burned in; only machine settings and LT/RT) and the full VasoLabs report graphic. "What it is" now shows a real long-view scan of a carotid artery with a caption explaining what you see; "How the test works" ends with the sample report ("no plaque noted" in all eight sections). The hero keeps the carotid diagram. Before using any other scan image, check it for patient details.
 
 **2026-12-09 · Carotid hero shows the artery diagram; age 40.** The 600px consultation photo looked blurry in the hero, so the sharp carotid diagram from the CIMT flyer moved up to the hero until a real photo of the scan exists; "What it is" keeps the VasoLabs note on its own. The risk-factor list now says "Over age 40" (owner), replacing "45+ (men) or 55+ (women)". Photo needs are tracked in `docs/photo-shot-list.md`.

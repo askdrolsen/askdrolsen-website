@@ -1,0 +1,40 @@
+---
+// "Why" section of a service page: sticky intro on the left, a list of
+// titled points on the right. Used by ServicePage.astro, which places it
+// after the conditions on treatment pages and right after the reviews on
+// test pages (where "why get checked" should come before the logistics).
+interface Props {
+  eyebrow: string;
+  title: string;
+  intro?: string;
+  items: { title: string; body: string }[];
+  bg?: 'bg-white' | 'bg-alt' | 'bg-sky';
+}
+const { eyebrow, title, intro, items, bg = 'bg-white' } = Astro.props;
+---
+<section class:list={['section', bg]}>
+  <div class="wrap two-col benefits">
+    <div class="sticky-intro">
+      <p class="eyebrow">{eyebrow}</p>
+      <h2 class="h2">{title}</h2>
+      {intro && <p class="body-2">{intro}</p>}
+    </div>
+    <div class="values">
+      {items.map((v) => (
+        <div class="value">
+          <h3>{v.title}</h3>
+          <p>{v.body}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .benefits { align-items: start; }
+  @media (min-width: 880px) { .sticky-intro { position: sticky; top: 112px; } }
+  .values { border-top: 1px solid var(--line); }
+  .value { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .value h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--navy-900); margin-bottom: 6px; }
+  .value p { color: var(--ink-3); font-size: 16.5px; }
+</style>

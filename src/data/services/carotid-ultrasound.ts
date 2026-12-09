@@ -37,7 +37,7 @@ export const carotidUltrasound: Service = {
     title: 'What is carotid intima media thickness testing?',
     paragraphs: [
       'Carotid Intima Media Thickness (CIMT) is a non-invasive ultrasound test that measures the thickness of the inner lining of your carotid arteries — the major blood vessels in your neck that supply blood to your brain.',
-      'Thickening of that lining is one of the earliest signs of atherosclerosis (plaque buildup), and it often develops quietly for years before any symptoms appear. CIMT testing helps identify those changes early, giving a clear picture of your cardiovascular disease risk.',
+      'Thickening of that lining is one of the earliest signs of atherosclerosis (plaque buildup). CIMT testing helps identify those changes early, giving a clear picture of your cardiovascular disease risk.',
       'At OC Integrative Health, your results aren’t just a number on a page. Dr. Olsen uses them to guide a personalized prevention strategy — nutrition, lifestyle and targeted support — and to track your progress over time.',
     ],
     image: {
@@ -74,7 +74,7 @@ export const carotidUltrasound: Service = {
   conditions: {
     eyebrow: 'Is it right for you?',
     title: 'When is CIMT testing recommended?',
-    intro: 'Plaque can build for years without warning signs. If any of these apply to you, a quick scan can show where you stand.',
+    intro: 'If any of these apply to you, a quick scan can show where you stand.',
     groups: [
       {
         title: 'Risk factors',
@@ -83,13 +83,14 @@ export const carotidUltrasound: Service = {
           'High cholesterol',
           'Diabetes or metabolic syndrome',
           'Smoking history or current smoking',
+          'High blood pressure',
           'Obesity or sedentary lifestyle',
           'Over age 40',
         ],
       },
       {
-        title: 'Symptoms worth checking',
-        items: ['High blood pressure', 'Peripheral neuropathy', 'Cognitive decline', 'Fatigue or low energy', 'Stiffness'],
+        title: 'Also worth discussing with Dr. Olsen',
+        items: ['Peripheral neuropathy', 'Cognitive decline', 'Fatigue or low energy', 'Stiffness'],
       },
     ],
     note: 'Not sure if you should be tested, or simply want peace of mind? Call or text the office.',
@@ -114,8 +115,8 @@ export const carotidUltrasound: Service = {
       source: 'Yelp review',
     },
     {
-      quote: 'Several years ago he found my liver was not functioning well… I began treatment with Dr. Olsen and retested 6 mo. later with test results almost normal.',
-      name: 'Paul P.',
+      quote: 'Great experience… enjoyed all the discussions and testing about health and dementia. Dr Olsen is very knowledgeable and helpful. I highly recommend him.',
+      name: 'Rita B.',
       source: 'Google review',
     },
     {

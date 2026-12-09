@@ -8,6 +8,7 @@ import OfferBand from '../components/OfferBand.astro';
 import Reviews from '../components/Reviews.astro';
 import ContactSection from '../components/ContactSection.astro';
 import Faq from '../components/Faq.astro';
+import ServiceBenefits from '../components/ServiceBenefits.astro';
 import { site, ids } from '../data/site';
 import { faqSchema, breadcrumbSchema } from '../data/schema';
 import type { Service } from '../data/services/types';
@@ -15,6 +16,8 @@ import type { Service } from '../data/services/types';
 interface Props { service: Service }
 const { service: s } = Astro.props;
 const url = `https://www.askdrolsen.com/${s.slug}/`;
+// Test pages answer "why get checked?" before the logistics.
+const whyFirst = s.kind === 'test';
 
 const graph = [
   {
@@ -84,7 +87,9 @@ const graph = [
 
   <Reviews reviews={s.reviews} bg="bg-sky" />
 
-  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg="bg-white" />
+  {whyFirst && <ServiceBenefits {...s.benefits} />}
+
+  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg={whyFirst ? 'bg-alt' : 'bg-white'} />
 
   <!-- Conditions -->
   <section class="section bg-slate">
@@ -128,24 +133,7 @@ const graph = [
     </div>
   </section>
 
-  <!-- Benefits -->
-  <section class="section bg-white">
-    <div class="wrap two-col benefits">
-      <div class="sticky-intro">
-        <p class="eyebrow">{s.benefits.eyebrow}</p>
-        <h2 class="h2">{s.benefits.title}</h2>
-        {s.benefits.intro && <p class="body-2">{s.benefits.intro}</p>}
-      </div>
-      <div class="values">
-        {s.benefits.items.map((v) => (
-          <div class="value">
-            <h3>{v.title}</h3>
-            <p>{v.body}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
+  {!whyFirst && <ServiceBenefits {...s.benefits} />}
 
   <OfferBand quote={s.offerQuote} />
 
@@ -245,12 +233,6 @@ const graph = [
   .cond-note a { color: var(--cyan-300); font-weight: 700; text-decoration: none; white-space: nowrap; }
 
   /* Benefits */
-  .benefits { align-items: start; }
-  @media (min-width: 880px) { .sticky-intro { position: sticky; top: 112px; } }
-  .values { border-top: 1px solid var(--line); }
-  .value { padding: 20px 0; border-bottom: 1px solid var(--line); }
-  .value h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--navy-900); margin-bottom: 6px; }
-  .value p { color: var(--ink-3); font-size: 16.5px; }
 
   /* Related */
   .related-h { margin-bottom: clamp(24px, 3vw, 36px); }
