@@ -41,7 +41,7 @@ export const carotidUltrasound: Service = {
     ],
     note: {
       title: 'Performed with VasoLabs',
-      body: 'Your scan is completed in partnership with VasoLabs, using specialized software to precisely measure the arterial wall and compare it against age- and gender-matched healthy standards.',
+      body: 'Your scan is completed using specialized software to precisely measure the arterial wall and compare it against age- and gender-matched healthy standards.',
     },
   },
   steps: {
