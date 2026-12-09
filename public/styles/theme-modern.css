@@ -1,0 +1,97 @@
+/*
+ * EXPERIMENT (branch experiment/modern-refresh): the current design's colours, layout and tone,
+ * with the shapes that made the old OCIH system feel modern (owner, 2026-12-09):
+ * sentence-case labels with a dot, pill buttons, softer corners, rounded check rows,
+ * FAQ cards, numbered discs, and the logo's green as a small accent.
+ *   body.theme-modern-serif: current fonts (Source Serif 4 / Lora headings, Lato body).
+ *   body.theme-modern-sans:  Outfit headings, Figtree body.
+ * Loaded only by /design-test/ pages; content and features are unchanged.
+ */
+body.theme-modern {
+  --accent-dot: #38a868;   /* the logo's green: dots and check circles only, never text */
+  --accent-soft: #dcf1e4;  /* pale green: step discs */
+  --radius-btn: 999px;
+  --radius-photo: 20px;
+  --radius-card: 20px;
+  --radius-review: 20px;
+  --radius-none: 999px;
+}
+
+/* Labels: sentence case with a green dot, no all-caps */
+body.theme-modern .eyebrow {
+  text-transform: none; letter-spacing: 0.02em; font-weight: 700; font-size: 15px;
+  display: flex; align-items: center; gap: 9px;
+}
+body.theme-modern .eyebrow::before {
+  content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent-dot); flex: none;
+}
+body.theme-modern .crumbs,
+body.theme-modern .col h3,
+body.theme-modern .ab-title,
+body.theme-modern .form label { text-transform: none !important; letter-spacing: 0.01em !important; }
+body.theme-modern .crumbs { font-size: 14px; }
+body.theme-modern .col h3 { font-size: 15px; font-weight: 700; }
+body.theme-modern .form label { font-size: 15px !important; font-weight: 700 !important; }
+body.theme-modern .link-caps,
+body.theme-modern .r-more { text-transform: none; letter-spacing: 0; font-weight: 700; }
+
+/* Buttons: pills, sentence case */
+body.theme-modern .btn { border-radius: 999px; }
+body.theme-modern .btn--primary { padding-inline: 28px; }
+body.theme-modern .btn--cta {
+  border-radius: 999px; text-transform: none; letter-spacing: 0; font-weight: 700; font-size: 17px;
+}
+
+/* Numbered steps: pale green discs instead of large numerals */
+body.theme-modern .numeral {
+  width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: var(--accent-soft); color: var(--navy-900);
+  font-family: var(--font-display); font-weight: 600; font-size: 19px;
+}
+
+/* Conditions: rounded rows with a check in a green circle */
+body.theme-modern .cond-grid { gap: 12px; }
+body.theme-modern .cond-grid li {
+  border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 16px; padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.05);
+}
+body.theme-modern .cond-grid svg {
+  width: 24px; height: 24px; padding: 5px; border-radius: 50%; background: var(--accent-dot); color: #fff;
+}
+
+/* FAQ: separate rounded cards */
+body.theme-modern .faq { border-top: 0; display: grid; gap: 12px; }
+body.theme-modern .faq details { border: 1px solid var(--line); border-radius: 16px; padding: 0 22px; background: #fff; }
+
+/* Softer cards, notes and the form */
+body.theme-modern .note,
+body.theme-modern .related a,
+body.theme-modern .review,
+body.theme-modern .form { border-radius: 20px; }
+body.theme-modern .form input,
+body.theme-modern .form textarea { border-radius: 12px; }
+
+/* A quiet circle behind the hero photo, echoing the logo's emblem */
+body.theme-modern .hero-img { position: relative; }
+body.theme-modern .hero-img::before {
+  content: ""; position: absolute; width: 70%; aspect-ratio: 1; border-radius: 50%;
+  background: var(--sky-200); right: -12%; top: -10%; z-index: 0;
+}
+body.theme-modern .hero-img img { position: relative; z-index: 1; }
+
+/* Offer quote: upright, not italic */
+body.theme-modern .offer-quote blockquote { font-style: normal; }
+
+/* ---- Sans variant: Outfit headings, Figtree body ---- */
+body.theme-modern-sans {
+  --font-display: Outfit, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Outfit, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: Figtree, "Helvetica Neue", Arial, sans-serif;
+}
+body.theme-modern-sans .h1,
+body.theme-modern-sans .h2,
+body.theme-modern-sans h1,
+body.theme-modern-sans h2,
+body.theme-modern-sans h3 { font-weight: 600; letter-spacing: -0.015em; }
+body.theme-modern-sans .review blockquote,
+body.theme-modern-sans .offer-quote blockquote { font-weight: 400; font-size: 18px; }
