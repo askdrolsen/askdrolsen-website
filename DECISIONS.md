@@ -18,6 +18,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-09 · Carotid hero shows both full arteries.** The flyer's diagram cut off the outer branches of both arteries. The hero now uses the centre of the full VasoLabs report graphic (face, neck and both complete Y-shaped arteries, labels removed), tinted to the hero blue with its left and right edges faded so the cut leader lines don't end abruptly.
+
 **2026-12-09 · Diagrams blend into the section.** The carotid diagram's near-white background showed as a gray box on the blue hero (owner's question). Diagrams now get their background tinted to the section color and are saved lossless, so they float on the page; photos keep their rounded edges.
 
 **2026-12-08 · Leaner $99 band.** The line under the offer ("Self-pay · Call or text … · full address") was a lot to read. Now the band is just the eyebrow, the $99 title, an optional review and "Schedule here", with "or call or text" and a large phone number under the button. The line under the title is gone (owner: no "Self-pay", no extra subtext), and the address is left to the footer. Applies on every page.

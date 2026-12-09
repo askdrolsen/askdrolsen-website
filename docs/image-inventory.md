@@ -66,7 +66,7 @@ Rejected by the owner for the Shockwave hero: `media-CIABIhCQyYcFErm5sREm3eRUMoE
 | File | Source | Size | Used on |
 | --- | --- | --- | --- |
 | `cimt-carotid-arteries-diagram.webp` | flyer image `cimt-carotid-c.png` (carotid arteries diagram) | 1188 × 946 | Source copy |
-| `cimt-carotid-arteries-diagram-sky.webp` | the same, background tinted to `--sky-50`, lossless | 1188 × 946 | Carotid Ultrasound hero |
+| `cimt-carotid-hero-sky.webp` | centre of the VasoLabs report graphic (both full carotid arteries, no labels), background tinted to `--sky-50`, edges faded, lossless | 584 × 436 | Carotid Ultrasound hero |
 
 Also in that project: `cimt-report.png` (a sample VasoLabs report, both sides "no plaque noted", 1146 × 537) and three other versions of the carotid diagram. No photo of an actual scan.
 

@@ -18,11 +18,12 @@ export const carotidUltrasound: Service = {
       'Carotid Intima Media Thickness (CIMT) testing is a painless ultrasound, performed with VasoLabs, that spots early plaque buildup. Dr. Olsen uses your results to build a prevention plan while it matters most.',
     // Diagram until a real photo of the scan exists (docs/photo-shot-list.md).
     image: {
-      src: '/images/cimt-carotid-arteries-diagram-sky.webp', // background tinted to --sky-50 so it sits on the hero
-      alt: 'Diagram of both carotid arteries in the neck, showing the artery walls a CIMT scan measures',
-      width: 1188,
-      height: 946,
-      ratio: '1188 / 946',
+      // Centre of the VasoLabs report graphic (both full carotid arteries), background tinted to --sky-50
+      src: '/images/cimt-carotid-hero-sky.webp',
+      alt: 'Diagram of both carotid arteries in the neck, showing the points a CIMT scan measures',
+      width: 584,
+      height: 436,
+      ratio: '584 / 436',
     },
     facts: [
       { value: '5–10 min', label: 'For the complete scan' },
