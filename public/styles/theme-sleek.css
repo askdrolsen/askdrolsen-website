@@ -103,3 +103,28 @@ html body.theme-sleek .offer-quote blockquote { font-size: 17px; }
 /* Form button sits on white: teal, not the white dark-band button */
 html body.theme-sleek .form .btn--cta { background: var(--blue-700); color: #fff; }
 html body.theme-sleek .form .btn--cta:hover { background: var(--blue-800); color: #fff; }
+
+/* ---- Variant: dark hero (body.theme-sleek-dark). Impact up top, calm reading below. ---- */
+html body.theme-sleek-dark .hero.bg-sky {
+  background:
+    radial-gradient(900px 520px at 88% 18%, rgba(18, 140, 160, 0.38), transparent 62%),
+    radial-gradient(700px 480px at 0% 100%, rgba(10, 95, 112, 0.28), transparent 60%),
+    #0c2228 !important;
+}
+html body.theme-sleek-dark .hero .h1 { color: #fff !important; }
+html body.theme-sleek-dark .hero .hook { color: #e4eff1 !important; }
+html body.theme-sleek-dark .hero .lede { color: #b4c9ce !important; }
+html body.theme-sleek-dark .hero .crumbs,
+html body.theme-sleek-dark .hero .crumbs a { color: #8cc6d0 !important; }
+html body.theme-sleek-dark .hero .btn--primary { background: #fff !important; color: #084b59 !important; }
+html body.theme-sleek-dark .hero .btn--primary:hover { background: #e2eff1 !important; }
+html body.theme-sleek-dark .hero .btn--outline { background: transparent !important; color: #fff !important; border-color: rgba(255, 255, 255, 0.35) !important; }
+html body.theme-sleek-dark .hero .btn--outline:hover { border-color: #fff !important; }
+html body.theme-sleek-dark .hero .rating { color: #b4c9ce !important; }
+html body.theme-sleek-dark .hero .rating .score { color: #fff !important; }
+html body.theme-sleek-dark .hero .rating .count { text-decoration-color: rgba(255, 255, 255, 0.35) !important; }
+html body.theme-sleek-dark .hero .rating .stars { color: #f2b632 !important; }
+html body.theme-sleek-dark .hero .facts { border-top-color: rgba(255, 255, 255, 0.14) !important; }
+html body.theme-sleek-dark .hero .facts dt { color: #fff !important; }
+html body.theme-sleek-dark .hero .facts dd { color: #9fb8be !important; }
+html body.theme-sleek-dark .hero-img img { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }

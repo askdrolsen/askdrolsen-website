@@ -14,7 +14,7 @@ import { site, ids } from '../data/site';
 import { faqSchema, breadcrumbSchema } from '../data/schema';
 import type { Service } from '../data/services/types';
 
-interface Props { service: Service; theme?: 'sleek' }
+interface Props { service: Service; theme?: 'sleek' | 'sleek-dark' }
 const { service: s, theme } = Astro.props;
 const url = `https://www.askdrolsen.com/${s.slug}/`;
 // Section order. Treatment pages: steps, conditions, benefits. Test pages lead with the reader's
