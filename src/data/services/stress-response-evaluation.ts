@@ -24,8 +24,8 @@ export const stressResponseEvaluation: Service = {
     },
     facts: [
       { value: '7 measurements', label: 'Brain and nervous system' },
-      { value: 'No needles', label: 'Painless sensors' },
       { value: 'Stress + recovery', label: 'Both are measured' },
+      { value: 'Reviewed with you', label: 'Dr. Olsen explains your results' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
   },
