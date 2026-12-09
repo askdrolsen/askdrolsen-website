@@ -36,6 +36,10 @@ export const stressResponseEvaluation: Service = {
       'Think about what should happen to your heart rate, breathing and muscle tension if a fire alarm went off right now. Then think about what should happen as you lie down for a nap. Ideally, your nervous system ramps up to meet the stress, then settles back down so you can rest and recover.',
       'For many people, it doesn’t work that smoothly. Years of dealing with stress can leave the nervous system stuck in “fight or flight” mode, or stuck in a low, under-responsive state. At OC Integrative Health, the Stress Response Evaluation helps Dr. Olsen see how your system is actually responding, so your care plan fits the way your body works.',
     ],
+    video: {
+      youtubeId: 'yfNNUbFUQAA',
+      title: 'Dr. Olsen explains the Stress Response Evaluation',
+    },
     note: {
       title: 'What this evaluation is and isn’t',
       body: 'The Stress Response Evaluation measures how your nervous system responds to stress and recovers from it. It doesn’t diagnose a disease on its own. Dr. Olsen interprets your results alongside your history, exam and other findings to build a plan that fits you.',
@@ -50,6 +54,14 @@ export const stressResponseEvaluation: Service = {
       { title: 'Recovery', body: 'We keep recording as you relax, to see how well your system settles back down.' },
       { title: 'Review with Dr. Olsen', body: 'He’ll go over your results with you, explain where your nervous system may be getting stuck, and use that to guide your care plan.' },
     ],
+    figure: {
+      src: '/images/stress-response-evaluation-sensors.webp',
+      alt: 'Dr. Greg Olsen seated and relaxed, wearing the evaluation’s sensors, with the monitor in front of him',
+      width: 600,
+      height: 600,
+      caption: 'Set up for the evaluation: painless sensors, no needles.',
+      maxWidth: 420,
+    },
   },
   conditions: {
     eyebrow: 'Who may benefit',

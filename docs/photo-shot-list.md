@@ -16,6 +16,7 @@ Photos the new site still needs, page by page. Check items off (and add the file
 | Carotid Ultrasound | Dr. Olsen reviewing a CIMT report with a patient | Missing |
 | Our Approach, blog author box | Dr. Olsen portrait, 1000px+ (current one is 300 × 346) | Missing |
 | Shockwave | A sharper version of any shockwave photo (current ones are 960px) | Nice to have |
+| Stress Response Evaluation | Full-size original of the photo of Dr. Olsen wearing the sensors (we have 600 × 600) | Would become the hero |
 
 ## For pages coming next
 

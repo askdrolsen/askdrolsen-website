@@ -1,6 +1,6 @@
 ---
 export type Step = { title: string; body: string };
-export type StepsFigure = { src: string; alt: string; width: number; height: number; caption?: string };
+export type StepsFigure = { src: string; alt: string; width: number; height: number; caption?: string; maxWidth?: number };
 interface Props {
   steps: Step[];
   eyebrow: string;
@@ -26,7 +26,7 @@ const { steps, eyebrow, title, intro, bg = 'bg-alt', figure } = Astro.props;
       ))}
     </ol>
     {figure && (
-      <figure class="steps-fig">
+      <figure class="steps-fig" style={figure.maxWidth ? `max-width: ${figure.maxWidth}px` : undefined}>
         <img src={figure.src} alt={figure.alt} width={figure.width} height={figure.height} loading="lazy" />
         {figure.caption && <figcaption>{figure.caption}</figcaption>}
       </figure>

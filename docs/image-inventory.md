@@ -57,6 +57,7 @@ Used so far:
 | File | Source | Size | Used on |
 | --- | --- | --- | --- |
 | `shockwave-knee-dr-olsen.webp` | profile photo `media-CIABIhADydERai_kMGfYcHUAAyHs` | 960 × 1176 | Shockwave hero (uncropped 4:5) |
+| `stress-response-evaluation-sensors.webp` | owner upload (Dec 9), Dr. Olsen wearing the evaluation sensors | 600 × 600 | Stress Response Evaluation "How it works" (shown at 420px) |
 | `stress-response-evaluation-session.webp` | profile photo `media-CIABIhCjtGnFoE9OhBWZQbeGj4VJ` | 884 × 573 | Stress Response Evaluation hero |
 | `shockwave-shoulder-treatment.webp` | profile photo `media-CIABIhADydVgTAiII2gG34cABem2` | 960 × 1139 | Shockwave "What it is" (uncropped) |
 
