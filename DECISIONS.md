@@ -18,6 +18,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-09 · Booking prompt after "How it works".** The header (desktop) and call bar (phones) keep booking always in reach, but four or five sections passed between the hero buttons and the $99 band with no in-page invitation. Service pages now end "How it works" with a light one-line prompt (button plus "or call or text"), not another band.
+
 **2026-12-09 · Conditions as divided rows, not tiles.** With 7 conditions in 3 columns the tile grid left an empty gray block. The list is now rows with a thin divider under each item, like the Carotid two-column lists, on every service page.
 
 **2026-12-09 · Carotid hero shows both full arteries.** The flyer's diagram cut off the outer branches of both arteries. The hero now uses the centre of the full VasoLabs report graphic (face, neck and both complete Y-shaped arteries, labels removed), tinted to the hero blue with its left and right edges faded so the cut leader lines don't end abruptly.

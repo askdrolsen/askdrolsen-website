@@ -109,7 +109,7 @@ const graph = [
   {order === 'test-benefits' && <ServiceBenefits {...s.benefits} />}
   {order === 'test-conditions' && <ServiceConditions {...s.conditions} />}
 
-  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg={order === 'therapy' ? 'bg-white' : 'bg-alt'} />
+  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} cta bg={order === 'therapy' ? 'bg-white' : 'bg-alt'} />
 
   {order === 'test-benefits' && <ServiceConditions {...s.conditions} />}
   {order === 'test-conditions' && <ServiceBenefits {...s.benefits} />}

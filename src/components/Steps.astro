@@ -1,4 +1,5 @@
 ---
+import { site } from '../data/site';
 export type Step = { title: string; body: string };
 export type StepsFigure = { src: string; alt: string; width: number; height: number; caption?: string; maxWidth?: number };
 interface Props {
@@ -8,8 +9,9 @@ interface Props {
   intro?: string;
   bg?: 'bg-alt' | 'bg-white' | 'bg-sky'; // background class, default bg-alt
   figure?: StepsFigure; // optional illustration under the steps, e.g. a sample report
+  cta?: boolean; // one-line booking prompt after the steps (service pages)
 }
-const { steps, eyebrow, title, intro, bg = 'bg-alt', figure } = Astro.props;
+const { steps, eyebrow, title, intro, bg = 'bg-alt', figure, cta = false } = Astro.props;
 ---
 <section class:list={['section', bg]}>
   <div class="wrap">
@@ -31,6 +33,12 @@ const { steps, eyebrow, title, intro, bg = 'bg-alt', figure } = Astro.props;
         {figure.caption && <figcaption>{figure.caption}</figcaption>}
       </figure>
     )}
+    {cta && (
+      <div class="steps-cta">
+        <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
+        <p>or call or text <a href={site.phoneHref}>{site.phone}</a></p>
+      </div>
+    )}
   </div>
 </section>
 
@@ -42,6 +50,11 @@ const { steps, eyebrow, title, intro, bg = 'bg-alt', figure } = Astro.props;
   .numeral { font-family: var(--font-serif); font-size: 44px; line-height: 1; color: var(--cyan-500); margin-bottom: 14px; }
   .steps h3 { font-family: var(--font-serif); font-weight: 600; font-size: 22px; line-height: 1.3; color: var(--navy-900); margin-bottom: 10px; }
   .steps p { color: var(--ink-3); font-size: 16.5px; }
+  .steps-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: clamp(36px, 4vw, 52px); }
+  .steps-cta p { color: var(--ink-3); font-size: 16px; }
+  .steps-cta p a { font-weight: 700; color: var(--blue-700); text-decoration: none; white-space: nowrap; }
+  .steps-cta p a:hover { text-decoration: underline; }
+  @media (max-width: 600px) { .steps-cta .btn { width: 100%; } .steps-cta p { width: 100%; text-align: center; } }
   .steps-fig { margin: clamp(40px, 5vw, 64px) auto 0; max-width: 980px; }
   .steps-fig img { width: 100%; height: auto; border-radius: var(--radius-card); }
   .steps-fig figcaption { margin-top: 12px; text-align: center; font-size: 14.5px; color: var(--ink-muted); }
