@@ -14,7 +14,7 @@ Photos the new site still needs, page by page. Check items off (and add the file
 | Carotid Ultrasound | The VasoLabs technician scanning a patient's neck (probe on the neck, screen visible) | **Missing.** Hero shows the carotid diagram for now |
 | Carotid Ultrasound | Close-up of the ultrasound screen showing the artery | **Done:** real scan images supplied (Dec 9) |
 | Carotid Ultrasound | Dr. Olsen reviewing a CIMT report with a patient | Missing |
-| Our Approach, blog author box | Dr. Olsen portrait, 1000px+ (current one is 300 × 346) | Missing |
+| Our Approach, blog author box | Dr. Olsen portrait, 1000px+ (current one is 300 × 346) | Partly: owner sent an 804 × 1000 white-coat portrait (Dec 9), used on Home; a 1000px+ one is still wanted |
 | Shockwave | A sharper version of any shockwave photo (current ones are 960px) | Nice to have |
 | Stress Response Evaluation | Full-size original of the photo of Dr. Olsen wearing the sensors (we have 600 × 600) | Would become the hero |
 
@@ -27,7 +27,7 @@ Photos the new site still needs, page by page. Check items off (and add the file
 | Home | Dr. Olsen with a patient, wide landscape | Have, low-res. New shot wanted |
 | Home, Contact | Building exterior and suite entrance | Have (5712 × 4284) |
 | Home, New Patient Experience | Waiting room, front desk, treatment rooms | Have (1800–4032px) |
-| Meet Dr. Greg Olsen | Portrait plus candid consultation at the desk | Portrait missing; consultation low-res |
+| Meet Dr. Greg Olsen | Portrait plus candid consultation at the desk | Portrait: 804 × 1000 white-coat (Dec 9); consultation low-res |
 | Meet Dr. Greg Olsen | Team photo | Have, low-res (989px). New shot wanted |
 | Chiropractic Care | Adjustment in progress | Have, low-res (~960px) |
 | Cranial Facial Release | Treatment in progress | Have, low-res |

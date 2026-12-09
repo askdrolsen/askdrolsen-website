@@ -80,3 +80,6 @@ Also in that project: `cimt-report.png` (a sample VasoLabs report, both sides "n
 | --- | --- | --- | --- |
 | `cimt-scan-carotid-long-view.webp` | frame 021, cropped to the artery | 680 × 610 | Carotid "What it is" |
 | `cimt-report-sample.webp` | VasoLabs report graphic ("Artery Blockage" panel), cropped | 1154 × 542 | Carotid "How the test works" |
+| `dr-olsen-muscle-testing-circle.webp` | Google profile photo (3520 × 1980, Dr. Olsen muscle testing a patient's arm), square crop | 880 × 880 | Home hero (centre of the Circle of Health) |
+| `dr-olsen-muscle-testing.webp` | same photo, full frame | 1600 × 900 | not used yet (wide version for later) |
+| `dr-greg-olsen-portrait-white-coat.webp` | owner upload, Dec 9 2026 | 804 × 1000 | Home "Your doctor" |
