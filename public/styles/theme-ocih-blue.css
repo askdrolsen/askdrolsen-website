@@ -2,7 +2,7 @@
  * EXPERIMENT (branch experiment/ocih-blue-theme): the owner's earlier
  * "OC Integrative Health" design system (Outfit + Figtree, pill buttons,
  * soft 24px corners, sentence-case eyebrows with a dot, numbered discs,
- * rounded check rows), recoloured from teal/seafoam/green to blue.
+ * rounded check rows), recoloured: blue for the brand, the logo's green for accents.
  * Loaded only by pages that pass theme="ocih-blue"; content and features are unchanged.
  */
 body.theme-ocih-blue {
@@ -32,11 +32,13 @@ body.theme-ocih-blue {
   --surface-alt: #f4f8fa;
   --line: #dce6eb;
   --line-soft: #e8eff3;
-  --cyan-500: #b8dcf0;      /* seafoam-200 → blue-200: accent button on dark */
-  --cyan-400: #cfe7f5;
-  --cyan-300: #b8dcf0;
+  /* Accents in the logo's green (owner: "use the green for accents") */
+  --cyan-500: #9fdcb5;      /* soft green: accent pills on dark bands, with deep-blue text (8:1) */
+  --cyan-400: #b7e6c8;
+  --cyan-300: #a8e0bc;      /* pale green: phone numbers, labels and eyebrows on dark bands */
   --cyan-ink: #0c2f45;
-  --accent-dot: #00a3e0;    /* green-500 → bright blue: dots and check circles only */
+  --accent-dot: #38a868;    /* green-500 from the logo: dots and check circles only, never text */
+  --accent-soft: #dcf1e4;   /* pale green: step discs, the circle behind the hero photo */
 
   /* shape: round and soft */
   --radius-btn: 999px;
@@ -78,7 +80,7 @@ body.theme-ocih-blue .r-more { text-transform: none; letter-spacing: 0; font-wei
 /* Numbered steps: 36px blue-100 discs with deep-blue numbers */
 body.theme-ocih-blue .numeral {
   width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  background: var(--sky-100); color: var(--navy-900); font-family: var(--font-display); font-weight: 600; font-size: 18px;
+  background: var(--accent-soft); color: var(--navy-900); font-family: var(--font-display); font-weight: 600; font-size: 18px;
 }
 
 /* Conditions: rounded rows with a check in a small blue circle */
@@ -118,7 +120,7 @@ body.theme-ocih-blue .cta-phone { font-family: var(--font-display); }
 body.theme-ocih-blue .hero-img { position: relative; }
 body.theme-ocih-blue .hero-img::before {
   content: ""; position: absolute; width: 70%; aspect-ratio: 1; border-radius: 50%;
-  background: var(--sky-200); right: -12%; top: -10%; z-index: 0;
+  background: var(--accent-soft); right: -12%; top: -10%; z-index: 0;
 }
 body.theme-ocih-blue .hero-img img { position: relative; z-index: 1; }
 
