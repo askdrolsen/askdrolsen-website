@@ -133,7 +133,7 @@ export const stressResponseEvaluation: Service = {
       { q: 'What happens during the evaluation?', a: 'We record your baseline at rest, take you through a brief, mild stress task while the sensors measure how your body responds, and keep recording as you relax to see how well your system settles back down. Then Dr. Olsen goes over your results with you.' },
       { q: 'What does it measure?', a: 'Seven areas of brain and nervous system function: brain wave patterns (EEG), heart rate variability, heart rate, breathing rate, hand temperature, skin conductance and shoulder muscle tension (sEMG), both during the stress challenge and during recovery.' },
       { q: 'Is it a diagnosis?', a: 'No. It measures how your nervous system responds to stress and recovers from it, and doesn’t diagnose a disease on its own. Dr. Olsen interprets your results alongside your history, exam and other findings to build a plan that fits you.' },
-      { q: 'How do I find out if it’s right for me?', a: 'Call or text the office, or schedule a visit. We’ll help you find out whether the Stress Response Evaluation is right for you.' },
+      { q: 'How do I get started?', a: 'Start with the $99 New Patient Consultation & Exam, a comprehensive evaluation. Dr. Olsen reviews your history and tells you whether the Stress Response Evaluation makes sense for you.' },
     ],
   },
   contactTitle: 'Wondering whether this evaluation is right for you? We’ll tell you honestly.',
