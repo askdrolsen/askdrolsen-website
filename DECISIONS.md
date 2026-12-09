@@ -14,11 +14,14 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
 | Photos | Shot list in `docs/photo-shot-list.md` (carotid scan, 1000px+ portrait of Dr. Olsen, and photos for upcoming pages). |
+| PEMF intro offer | The current PEMF page advertises "Introductory Offer only $199". Confirm whether it carries over when the PEMF page is built. |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
 
 ## Design
 
-**2026-12-09 · Booking prompt after "How it works".** The header (desktop) and call bar (phones) keep booking always in reach, but four or five sections passed between the hero buttons and the $99 band with no in-page invitation. Service pages now end "How it works" with a light one-line prompt (button plus "or call or text"), not another band.
+**2026-12-09 · No sidebar booking box.** The current site's service pages have a dark right-hand column (photo, "Schedule your appointment for …", button, long reviews). Not carried over: the pinned header keeps booking in reach on desktop, a sidebar squeezes the content, it drops to the bottom on phones anyway, and its pieces (service photo, booking button, reviews) already appear through the new pages.
+
+**2026-12-09 · Booking prompt after "How it works".** The header (desktop) and call bar (phones) keep booking always in reach, but four or five sections passed between the hero buttons and the $99 band with no in-page invitation. Service pages now end "How it works" with a light one-line prompt (button plus "or call or text"), not another band. Phones and tablets only (owner): on desktop the pinned header already shows Schedule.
 
 **2026-12-09 · Conditions as divided rows, not tiles.** With 7 conditions in 3 columns the tile grid left an empty gray block. The list is now rows with a thin divider under each item, like the Carotid two-column lists, on every service page.
 
