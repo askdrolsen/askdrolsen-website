@@ -60,3 +60,11 @@ Used so far:
 | `shockwave-shoulder-treatment.webp` | profile photo `media-CIABIhADydVgTAiII2gG34cABem2` | 960 × 1139 | Shockwave "What it is" (uncropped) |
 
 Rejected by the owner for the Shockwave hero: `media-CIABIhCQyYcFErm5sREm3eRUMoED` (Dr. Olsen beside the Shock Wave machine, "an odd photo") and `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` (Dr. Olsen hunched over the handpiece; "a weird photo").
+
+## CIMT flyer (owner's "Vasolabs CIMT flyer" design project)
+
+| File | Source | Size | Used on |
+| --- | --- | --- | --- |
+| `cimt-carotid-arteries-diagram.webp` | flyer image `cimt-carotid-c.png` (carotid arteries diagram) | 1188 × 946 | Carotid Ultrasound "What it is" |
+
+Also in that project: `cimt-report.png` (a sample VasoLabs report, both sides "no plaque noted", 1146 × 537) and three other versions of the carotid diagram. No photo of an actual scan.

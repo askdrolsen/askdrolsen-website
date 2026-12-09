@@ -25,7 +25,7 @@ export const carotidUltrasound: Service = {
     facts: [
       { value: '5–10 min', label: 'For the complete scan' },
       { value: 'No fasting', label: 'Just wear comfortable clothing' },
-      { value: 'Painless', label: 'Completely non-invasive ultrasound' },
+      { value: 'Painless', label: 'No needles or radiation' },
       { value: 'Within days', label: 'Your report is ready to review' },
     ],
   },
@@ -37,6 +37,13 @@ export const carotidUltrasound: Service = {
       'Thickening of that lining is one of the earliest signs of atherosclerosis (plaque buildup), and it often develops quietly for years before any symptoms appear. CIMT testing helps identify those changes early, giving a clear picture of your cardiovascular disease risk.',
       'At OC Integrative Health, your results aren’t just a number on a page. Dr. Olsen uses them to guide a personalized prevention strategy — nutrition, lifestyle and targeted support — and to track your progress over time.',
     ],
+    image: {
+      src: '/images/cimt-carotid-arteries-diagram.webp',
+      alt: 'Diagram of both carotid arteries in the neck, showing the artery walls a CIMT scan measures',
+      width: 1188,
+      height: 946,
+      ratio: '1188 / 946',
+    },
     note: {
       title: 'Performed with VasoLabs',
       body: 'Your scan is completed in partnership with VasoLabs, using specialized software to precisely measure the arterial wall and compare it against age- and gender-matched healthy standards.',
@@ -56,7 +63,7 @@ export const carotidUltrasound: Service = {
   conditions: {
     eyebrow: 'Is it right for you?',
     title: 'When is CIMT testing recommended?',
-    intro: 'Plaque can build for years without warning signs. If any of these apply to you, a quick scan can show where you stand.',
+    intro: 'Plaque builds for decades before symptoms, often in people whose cholesterol numbers look fine. If any of these apply to you, a quick scan can show where you stand.',
     groups: [
       {
         title: 'Risk factors',
