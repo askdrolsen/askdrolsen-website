@@ -16,11 +16,13 @@ export const carotidUltrasound: Service = {
     hook: 'Family history, high cholesterol, or just want to know where you stand? See inside your arteries before symptoms start.',
     lede:
       'Carotid Intima Media Thickness (CIMT) testing is a painless ultrasound, performed with VasoLabs, that spots early plaque buildup. Dr. Olsen uses your results to build a prevention plan while it matters most.',
+    // Diagram until a real photo of the scan exists (docs/photo-shot-list.md).
     image: {
-      src: '/images/library/dr-olsen-consultation-desk.webp',
-      alt: 'Dr. Greg Olsen talking with a patient in his office at OC Integrative Health in Lake Forest, CA',
-      width: 600,
-      height: 400,
+      src: '/images/cimt-carotid-arteries-diagram.webp',
+      alt: 'Diagram of both carotid arteries in the neck, showing the artery walls a CIMT scan measures',
+      width: 1188,
+      height: 946,
+      ratio: '1188 / 946',
     },
     facts: [
       { value: '5–10 min', label: 'For the complete scan' },
@@ -37,13 +39,6 @@ export const carotidUltrasound: Service = {
       'Thickening of that lining is one of the earliest signs of atherosclerosis (plaque buildup), and it often develops quietly for years before any symptoms appear. CIMT testing helps identify those changes early, giving a clear picture of your cardiovascular disease risk.',
       'At OC Integrative Health, your results aren’t just a number on a page. Dr. Olsen uses them to guide a personalized prevention strategy — nutrition, lifestyle and targeted support — and to track your progress over time.',
     ],
-    image: {
-      src: '/images/cimt-carotid-arteries-diagram.webp',
-      alt: 'Diagram of both carotid arteries in the neck, showing the artery walls a CIMT scan measures',
-      width: 1188,
-      height: 946,
-      ratio: '1188 / 946',
-    },
     note: {
       title: 'Performed with VasoLabs',
       body: 'Your scan is completed in partnership with VasoLabs, using specialized software to precisely measure the arterial wall and compare it against age- and gender-matched healthy standards.',
@@ -73,7 +68,7 @@ export const carotidUltrasound: Service = {
           'Diabetes or metabolic syndrome',
           'Smoking history or current smoking',
           'Obesity or sedentary lifestyle',
-          'Age 45+ (men) or 55+ (women) without prior screening',
+          'Over age 40',
         ],
       },
       {

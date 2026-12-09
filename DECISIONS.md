@@ -7,14 +7,13 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Question | Status / default until decided |
 | --- | --- |
 | Contact form backend | Form shows a thank-you but sends nothing. Before launch: connect to a HIPAA-compliant form service (signed BAA, no tracking on the page) **or** remove the "What's been going on?" field. |
-| Larger portrait | `dr-olsen-portrait` is 300 × 346px. Need a 1000px+ original. |
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
 | Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. All current pages are decided. |
 | Other profiles | Facebook, YouTube, Healthgrades etc. for `site.sameAs`, if any. |
 | Blog share images | Featured images are WebP; some social networks prefer JPG/PNG for link previews. Revisit if previews don't show. |
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
-| Carotid Ultrasound photo | No real photo of a CIMT scan exists; the hero uses a consultation photo. Need a photo of the VasoLabs scan at the office. |
+| Photos | Shot list in `docs/photo-shot-list.md` (carotid scan, 1000px+ portrait of Dr. Olsen, and photos for upcoming pages). |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
 
 ## Design
@@ -60,6 +59,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-09 · Carotid hero shows the artery diagram; age 40.** The 600px consultation photo looked blurry in the hero, so the sharp carotid diagram from the CIMT flyer moved up to the hero until a real photo of the scan exists; "What it is" keeps the VasoLabs note on its own. The risk-factor list now says "Over age 40" (owner), replacing "45+ (men) or 55+ (women)". Photo needs are tracked in `docs/photo-shot-list.md`.
 
 **2026-12-09 · Carotid page: more from the owner's CIMT flyer.** The "Why" section is now the flyer's 5 reasons to check plaque (heart attack, stroke, TIA, vascular dementia, peripheral artery disease); wording softened to "can" / "often" where the flyer stated outcomes flatly. Added the flyer's disclaimer ("Screening information only; not a diagnosis…") under the conditions note, and "or simply want peace of mind" to that note. Scan time stays 5–10 minutes (owner; the flyer's "15 minutes" is out of date). Not used: the sample VasoLabs report image (wide and small-print, unreadable on phones) and the flyer's statistics (89% CAFES-CAVE figure and "8 in 10 patients scanned have plaque") until checked against their sources.
 
