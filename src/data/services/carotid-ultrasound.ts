@@ -39,6 +39,14 @@ export const carotidUltrasound: Service = {
       'Thickening of that lining is one of the earliest signs of atherosclerosis (plaque buildup), and it often develops quietly for years before any symptoms appear. CIMT testing helps identify those changes early, giving a clear picture of your cardiovascular disease risk.',
       'At OC Integrative Health, your results aren’t just a number on a page. Dr. Olsen uses them to guide a personalized prevention strategy — nutrition, lifestyle and targeted support — and to track your progress over time.',
     ],
+    image: {
+      src: '/images/cimt-scan-carotid-long-view.webp',
+      alt: 'A real CIMT ultrasound image of a carotid artery, seen lengthwise',
+      width: 680,
+      height: 610,
+      ratio: '680 / 610',
+    },
+    imageCaption: 'A real CIMT scan. The dark band is blood flowing through the carotid artery; the bright lines above and below it are the artery walls the test measures.',
     note: {
       title: 'Performed with VasoLabs',
       body: 'Your scan is completed using specialized software to precisely measure the arterial wall and compare it against age- and gender-matched healthy standards.',
@@ -54,6 +62,13 @@ export const carotidUltrasound: Service = {
       { title: 'Comparison', body: 'Your results are compared to age- and gender-matched healthy standards.' },
       { title: 'Interpretation', body: 'Your report is ready within days, and Dr. Olsen reviews it with you. Increased thickness indicates higher cardiovascular risk and a need for prevention.' },
     ],
+    figure: {
+      src: '/images/cimt-report-sample.webp',
+      alt: 'Sample CIMT report showing four sections of each carotid artery, right and left, each marked no plaque noted',
+      width: 1154,
+      height: 542,
+      caption: 'A sample report: four sections of each carotid artery are checked, on both sides.',
+    },
   },
   conditions: {
     eyebrow: 'Is it right for you?',

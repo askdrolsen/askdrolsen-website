@@ -1,6 +1,6 @@
 import type { FaqItem } from '../../components/Faq.astro';
 import type { Review } from '../../components/Reviews.astro';
-import type { Step } from '../../components/Steps.astro';
+import type { Step, StepsFigure } from '../../components/Steps.astro';
 
 /** `position`: CSS object-position for the 3:2 crop, e.g. '50% 0%' to keep a face in frame. */
 export type Img = { src: string; alt: string; width: number; height: number; position?: string; ratio?: string };
@@ -24,9 +24,10 @@ export type Service = {
     title: string;
     paragraphs: string[];
     image?: Img;
+    imageCaption?: string; // small caption under the side column, e.g. explaining a scan image
     note?: { title: string; body: string }; // "a gentle, honest expectation"
   };
-  steps: { eyebrow: string; title: string; intro?: string; items: Step[] };
+  steps: { eyebrow: string; title: string; intro?: string; items: Step[]; figure?: StepsFigure };
   // Either one list (`items`) or titled lists side by side (`groups`, e.g. risk factors and symptoms).
   conditions: { eyebrow: string; title: string; intro: string; items?: string[]; groups?: { title: string; items: string[] }[]; note?: string; disclaimer?: string };
   benefits: { eyebrow: string; title: string; intro?: string; items: { title: string; body: string }[] };

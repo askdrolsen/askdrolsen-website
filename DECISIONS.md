@@ -62,6 +62,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-09 · Real CIMT images on the Carotid page.** The owner supplied 43 de-identified CIMT ultrasound frames (no patient name, date or ID burned in; only machine settings and LT/RT) and the full VasoLabs report graphic. "What it is" now shows a real long-view scan of a carotid artery with a caption explaining what you see; "How the test works" ends with the sample report ("no plaque noted" in all eight sections). The hero keeps the carotid diagram. Before using any other scan image, check it for patient details.
+
 **2026-12-09 · Carotid hero shows the artery diagram; age 40.** The 600px consultation photo looked blurry in the hero, so the sharp carotid diagram from the CIMT flyer moved up to the hero until a real photo of the scan exists; "What it is" keeps the VasoLabs note on its own. The risk-factor list now says "Over age 40" (owner), replacing "45+ (men) or 55+ (women)". Photo needs are tracked in `docs/photo-shot-list.md`.
 
 **2026-12-09 · Carotid page: more from the owner's CIMT flyer.** The "Why" section is now the flyer's 5 reasons to check plaque (heart attack, stroke, TIA, vascular dementia, peripheral artery disease); wording softened to "can" / "often" where the flyer stated outcomes flatly. Added the flyer's disclaimer ("Screening information only; not a diagnosis…") under the conditions note, and "or simply want peace of mind" to that note. Scan time stays 5–10 minutes (owner; the flyer's "15 minutes" is out of date). Not used: the sample VasoLabs report image (wide and small-print, unreadable on phones) and the flyer's statistics (89% CAFES-CAVE figure and "8 in 10 patients scanned have plaque") until checked against their sources.

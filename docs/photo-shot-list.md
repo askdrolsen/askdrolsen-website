@@ -12,7 +12,7 @@ Photos the new site still needs, page by page. Check items off (and add the file
 | Page | Shot | Status |
 | --- | --- | --- |
 | Carotid Ultrasound | The VasoLabs technician scanning a patient's neck (probe on the neck, screen visible) | **Missing.** Hero shows the carotid diagram for now |
-| Carotid Ultrasound | Close-up of the ultrasound screen showing the artery | Missing |
+| Carotid Ultrasound | Close-up of the ultrasound screen showing the artery | **Done:** real scan images supplied (Dec 9) |
 | Carotid Ultrasound | Dr. Olsen reviewing a CIMT report with a patient | Missing |
 | Our Approach, blog author box | Dr. Olsen portrait, 1000px+ (current one is 300 × 346) | Missing |
 | Shockwave | A sharper version of any shockwave photo (current ones are 960px) | Nice to have |

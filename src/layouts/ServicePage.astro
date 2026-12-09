@@ -70,6 +70,7 @@ const graph = [
         {s.about.image && (
           <img class="about-img" src={s.about.image.src} alt={s.about.image.alt} width={s.about.image.width} height={s.about.image.height} style={[s.about.image.position && `object-position: ${s.about.image.position}`, s.about.image.ratio && `aspect-ratio: ${s.about.image.ratio}`].filter(Boolean).join('; ') || undefined} loading="lazy" />
         )}
+        {s.about.imageCaption && <p class="about-caption">{s.about.imageCaption}</p>}
         {s.about.note && (
           <div class="note">
             <svg class="note-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.6" r="0.5" fill="currentColor"/></svg>
@@ -83,7 +84,7 @@ const graph = [
 
   <Reviews reviews={s.reviews} bg="bg-sky" />
 
-  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} bg="bg-white" />
+  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg="bg-white" />
 
   <!-- Conditions -->
   <section class="section bg-slate">
@@ -208,6 +209,7 @@ const graph = [
   .about { align-items: start; }
   .about .body-2 + .body-2 { margin-top: var(--space-gap-sm); }
   .about-side { display: grid; gap: 20px; max-width: 460px; }
+  .about-caption { margin-top: -8px; font-size: 14.5px; line-height: 1.55; color: var(--ink-muted); }
   .about-img { width: 100%; max-width: 420px; border-radius: var(--radius-photo); aspect-ratio: 3 / 2; object-fit: cover; }
   /* Expectation note: white card with a soft shadow, lifted over the photo's lower edge */
   .note {

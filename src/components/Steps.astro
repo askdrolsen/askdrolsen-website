@@ -1,13 +1,15 @@
 ---
 export type Step = { title: string; body: string };
+export type StepsFigure = { src: string; alt: string; width: number; height: number; caption?: string };
 interface Props {
   steps: Step[];
   eyebrow: string;
   title: string;
   intro?: string;
   bg?: 'bg-alt' | 'bg-white' | 'bg-sky'; // background class, default bg-alt
+  figure?: StepsFigure; // optional illustration under the steps, e.g. a sample report
 }
-const { steps, eyebrow, title, intro, bg = 'bg-alt' } = Astro.props;
+const { steps, eyebrow, title, intro, bg = 'bg-alt', figure } = Astro.props;
 ---
 <section class:list={['section', bg]}>
   <div class="wrap">
@@ -23,6 +25,12 @@ const { steps, eyebrow, title, intro, bg = 'bg-alt' } = Astro.props;
         </li>
       ))}
     </ol>
+    {figure && (
+      <figure class="steps-fig">
+        <img src={figure.src} alt={figure.alt} width={figure.width} height={figure.height} loading="lazy" />
+        {figure.caption && <figcaption>{figure.caption}</figcaption>}
+      </figure>
+    )}
   </div>
 </section>
 
@@ -34,4 +42,7 @@ const { steps, eyebrow, title, intro, bg = 'bg-alt' } = Astro.props;
   .numeral { font-family: var(--font-serif); font-size: 44px; line-height: 1; color: var(--cyan-500); margin-bottom: 14px; }
   .steps h3 { font-family: var(--font-serif); font-weight: 600; font-size: 22px; line-height: 1.3; color: var(--navy-900); margin-bottom: 10px; }
   .steps p { color: var(--ink-3); font-size: 16.5px; }
+  .steps-fig { margin: clamp(40px, 5vw, 64px) auto 0; max-width: 980px; }
+  .steps-fig img { width: 100%; height: auto; border-radius: var(--radius-card); }
+  .steps-fig figcaption { margin-top: 12px; text-align: center; font-size: 14.5px; color: var(--ink-muted); }
 </style>

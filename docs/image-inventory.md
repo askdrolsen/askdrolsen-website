@@ -69,3 +69,12 @@ Rejected by the owner for the Shockwave hero: `media-CIABIhCQyYcFErm5sREm3eRUMoE
 | `cimt-carotid-arteries-diagram-sky.webp` | the same, background tinted to `--sky-50`, lossless | 1188 × 946 | Carotid Ultrasound hero |
 
 Also in that project: `cimt-report.png` (a sample VasoLabs report, both sides "no plaque noted", 1146 × 537) and three other versions of the carotid diagram. No photo of an actual scan.
+
+## CIMT scan images and report (owner upload, Dec 9 2026)
+
+43 ultrasound frames (1706 × 1080, `exportimages_332934/000–042.jpg`; not in the repo). Checked: no patient name, date or ID, only machine settings and LT/RT. Frames 021–022 are long views of the artery; the rest are cross-sections.
+
+| File | Source | Size | Used on |
+| --- | --- | --- | --- |
+| `cimt-scan-carotid-long-view.webp` | frame 021, cropped to the artery | 680 × 610 | Carotid "What it is" |
+| `cimt-report-sample.webp` | VasoLabs report graphic ("Artery Blockage" panel), cropped | 1154 × 542 | Carotid "How the test works" |
