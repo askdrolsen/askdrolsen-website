@@ -63,7 +63,7 @@ export const carotidUltrasound: Service = {
   conditions: {
     eyebrow: 'Is it right for you?',
     title: 'When is CIMT testing recommended?',
-    intro: 'Plaque builds for decades before symptoms, often in people whose cholesterol numbers look fine. If any of these apply to you, a quick scan can show where you stand.',
+    intro: 'Plaque can build for years without warning signs. If any of these apply to you, a quick scan can show where you stand.',
     groups: [
       {
         title: 'Risk factors',
@@ -81,18 +81,19 @@ export const carotidUltrasound: Service = {
         items: ['High blood pressure', 'Peripheral neuropathy', 'Cognitive decline', 'Fatigue or low energy', 'Stiffness'],
       },
     ],
-    note: 'Not sure if you should be tested? Call or text the office.',
+    note: 'Not sure if you should be tested, or simply want peace of mind? Call or text the office.',
+    disclaimer: 'Screening information only; not a diagnosis. Your doctor decides whether a CIMT scan is right for you.',
   },
   benefits: {
-    eyebrow: 'Why get tested',
-    title: 'Why CIMT testing matters',
-    intro: 'Early detection of arterial changes allows for preventive action. The information guides a personalized plan that protects your heart and brain health.',
+    eyebrow: 'Why get checked',
+    title: '5 reasons to check the plaque in your arteries',
+    intro: 'Plaque builds quietly for decades, often in people whose cholesterol numbers look fine. These are the five things it can lead to. Finding it early gives Dr. Olsen a baseline to build your prevention plan on and track over time.',
     items: [
-      { title: 'Early detection', body: 'Identify atherosclerosis before symptoms appear.' },
-      { title: 'Objective risk', body: 'A measurable assessment of your individual cardiovascular risk.' },
-      { title: 'Personalized prevention', body: 'Targeted strategies to reduce disease progression.' },
-      { title: 'Real motivation', body: 'Concrete reasons to change diet, exercise and stress habits.' },
-      { title: 'A baseline to track', body: 'Monitor arterial health over time as your treatment progresses.' },
+      { title: 'Heart attack', body: 'Plaque in the carotid arteries often signals the same buildup in the arteries of your heart.' },
+      { title: 'Stroke', body: 'Plaque can break loose and block blood flow to the brain.' },
+      { title: 'TIA (mini-stroke)', body: 'Warning episodes that often come before a stroke.' },
+      { title: 'Vascular dementia', body: 'Narrowed vessels can slowly starve the brain of blood.' },
+      { title: 'Peripheral artery disease', body: 'The same plaque can narrow the arteries in your legs.' },
     ],
   },
   reviews: [
