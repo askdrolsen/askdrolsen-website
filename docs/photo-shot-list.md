@@ -3,6 +3,7 @@
 Photos the new site still needs, page by page. Check items off (and add the file to `docs/image-inventory.md`) as they come in.
 
 **How to shoot (phone is fine):**
+- Send originals as a zip or through Google Drive: photos attached in the chat arrive shrunk to 1600px.
 - Landscape **and** portrait of each shot, at full phone resolution (2000px+ wide). The old site's 600px photos look blurry on modern screens.
 - Natural light, lights on, tidy background. Dr. Olsen engaged with the patient and the treatment clearly happening; avoid posed shots beside equipment (the owner found those odd on Shockwave).
 - A signed photo release from every patient who appears.
