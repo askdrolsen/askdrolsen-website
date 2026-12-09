@@ -170,14 +170,18 @@ const graph = [
     padding-block: clamp(40px, 6vw, 72px) 0;
   }
   .hero-text { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
-  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs { font-size: 14px; font-weight: 600; color: var(--blue-700); }
   .crumbs a { color: var(--blue-700); text-decoration: none; }
   .hook { font-family: var(--font-serif); font-size: clamp(20px, 1.9vw, 23px); line-height: 1.45; color: var(--navy-900); max-width: 34em; }
   .hero .lede { max-width: 36em; font-size: 18px; line-height: 1.6; }
   .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
   /* Photos from the current site are only 600px wide: keep them small enough to stay sharp. */
   .hero-img { margin: 0; justify-self: end; width: 100%; max-width: 420px; }
-  .hero-img img { width: 100%; border-radius: var(--radius-photo); aspect-ratio: 3 / 2; object-fit: cover; }
+  .hero-img img { position: relative; z-index: 1; width: 100%; border-radius: var(--radius-photo); aspect-ratio: 3 / 2; object-fit: cover; }
+  /* A quiet circle behind the hero photo, echoing the logo's round emblem */
+  .hero-img { position: relative; }
+  .hero { overflow-x: clip; } /* the circle may pass the screen edge on phones; never cause sideways scroll */
+  .hero-img::before { content: ""; position: absolute; width: 70%; aspect-ratio: 1; border-radius: 50%; background: var(--sky-200); right: -12%; top: -10%; z-index: 0; }
   @media (min-width: 952px) { .hero-grid { grid-template-columns: minmax(0, 1fr) 420px; } }
   @media (max-width: 951px) { .hero-img { justify-self: start; } }
   /* Portrait hero photos: never cropped. Narrower on desktop so they don't tower
@@ -243,7 +247,7 @@ const graph = [
   .related a:hover { border-color: var(--blue-600); }
   .r-title { font-family: var(--font-serif); font-weight: 600; font-size: 20px; color: var(--navy-900); line-height: 1.3; }
   .r-body { font-size: 15.5px; line-height: 1.55; }
-  .r-more { margin-top: auto; padding-top: 6px; font-size: 13px; font-weight: 900; letter-spacing: 0.09em; text-transform: uppercase; color: var(--blue-600); }
+  .r-more { margin-top: auto; padding-top: 6px; font-size: 15px; font-weight: 700; color: var(--blue-600); }
 
   /* Phones and tablets */
   @media (max-width: 900px) {

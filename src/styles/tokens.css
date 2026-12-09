@@ -23,6 +23,10 @@
   --cyan-300: #7fd8f9;
   --cyan-ink: #062430;
 
+  /* The logo's green: small accents only (label dots, check circles, step discs). Never text. */
+  --accent-dot: #38a868;
+  --accent-soft: #dcf1e4;
+
   /* Dark bands */
   --slate-700: #2f3b42;
   --slate-800: #243038;
@@ -64,10 +68,12 @@
 
   /* Radius */
   --radius-none: 0;
-  --radius-btn: 6px;
-  --radius-photo: 10px;
-  --radius-card: 12px;
-  --radius-review: 14px;
+  --radius-btn: 999px;   /* pill buttons */
+  --radius-photo: 20px;
+  --radius-card: 20px;
+  --radius-review: 20px;
+  --radius-row: 16px;    /* condition rows, FAQ cards */
+  --radius-field: 12px;  /* form inputs */
   --radius-full: 999px;
 
   /* Shadow */

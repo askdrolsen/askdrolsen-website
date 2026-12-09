@@ -26,8 +26,8 @@ const { items, title, eyebrow = 'Frequently asked questions' } = Astro.props;
 
 <style>
   .faq-h { margin-bottom: 32px; }
-  .faq { border-top: 1px solid var(--line); }
-  .faq details { border-bottom: 1px solid var(--line); }
+  .faq { display: grid; gap: 12px; }
+  .faq details { border: 1px solid var(--line); border-radius: var(--radius-row); padding: 0 22px; background: var(--surface); }
   .faq summary {
     list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: flex-start; gap: 20px;
     padding: 22px 0; color: var(--navy-900);

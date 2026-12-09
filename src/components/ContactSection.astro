@@ -59,11 +59,11 @@ const {
   .form { background: var(--surface); padding: clamp(24px, 3vw, 38px); }
   .form-fields { display: grid; gap: 18px; }
   .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 18px; }
-  .form label { display: grid; gap: 7px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); font-weight: 700; line-height: 1.4; }
+  .form label { display: grid; gap: 7px; font-size: 15px; color: var(--ink-2); font-weight: 700; line-height: 1.4; }
   .form input, .form textarea {
     font: 400 16px/1.5 var(--font-sans); padding: 13px 15px; border: 1px solid var(--field-border);
     background: var(--field-bg); color: var(--ink); text-transform: none; letter-spacing: normal;
-    border-radius: var(--radius-none); width: 100%;
+    border-radius: var(--radius-field); width: 100%;
   }
   .form textarea { resize: vertical; }
   .form input:focus, .form textarea:focus { outline: none; border-color: var(--cyan-500); box-shadow: var(--shadow-focus); }
