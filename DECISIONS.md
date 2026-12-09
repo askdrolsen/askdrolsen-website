@@ -18,6 +18,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-09 · Conditions as divided rows, not tiles.** With 7 conditions in 3 columns the tile grid left an empty gray block. The list is now rows with a thin divider under each item, like the Carotid two-column lists, on every service page.
+
 **2026-12-09 · Carotid hero shows both full arteries.** The flyer's diagram cut off the outer branches of both arteries. The hero now uses the centre of the full VasoLabs report graphic (face, neck and both complete Y-shaped arteries, labels removed), tinted to the hero blue with its left and right edges faded so the cut leader lines don't end abruptly.
 
 **2026-12-09 · Diagrams blend into the section.** The carotid diagram's near-white background showed as a gray box on the blue hero (owner's question). Diagrams now get their background tinted to the section color and are saved lossless, so they float on the page; photos keep their rounded edges.
@@ -63,6 +65,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-09 · Stress Response Evaluation page.** Built at `/stress-response-evaluation/` from the owner's doc of the same name: the fire-alarm explanation, the seven measurements (EEG, HRV, heart rate, breathing rate, hand temperature, skin conductance, shoulder sEMG), the four steps, who may benefit, and "what this evaluation is and isn't" (as the white note). As a test page, the seven measurements sit right after the reviews. Hero photo: Dr. Olsen reviewing readings on a tablet with a patient wearing a sensor (Google profile, 884px). Reviews are about stress, anxiety and the nervous system; none mention the evaluation by name. Not in the doc, so left out until confirmed: session length, cost and insurance, and whether it is booked through the $99 exam.
 
 **2026-12-09 · Carotid copy review (copywriting-kit).** Fixes: "Symptoms worth checking" contradicted "before symptoms start" and implied the scan explains neuropathy, cognitive decline, fatigue and stiffness, so high blood pressure moved to Risk factors and the rest are now "Also worth discussing with Dr. Olsen" (owner's choice). The 5 reasons section moved up to right after the reviews on test pages (people need "why bother?" before the logistics). The "plaque builds quietly" line, repeated three times, now appears once. Paul P.'s liver-results review was swapped for Rita B.'s (testing and dementia).
 
