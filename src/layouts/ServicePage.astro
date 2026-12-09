@@ -14,8 +14,8 @@ import { site, ids } from '../data/site';
 import { faqSchema, breadcrumbSchema } from '../data/schema';
 import type { Service } from '../data/services/types';
 
-interface Props { service: Service }
-const { service: s } = Astro.props;
+interface Props { service: Service; theme?: 'ocih-blue' }
+const { service: s, theme } = Astro.props;
 const url = `https://www.askdrolsen.com/${s.slug}/`;
 // Section order. Treatment pages: steps, conditions, benefits. Test pages lead with the reader's
 // reason to care, right after the reviews: `lead: 'benefits'` (default, e.g. Carotid's 5 reasons)
@@ -36,7 +36,7 @@ const graph = [
   faqSchema(s.faqs.items),
 ];
 ---
-<Base title={s.meta.title} description={s.meta.description} pageType="MedicalWebPage" graph={graph}>
+<Base title={s.meta.title} description={s.meta.description} pageType="MedicalWebPage" graph={graph} theme={theme} noindex={!!theme}>
   <!-- Hero -->
   <section class="hero bg-sky">
     <div class="wrap wrap--wide hero-grid">

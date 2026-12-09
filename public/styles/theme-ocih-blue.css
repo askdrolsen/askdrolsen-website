@@ -1,0 +1,135 @@
+/*
+ * EXPERIMENT (branch experiment/ocih-blue-theme): the owner's earlier
+ * "OC Integrative Health" design system (Outfit + Figtree, pill buttons,
+ * soft 24px corners, sentence-case eyebrows with a dot, numbered discs,
+ * rounded check rows), recoloured from teal/seafoam/green to blue.
+ * Loaded only by pages that pass theme="ocih-blue"; content and features are unchanged.
+ */
+body.theme-ocih-blue {
+  /* type */
+  --font-display: Outfit, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Outfit, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: Figtree, "Helvetica Neue", Arial, sans-serif;
+
+  /* colour: the system's roles, in blue */
+  --blue-700: #0a6d9c;      /* teal-600 → brand blue: buttons, links */
+  --blue-800: #08597f;
+  --blue-600: #0a6d9c;
+  --teal-600: #0a6d9c;      /* eyebrows, header button */
+  --teal-700: #08597f;
+  --teal-800: #08597f;
+  --navy-900: #0c2f45;      /* deep-900 → deep blue: headings */
+  --ink: #16252d;
+  --ink-2: #3a4a52;
+  --ink-3: #3a4a52;
+  --ink-muted: #5a6970;
+  --slate-700: #0c2f45;     /* dark bands (conditions, footer) */
+  --slate-800: #0a2638;     /* offer band, footer columns */
+  --sky-50: #edf5fa;        /* seafoam-50 → blue-50: hero, soft grounds */
+  --sky-100: #dcebf5;       /* seafoam-100 → blue-100: discs, chips */
+  --sky-200: #c6def0;
+  --sky-300: #b8d8ec;
+  --surface-alt: #f4f8fa;
+  --line: #dce6eb;
+  --line-soft: #e8eff3;
+  --cyan-500: #b8dcf0;      /* seafoam-200 → blue-200: accent button on dark */
+  --cyan-400: #cfe7f5;
+  --cyan-300: #b8dcf0;
+  --cyan-ink: #0c2f45;
+  --accent-dot: #00a3e0;    /* green-500 → bright blue: dots and check circles only */
+
+  /* shape: round and soft */
+  --radius-btn: 999px;
+  --radius-photo: 24px;
+  --radius-card: 24px;
+  --radius-review: 24px;
+  --radius-none: 999px;
+  --shadow-review: 0 1px 2px rgba(12, 47, 69, 0.06), 0 8px 24px rgba(12, 47, 69, 0.06);
+}
+
+/* Headings: Outfit 600, slightly tight */
+body.theme-ocih-blue .h1,
+body.theme-ocih-blue .h2,
+body.theme-ocih-blue h1,
+body.theme-ocih-blue h2,
+body.theme-ocih-blue h3 { font-weight: 600; letter-spacing: -0.015em; }
+
+/* Eyebrow: sentence case, blue, a small dot before it */
+body.theme-ocih-blue .eyebrow {
+  text-transform: none; letter-spacing: 0.04em; font-weight: 600; font-size: 14px;
+  display: flex; align-items: center; gap: 8px;
+}
+body.theme-ocih-blue .eyebrow::before {
+  content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent-dot); flex: none;
+}
+
+/* Buttons: every button is a pill */
+body.theme-ocih-blue .btn { border-radius: 999px; font-weight: 600; }
+body.theme-ocih-blue .btn--primary { min-height: 56px; padding-inline: 28px; }
+body.theme-ocih-blue .btn--outline { background: #fff; border: 2px solid var(--blue-700); color: var(--blue-700); }
+body.theme-ocih-blue .btn--outline:hover { background: var(--sky-50); color: var(--blue-800); border-color: var(--blue-800); }
+body.theme-ocih-blue .btn--cta {
+  text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 17px;
+  border-radius: 999px; background: var(--cyan-500); color: var(--cyan-ink);
+}
+body.theme-ocih-blue .link-caps,
+body.theme-ocih-blue .r-more { text-transform: none; letter-spacing: 0; font-weight: 600; }
+
+/* Numbered steps: 36px blue-100 discs with deep-blue numbers */
+body.theme-ocih-blue .numeral {
+  width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: var(--sky-100); color: var(--navy-900); font-family: var(--font-display); font-weight: 600; font-size: 18px;
+}
+
+/* Conditions: rounded rows with a check in a small blue circle */
+body.theme-ocih-blue .cond-grid { gap: 12px; }
+body.theme-ocih-blue .cond-grid li {
+  border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 18px; padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.05);
+}
+body.theme-ocih-blue .cond-grid svg {
+  width: 24px; height: 24px; padding: 5px; border-radius: 50%; background: var(--accent-dot); color: #fff;
+}
+
+/* FAQ: bordered rounded cards */
+body.theme-ocih-blue .faq { border-top: 0; display: grid; gap: 12px; }
+body.theme-ocih-blue .faq details { border: 1px solid var(--line); border-radius: 18px; padding: 0 22px; background: #fff; }
+body.theme-ocih-blue .faq summary h3 { font-weight: 600; font-size: 19px; }
+
+/* Cards, notes, related links, offer quote */
+body.theme-ocih-blue .note,
+body.theme-ocih-blue .related a,
+body.theme-ocih-blue .review { border-radius: 24px; }
+body.theme-ocih-blue .r-title { font-weight: 600; }
+
+/* Form: rounded fields, sentence-case labels */
+body.theme-ocih-blue .form { border-radius: 24px; box-shadow: var(--shadow-review); }
+body.theme-ocih-blue .form label { text-transform: none; letter-spacing: 0; font-size: 15px; font-weight: 600; color: var(--ink); }
+body.theme-ocih-blue .form input,
+body.theme-ocih-blue .form textarea { border-radius: 12px; border-width: 1.5px; }
+
+/* Hero facts and the offer title in the display face */
+body.theme-ocih-blue .facts dt { font-weight: 600; }
+body.theme-ocih-blue .offer-title { font-weight: 600; }
+body.theme-ocih-blue .cta-title,
+body.theme-ocih-blue .cta-phone { font-family: var(--font-display); }
+
+/* A quiet blue-100 circle behind the hero photo: the emblem motif */
+body.theme-ocih-blue .hero-img { position: relative; }
+body.theme-ocih-blue .hero-img::before {
+  content: ""; position: absolute; width: 70%; aspect-ratio: 1; border-radius: 50%;
+  background: var(--sky-200); right: -12%; top: -10%; z-index: 0;
+}
+body.theme-ocih-blue .hero-img img { position: relative; z-index: 1; }
+
+/* No all-caps anywhere but the logo (the system's rule) */
+body.theme-ocih-blue .crumbs,
+body.theme-ocih-blue .col h3,
+body.theme-ocih-blue .form label,
+body.theme-ocih-blue .ab-title { text-transform: none !important; letter-spacing: 0.02em !important; }
+body.theme-ocih-blue .crumbs { font-size: 14px; }
+body.theme-ocih-blue .col h3 { font-size: 15px; font-weight: 600; }
+body.theme-ocih-blue .form label { font-size: 15px !important; font-weight: 600 !important; color: var(--ink) !important; }
+/* Review quotes: regular weight, not heavy */
+body.theme-ocih-blue .review blockquote,
+body.theme-ocih-blue .offer-quote blockquote { font-weight: 400; }
