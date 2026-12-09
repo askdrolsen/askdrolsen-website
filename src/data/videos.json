@@ -1,0 +1,20 @@
+{
+  "_note": "Index of Dr. Olsen's YouTube videos (channel @askdrolsen, id UC9Lr8qTuQvR2vzU5wagJkoQ) for use on pages. From the channel's public feed on 2026-12-09, which lists only the latest 15 uploads; older videos are not here yet. kind: video (16:9) or short (vertical). usedOn: pages that already show it. fits: pages it would suit.",
+  "videos": [
+    { "id": "ccy9MTD6aUU", "kind": "video", "date": "2025-08-18", "title": "Pain No More!", "topic": "Gentle adjusting options for people afraid of being 'cracked'", "fits": ["/chiropractor/", "/chronic-pain/"], "usedOn": [] },
+    { "id": "fKfjgDtxP_U", "kind": "short", "date": "2025-07-23", "title": "The Great Brain Robbery: Unlocking the Brain–Thyroid Link", "topic": "Brain and thyroid connection (workshop promo)", "fits": ["/thyroid-transformation/"], "usedOn": [] },
+    { "id": "yfNNUbFUQAA", "kind": "video", "date": "2025-07-11", "title": "The Stress Response Evaluation in Action", "topic": "The evaluation with a real patient", "fits": ["/stress-response-evaluation/"], "usedOn": ["/stress-response-evaluation/"] },
+    { "id": "5G0enSneTRc", "kind": "video", "date": "2025-07-08", "title": "Dr. Olsen's Favorites: Brain Foods Edition", "topic": "Foods for brain health", "fits": ["/functional-nutrition/", "/cognitive-decline/"], "usedOn": [] },
+    { "id": "0p2k9w3RRKs", "kind": "short", "date": "2025-07-08", "title": "Dr. Olsen's Favorites: Brain Health Supplements Edition", "topic": "Supplements for brain health", "fits": ["/functional-nutrition/", "/cognitive-decline/"], "usedOn": [] },
+    { "id": "W4f3_2iNvaw", "kind": "short", "date": "2025-07-08", "title": "Dr. Olsen's Favorites: Brain Health Tests Edition", "topic": "Tests for brain health", "fits": ["/root-cause-lab-testing/", "/cognitive-decline/"], "usedOn": [] },
+    { "id": "fcghp8-akKY", "kind": "short", "date": "2025-07-03", "title": "The Great Brain Robbery: A Community Workshop", "topic": "Workshop invitation (dated event)", "fits": [], "usedOn": [] },
+    { "id": "u9q8lZ98cGM", "kind": "video", "date": "2025-06-13", "title": "Today's Brain Forecast: Golf Courses, Pesticides & Your Brain Health", "topic": "Environmental toxins and brain health", "fits": ["/cognitive-decline/", "/functional-medicine/"], "usedOn": [] },
+    { "id": "tGykaOSH1rI", "kind": "video", "date": "2025-06-04", "title": "Is It Your Brain…?", "topic": "Normal forgetfulness vs. a sign of something more", "fits": ["/cognitive-decline/", "/functional-neurology/"], "usedOn": [] },
+    { "id": "DvyOLG3UYLY", "kind": "short", "date": "2025-06-02", "title": "The Secret to Clear Sinuses and Mental Clarity: Cranial Facial Release", "topic": "Sinuses, jaw pain, headaches", "fits": ["/cranial-facial-release/"], "usedOn": [] },
+    { "id": "TidoxH9xQsU", "kind": "short", "date": "2025-06-02", "title": "The Secret to Clear Sinuses and Mental Clarity: Cranial Facial Release (second upload)", "topic": "Same as DvyOLG3UYLY; looks like a duplicate", "fits": [], "usedOn": [] },
+    { "id": "k_kF7BRukbo", "kind": "video", "date": "2025-05-30", "title": "Heart Rate Variability Explained: Your Body's Stress Signal", "topic": "HRV, one of the Stress Response Evaluation's measurements", "fits": ["/stress-response-evaluation/", "/neurofeedback-biofeedback/"], "usedOn": [] },
+    { "id": "pjy6rg4I4nU", "kind": "video", "date": "2025-05-30", "title": "The Power of Shockwave", "topic": "Shockwave therapy for chronic pain", "fits": ["/shockwave-therapy/"], "usedOn": [] },
+    { "id": "FUnsUcdly9k", "kind": "video", "date": "2025-05-23", "title": "Early Signs of Inflammation Before the Pain", "topic": "Seeing inflammation before pain (likely thermography)", "fits": ["/chronic-pain/", "/root-cause-lab-testing/"], "usedOn": [] },
+    { "id": "HdEW-aBCpUU", "kind": "video", "date": "2025-05-23", "title": "What Is Cranial Facial Release? The Treatment You Didn't Know You Needed", "topic": "Cranial Facial Release for sinus pressure, TMJ, headaches", "fits": ["/cranial-facial-release/"], "usedOn": [] }
+  ]
+}
