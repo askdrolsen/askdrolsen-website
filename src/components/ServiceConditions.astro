@@ -1,0 +1,76 @@
+---
+// "Who it helps" band (slate): intro, one list or titled groups, a call/text note and an
+// optional small disclaimer. Placed by ServicePage.astro according to the page's section order.
+import { site } from '../data/site';
+interface Props {
+  eyebrow: string;
+  title: string;
+  intro: string;
+  items?: string[];
+  groups?: { title: string; items: string[] }[];
+  note?: string;
+  disclaimer?: string;
+}
+const { eyebrow, title, intro, items, groups, note, disclaimer } = Astro.props;
+---
+  <section class="section bg-slate">
+    <div class="wrap">
+      <div class="cond-intro">
+        <p class="eyebrow">{eyebrow}</p>
+        <h2 class="h2">{title}</h2>
+        <p class="on-dark-p">{intro}</p>
+      </div>
+      {items && (
+        <ul class="cond-grid">
+          {items.map((c) => (
+            <li>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+              <span>{c}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {groups && (
+        <div class="cond-groups">
+          {groups.map((g) => (
+            <div>
+              <h3 class="cond-group-title">{g.title}</h3>
+              <ul class="cond-grid cond-grid--one">
+                {g.items.map((c) => (
+                  <li>
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                    <span>{c}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      )}
+      {note && (
+        <p class="cond-note">{note} <a href={site.phoneHref}>{site.phone}</a></p>
+      )}
+      {disclaimer && <p class="cond-disclaimer">{disclaimer}</p>}
+    </div>
+  </section>
+
+<style>
+  .cond-intro { max-width: var(--prose-max); margin-bottom: clamp(28px, 4vw, 44px); }
+  .on-dark-p { color: var(--on-dark); font-size: clamp(17px, 1.4vw, 19px); }
+  .cond-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 0 var(--space-columns); margin: 0; padding: 0; list-style: none;
+  }
+  /* Rows with a divider under each item (not filled tiles), so a short last row leaves no empty block. */
+  .cond-grid li { display: flex; align-items: center; gap: 14px; padding: 16px 4px; border-bottom: 1px solid var(--on-dark-divider); font-size: 17px; line-height: 1.4; color: #fff; }
+  .cond-grid svg { flex: none; color: var(--cyan-300); }
+  .cond-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px var(--space-columns); }
+  .cond-group-title { margin-bottom: 16px; font-family: var(--font-serif); font-weight: 500; font-size: 22px; color: #fff; }
+  .cond-grid--one { grid-template-columns: 1fr !important; }
+  .cond-note { margin-top: 28px; color: var(--on-dark); font-size: 16.5px; }
+  .cond-disclaimer { margin-top: 10px; color: var(--on-dark-muted); font-size: 14px; }
+  .cond-note a { color: var(--cyan-300); font-weight: 700; text-decoration: none; white-space: nowrap; }
+  @media (max-width: 600px) {
+    .cond-grid li { padding: 14px 2px; font-size: 16px; }
+  }
+</style>

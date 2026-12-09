@@ -12,6 +12,7 @@ export type Service = {
   name: string; // short name for breadcrumbs and menus
   meta: { title: string; description: string };
   kind?: 'therapy' | 'test'; // structured data: MedicalTherapy (default) or DiagnosticProcedure
+  lead?: 'benefits' | 'conditions'; // test pages: which section comes right after the reviews (default benefits)
   hero: {
     h1: string;
     hook: string; // one bold line under the headline

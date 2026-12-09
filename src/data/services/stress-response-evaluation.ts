@@ -6,6 +6,7 @@ export const stressResponseEvaluation: Service = {
   slug: 'stress-response-evaluation',
   name: 'Stress Response Evaluation',
   kind: 'test',
+  lead: 'conditions', // "Who it can help" before the technical measurements
   meta: {
     title: 'Stress Response Evaluation in Lake Forest, CA | OC Integrative Health',
     description:
@@ -15,7 +16,7 @@ export const stressResponseEvaluation: Service = {
     h1: 'Stress Response Evaluation in Lake Forest, CA',
     hook: 'Wired but tired, or can’t switch off? See how your brain and nervous system handle stress, and how well they recover.',
     lede:
-      'The Stress Response Evaluation takes objective measurements of seven areas of brain and nervous system function, during a mild stress challenge and during recovery. Dr. Olsen uses them so your care plan fits the way your body works.',
+      'The Stress Response Evaluation takes objective measurements of seven areas of brain and nervous system function, during a mild stress challenge and during recovery.',
     image: {
       src: '/images/stress-response-evaluation-session.webp',
       alt: 'Dr. Greg Olsen reviewing a patient’s readings on a tablet during a Stress Response Evaluation at OC Integrative Health in Lake Forest, CA',
@@ -91,8 +92,8 @@ export const stressResponseEvaluation: Service = {
       { title: 'Heart rate', body: 'How strongly your heart responds to stress.' },
       { title: 'Breathing rate', body: 'Whether your breathing speeds up and settles back down.' },
       { title: 'Hand temperature', body: 'Changes in blood flow tied to your stress response.' },
-      { title: 'Skin conductance', body: 'Small changes in sweat activity that reflect arousal.' },
-      { title: 'Shoulder muscle tension (sEMG)', body: 'How much tension your upper trapezius muscles hold.' },
+      { title: 'Skin conductance', body: 'Small changes in sweat activity that reflect how activated your stress response is.' },
+      { title: 'Shoulder muscle tension (sEMG)', body: 'How much tension your shoulder and upper-back muscles hold.' },
     ],
   },
   reviews: [
@@ -107,7 +108,7 @@ export const stressResponseEvaluation: Service = {
       source: 'Google review',
     },
     {
-      quote: 'Feeling stressed, overwhelmed go to Dr. Olsen, BrainTap is another tool he uses and it’s so soothing.',
+      quote: 'Feeling stressed, overwhelmed go to Dr. Olsen…',
       name: 'Mascha V.',
       source: 'Yelp review',
     },

@@ -66,6 +66,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-09 · Stress Response Evaluation copy review (copywriting-kit).** "Who it can help" (wired but tired, poor sleep, focus…) now comes right after the reviews and the seven technical measurements after "How it works" (`lead: 'conditions'`), so readers learn it is for them before reading about skin conductance. The hero no longer repeats "so your care plan fits the way your body works" (kept in "What it is"). "Reflect arousal" became "reflect how activated your stress response is"; "upper trapezius" became "shoulder and upper-back muscles". Mascha V.'s quote is trimmed so it no longer advertises BrainTap.
+
 **2026-12-09 · Stress Response Evaluation is booked through the $99 exam.** Confirmed by the owner. The FAQ now says to start with the $99 New Patient Consultation & Exam, "a comprehensive evaluation" (the owner's word; no session length is given). Cost and insurance are not mentioned.
 
 **2026-12-09 · YouTube video index.** `src/data/videos.json` lists Dr. Olsen's videos and Shorts with the pages each fits, from the channel's free public feed (latest 15 uploads, May–Aug 2025; older ones need the YouTube API or a list from the owner). Strong match for a built page: "Heart Rate Variability Explained" (Stress Response Evaluation). "The Power of Shockwave" is on the channel but the owner chose not to use it. Two Cranial Facial Release Shorts look like duplicate uploads.
