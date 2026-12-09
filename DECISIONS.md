@@ -66,7 +66,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
-**2026-12-09 · YouTube video index.** `src/data/videos.json` lists Dr. Olsen's videos and Shorts with the pages each fits, from the channel's free public feed (latest 15 uploads, May–Aug 2025; older ones need the YouTube API or a list from the owner). Strong matches for built pages: "The Power of Shockwave" (Shockwave) and "Heart Rate Variability Explained" (Stress Response Evaluation). Two Cranial Facial Release Shorts look like duplicate uploads.
+**2026-12-09 · YouTube video index.** `src/data/videos.json` lists Dr. Olsen's videos and Shorts with the pages each fits, from the channel's free public feed (latest 15 uploads, May–Aug 2025; older ones need the YouTube API or a list from the owner). Strong match for a built page: "Heart Rate Variability Explained" (Stress Response Evaluation). "The Power of Shockwave" is on the channel but the owner chose not to use it. Two Cranial Facial Release Shorts look like duplicate uploads.
 
 **2026-12-09 · YouTube access; video panel kept as designed.** The project environment now allows i.ytimg.com, www.youtube.com and www.youtube-nocookie.com, so the player could be tested: it loads and fills the panel (fixed a bug where the click-loaded player was unstyled). The video's own YouTube thumbnail (a yellow "Her brain, rebalanced" before/after) is used on the panel at the owner's request, after Claude flagged it as off-brand; the panel takes the thumbnail's 3:2 shape until played, then 16:9, with the video's name in a caption.
 
