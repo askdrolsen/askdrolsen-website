@@ -38,7 +38,7 @@ export const stressResponseEvaluation: Service = {
     ],
     video: {
       youtubeId: 'yfNNUbFUQAA',
-      title: 'Dr. Olsen explains the Stress Response Evaluation',
+      title: 'The Stress Response Evaluation in action, with Dr. Olsen',
     },
     note: {
       title: 'What this evaluation is and isn’t',
