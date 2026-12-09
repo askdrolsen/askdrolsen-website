@@ -1,0 +1,105 @@
+/*
+ * EXPERIMENT (branch experiment/sleek-medical): "sleek, modern, medical" (owner, Dec 9 2026),
+ * from home concept B2. One clean sans (Hanken Grotesk), mostly white, one clinical teal,
+ * thin lines, tighter shapes. Loaded only by /design-test/ pages; content and features unchanged.
+ */
+body.theme-sleek {
+  /* type: one family */
+  --font-display: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+
+  /* colour: white, ink, one clinical teal */
+  --navy-900: #14232a;      /* headings */
+  --ink: #14232a;
+  --ink-2: #4b5b62;
+  --ink-3: #4b5b62;
+  --ink-muted: #6c7b82;
+  --blue-700: #0a5f70;      /* primary actions, links */
+  --blue-800: #084b59;
+  --blue-600: #0a5f70;
+  --teal-600: #0a5f70;      /* labels */
+  --teal-700: #0a5f70;
+  --teal-800: #084b59;
+  --sky-50: #f6f9fa;        /* soft grounds */
+  --sky-100: #eef6f7;
+  --sky-200: #e2eff1;
+  --sky-300: #cfe3e7;
+  --surface-alt: #f6f9fa;
+  --line: #e2e9eb;
+  --line-soft: #e9eff1;
+  --slate-700: #0f2a31;     /* the one dark band (conditions) */
+  --slate-800: #0a5f70;     /* the $99 band: the page's one strong colour moment */
+  --cyan-500: #ffffff;      /* button on dark bands: white with teal text */
+  --cyan-400: #eef6f7;
+  --cyan-300: #a9d6de;      /* labels and phone numbers on dark */
+  --cyan-ink: #084b59;
+  --star: #d1960f;
+
+  /* shape: precise */
+  --radius-btn: 10px;
+  --radius-photo: 16px;
+  --radius-card: 16px;
+  --radius-review: 16px;
+  --radius-row: 12px;
+  --radius-field: 10px;
+
+  letter-spacing: -0.003em;
+}
+
+/* Headings: semi-bold, large, tight */
+body.theme-sleek .h1,
+body.theme-sleek .h2,
+body.theme-sleek h1,
+body.theme-sleek h2,
+body.theme-sleek h3 { font-weight: 600; letter-spacing: -0.035em; }
+body.theme-sleek .h1 { line-height: 1.02; }
+body.theme-sleek .h2 { line-height: 1.08; }
+body.theme-sleek h3 { letter-spacing: -0.02em; }
+
+/* Hero on white, no decorative circle */
+body.theme-sleek .hero.bg-sky { background: #fff; }
+body.theme-sleek .hero-img::before { display: none; }
+
+/* Header: translucent white with a hairline */
+body.theme-sleek .site-header { background: rgba(255, 255, 255, 0.92); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line); }
+
+/* Labels: quiet, no dot */
+body.theme-sleek .eyebrow { font-size: 14.5px; font-weight: 600; letter-spacing: 0; }
+body.theme-sleek .eyebrow::before { display: none; }
+
+/* Buttons */
+body.theme-sleek .btn { font-weight: 600; }
+body.theme-sleek .btn--outline { border: 1px solid var(--line); background: #fff; color: var(--ink); }
+body.theme-sleek .btn--outline:hover { border-color: var(--blue-700); color: var(--blue-700); }
+body.theme-sleek .btn--cta { font-weight: 600; font-size: 16.5px; }
+
+/* Steps: thin rule with a short teal accent, small number */
+html body.theme-sleek .numeral {
+  width: auto; height: auto; display: block; background: none; border-radius: 0;
+  position: relative; padding-top: 22px; margin-bottom: 8px; border-top: 1px solid var(--line);
+  font: 600 14.5px/1 var(--font-sans); color: var(--blue-700); font-variant-numeric: tabular-nums;
+}
+html body.theme-sleek .numeral::before { content: ""; position: absolute; top: -1px; left: 0; width: 48px; height: 2px; background: var(--blue-700); }
+
+/* Conditions: crisp rows, small teal check */
+html body.theme-sleek .cond-grid li { background: transparent !important; border: 0 !important; border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important; border-radius: 0 !important; padding: 16px 2px !important; }
+html body.theme-sleek .cond-grid svg { background: transparent !important; padding: 0 !important; width: 20px !important; height: 20px !important; color: var(--cyan-300) !important; }
+
+/* Reviews and FAQ: hairline cards, no shadow */
+html body.theme-sleek .review { box-shadow: none !important; border: 1px solid var(--line) !important; }
+html body.theme-sleek .review blockquote { font-size: 18px !important; line-height: 1.55 !important; color: var(--ink) !important; }
+html body.theme-sleek .faq summary h3 { font-weight: 600 !important; font-size: 18px !important; letter-spacing: -0.015em !important; }
+
+/* Notes and related cards */
+html body.theme-sleek .note { box-shadow: none !important; border: 1px solid var(--line) !important; }
+html body.theme-sleek .note-title, html body.theme-sleek .r-title { font-weight: 600 !important; letter-spacing: -0.02em !important; }
+
+/* $99 band: teal, white button */
+body.theme-sleek .offer-title { font-weight: 600; letter-spacing: -0.03em; }
+html body.theme-sleek .offer-quote { border-left-color: rgba(255, 255, 255, 0.4); }
+html body.theme-sleek .offer-quote blockquote { font-size: 17px; }
+
+/* Form button sits on white: teal, not the white dark-band button */
+html body.theme-sleek .form .btn--cta { background: var(--blue-700); color: #fff; }
+html body.theme-sleek .form .btn--cta:hover { background: var(--blue-800); color: #fff; }
