@@ -39,6 +39,7 @@ export const stressResponseEvaluation: Service = {
     video: {
       youtubeId: 'yfNNUbFUQAA',
       title: 'The Stress Response Evaluation in action, with Dr. Olsen',
+      thumbnail: { src: '/images/video-stress-response-evaluation.webp', width: 640, height: 424 }, // the video's own YouTube thumbnail, letterbox removed
     },
     note: {
       title: 'What this evaluation is and isn’t',

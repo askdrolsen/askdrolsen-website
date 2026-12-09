@@ -25,7 +25,7 @@ export type Service = {
     paragraphs: string[];
     image?: Img;
     imageCaption?: string; // small caption under the side column, e.g. explaining a scan image
-    video?: { youtubeId: string; title: string; caption?: string }; // shown in the side column instead of an image
+    video?: { youtubeId: string; title: string; caption?: string; thumbnail?: { src: string; width: number; height: number } }; // shown in the side column instead of an image
     note?: { title: string; body: string }; // "a gentle, honest expectation"
   };
   steps: { eyebrow: string; title: string; intro?: string; items: Step[]; figure?: StepsFigure };
