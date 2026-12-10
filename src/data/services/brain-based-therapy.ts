@@ -48,6 +48,13 @@ export const brainBased: Service = {
       'Your brain runs on a loop. The cerebellum sends signals to the left and right sides of the brain, which in turn help keep the brain stem calm and in check. Physical, chemical and emotional stress can weaken one part of that loop. When that happens, the brain stem can over-fire, and symptoms such as headaches, dizziness, pain, numbness or trouble sleeping can follow.',
       'Dr. Olsen chooses each therapy from what your exam shows: precise adjustments, hands-on work, balance and eye-movement exercises, and light, sound, smell or heat. Some are given to one side of the body, because each side is controlled by the opposite side of the brain, so the area that needs support gets the right input.',
     ],
+    image: {
+      src: '/images/library/brain-based-therapy-consultation.webp',
+      alt: 'Dr. Greg Olsen going over exam results with a young patient at his desk',
+      width: 350,
+      height: 350,
+      ratio: '1 / 1', // only a 350px copy exists; a larger original would be sharper
+    },
     note: {
       title: 'Specific to you, and gentle',
       body: 'No two plans look alike. Every therapy is chosen from your own exam, and nothing about it is forceful.',
