@@ -1,7 +1,7 @@
 import type { Service } from './types';
 
 // Facts from the current askdrolsen.com Neurofeedback & Biofeedback page: surface sensors on the scalp
-// that only read brain waves (no current), the movie that plays when the brain produces the target
+// that only read brain waves (no current), feedback (the current page says a movie) when the brain produces the target
 // pattern, Dr. Olsen a certified neurofeedback technician, its condition list, "several studies show
 // neurofeedback can help with ADHD symptoms". Left out from the other site draft: "permanent" results,
 // "highly effective for ADHD", "20 to 40 sessions" (unconfirmed), and the brain-wave jargon.
@@ -17,7 +17,7 @@ export const neurofeedback: Service = {
     h1: 'Neurofeedback & Biofeedback in Lake Forest, CA',
     hook: 'Trouble focusing, anxious, or not sleeping well? Neurofeedback helps your brain learn calmer, more focused patterns, without medication.',
     lede:
-      'Neurofeedback is brain training. Painless sensors read your brain waves, and a movie plays when your brain hits the pattern you are training toward, so it gradually learns to settle into it. Dr. Olsen makes it one part of a single, coordinated plan with the rest of your care.',
+      'Neurofeedback is brain training. Painless sensors read your brain waves, and on-screen or audio feedback rewards your brain when it hits the pattern you are training toward, so it gradually learns to settle into it. Dr. Olsen makes it one part of a single, coordinated plan with the rest of your care.',
     image: {
       src: '/images/library/biofeedback-neurofeedback-session.webp',
       alt: 'Dr. Greg Olsen guiding a patient through a biofeedback session at OC Integrative Health in Lake Forest, CA',
@@ -28,7 +28,7 @@ export const neurofeedback: Service = {
     facts: [
       { value: 'Drug-free', label: 'Nothing to take' },
       { value: 'Nothing sent in', label: 'Sensors only listen' },
-      { value: 'Kids & adults', label: 'Watch a movie while you train' },
+      { value: 'Kids & adults', label: 'Painless and relaxing' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
   },
@@ -37,7 +37,7 @@ export const neurofeedback: Service = {
     title: 'What is neurofeedback?',
     paragraphs: [
       'Neurofeedback is a gentle, drug-free way to help your brain work better, and many patients use it to feel calmer, focus more easily and sleep better. Much like exercise trains your body, neurofeedback trains your brain to regulate itself.',
-      'Painless sensors on your scalp read your brain waves and show them on a screen. They only listen: no electrical current goes into your body. While you watch a movie, it plays smoothly when your brain produces the target pattern and pauses when it drifts away. Your brain likes the reward, and over many sessions it learns to settle into that pattern on its own.',
+      'Painless sensors on your scalp read your brain waves and show them on a screen. They only listen: no electrical current goes into your body. As you train, feedback such as a video or sound plays smoothly when your brain produces the target pattern and pauses when it drifts away. Your brain likes the reward, and over many sessions it learns to settle into that pattern on its own.',
       'Biofeedback uses the same idea with your body’s signals, such as heart rate variability (HRV), breathing and muscle tension, to help you shift out of stress. Dr. Olsen is certified in neurofeedback and combines it with functional neurology, nutrition and chiropractic care.',
     ],
     video: {
@@ -46,8 +46,8 @@ export const neurofeedback: Service = {
       thumbnail: { src: '/images/video-hrv-explained.webp', width: 640, height: 360 },
     },
     note: {
-      title: 'As easy as watching a movie',
-      body: 'Sensors go on, you sit back and watch. Kids often enjoy it, and nothing is ever sent into the body.',
+      title: 'Painless, and nothing goes in',
+      body: 'The sensors only read your brain’s own signals while you sit back and relax. Nothing is ever sent into the body.',
     },
   },
   steps: {
@@ -56,7 +56,7 @@ export const neurofeedback: Service = {
     items: [
       { title: 'We find the real source', body: 'Your first visit is the $99 New Patient Consultation & Exam. Dr. Olsen looks at your history and symptoms, and may suggest a Stress Response Evaluation to measure how your brain and nervous system respond to stress.' },
       { title: 'Painless sensors', body: 'Small sensors are placed on your scalp. They read your brain waves and show them on the screen. Nothing is sent into the body.' },
-      { title: 'Watch and train', body: 'You watch a movie. It plays when your brain produces the target pattern and pauses when it drifts, so your brain learns from the reward.' },
+      { title: 'Train with feedback', body: 'Feedback, such as a video or sound, plays when your brain produces the target pattern and pauses when it drifts, so your brain learns from the reward.' },
       { title: 'Each session builds on the last', body: 'Like learning any skill, it takes repetition. Dr. Olsen tracks your progress and adjusts the training as you go.' },
     ],
     figure: {
@@ -133,7 +133,7 @@ export const neurofeedback: Service = {
     title: 'Common questions about neurofeedback',
     items: [
       { q: 'Does neurofeedback put electricity into my brain?', a: 'No. The sensors only read the signals your brain already makes, much like an ECG records your heartbeat. Nothing is sent into your body.' },
-      { q: 'What does a session feel like?', a: 'Relaxing. Sensors are placed on your scalp, and you sit back and watch a movie or listen to sound. Most people find it easy, and kids often enjoy it.' },
+      { q: 'What does a session feel like?', a: 'Relaxing. Sensors are placed on your scalp, and you sit back while the feedback does its work. Most people find it easy and relaxing.' },
       { q: 'Is it safe for children?', a: 'Yes. It is painless, non-invasive and drug-free, which is why many parents choose it. Dr. Olsen will talk with you about whether it fits your child.' },
       { q: 'Does it help with ADHD?', a: 'Several studies show neurofeedback can help with ADHD symptoms such as attention and focus. Results vary from person to person, and Dr. Olsen will tell you honestly whether he thinks it can help in your case.' },
       { q: 'How many sessions will I need?', a: 'Neurofeedback is training, so it takes a series of sessions for the brain to learn. The number depends on your goals and how you respond. Dr. Olsen will recommend a plan after your evaluation and track your progress along the way.' },
