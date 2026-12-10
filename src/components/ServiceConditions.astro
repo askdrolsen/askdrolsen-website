@@ -21,14 +21,17 @@ const { eyebrow, title, intro, items, groups, note, disclaimer } = Astro.props;
         <p class="on-dark-p">{intro}</p>
       </div>
       {items && (
+        <div data-collapse>
         <ul class="cond-grid">
-          {items.map((c) => (
-            <li>
+          {items.map((c, i) => (
+            <li class:list={{ more: i >= 6 }}>
               <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
               <span>{c}</span>
             </li>
           ))}
         </ul>
+        {items.length > 6 && <button type="button" class="read-more read-more--dark" aria-expanded="false" data-more={`Show all ${items.length} conditions`} data-less="Show fewer">{`Show all ${items.length} conditions`}</button>}
+        </div>
       )}
       {groups && (
         <div class="cond-groups">

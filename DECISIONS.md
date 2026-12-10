@@ -19,6 +19,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-10 · Shorter service pages on phones.** The owner found the Shockwave page too long on mobile and the review section too tall. Phones now get a short version first (details in DESIGN.md, Mobile): no hero lede, square hero photo, "Read more" in "What is…", 6 conditions with "Show all", a swipeable related row, and review cards sized to their own text. Desktop unchanged.
+
 **2026-12-10 · Pill buttons.** The owner preferred the rounded (pill) buttons from the modern refresh, so every button is a pill again, including the cyan "Schedule here" buttons. The rest of the original design stays.
 
 **2026-12-10 · Back to the original design; options for Dr. Olsen.** The owner chose to build the site out in the original design (as saved on branch `archive/design-original` before the modern refresh) and show Dr. Olsen a few alternatives before deciding: Concepts B2 (sleek medical), B (clinical modern) and C (calm and grounded, in the exact brand colours, light blue hero), in the preview. The modern refresh is reverted (all-caps labels, square cyan buttons, 6px buttons, big serif step numerals, divided condition rows, FAQ as a list). Kept from since: the Home page (benefit-first hero over the waiting room; its struck-through line and checks keep the logo green via `--accent-dot`), reviews, copy and the other pages. Exact brand colours found in the current askdrolsen.com theme, for whichever design is chosen: navy #133055, blue #007498, green #009344, footer #071629. The refresh and every test stay on branches (`experiment/modern-refresh`, `experiment/sleek-medical`). Replaces "Modern refresh of the design" below.

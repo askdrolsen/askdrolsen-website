@@ -147,6 +147,8 @@ Built into `Base.astro`, `src/data/site.ts` and `src/data/schema.ts`; every page
 
 ## 8. Mobile
 
+- **Short version first on phones (service pages).** The hero drops its lede (it repeats in "What is…") and crops a portrait photo square; "What is…" shows its first paragraph with a "Read more" button and crops its photo 4:3; the conditions list shows 6 with "Show all N conditions"; related services become a swipeable row; review cards are only as tall as their own review, with smaller quote text. Built with `[data-collapse]` + `.read-more` (global.css): nothing is hidden without JavaScript, and desktop is unchanged.
+
 Most visitors, and most ad clicks, are on phones. Design for a 390px screen first.
 
 - **Test widths:** 360, 390, 430, 768, 1280 and 1440px. No sideways scrolling at any width.

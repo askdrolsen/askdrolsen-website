@@ -70,7 +70,10 @@ const graph = [
       <div>
         <p class="eyebrow">{s.about.eyebrow}</p>
         <h2 class="h2">{s.about.title}</h2>
-        {s.about.paragraphs.map((p) => <p class="body-2">{p}</p>)}
+        <div class="about-copy" data-collapse>
+          {s.about.paragraphs.map((p, i) => <p class:list={['body-2', { more: i > 0 }]}>{p}</p>)}
+          {s.about.paragraphs.length > 1 && <button type="button" class="read-more" aria-expanded="false" data-more="Read more" data-less="Show less">Read more</button>}
+        </div>
       </div>
       <div class="about-side">
         {s.about.video && (
@@ -125,7 +128,7 @@ const graph = [
     <div class="wrap">
       <p class="eyebrow">Integrative care</p>
       <h2 class="h2 related-h">{s.related.title}</h2>
-      <ul class="related">
+      <ul class="related" aria-label="Related services">
         {s.related.items.map((r) => (
           <li>
             <a href={r.href}>
@@ -145,6 +148,17 @@ const graph = [
 </Base>
 
 <script>
+  // Phones: long sections show a short version first; "Read more" / "Show all" opens the rest (see global.css).
+  document.querySelectorAll<HTMLElement>('[data-collapse]').forEach((box) => {
+    const btn = box.querySelector<HTMLButtonElement>('.read-more');
+    if (!btn) return;
+    box.classList.add('js');
+    btn.addEventListener('click', () => {
+      const open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = (open ? btn.dataset.less : btn.dataset.more) ?? btn.textContent;
+    });
+  });
   // Click-to-play YouTube: replace the panel with the player only when asked.
   document.querySelectorAll<HTMLElement>('.video-frame[data-yt]').forEach((box) => {
     box.querySelector('button.video-play')?.addEventListener('click', () => {
@@ -253,5 +267,12 @@ const graph = [
     .hero-btns .btn { width: 100%; }
     .facts dt { font-size: 19px; }
     .facts dd { font-size: 14px; }
+    /* Shorter hero on phones: the lede repeats in "What is…", and the photo is cropped square */
+    .hero .lede { display: none; }
+    .hero-img.portrait img { aspect-ratio: 1 / 1 !important; object-position: 50% 35%; }
+    .about-img { aspect-ratio: 4 / 3 !important; object-position: 50% 30%; }
+    /* Related services: a swipeable row instead of four stacked cards */
+    .related { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 80%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+    .related li { scroll-snap-align: start; }
   }
 </style>

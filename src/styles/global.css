@@ -146,3 +146,17 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
 .prose .video { position: relative; aspect-ratio: 16 / 9; background: var(--slate-800); border-radius: var(--radius-photo); overflow: hidden; }
 .prose .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 @media (max-width: 600px) { .prose { font-size: 17px; } }
+
+/* ---------- Phones: short version first ("Read more" / "Show all") ----------
+   A [data-collapse] block hides its .more items on phones until its .read-more button opens it.
+   Without JavaScript nothing is hidden. */
+.read-more {
+  display: none; align-items: center; gap: 6px; min-height: var(--tap-min); margin-top: 6px; padding: 0;
+  border: 0; background: none; cursor: pointer; font: 700 16px/1.3 var(--font-sans); color: var(--blue-700);
+  text-decoration: underline; text-decoration-color: var(--sky-300); text-underline-offset: 4px;
+}
+.read-more--dark { color: var(--cyan-300); text-decoration-color: rgba(255, 255, 255, 0.35); margin-top: 14px; }
+@media (max-width: 600px) {
+  [data-collapse].js:not(.open) .more { display: none; }
+  [data-collapse].js .read-more { display: inline-flex; }
+}
