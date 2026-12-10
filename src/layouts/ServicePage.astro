@@ -302,7 +302,7 @@ const graph = [
     .facts dd { font-size: 14px; }
     /* Shorter hero on phones: the lede repeats in "What is…", and the photo is cropped square */
     .hero .lede { display: none; }
-    .hero-img.portrait img { aspect-ratio: 1 / 1 !important; object-position: 50% 35%; }
+    .hero-img.portrait { max-width: 250px; } /* uncropped portrait, a little narrower so the hero stays short */
     .about-img { aspect-ratio: 4 / 3 !important; object-position: 50% 30%; }
     /* Related services: a carousel, one card at a time, with arrows and dots */
     .related { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 100%; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
