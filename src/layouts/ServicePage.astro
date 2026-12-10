@@ -83,7 +83,7 @@ const graph = [
       <div class="about-side">
         {s.about.video && (
           <figure class="about-video">
-            <div class:list={['video-frame', { 'has-thumb': s.about.video.thumbnail }]} data-yt={s.about.video.youtubeId} data-src={s.about.video.src} data-title={s.about.video.title} style={s.about.video.thumbnail ? `--thumb-ratio: ${s.about.video.thumbnail.width} / ${s.about.video.thumbnail.height}` : undefined}>
+            <div class:list={['video-frame', { 'has-thumb': s.about.video.thumbnail }]} data-yt={s.about.video.youtubeId} data-src={s.about.video.src} data-title={s.about.video.title} style={s.about.video.thumbnail ? `--thumb-ratio: ${s.about.video.thumbnail.width} / ${s.about.video.thumbnail.height}${s.about.video.thumbnail.playY ? `; --play-y: ${s.about.video.thumbnail.playY}` : ''}` : undefined}>
               <!-- Click-to-play: nothing loads from YouTube until the visitor presses play (a button, not a link, so hosts can't hijack it). Without JS the noscript link opens YouTube. -->
               <button type="button" class="video-play" aria-label={`Play video: ${s.about.video.title}`}>
                 {s.about.video.thumbnail && <img class="video-thumb" src={s.about.video.thumbnail.src} alt="" width={s.about.video.thumbnail.width} height={s.about.video.thumbnail.height} loading="lazy" />}
@@ -258,6 +258,8 @@ const graph = [
   .video-frame.has-thumb { aspect-ratio: var(--thumb-ratio); }
   .video-thumb { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .has-thumb .play-btn { position: relative; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35); }
+  /* `thumbnail.playY` moves the play button off the thumbnail's text (e.g. '56%') */
+  .has-thumb[style*='--play-y'] .play-btn { position: absolute; left: 50%; top: var(--play-y); margin: -34px 0 0 -34px; }
   .play-btn { width: 68px; height: 68px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--cyan-500); color: var(--cyan-ink); padding-left: 4px; transition: transform 0.2s; }
   .video-play:hover .play-btn, .video-play:focus-visible .play-btn { transform: scale(1.06); }
   .video-noscript { position: absolute; left: 12px; bottom: 12px; color: #fff; font-weight: 700; }

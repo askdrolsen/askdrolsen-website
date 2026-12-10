@@ -41,6 +41,11 @@ export const rootCauseLabTesting: Service = {
       'Two people can have very similar symptoms but completely different underlying factors behind them. Testing can reveal patterns that may otherwise be overlooked, in areas such as hormones and thyroid, gut health, nutrient status, inflammation and the brain.',
       'Testing isn’t about ordering every test available. Dr. Olsen chooses the right information to answer the right questions, then uses it alongside your history, symptoms and exam to guide your care.',
     ],
+    video: {
+      src: '/videos/root-cause-lab-testing-explainer.mp4', // 45 s, captions burned in (made for this page, Dec 10)
+      title: 'Why “normal” labs don’t always mean you feel your best',
+      thumbnail: { src: '/images/root-cause-lab-testing-video-thumb.webp', width: 1080, height: 1080, playY: '56%' }, // button in the thumbnail's empty band
+    },
     note: {
       title: '“Would you rather guess or test?”',
       body: 'Dr. Olsen’s question for every patient. Testing gives objective information to weigh alongside your history, symptoms, lifestyle and goals.',

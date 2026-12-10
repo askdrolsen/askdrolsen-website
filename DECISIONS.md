@@ -94,6 +94,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-10 · Root Cause Lab Testing explainer video.** A 45-second animated video (Remotion; source kept outside the repo) in the "What is" side column: labs "normal" but you don't feel right → normal vs. optimal range ("Spot changes early, while there's time to act") → "A plan built on your results" → "Would you rather guess or test?" and the $99 exam. Benefit-first, clean minimal style, burned-in captions, designed thumbnail. Self-hosted at `public/videos/` (1.25 MB), plays in place on click. Says "standard labs", never "Western medicine", and stays non-adversarial. Dr. Olsen should approve the wording before launch.
+
 **2026-12-10 · Laser Therapy sells harder.** The owner liked how the other site draft sells laser. Borrowed its structure, not its unverified claims: a "How laser therapy helps you heal" section (inflammation, nerve pain, tissue repair, blood flow), the laser + shockwave pairing, a four-step session ending "Each visit builds on the last", a pain-medication FAQ, and Lulu J.'s shoulder review. Left out: Harvard/NASA/"70 countries", Class IV, minutes and session counts.
 
 **2026-12-10 · Laser Therapy page.** Fifth service page, from the current page's facts. Benefit-first hook; the old page's unsourced claims (Harvard, NASA, "70 countries", "one of the top in California") are dropped. No visit counts until Dr. Olsen confirms them. Reviews are pain and injury reviews (none mention laser by name). Photos: the owner's two picks from the Google Business Profile (patient under a hands-free laser head; laser heads over the abdomen), uncropped.
