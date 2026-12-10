@@ -44,8 +44,8 @@ export const shockwave: Service = {
       ratio: '960 / 1139', // uncropped portrait
     },
     note: {
-      title: 'How it feels',
-      body: 'Treatment feels like a firm tapping, and many patients notice improvement within the first few sessions. A typical plan is 4–8 visits, about a week apart. Results vary.',
+      title: 'Short sessions, no downtime',
+      body: 'Each session takes 10–20 minutes, with no needles, medication or recovery time. Many patients notice improvement within the first few sessions, and a typical plan is just 4–8 visits about a week apart. Results vary.',
     },
   },
   steps: {
