@@ -37,7 +37,7 @@ def target(path: str) -> str:
     return path if path in existing else '404.html'
 
 
-ATTR = re.compile(r'(\s(?:href|src)=)(["\'])/(?!/)([^"\']*)\2')
+ATTR = re.compile(r'(\s(?:href|src|data-src)=)(["\'])/(?!/)([^"\']*)\2')
 CSSURL = re.compile(r'url\((["\']?)/(?!/)([^)"\']*)\1\)')
 
 for rel in existing:
