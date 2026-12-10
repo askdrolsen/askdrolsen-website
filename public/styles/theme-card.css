@@ -1,24 +1,26 @@
 /*
  * EXPERIMENT (branch experiment/sleek-medical): the current design in the business-card colours
  * (owner's card, Dec 10 2026). Layout, type and content unchanged; only colours, plus the card's
- * green swoosh under the hero. Values estimated from a photo of the printed card.
- *   card navy #1f4778 · OC blue #2b7bb9 (#1f6aa8 for white-text buttons) · logo green #38a868 · pale blue-seafoam
+ * green swoosh under the hero.
+ *   Exact brand colours from the current askdrolsen.com theme: navy #133055, blue #007498, green #009344, footer #071629
  */
 body.theme-card {
-  --navy-900: #1b3a63;      /* headings */
-  --ink-strong: #1b3a63;
-  --blue-700: #1f6aa8;      /* primary buttons, links (OC blue, darkened for white text 5.7:1) */
-  --blue-800: #18578c;
-  --blue-600: #1f6aa8;
-  --teal-600: #1f6aa8;      /* labels */
-  --teal-700: #1f6aa8;
-  --teal-800: #18578c;
-  --slate-700: #1f4778;     /* card navy: conditions band, footer */
-  --slate-800: #183a63;     /* deeper navy: $99 band, footer columns */
-  --cyan-500: #38a868;      /* logo green: buttons on dark bands, navy text 5.2:1 */
-  --cyan-400: #4cbc7c;
-  --cyan-300: #a8c8ec;      /* pale blue: labels and phone numbers on navy (5.4:1) */
-  --cyan-ink: #0f2440;
+  --navy-900: #133055;      /* headings */
+  --ink-strong: #133055;
+  --blue-700: #007498;      /* primary buttons, links (brand blue, white text 5.3:1) */
+  --blue-800: #005f7d;
+  --blue-600: #007498;
+  --teal-600: #007498;      /* labels */
+  --teal-700: #007498;
+  --teal-800: #005f7d;
+  --slate-700: #133055;     /* brand navy: conditions band, footer */
+  --slate-800: #0b2140;     /* deeper navy: $99 band, footer columns */
+  --cyan-500: #009344;      /* brand green: buttons on dark bands, navy text 4.6:1 */
+  --cyan-400: #0aa552;
+  --cyan-300: #8fd0e6;      /* pale blue: labels and phone numbers on navy (7.8:1) */
+  --cyan-ink: #071629;
+  --accent-dot: #009344;
+  --accent-soft: #d6efe0;
   --sky-50: #eaf3f6;        /* pale blue-seafoam from the card */
   --sky-100: #ddecf1;
   --sky-200: #cfe3ea;
@@ -34,6 +36,6 @@ body.theme-card {
 html body.theme-card .hero { position: relative; padding-bottom: 64px; }
 html body.theme-card .hero::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 72px; pointer-events: none;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0,80 L0,60 C420,12 980,4 1440,34 L1440,80 Z' fill='%23ffffff'/%3E%3Cpath d='M0,60 C420,12 980,4 1440,34' fill='none' stroke='%2338a868' stroke-width='3' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0,80 L0,60 C420,12 980,4 1440,34 L1440,80 Z' fill='%23ffffff'/%3E%3Cpath d='M0,60 C420,12 980,4 1440,34' fill='none' stroke='%23009344' stroke-width='3' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat;
 }
 @media (max-width: 600px) { html body.theme-card .hero::after { height: 44px; } html body.theme-card .hero { padding-bottom: 40px; } }
