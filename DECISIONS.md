@@ -15,6 +15,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
 | Photos | Shot list in `docs/photo-shot-list.md` (carotid scan, 1000px+ portrait of Dr. Olsen, and photos for upcoming pages). |
 | PEMF details | Owner (Dec 10): the $199 introductory offer stays (shown as a hero fact and in the cost FAQ); every new patient starts with the $99 exam. Still open: what the $199 includes (e.g. the first three 1-hour sessions?), and whether the Pulse XL Pro has an FDA clearance (the FDA database could not be reached from this session). |
+| Neurofeedback details | Confirm: typical number of sessions and session length; what "biofeedback" covers here (the page says body signals such as HRV, breathing and muscle tension); and whether the sensor-placement photo (from the Google Business Profile) was taken at the practice. |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
 | Ask Dr. Olsen (video or chat) | Owner idea (Dec 10): a video "ask" or chat with Dr. Olsen on service pages. If added, it can replace the hero photo on phones. |
 | Laser Therapy details | Built from the current page (30 seconds to a few minutes per area, low-level/cold laser). The other site draft says "Class IV Low Level Laser", "3 to 15 minutes" and "relief after 1 to 3 sessions"; none used until confirmed. Confirm: which laser (make and model) and whether it is FDA-cleared, typical visit length, a typical number of visits, and whether it is billed separately. Optional: two or three sentences in Dr. Olsen's own words on when he uses laser (a "Why Dr. Olsen recommends it" note), and a research source to link, in place of the other draft's Harvard/NASA/Navy badges. Photos are the owner's two profile picks at about 500px; full-size originals would be sharper. |
@@ -96,6 +97,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-10 · Neurofeedback & Biofeedback page.** Eighth service page, from the current page (sensors only read brain waves; the movie plays on the target pattern; Dr. Olsen certified; its condition list; "several studies show it can help with ADHD symptoms"). Hook: "Trouble focusing, anxious, or not sleeping well?" Dr. Olsen's HRV video in "What it is"; a sensor-placement photo under "How it works". Reviews: Linda A. (ADHD, calmer), Maria B. (Yelp; anxiety and panic), Shanda W. Left out from the other draft: "permanent", "highly effective for ADHD", "20 to 40 sessions", brain-wave jargon. Also fixed: Emily K.'s review on Spinal Traction is from Yelp, not Google.
 
 **2026-12-10 · PEMF: $199 introductory offer kept; always the $99 exam first.** Owner's answers. The offer shows as a hero fact ("$199 intro offer · For new PEMF patients") and in the cost FAQ; the referral FAQ says every new patient starts with the $99 exam.
 

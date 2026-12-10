@@ -98,7 +98,7 @@ export const traction: Service = {
     {
       quote: 'After my accident I was experiencing pain from my neck down to my lower back… after having seen Dr. Olsen for only three visits I was already feeling 85% better. After one month the full range of motion in my neck recovered.',
       name: 'Emily K.',
-      source: 'Google review',
+      source: 'Yelp review',
     },
     {
       quote: 'I’ve suffered with low back and sciatica pain for more than 10 years… We have been working together for about two months and his treatments have changed my life. The chronic pain that I’ve lived with for so long is almost gone and I am enjoying life again!',
