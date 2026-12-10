@@ -17,6 +17,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | PEMF intro offer | The current PEMF page advertises "Introductory Offer only $199". Confirm whether it carries over when the PEMF page is built. |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
 | Ask Dr. Olsen (video or chat) | Owner idea (Dec 10): a video "ask" or chat with Dr. Olsen on service pages. If added, it can replace the hero photo on phones. |
+| Laser Therapy details | Built from the current page (30 seconds to a few minutes per area, low-level/cold laser). Confirm: which laser, typical visit length, a typical number of visits, and whether it is billed separately. Needs a sharper laser photo (only a 600×400 copy exists). |
 
 ## Design
 
@@ -85,6 +86,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-10 · Laser Therapy page.** Fifth service page, from the current page's facts. Benefit-first hook; the old page's unsourced claims (Harvard, NASA, "70 countries", "one of the top in California") are dropped. No visit counts until Dr. Olsen confirms them. Reviews are pain and injury reviews (none mention laser by name). The "What it is" section has no photo until a real laser photo exists.
 
 **2026-12-10 · Root Cause Lab Testing: no "What testing can help you with".** It repeated the hero, "What is" and "When testing can help" ("normal" results three times). The page goes What is → Reviews → What we can test → How it works → When testing can help. `benefits` is now optional in the service template.
 

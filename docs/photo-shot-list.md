@@ -33,7 +33,7 @@ Photos the new site still needs, page by page. Check items off (and add the file
 | Chiropractic Care | Adjustment in progress | Have, low-res (~960px) |
 | Cranial Facial Release | Treatment in progress | Have, low-res |
 | PEMF | Patient on the PEMF mat or chair | Have, one 2448 × 3264 |
-| Laser / Red Light | Laser on a patient; red-light session | Have (red light 2048px) |
+| Laser / Red Light | Laser on a patient; red-light session | Red light: have (2048px). Laser: only a 600×400 web copy, used on the Laser Therapy hero; need the original or a new photo |
 | Biofeedback / Neurofeedback | Patient with the neurofeedback cap | Have (1536 × 2048) |
 | Brain Tap | Patient with the BrainTap headset | Have, low-res (787px) |
 | Spinal Traction | Patient on the traction table | Have (1800 × 1200) |
