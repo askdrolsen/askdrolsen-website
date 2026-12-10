@@ -45,7 +45,7 @@ export const shockwave: Service = {
     },
     note: {
       title: 'Short sessions, no downtime',
-      body: 'Each session takes 10–20 minutes. Many patients notice improvement within the first few sessions, and a typical plan is just 4–8 visits about a week apart. Results vary.',
+      body: 'Each session takes 10–20 minutes. Many patients notice improvement within the first few sessions, and a typical plan is just 4–8 visits about a week apart.',
     },
   },
   steps: {

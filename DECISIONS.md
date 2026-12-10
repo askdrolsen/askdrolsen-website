@@ -19,6 +19,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-10 · Qualifying words instead of a separate "results vary".** An expectation worded with a qualifier ("Many patients notice improvement…") already says results are not universal, so it needs no extra "Results vary" (owner). Testimonials keep "Individual results vary." beside them, and the footer keeps it too.
+
 **2026-12-10 · Shorter service pages on phones.** The owner found the Shockwave page too long on mobile and the review section too tall. Phones now get a short version first (details in DESIGN.md, Mobile): no hero lede, square hero photo, "Read more" in "What is…", 6 conditions with "Show all", a swipeable related row, and review cards sized to their own text. Desktop unchanged.
 
 **2026-12-10 · Pill buttons.** The owner preferred the rounded (pill) buttons from the modern refresh, so every button is a pill again, including the cyan "Schedule here" buttons. The rest of the original design stays.
