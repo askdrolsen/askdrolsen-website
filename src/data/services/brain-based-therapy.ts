@@ -39,7 +39,7 @@ export const brainBased: Service = {
     paragraphs: [
       'Brain-based therapy is a gentle, drug-free way to help your brain and nervous system work in balance again, and many patients find relief from headaches, dizziness, pain and poor sleep that other care has not touched. It is part of functional neurology: care that looks at how well your nervous system is working, not only at what shows on a scan.',
       'Your brain runs on a loop. The cerebellum sends signals to the left and right sides of the brain, which in turn help keep the brain stem calm and in check. Physical, chemical and emotional stress can weaken one part of that loop. When that happens, the brain stem can over-fire, and symptoms such as headaches, dizziness, pain, numbness or trouble sleeping can follow.',
-      'Because each side of the body is controlled by the opposite side of the brain, Dr. Olsen can target the part that needs support. He gives specific, gentle input to one side of the body: precise adjustments, hands-on work, and light, sound, smell, heat or eye-movement exercises, so the weaker area gets the stimulation it needs.',
+      'Dr. Olsen chooses each therapy from what your exam shows: precise adjustments, hands-on work, balance and eye-movement exercises, and light, sound, smell or heat. Some are given to one side of the body, because each side is controlled by the opposite side of the brain, so the area that needs support gets the right input.',
     ],
     image: {
       src: '/images/righteye-eye-tracking-station.webp',
@@ -60,7 +60,7 @@ export const brainBased: Service = {
     items: [
       { title: 'A detailed neurological exam', body: 'Your $99 first visit checks balance, eye movements, reflexes and coordination.' },
       { title: 'A plan for your brain', body: 'Dr. Olsen explains what he found in plain language.' },
-      { title: 'Gentle, targeted therapy', body: 'Precise input to one side of the body to help the opposite side of the brain.' },
+      { title: 'Gentle, targeted therapy', body: 'Therapies chosen for what your exam found, from precise adjustments to eye and balance exercises.' },
       { title: 'Each visit builds on the last', body: 'He re-checks as you go and adjusts the plan.' },
     ],
   },
