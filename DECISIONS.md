@@ -22,6 +22,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-10 · "How it works" moves below the conditions.** Owner's idea. Standard order is now What it is → Reviews → benefits → Conditions → How it works → $99 band: will it help, is it for me, how easy is it, book. It also stops the dark conditions section from sitting on the dark $99 band. The steps' own "Schedule your $99 exam" prompt is removed because the $99 band now follows directly.
+
 **2026-12-10 · Standard order: benefits right after the reviews.** Owner: move Shockwave's "Why patients choose shockwave first" up like Laser, and make it the standard. Every service page now goes What it is → Reviews → benefits → How it works → Conditions → $99 band (`lead: 'conditions'` swaps benefits and conditions; no page uses it now). Supersedes the Laser-only entry below.
 
 **2026-12-10 · Laser: benefits right after the reviews.** Owner: "How laser therapy helps you heal" should be higher. Treatment pages can now set `lead: 'benefits'`; Laser goes What it is → Reviews → How it helps → How a session works → Conditions.

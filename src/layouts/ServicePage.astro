@@ -18,9 +18,10 @@ import type { Service } from '../data/services/types';
 interface Props { service: Service }
 const { service: s } = Astro.props;
 const url = `https://www.askdrolsen.com/${s.slug}/`;
-// Section order (standard for every service page): right after the reviews comes the reader's reason
-// to care. Default `lead: 'benefits'`: reviews, benefits, steps, conditions (e.g. Laser, Shockwave,
-// Carotid). `lead: 'conditions'`: reviews, conditions, steps, benefits (no page uses it now).
+// Section order (standard for every service page): reviews, then the reader's reason to care, then
+// "is it for me", then "how easy it is" right before the $99 band. Default `lead: 'benefits'`:
+// reviews, benefits, conditions, steps. `lead: 'conditions'`: reviews, conditions, benefits, steps
+// (no page uses it now). Steps sit right above the $99 band, so they carry no booking prompt of their own.
 const order = s.lead === 'conditions' ? 'conditions-first' : 'benefits-first';
 
 const graph = [
@@ -115,12 +116,10 @@ const graph = [
 
   {order === 'benefits-first' && s.benefits && <ServiceBenefits {...s.benefits} />}
   {s.testMenu && <TestMenu {...s.testMenu} bg={s.benefits ? 'bg-sky' : 'bg-white'} />}
-  {order === 'conditions-first' && <ServiceConditions {...s.conditions} />}
-
-  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} cta bg="bg-alt" />
-
-  {order === 'benefits-first' && <ServiceConditions {...s.conditions} />}
+  <ServiceConditions {...s.conditions} />
   {order === 'conditions-first' && s.benefits && <ServiceBenefits {...s.benefits} />}
+
+  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg="bg-alt" />
 
   <OfferBand quote={s.offerQuote} />
 
