@@ -14,7 +14,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
 | Photos | Shot list in `docs/photo-shot-list.md` (carotid scan, 1000px+ portrait of Dr. Olsen, and photos for upcoming pages). |
-| PEMF intro offer | The current PEMF page advertises "Introductory Offer only $199". Confirm whether it carries over when the PEMF page is built. |
+| PEMF details | The PEMF page is built without the current page's "Introductory Offer only $199": confirm whether it carries over (and whether new patients can book PEMF directly or always start with the $99 exam). Also confirm whether the Pulse XL Pro has an FDA clearance, and for what; the current page's FDA history (1979 bone, 1987 edema, 2004 cervical fusion, 2011 depression) describes other devices, and the 2011 one was a different technology (TMS). |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
 | Ask Dr. Olsen (video or chat) | Owner idea (Dec 10): a video "ask" or chat with Dr. Olsen on service pages. If added, it can replace the hero photo on phones. |
 | Laser Therapy details | Built from the current page (30 seconds to a few minutes per area, low-level/cold laser). The other site draft says "Class IV Low Level Laser", "3 to 15 minutes" and "relief after 1 to 3 sessions"; none used until confirmed. Confirm: which laser (make and model) and whether it is FDA-cleared, typical visit length, a typical number of visits, and whether it is billed separately. Optional: two or three sentences in Dr. Olsen's own words on when he uses laser (a "Why Dr. Olsen recommends it" note), and a research source to link, in place of the other draft's Harvard/NASA/Navy badges. Photos are the owner's two profile picks at about 500px; full-size originals would be sharper. |
@@ -96,6 +96,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-10 · PEMF Therapy page.** Seventh service page, from the current page and its FAQ (Pulse XL Pro; table, chair, pads and paddles; fully clothed; 30/60/90-minute sessions; start with three 1-hour sessions within about 10 days; who should not have it; no referral; paid directly). Benefit-first hook: "Worn down by pain, fatigue or a slow recovery?" Left out: "recharge every cell", cell "voltage" claims, NASA, toxin claims, and the FDA history as written. Reviews: Shawn D. and hkymom46 (both mention PEMF), Scott M. (energy). Photos from the Google Business Profile export: Dr. Olsen with a patient in the PEMF chair (hero), and the PEMF room.
 
 **2026-12-10 · Laser claims fact-checked.** A research check of the other site draft's laser claims (PubMed/PMC reviews, FDA 510(k) records, NASA, MGH):
 - The Harvard/NASA/US Navy/pro-sports "used by" badges imply endorsement and are overstated (research only, mostly early LED work); "70 countries" has no source. Don't use any of them.

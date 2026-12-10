@@ -62,6 +62,8 @@ Used so far:
 | `shockwave-shoulder-treatment.webp` | profile photo `media-CIABIhADydVgTAiII2gG34cABem2` | 960 × 1139 | Shockwave "What it is" (uncropped) |
 | `laser-therapy-head-red-light.webp` | profile photo `media-CIABIhADycKzkCXwvmgGygoACUgw` (owner pick) | 494 × 468 | Laser Therapy hero (uncropped; low-res, a larger original would be sharper) |
 | `laser-therapy-body-heads.webp` | profile photo `media-CIABIhADycKzkCXwvmgGyg4ADyEx` (owner pick) | 508 × 490 | Laser Therapy "What it is" (uncropped; low-res) |
+| `pemf-chair-dr-olsen.webp` | profile photo `media-CIABIhAGbwNQVC_VJmgH6A8ACpnU` (2448 × 3264) | 960 × 1280 | PEMF hero (uncropped 3:4) |
+| `pemf-therapy-room.webp` | profile photo `media-CIHM0ogKEICAgIC827mkXQ` (4032 × 3024) | 1200 × 900 | PEMF "What it is" |
 
 Rejected by the owner for the Shockwave hero: `media-CIABIhCQyYcFErm5sREm3eRUMoED` (Dr. Olsen beside the Shock Wave machine, "an odd photo") and `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` (Dr. Olsen hunched over the handpiece; "a weird photo").
 
