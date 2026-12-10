@@ -34,8 +34,8 @@ export const stressResponseEvaluation: Service = {
     eyebrow: 'What it is',
     title: 'What is a Stress Response Evaluation?',
     paragraphs: [
-      'Think about what should happen to your heart rate, breathing and muscle tension if a fire alarm went off right now. Then think about what should happen as you lie down for a nap. Ideally, your nervous system ramps up to meet the stress, then settles back down so you can rest and recover.',
-      'For many people, it doesn’t work that smoothly. Years of dealing with stress can leave the nervous system stuck in “fight or flight” mode, or stuck in a low, under-responsive state. At OC Integrative Health, the Stress Response Evaluation helps Dr. Olsen see how your system is actually responding, so your care plan fits the way your body works.',
+      'The Stress Response Evaluation shows how your nervous system handles stress and how well it recovers, so your care plan can target exactly where you’re getting stuck. Ideally, your system ramps up to meet a stress, then settles back down so you can rest.',
+      'Think about what should happen to your heart rate, breathing and muscle tension if a fire alarm went off, and then as you lie down for a nap. For many people it doesn’t work that smoothly. Years of stress can leave the nervous system stuck in “fight or flight,” or stuck in a low, under-responsive state.',
     ],
     video: {
       youtubeId: 'yfNNUbFUQAA',
@@ -43,8 +43,8 @@ export const stressResponseEvaluation: Service = {
       thumbnail: { src: '/images/video-stress-response-evaluation.webp', width: 640, height: 424 }, // the video's own YouTube thumbnail, letterbox removed
     },
     note: {
-      title: 'What this evaluation is and isn’t',
-      body: 'The Stress Response Evaluation measures how your nervous system responds to stress and recovers from it. It doesn’t diagnose a disease on its own. Dr. Olsen interprets your results alongside your history, exam and other findings to build a plan that fits you.',
+      title: 'Objective measurements, not guesswork',
+      body: 'Seven areas of brain and nervous system function, measured during a mild stress challenge and during recovery, with painless sensors and no needles. Dr. Olsen reads your results alongside your history and exam to build a plan that fits you.',
     },
   },
   steps: {

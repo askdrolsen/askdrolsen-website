@@ -36,7 +36,7 @@ export const carotidUltrasound: Service = {
     eyebrow: 'What it is',
     title: 'What is carotid intima media thickness testing?',
     paragraphs: [
-      'Carotid Intima Media Thickness (CIMT) is a non-invasive ultrasound test that measures the thickness of the inner lining of your carotid arteries — the major blood vessels in your neck that supply blood to your brain.',
+      'A CIMT scan can show plaque building up in your arteries before it causes symptoms, so you can act while prevention matters most. It’s a painless, non-invasive ultrasound that measures the inner lining of your carotid arteries, the major blood vessels in your neck that supply blood to your brain.',
       'Thickening of that lining is one of the earliest signs of atherosclerosis (plaque buildup). CIMT testing helps identify those changes early, giving a clear picture of your cardiovascular disease risk.',
       'At OC Integrative Health, your results aren’t just a number on a page. Dr. Olsen uses them to guide a personalized prevention strategy — nutrition, lifestyle and targeted support — and to track your progress over time.',
     ],
@@ -49,8 +49,8 @@ export const carotidUltrasound: Service = {
     },
     imageCaption: 'A real CIMT scan. The dark band is blood flowing through the carotid artery; the bright lines above and below it are the artery walls the test measures.',
     note: {
-      title: 'Performed with VasoLabs',
-      body: 'Your scan is completed using specialized software to precisely measure the arterial wall and compare it against age- and gender-matched healthy standards.',
+      title: 'Quick, precise and painless',
+      body: 'The scan takes 5–10 minutes, with no needles, radiation or fasting. Specialized VasoLabs software measures your artery walls precisely and compares them with healthy standards for your age and gender.',
     },
   },
   steps: {
