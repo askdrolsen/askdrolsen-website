@@ -14,7 +14,7 @@ const {
 } = Astro.props;
 const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
 ---
-<section class:list={['section', bg]}>
+<section class:list={['section', 'reviews-sec', bg]}>
   <div class="wrap">
     <p class="eyebrow">{eyebrow}</p>
     <h2 class="h2 reviews-h">{title}</h2>
@@ -47,7 +47,9 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
 </section>
 
 <style>
-  .reviews-h { margin-bottom: clamp(28px, 4vw, 44px); }
+  /* A compact proof section: tighter padding and a smaller heading than other sections */
+  .reviews-sec { padding-block: clamp(44px, 5vw, 72px); }
+  .reviews-h { font-size: clamp(26px, 2.8vw, 36px); margin-bottom: clamp(20px, 2.5vw, 30px); }
   .reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 28px; }
   .reviews.single { max-width: 760px; }
   .review {
@@ -62,7 +64,7 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
   .who { display: flex; flex-direction: column; line-height: 1.35; }
   .name { font-weight: 700; font-size: 15.5px; color: var(--navy-900); }
   .src { font-size: 13.5px; color: var(--ink-muted); }
-  .reviews-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 24px; font-size: 13.5px; color: var(--ink-muted); }
+  .reviews-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 18px; font-size: 13.5px; color: var(--ink-muted); }
   @media (max-width: 600px) {
     .review { padding: 20px 20px 18px; gap: 10px; }
     .review blockquote { font-size: 16.5px; line-height: 1.5; }
