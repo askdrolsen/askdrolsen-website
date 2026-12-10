@@ -14,7 +14,7 @@ export const laser: Service = {
   },
   hero: {
     h1: 'Laser Therapy in Lake Forest, CA',
-    hook: 'Sore joints, an injury that’s slow to heal, or pain that keeps coming back? Laser therapy helps your body calm inflammation and repair damaged tissue, without pills, needles or downtime.',
+    hook: 'Sore joints, an injury that’s slow to heal, or pain that keeps coming back? Laser therapy can help calm inflammation and ease pain while your body heals, without pills, needles or downtime.',
     lede:
       'Low-level laser therapy uses gentle light energy to help injured tissue repair itself. Dr. Olsen makes it one part of a single, coordinated plan, alongside chiropractic care, shockwave, PEMF and nutrition when your case calls for it.',
     image: {
@@ -35,9 +35,9 @@ export const laser: Service = {
     eyebrow: 'What it is',
     title: 'What is laser therapy?',
     paragraphs: [
-      'Laser therapy is a gentle, painless way to help your body heal faster, and many patients find it eases pain and inflammation that rest and medication haven’t fixed. Specific wavelengths of light pass through the skin into the injured area, where your cells use that energy to repair.',
+      'Laser therapy is a gentle, non-invasive way to support healing, and many patients find it eases pain and inflammation that rest and medication haven’t fixed. Specific wavelengths of light pass through the skin into the injured area, where your cells absorb the light energy.',
       'It is also called low-level laser therapy (LLLT), cold laser or photobiomodulation. When cells absorb the light, it sets off a chain of events that helps calm inflammation, ease pain and support damaged nerves and soft tissue as they recover.',
-      'For stubborn injuries, Dr. Olsen often pairs laser with shockwave therapy. Laser gives injured cells the energy to repair, while shockwave works on the scar tissue and calcification that keep pain stuck. Together with chiropractic care and nutrition, the tissue heals and the reason it was injured gets addressed too.',
+      'For stubborn injuries, Dr. Olsen often pairs laser with shockwave therapy. Laser helps calm pain and inflammation, while shockwave restarts the healing response in tissue that has stalled. Together with chiropractic care and nutrition, the tissue heals and the reason it was injured gets addressed too.',
     ],
     image: {
       src: '/images/laser-therapy-body-heads.webp',
@@ -80,11 +80,11 @@ export const laser: Service = {
   benefits: {
     eyebrow: 'How it helps',
     title: 'How laser therapy helps you heal',
-    intro: 'Injured cells absorb the light and use it as energy to repair. That helps in four ways:',
+    intro: 'Injured cells absorb the light energy. Research suggests that can help in four ways:',
     items: [
       { title: 'Calms inflammation', body: 'Helps bring down swelling and inflammation, so the area hurts less and can start to heal.' },
-      { title: 'Eases pain, including nerve pain', body: 'Helps quiet irritated nerves and pain signals, without medication.' },
-      { title: 'Rebuilds damaged tissue', body: 'Supports the repair of tendons, ligaments and muscle, so you heal instead of just feeling better for a day.' },
+      { title: 'Eases pain', body: 'Can help calm irritated nerves and pain signals, without medication.' },
+      { title: 'Supports healing', body: 'Stimulates the cells involved in repairing tendons, ligaments and muscle, alongside the rest of your care.' },
       { title: 'Improves blood flow', body: 'More circulation brings oxygen and nutrients to the injured area, which helps recovery along.' },
     ],
   },
@@ -123,7 +123,7 @@ export const laser: Service = {
     title: 'Common questions about laser therapy',
     items: [
       { q: 'Does laser therapy hurt?', a: 'No. Most people feel nothing at all, or a gentle warmth over the area. It is a low-level (“cold”) laser, so it does not cut or burn the skin.' },
-      { q: 'How does laser therapy work?', a: 'Specific wavelengths of red and near-infrared light pass through the skin into the injured area. Your cells absorb that light in their mitochondria, the part of the cell that makes energy, and use it to power repair. That is why laser can help calm inflammation, ease pain and support healing tissue. The approach is called photobiomodulation, and it has been studied for decades.' },
+      { q: 'How does laser therapy work?', a: 'Specific wavelengths of red and near-infrared light pass through the skin into the injured area. Research suggests your cells absorb that light in their mitochondria, the part of the cell that makes energy, which may support repair. Clinically, laser can help calm inflammation, ease pain and increase local circulation. The approach is called photobiomodulation, and it has been studied for decades, with the strongest evidence for short-term pain relief in conditions such as knee arthritis.' },
       { q: 'How long does it take?', a: 'The laser is held over each area for anywhere from 30 seconds to a few minutes, depending on the injury and how many areas we treat. It is often done in the same visit as your other care.' },
       { q: 'How many sessions will I need?', a: 'It depends on the injury and how long you have had it. Recent injuries usually need fewer visits than long-standing ones. Dr. Olsen will give you a specific recommendation after your evaluation, and he will not stretch treatment out longer than your case calls for.' },
       { q: 'Is it safe?', a: 'Low-level laser therapy is non-invasive and well tolerated. It is not used over the eyes, and we review your full health history first, including pregnancy, cancer history and medications that make you sensitive to light.' },

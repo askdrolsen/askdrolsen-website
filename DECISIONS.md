@@ -95,6 +95,15 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-10 · Laser claims fact-checked.** A research check of the other site draft's laser claims (PubMed/PMC reviews, FDA 510(k) records, NASA, MGH):
+- The Harvard/NASA/US Navy/pro-sports "used by" badges imply endorsement and are overstated (research only, mostly early LED work); "70 countries" has no source. Don't use any of them.
+- The mechanism claims (ATP, fibroblasts, new blood vessels) rest mostly on cell and animal studies.
+- "Highly effective for neuropathy" is not supported; the best human evidence is short-term pain relief for knee arthritis, neck pain and plantar fasciitis.
+- "Class IV low level laser" contradicts itself; "1 to 3 sessions" has no support.
+- Laser devices are FDA-*cleared* (not approved), usually for temporary relief of minor muscle and joint pain and increased local circulation. Quote the clinic's own device indications once known.
+
+Our pages were softened to match: Laser's hook, "What is", "How it helps" ("Rebuilds damaged tissue" became "Supports healing"; "including nerve pain" dropped) and the how-it-works FAQ. Shockwave's "break down adhesions and calcification" became "break down calcium deposits in tendons" (the shockwave evidence is for calcific tendinitis).
+
 **2026-12-10 · Spinal Traction Therapy page.** Sixth service page, from the current page's facts with benefit-first copy ("…so you can move and sleep without pain, and without surgery"). Reviews: Shawn D. (bulging discs, numbness gone), Robbie W. (10 years of back pain and sciatica), Steve R. (pinched nerve in the neck), quoted verbatim. Shivanayaki S.'s disc review is not used: she says she had not had traction yet. Not used from the other draft: "draws herniated disc material back into place", "16 structural issues", session length.
 
 **2026-12-10 · Laser: "How does laser therapy work?" FAQ.** The other site draft has a full "cellular level" section in jargon (cytochrome c oxidase, C-fiber nociceptors). One plain-language FAQ answer covers the science instead. Its "trusted worldwide" badges (Harvard, NASA, US Navy, pro sports) are not used: unsourced, and they imply endorsement.
