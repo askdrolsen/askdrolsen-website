@@ -59,11 +59,11 @@ const { eyebrow, title, intro, items, groups, note, disclaimer } = Astro.props;
   .on-dark-p { color: var(--on-dark); font-size: clamp(17px, 1.4vw, 19px); }
   .cond-grid {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-    gap: 12px; margin: 0; padding: 0; list-style: none;
+    gap: 0 var(--space-columns); margin: 0; padding: 0; list-style: none;
   }
-  /* Rounded rows with a check in a green circle */
-  .cond-grid li { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: var(--radius-row); background: rgba(255, 255, 255, 0.05); font-size: 17px; line-height: 1.4; color: #fff; }
-  .cond-grid svg { flex: none; width: 24px; height: 24px; padding: 5px; border-radius: 50%; background: var(--accent-dot); color: #fff; }
+  /* Rows with a divider under each item (not filled tiles), so a short last row leaves no empty block. */
+  .cond-grid li { display: flex; align-items: center; gap: 14px; padding: 16px 4px; border-bottom: 1px solid var(--on-dark-divider); font-size: 17px; line-height: 1.4; color: #fff; }
+  .cond-grid svg { flex: none; color: var(--cyan-300); }
   .cond-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px var(--space-columns); }
   .cond-group-title { margin-bottom: 16px; font-family: var(--font-serif); font-weight: 500; font-size: 22px; color: #fff; }
   .cond-grid--one { grid-template-columns: 1fr !important; }
@@ -71,6 +71,6 @@ const { eyebrow, title, intro, items, groups, note, disclaimer } = Astro.props;
   .cond-disclaimer { margin-top: 10px; color: var(--on-dark-muted); font-size: 14px; }
   .cond-note a { color: var(--cyan-300); font-weight: 700; text-decoration: none; white-space: nowrap; }
   @media (max-width: 600px) {
-    .cond-grid li { padding: 12px 14px; font-size: 16px; }
+    .cond-grid li { padding: 14px 2px; font-size: 16px; }
   }
 </style>

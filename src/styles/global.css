@@ -53,17 +53,13 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
 /* ---------- Type ---------- */
 .eyebrow {
   margin: 0 0 var(--space-gap-sm);
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  font-size: 15px;
-  letter-spacing: 0.02em;
+  font-size: 13px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
   font-weight: 700;
   line-height: 1.5;
   color: var(--teal-600);
 }
-/* A small dot in the logo's green before every section label */
-.eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent-dot); flex: none; }
 .on-dark .eyebrow, .bg-slate .eyebrow, .bg-offer .eyebrow { color: var(--cyan-300); }
 .h1 {
   font-family: var(--font-display);
@@ -103,7 +99,7 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
   cursor: pointer;
   border: 0;
 }
-.btn--primary { background: var(--blue-700); color: #fff; min-height: 52px; padding-inline: 28px; }
+.btn--primary { background: var(--blue-700); color: #fff; min-height: 52px; }
 .btn--primary:hover { background: var(--blue-800); color: #fff; }
 .btn--outline {
   background: transparent; color: var(--ink-strong); min-height: 52px;
@@ -115,9 +111,11 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
 .btn--cta {
   background: var(--cyan-500);
   color: var(--cyan-ink);
-  border-radius: var(--radius-btn);
-  font-weight: 700;
-  font-size: 17px;
+  border-radius: var(--radius-none);
+  font-weight: 900;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-size: 15px;
   padding: 18px 36px;
   min-height: 56px;
 }
@@ -125,8 +123,10 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
 
 .link-caps {
   display: inline-block;
-  font-weight: 700;
-  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-size: 14px;
   text-decoration: none;
 }
 
