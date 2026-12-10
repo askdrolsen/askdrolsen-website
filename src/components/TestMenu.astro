@@ -7,10 +7,11 @@ interface Props {
   intro?: string;
   items: { title: string; body: string }[];
   note?: string;
+  bg?: 'bg-sky' | 'bg-white';
 }
-const { eyebrow, title, intro, items, note } = Astro.props;
+const { eyebrow, title, intro, items, note, bg = 'bg-sky' } = Astro.props;
 ---
-<section class="section bg-sky">
+<section class:list={['section', bg]}>
   <div class="wrap">
     <p class="eyebrow">{eyebrow}</p>
     <h2 class="h2 tm-h">{title}</h2>
@@ -32,6 +33,8 @@ const { eyebrow, title, intro, items, note } = Astro.props;
 
 <style>
   .tm-h { max-width: 22em; }
+  /* on white, the cards take the sky tint so they still read as cards */
+  .bg-white .tm-grid li { background: var(--sky-50); border-color: var(--sky-200); }
   .tm-intro { max-width: 40em; margin: -8px 0 clamp(28px, 4vw, 40px); }
   .tm-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
   .tm-grid li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 20px 22px; }

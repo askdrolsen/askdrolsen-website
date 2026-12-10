@@ -114,7 +114,7 @@ const graph = [
   <Reviews reviews={s.reviews} bg="bg-sky" />
 
   {order === 'test-benefits' && s.benefits && <ServiceBenefits {...s.benefits} />}
-  {s.testMenu && <TestMenu {...s.testMenu} />}
+  {s.testMenu && <TestMenu {...s.testMenu} bg={s.benefits ? 'bg-sky' : 'bg-white'} />}
   {order === 'test-conditions' && <ServiceConditions {...s.conditions} />}
 
   <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} cta bg={order === 'therapy' ? 'bg-white' : 'bg-alt'} />
