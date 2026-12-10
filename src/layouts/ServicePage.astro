@@ -56,9 +56,20 @@ const graph = [
           {s.hero.facts.map((f) => <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>{f.value}</li>)}
         </ul>
       </div>
-      <figure class:list={['hero-img', { portrait: s.hero.image.height > s.hero.image.width }]}>
-        <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} style={[s.hero.image.position && `object-position: ${s.hero.image.position}`, s.hero.image.ratio && `aspect-ratio: ${s.hero.image.ratio}`].filter(Boolean).join('; ') || undefined} fetchpriority="high" />
-      </figure>
+      {s.hero.feature ? (
+        <figure class="hero-quote">
+          {s.hero.feature.label && <p class="hq-label">{s.hero.feature.label}</p>}
+          <div class="hq-stars" role="img" aria-label="Rated 5 out of 5 stars">
+            {[0, 1, 2, 3, 4].map(() => <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg>)}
+          </div>
+          <blockquote>“{s.hero.feature.quote}”</blockquote>
+          <figcaption><strong>{s.hero.feature.name}</strong> · {s.hero.feature.source}<span class="hq-vary">Individual results vary.</span></figcaption>
+        </figure>
+      ) : (
+        <figure class:list={['hero-img', { portrait: s.hero.image.height > s.hero.image.width }]}>
+          <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} style={[s.hero.image.position && `object-position: ${s.hero.image.position}`, s.hero.image.ratio && `aspect-ratio: ${s.hero.image.ratio}`].filter(Boolean).join('; ') || undefined} fetchpriority="high" />
+        </figure>
+      )}
     </div>
     <div class="wrap wrap--wide">
       <dl class="facts">
@@ -236,6 +247,15 @@ const graph = [
   /* Portrait hero photos: never cropped. Narrower on desktop so they don't tower
      over the text, and smaller still on phones so the quick facts stay near the top. */
   .hero-img.portrait { max-width: 360px; align-self: center; }
+  /* Featured review in place of the hero photo (hero.feature) */
+  .hero-quote { margin: 0; justify-self: end; align-self: center; width: 100%; max-width: 420px; background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); padding: clamp(24px, 3vw, 34px); border-top: 4px solid var(--blue-600); }
+  .hq-label { font-size: 12.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal-700); margin-bottom: 10px; }
+  .hq-stars { display: flex; gap: 3px; color: var(--star); margin-bottom: 14px; }
+  .hero-quote blockquote { margin: 0; font-family: var(--font-serif); font-size: clamp(18px, 1.6vw, 20.5px); line-height: 1.5; color: var(--navy-900); }
+  .hero-quote figcaption { margin-top: 18px; font-size: 14.5px; color: var(--ink-3); }
+  .hero-quote figcaption strong { color: var(--navy-900); }
+  .hq-vary { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-muted); }
+  @media (max-width: 951px) { .hero-quote { justify-self: stretch; max-width: 560px; } }
   @media (max-width: 951px) { .hero-img.portrait { max-width: 280px; justify-self: center; } }
   .facts {
     display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px;
@@ -323,7 +343,7 @@ const graph = [
     .hero .lede { display: none; }
     /* Phones: the four facts become one compact line under the rating; the blocks are hidden */
     .facts { display: none; }
-    .hero-img { margin-bottom: clamp(36px, 8vw, 48px); }
+    .hero-img, .hero-quote { margin-bottom: clamp(36px, 8vw, 48px); }
     .facts-line { display: flex; }
     .hero-img.portrait { max-width: 250px; }
     /* Pages with a video: on phones the video carries "What is…", so the note is hidden */

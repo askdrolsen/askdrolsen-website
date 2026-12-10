@@ -19,6 +19,7 @@ export type Service = {
     lede: string;
     image: Img;
     facts: { value: string; label: string }[]; // up to 4 quick facts
+    feature?: Review & { label?: string }; // a standout review shown in the hero instead of the photo (the photo then goes to `about.image`)
   };
   about: {
     eyebrow: string;

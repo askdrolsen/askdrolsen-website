@@ -30,6 +30,13 @@ export const traction: Service = {
       { value: 'Neck & back', label: 'Cervical and lumbar traction' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
+    // Owner (Dec 10): lead with this review; the photo moves to "What it is".
+    feature: {
+      label: 'A patient’s story',
+      quote: 'They saw I had bulging discs from L2-3-4-5-6 with Stenosis, also I had numbness in my foot calf & thigh for 56 weeks, so I went to Dr Olsen, he was able to mend me back to health… & got all the feeling back in all 3 areas that was numb, my Dr’s were shocked.',
+      name: 'Shawn D.',
+      source: 'Google review',
+    },
   },
   about: {
     eyebrow: 'What it is',
@@ -39,6 +46,13 @@ export const traction: Service = {
       'With age, injury or years of sitting and lifting, the discs between your vertebrae can bulge, herniate or wear down. That can press on nearby nerves and cause pain, stiffness, and numbness or tingling down an arm or leg. Traction is designed to relieve that pressure and let water, oxygen and nutrients back into the discs so they can heal.',
       'At OC Integrative Health, Dr. Olsen combines traction with chiropractic care, laser, PEMF, exercises and nutrition, so your spine gets relief now and the support to stay that way.',
     ],
+    image: {
+      src: '/images/library/spinal-traction-session.webp',
+      alt: 'A patient relaxing during cervical spinal traction at OC Integrative Health in Lake Forest, CA',
+      width: 1200,
+      height: 1357,
+      ratio: '1200 / 1357', // uncropped portrait
+    },
     note: {
       title: 'Relaxing, not intimidating',
       body: 'You lie comfortably on a padded table while it gently stretches and releases. Most people feel taller and looser afterward, and some even doze off.',
@@ -82,8 +96,8 @@ export const traction: Service = {
   },
   reviews: [
     {
-      quote: 'They saw I had bulging discs from L2-3-4-5-6 with Stenosis, also I had numbness in my foot calf & thigh for 56 weeks, so I went to Dr Olsen, he was able to mend me back to health… & got all the feeling back in all 3 areas that was numb, my Dr’s were shocked.',
-      name: 'Shawn D.',
+      quote: 'After my accident I was experiencing pain from my neck down to my lower back… after having seen Dr. Olsen for only three visits I was already feeling 85% better. After one month the full range of motion in my neck recovered.',
+      name: 'Emily K.',
       source: 'Google review',
     },
     {
