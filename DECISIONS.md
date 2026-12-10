@@ -84,6 +84,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-10 · Stress Response Evaluation: lead with what it helps with.** The owner, reading as a patient, couldn't tell why to get the evaluation. New hook (owner's wording) and a "What it can help you with" section right after the reviews: understand why you feel this way, know which way you're stuck (on or low), a plan built on your results. The seven measurements stay in the FAQ. Open: whether patients retest to track progress (would add a fourth point), and what typically follows for "stuck on" versus "stuck low".
+
 **2026-12-09 · Stress Response Evaluation copy review (copywriting-kit).** "Who it can help" (wired but tired, poor sleep, focus…) now comes right after the reviews and the seven technical measurements after "How it works" (`lead: 'conditions'`), so readers learn it is for them before reading about skin conductance. The hero no longer repeats "so your care plan fits the way your body works" (kept in "What it is"). "Reflect arousal" became "reflect how activated your stress response is"; "upper trapezius" became "shoulder and upper-back muscles". Mascha V.'s quote is trimmed so it no longer advertises BrainTap.
 
 **2026-12-09 · Stress Response Evaluation is booked through the $99 exam.** Confirmed by the owner. The FAQ now says to start with the $99 New Patient Consultation & Exam, "a comprehensive evaluation" (the owner's word; no session length is given). Cost and insurance are not mentioned.

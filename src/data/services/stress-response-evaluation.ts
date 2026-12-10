@@ -6,7 +6,7 @@ export const stressResponseEvaluation: Service = {
   slug: 'stress-response-evaluation',
   name: 'Stress Response Evaluation',
   kind: 'test',
-  lead: 'conditions', // "Who it can help" before the technical measurements
+  lead: 'benefits', // "What it can help you with" right after the reviews
   meta: {
     title: 'Stress Response Evaluation in Lake Forest, CA | OC Integrative Health',
     description:
@@ -14,7 +14,7 @@ export const stressResponseEvaluation: Service = {
   },
   hero: {
     h1: 'Stress Response Evaluation in Lake Forest, CA',
-    hook: 'Wired but tired, or can’t switch off? See how your brain and nervous system handle stress, and how well they recover.',
+    hook: 'Anxious, can’t sleep, or tired all the time? Find out why your body is stuck in stress, and what will actually help.',
     lede:
       'The Stress Response Evaluation takes objective measurements of seven areas of brain and nervous system function, during a mild stress challenge and during recovery.',
     image: {
@@ -81,19 +81,16 @@ export const stressResponseEvaluation: Service = {
     ],
     note: 'Not sure whether it fits? Call or text the office.',
   },
-  // On test pages this "why" slot comes right after the reviews: here it lists what is measured.
+  // On test pages this "why" slot comes right after the reviews (lead: 'benefits'): what the patient gets out of it.
+  // The seven measurements are listed in the FAQ ("What does it measure?").
   benefits: {
-    eyebrow: 'What it measures',
-    title: 'What the evaluation looks at',
-    intro: 'Objective measurements of seven areas of brain and nervous system function, both during a stress challenge and during recovery.',
+    eyebrow: 'Why get evaluated',
+    title: 'What it can help you with',
+    intro: 'Seven objective measurements of how your brain and nervous system handle stress and recover, turned into a plan.',
     items: [
-      { title: 'Brain wave patterns (EEG)', body: 'How your brain’s electrical activity shifts under stress and at rest.' },
-      { title: 'Heart rate variability', body: 'How flexibly your nervous system adapts and recovers.' },
-      { title: 'Heart rate', body: 'How strongly your heart responds to stress.' },
-      { title: 'Breathing rate', body: 'Whether your breathing speeds up and settles back down.' },
-      { title: 'Hand temperature', body: 'Changes in blood flow tied to your stress response.' },
-      { title: 'Skin conductance', body: 'Small changes in sweat activity that reflect how activated your stress response is.' },
-      { title: 'Shoulder muscle tension (sEMG)', body: 'How much tension your shoulder and upper-back muscles hold.' },
+      { title: 'Understand why you feel this way', body: 'Instead of guessing, you see how your nervous system actually reacts to stress and whether it settles back down. For many people it’s the first real explanation for feeling wired, exhausted or unable to switch off.' },
+      { title: 'Know which way you’re stuck', body: 'Some people are stuck “on,” in fight-or-flight. Others are stuck low, worn down and under-responsive. They can feel similar but need different care, and the evaluation shows which one fits you.' },
+      { title: 'A plan built on your results', body: 'Dr. Olsen uses your results to choose what will help, such as biofeedback, neurofeedback or brain-based therapy, instead of a one-size-fits-all stress plan.' },
     ],
   },
   reviews: [
