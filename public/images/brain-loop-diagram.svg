@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="590" viewBox="0 0 640 590" role="img" aria-label="Diagram of the brain loop. In balance: the cerebellum sends strong signals to the left and right brain, which keep the brain stem calm. Out of balance: a weak signal from the cerebellum means less calming input, and the brain stem over-fires, which can show up as headaches, dizziness, pain or poor sleep.">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1c2b33" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arT" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0a6d9c"/></marker>
+    <marker id="arA" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c27c00"/></marker>
+  </defs>
+
+  <circle cx="560" cy="70" r="80" fill="#d3e8ef"/>
+  <circle cx="70" cy="530" r="50" fill="#e3f2f7"/>
+
+  <g filter="url(#sh)"><rect x="24" y="30" width="592" height="532" rx="22" fill="#ffffff"/></g>
+  <rect x="24" y="30" width="592" height="62" rx="22" fill="#0a6d9c"/>
+  <rect x="24" y="70" width="592" height="22" fill="#0a6d9c"/>
+  <text x="56" y="69" font-family="Lato, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">Your brain loop</text>
+
+  <line x1="320" y1="116" x2="320" y2="450" stroke="#e3edf1" stroke-width="2"/>
+
+  <g font-family="Lato, 'Helvetica Neue', Arial, sans-serif">
+    <!-- In balance -->
+    <circle cx="62" cy="128" r="7" fill="#38a868"/>
+    <text x="76" y="134" font-size="21" font-weight="700" fill="#1c2b33">In balance</text>
+
+    <line x1="112" y1="322" x2="156" y2="254" stroke="#0a6d9c" stroke-width="5" stroke-linecap="round" marker-end="url(#arT)"/>
+    <line x1="200" y1="254" x2="243" y2="320" stroke="#0a6d9c" stroke-width="5" stroke-linecap="round" marker-end="url(#arT)"/>
+
+    <circle cx="178" cy="222" r="34" fill="#e3f2f7" stroke="#0a6d9c" stroke-width="3"/>
+    <path d="M178 202v40" stroke="#0a6d9c" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="178" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2b33">Left &amp; right brain</text>
+
+    <circle cx="96" cy="350" r="30" fill="#e3f2f7" stroke="#0a6d9c" stroke-width="3"/>
+    <text x="96" y="406" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2b33">Cerebellum</text>
+
+    <circle cx="260" cy="350" r="30" fill="#e8f6ee" stroke="#38a868" stroke-width="3"/>
+    <text x="260" y="356" text-anchor="middle" font-size="15" font-weight="700" fill="#2b7d4f">calm</text>
+    <text x="260" y="406" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2b33">Brain stem</text>
+
+    <text x="178" y="444" text-anchor="middle" font-size="17" fill="#4a5a62">Strong signals keep</text>
+    <text x="178" y="466" text-anchor="middle" font-size="17" fill="#4a5a62">the brain stem in check</text>
+
+    <!-- Out of balance -->
+    <circle cx="350" cy="128" r="7" fill="#c27c00"/>
+    <text x="364" y="134" font-size="21" font-weight="700" fill="#1c2b33">Out of balance</text>
+
+    <line x1="400" y1="322" x2="444" y2="254" stroke="#c27c00" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8" marker-end="url(#arA)"/>
+    <line x1="488" y1="254" x2="531" y2="320" stroke="#c27c00" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8" marker-end="url(#arA)"/>
+
+    <circle cx="466" cy="222" r="34" fill="#f7f9fa" stroke="#9fb3bc" stroke-width="3"/>
+    <path d="M466 202v40" stroke="#9fb3bc" stroke-width="2" stroke-dasharray="3 4"/>
+    <text x="466" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2b33">Left &amp; right brain</text>
+
+    <circle cx="384" cy="350" r="30" fill="#f7f9fa" stroke="#9fb3bc" stroke-width="3"/>
+    <text x="384" y="406" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2b33">Cerebellum</text>
+
+    <!-- over-firing brain stem -->
+    <g stroke="#c27c00" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M552 310l5-12M580 336l12-5M582 366l12 4M522 318l-9-9"/>
+    </g>
+    <circle cx="548" cy="350" r="30" fill="#fdf2e0" stroke="#c27c00" stroke-width="3"/>
+    <text x="548" y="347" text-anchor="middle" font-size="14" font-weight="700" fill="#8a5700">over-</text>
+    <text x="548" y="361" text-anchor="middle" font-size="14" font-weight="700" fill="#8a5700">firing</text>
+    <text x="548" y="406" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2b33">Brain stem</text>
+
+    <text x="466" y="444" text-anchor="middle" font-size="17" fill="#4a5a62">A weak signal means less</text>
+    <text x="466" y="466" text-anchor="middle" font-size="17" fill="#4a5a62">calming, so it over-fires</text>
+
+    <!-- symptoms -->
+    <g font-size="17" font-weight="700" fill="#8a5700"><rect x="100" y="508" width="118" height="34" rx="17" fill="#fdf2e0"/><text x="159" y="531" text-anchor="middle">Headaches</text><rect x="228" y="508" width="108" height="34" rx="17" fill="#fdf2e0"/><text x="282" y="531" text-anchor="middle">Dizziness</text><rect x="346" y="508" width="70" height="34" rx="17" fill="#fdf2e0"/><text x="381" y="531" text-anchor="middle">Pain</text><rect x="426" y="508" width="114" height="34" rx="17" fill="#fdf2e0"/><text x="483" y="531" text-anchor="middle">Poor sleep</text></g>
+    <text x="320" y="497" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1.5" fill="#00768b">CAN SHOW UP AS</text>
+    
+  </g>
+</svg>

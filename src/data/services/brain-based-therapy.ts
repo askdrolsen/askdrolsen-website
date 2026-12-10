@@ -20,11 +20,11 @@ export const brainBased: Service = {
     lede:
       'Your brain controls everything your body does. When parts of it are not communicating well, symptoms can show up almost anywhere. Dr. Olsen uses a detailed neurological exam to find where, then gentle, targeted therapies to help restore balance.',
     image: {
-      src: '/images/brain-based-therapy-consultation.webp',
-      alt: 'Dr. Greg Olsen talking with a patient in the treatment room at OC Integrative Health in Lake Forest, CA',
-      width: 1200,
-      height: 675,
-      ratio: '16 / 9',
+      src: '/images/brain-loop-diagram.svg',
+      alt: 'Diagram of the brain loop. In balance, the cerebellum sends strong signals to the left and right brain, which keep the brain stem calm. Out of balance, a weak signal means less calming, so the brain stem over-fires, which can show up as headaches, dizziness, pain or poor sleep.',
+      width: 640,
+      height: 590,
+      ratio: '640 / 590', // illustration, uncropped
     },
     facts: [
       { value: 'Drug-free', label: 'No medication or surgery' },
