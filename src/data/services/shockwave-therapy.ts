@@ -44,8 +44,8 @@ export const shockwave: Service = {
       ratio: '960 / 1139', // uncropped portrait
     },
     note: {
-      title: 'A gentle, honest expectation',
-      body: 'Most patients feel a tapping pressure and mild tenderness during treatment, and many notice improvement within the first few sessions. A typical plan is 4–8 visits about a week apart — but results vary, and Dr. Olsen will tell you honestly if he doesn’t think shockwave is right for your case.',
+      title: 'How it feels',
+      body: 'Treatment feels like a firm tapping, and many patients notice improvement within the first few sessions. A typical plan is 4–8 visits, about a week apart. Results vary.',
     },
   },
   steps: {
