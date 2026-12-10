@@ -261,21 +261,12 @@ const graph = [
 
   /* Phones and tablets */
   @media (max-width: 900px) {
-    /* Phones and tablets: the facts sit in one white card, split into four cells */
-    .facts {
-      grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; padding: 0; border-top: 0;
-      background: var(--surface); border-radius: var(--radius-card); box-shadow: var(--shadow-review); overflow: hidden;
-      margin-bottom: clamp(36px, 6vw, 56px);
-    }
-    .facts > div { padding: 16px 18px; }
-    .facts > div:nth-child(odd) { border-right: 1px solid var(--line); }
-    .facts > div:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
   }
   @media (max-width: 600px) {
     .hero-btns .btn { width: 100%; }
-    .facts > div { padding: 14px 14px; }
-    .facts dt { font-size: 18px; }
-    .facts dd { font-size: 13.5px; }
+    .facts dt { font-size: 19px; }
+    .facts dd { font-size: 14px; }
     /* Shorter hero on phones: the lede repeats in "What is…", and the photo is cropped square */
     .hero .lede { display: none; }
     .hero-img.portrait img { aspect-ratio: 1 / 1 !important; object-position: 50% 35%; }
