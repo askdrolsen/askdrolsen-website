@@ -66,6 +66,8 @@ Used so far:
 | `pemf-therapy-room.webp` | profile photo `media-CIHM0ogKEICAgIC827mkXQ` (4032 × 3024) | 1200 × 900 | PEMF "What it is" |
 | `neurofeedback-sensor-placement.webp` | profile photo `media-CIABIhADycKzkCXwvmgGwuoADaby` (1536 × 2048) | 1200 × 900 (4:3 crop) | Neurofeedback "How it works" figure |
 | `video-hrv-explained.webp` | YouTube thumbnail of k_kF7BRukbo | 640 × 360 | Neurofeedback video thumbnail |
+| `brain-based-therapy-hands-on.webp` | profile photo `media-CIABIhADyc5UghZaK2fYcHYAA2LB` (960 × 1220) | 960 × 1110 (top cropped) | Brain-Based Therapy hero |
+| `brain-based-therapy-sensory-stimulation.webp` | profile photo `media-CIABIhAA3ilWHiVegGgG34MADZiU` | 960 × 533 | Brain-Based Therapy "What it is" |
 
 Rejected by the owner for the Shockwave hero: `media-CIABIhCQyYcFErm5sREm3eRUMoED` (Dr. Olsen beside the Shock Wave machine, "an odd photo") and `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` (Dr. Olsen hunched over the handpiece; "a weird photo").
 
