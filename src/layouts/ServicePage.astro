@@ -18,11 +18,10 @@ import type { Service } from '../data/services/types';
 interface Props { service: Service }
 const { service: s } = Astro.props;
 const url = `https://www.askdrolsen.com/${s.slug}/`;
-// Section order. Treatment pages: steps, conditions, benefits, unless they set `lead`. Test pages lead
-// with the reader's reason to care, right after the reviews: `lead: 'benefits'` (default, e.g. Carotid's
-// 5 reasons) or `lead: 'conditions'` (e.g. Stress Response Evaluation's "Who it can help"). A treatment
-// page with `lead: 'benefits'` (e.g. Laser) gets the same order: reviews, benefits, steps, conditions.
-const order = s.lead === 'conditions' ? 'test-conditions' : s.kind === 'test' || s.lead === 'benefits' ? 'test-benefits' : 'therapy';
+// Section order (standard for every service page): right after the reviews comes the reader's reason
+// to care. Default `lead: 'benefits'`: reviews, benefits, steps, conditions (e.g. Laser, Shockwave,
+// Carotid). `lead: 'conditions'`: reviews, conditions, steps, benefits (no page uses it now).
+const order = s.lead === 'conditions' ? 'conditions-first' : 'benefits-first';
 
 const graph = [
   {
@@ -114,18 +113,14 @@ const graph = [
 
   <Reviews reviews={s.reviews} bg="bg-sky" />
 
-  {order === 'test-benefits' && s.benefits && <ServiceBenefits {...s.benefits} />}
+  {order === 'benefits-first' && s.benefits && <ServiceBenefits {...s.benefits} />}
   {s.testMenu && <TestMenu {...s.testMenu} bg={s.benefits ? 'bg-sky' : 'bg-white'} />}
-  {order === 'test-conditions' && <ServiceConditions {...s.conditions} />}
+  {order === 'conditions-first' && <ServiceConditions {...s.conditions} />}
 
-  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} cta bg={order === 'therapy' ? 'bg-white' : 'bg-alt'} />
+  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} cta bg="bg-alt" />
 
-  {order === 'test-benefits' && <ServiceConditions {...s.conditions} />}
-  {order === 'test-conditions' && s.benefits && <ServiceBenefits {...s.benefits} />}
-
-  {order === "therapy" && <ServiceConditions {...s.conditions} />}
-
-  {order === 'therapy' && s.benefits && <ServiceBenefits {...s.benefits} />}
+  {order === 'benefits-first' && <ServiceConditions {...s.conditions} />}
+  {order === 'conditions-first' && s.benefits && <ServiceBenefits {...s.benefits} />}
 
   <OfferBand quote={s.offerQuote} />
 

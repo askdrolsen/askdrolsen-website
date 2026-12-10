@@ -22,6 +22,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-10 · Standard order: benefits right after the reviews.** Owner: move Shockwave's "Why patients choose shockwave first" up like Laser, and make it the standard. Every service page now goes What it is → Reviews → benefits → How it works → Conditions → $99 band (`lead: 'conditions'` swaps benefits and conditions; no page uses it now). Supersedes the Laser-only entry below.
+
 **2026-12-10 · Laser: benefits right after the reviews.** Owner: "How laser therapy helps you heal" should be higher. Treatment pages can now set `lead: 'benefits'`; Laser goes What it is → Reviews → How it helps → How a session works → Conditions.
 
 **2026-12-10 · Test menu goes white after the reviews.** With the benefits section gone, "What we can test" sat right under the sky reviews band, so two sky sections ran together. When a page has no benefits it is white, with sky-tinted cards.
