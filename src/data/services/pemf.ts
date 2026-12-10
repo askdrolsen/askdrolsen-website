@@ -58,10 +58,10 @@ export const pemf: Service = {
     eyebrow: 'What to expect',
     title: 'How a session works',
     items: [
-      { title: 'We find the real source', body: 'Your first visit is the $99 New Patient Consultation & Exam. Dr. Olsen looks at your history and health goals to decide whether PEMF fits, and how.' },
-      { title: 'Settle in, fully clothed', body: 'Relax on the PEMF table or in the reclining chair. There is nothing to take off except your shoes, if you like.' },
-      { title: 'Gentle pulsing', body: 'The intensity is set to your comfort. Sessions run 30, 60 or 90 minutes, depending on what you need.' },
-      { title: 'Each visit builds on the last', body: 'The effects are cumulative, so most people start with three 1-hour sessions within about 10 days, then continue on a schedule that fits.' },
+      { title: 'We find the real source', body: 'Your $99 first visit decides whether PEMF fits your goals, and how.' },
+      { title: 'Settle in, fully clothed', body: 'Relax on the PEMF table or in the reclining chair.' },
+      { title: 'Gentle pulsing', body: 'A soft pulsing set to your comfort, for 30, 60 or 90 minutes.' },
+      { title: 'Each visit builds on the last', body: 'Most people start with three 1-hour sessions within about 10 days.' },
     ],
   },
   conditions: {

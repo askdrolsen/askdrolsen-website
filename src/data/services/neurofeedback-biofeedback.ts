@@ -54,10 +54,10 @@ export const neurofeedback: Service = {
     eyebrow: 'What to expect',
     title: 'How neurofeedback works',
     items: [
-      { title: 'We find the real source', body: 'Your first visit is the $99 New Patient Consultation & Exam. Dr. Olsen looks at your history and symptoms, and may suggest a Stress Response Evaluation to measure how your brain and nervous system respond to stress.' },
-      { title: 'Painless sensors', body: 'Small sensors are placed on your scalp. They read your brain waves and show them on the screen. Nothing is sent into the body.' },
-      { title: 'Train with feedback', body: 'Feedback, such as a video or sound, plays when your brain produces the target pattern and pauses when it drifts, so your brain learns from the reward.' },
-      { title: 'Each session builds on the last', body: 'Like learning any skill, it takes repetition. Dr. Olsen tracks your progress and adjusts the training as you go.' },
+      { title: 'We find the real source', body: 'Your $99 first visit looks at your history, symptoms and goals.' },
+      { title: 'Painless sensors', body: 'Sensors on your scalp read your brain waves. Nothing is sent in.' },
+      { title: 'Train with feedback', body: 'Feedback rewards your brain each time it hits the target pattern.' },
+      { title: 'Each session builds on the last', body: 'Like any skill, it takes repetition. Dr. Olsen tracks your progress.' },
     ],
     figure: {
       src: '/images/neurofeedback-sensor-placement.webp',

@@ -56,12 +56,11 @@ export const carotidUltrasound: Service = {
   steps: {
     eyebrow: 'What to expect',
     title: 'How the test works',
-    intro: 'Four simple steps from scan to answers. Quick, comfortable, and nothing to prepare for.',
     items: [
-      { title: 'Ultrasound imaging', body: 'A technician applies gel and moves an ultrasound probe along your neck. High-frequency sound waves create detailed images of your carotid arteries.' },
-      { title: 'Measurement', body: 'The thickness of the arterial wall is precisely measured using specialized software.' },
-      { title: 'Comparison', body: 'Your results are compared to age- and gender-matched healthy standards.' },
-      { title: 'Interpretation', body: 'Your report is ready within days, and Dr. Olsen reviews it with you. Increased thickness indicates higher cardiovascular risk and a need for prevention.' },
+      { title: 'Ultrasound imaging', body: 'A painless ultrasound probe glides along your neck. Nothing to prepare.' },
+      { title: 'Measurement', body: 'Software precisely measures the thickness of your artery walls.' },
+      { title: 'Comparison', body: 'Your results are compared with healthy people your age and sex.' },
+      { title: 'Interpretation', body: 'Your report is ready within days, and Dr. Olsen reviews it with you.' },
     ],
     figure: {
       src: '/images/cimt-report-sample.webp',

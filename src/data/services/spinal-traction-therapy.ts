@@ -62,10 +62,10 @@ export const traction: Service = {
     eyebrow: 'What to expect',
     title: 'How a session works',
     items: [
-      { title: 'We find the real source', body: 'Your first visit is the $99 New Patient Consultation & Exam. Dr. Olsen evaluates your spine, posture and nerve function to see whether traction is right for you, and where.' },
-      { title: 'Settle in comfortably', body: 'You lie on the traction table, and padded straps gently hold your neck or lower back in position.' },
-      { title: 'A gentle stretch and release', body: 'The table slowly pulls and relaxes in cycles, set to your comfort, so the muscles stay relaxed while the spine decompresses.' },
-      { title: 'Each visit builds on the last', body: 'Traction is often paired with chiropractic care, laser or PEMF, plus simple exercises to help the relief last.' },
+      { title: 'We find the real source', body: 'Your $99 first visit checks whether traction is right for you, and where.' },
+      { title: 'Settle in comfortably', body: 'Lie on the padded table; soft straps hold your neck or lower back.' },
+      { title: 'A gentle stretch and release', body: 'The table slowly pulls and relaxes in cycles, set to your comfort.' },
+      { title: 'Each visit builds on the last', body: 'Often paired with adjustments, laser or PEMF and simple exercises.' },
     ],
   },
   conditions: {

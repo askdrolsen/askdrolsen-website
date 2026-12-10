@@ -51,11 +51,10 @@ export const shockwave: Service = {
   steps: {
     eyebrow: 'What to expect',
     title: 'How a session works',
-    intro: 'Nothing about this should feel intimidating. Here is the whole process, start to finish.',
     items: [
-      { title: 'We find the real source', body: 'Your first visit is the $99 New Patient Consultation & Exam. Dr. Olsen evaluates movement, muscle response and the tissue itself to pinpoint what is actually driving your pain.' },
-      { title: 'Treatment, 10–20 minutes', body: 'A conductive gel is applied and the handpiece is moved over the area, delivering rapid acoustic pulses. Intensity is dialed to your comfort the entire time.' },
-      { title: 'Back to your day', body: 'No recovery time and no sedation. You may feel a mild soreness for a day, similar to a good workout, while healing gets underway.' },
+      { title: 'We find the real source', body: 'Your $99 first visit pinpoints what is actually driving your pain.' },
+      { title: 'Treatment, 10–20 minutes', body: 'Gel, then rapid acoustic pulses over the area, set to your comfort.' },
+      { title: 'Back to your day', body: 'No recovery time. You may feel mildly sore for a day.' },
     ],
   },
   conditions: {

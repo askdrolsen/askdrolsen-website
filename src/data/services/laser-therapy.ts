@@ -55,10 +55,10 @@ export const laser: Service = {
     eyebrow: 'What to expect',
     title: 'How a session works',
     items: [
-      { title: 'We find the real source', body: 'Your first visit is the $99 New Patient Consultation & Exam. Dr. Olsen evaluates movement, muscle response and the injured area to pinpoint where the pain and inflammation are coming from.' },
-      { title: 'A treatment set for you', body: 'The laser settings are chosen for your injury, whether it is deep in a joint or closer to the surface, like an irritated nerve.' },
-      { title: 'Gentle light, no downtime', body: 'The laser is held over the area for 30 seconds to a few minutes. You may feel a soothing warmth, or nothing at all, and you go straight back to your day.' },
-      { title: 'Each visit builds on the last', body: 'Many patients notice less pain and easier movement as visits add up, while the tissue continues to repair between sessions.' },
+      { title: 'We find the real source', body: 'Your $99 first visit pinpoints where the pain and inflammation come from.' },
+      { title: 'A treatment set for you', body: 'Settings chosen for your injury, deep in a joint or near the surface.' },
+      { title: 'Gentle light, no downtime', body: '30 seconds to a few minutes per area. Gentle warmth, or nothing at all.' },
+      { title: 'Each visit builds on the last', body: 'Many patients notice less pain and easier movement as visits add up.' },
     ],
   },
   conditions: {

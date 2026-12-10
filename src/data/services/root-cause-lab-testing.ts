@@ -55,10 +55,10 @@ export const rootCauseLabTesting: Service = {
     eyebrow: 'What to expect',
     title: 'How testing works',
     items: [
-      { title: 'Choose the right tests', body: 'It starts with the $99 New Patient Consultation & Exam. Dr. Olsen reviews your history and symptoms and recommends only the tests that will answer your questions.' },
-      { title: 'Collect your sample', body: 'Depending on the test, that’s a quick blood draw or an at-home kit with step-by-step instructions. We go over any food, supplement or medication guidance first.' },
-      { title: 'Send it to the lab', body: 'Kits come with a return label. Results typically come back in 2–3 weeks.' },
-      { title: 'Review with Dr. Olsen', body: 'He goes through your results in the context of your history and exam, and explains what they mean for your care plan.' },
+      { title: 'Choose the right tests', body: 'Your $99 first visit decides which tests will answer your questions.' },
+      { title: 'Collect your sample', body: 'A quick blood draw or an at-home kit, with clear instructions.' },
+      { title: 'Send it to the lab', body: 'Kits include a return label. Results usually take 2–3 weeks.' },
+      { title: 'Review with Dr. Olsen', body: 'He explains what your results mean for your care plan.' },
     ],
   },
   conditions: {
