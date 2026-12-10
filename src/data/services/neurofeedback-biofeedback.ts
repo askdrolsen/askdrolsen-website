@@ -62,10 +62,10 @@ export const neurofeedback: Service = {
     figure: {
       src: '/images/neurofeedback-sensor-placement.webp',
       alt: 'A patient smiling as small neurofeedback sensors are placed on her scalp',
-      width: 900,
-      height: 1200,
+      width: 1200,
+      height: 900,
       caption: 'Sensors are placed on the scalp. They only read brain waves; nothing is sent into the body.',
-      maxWidth: 360,
+      maxWidth: 560, // landscape crop: a centered portrait looked odd under four steps on desktop
     },
   },
   conditions: {
