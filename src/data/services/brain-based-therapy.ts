@@ -32,6 +32,13 @@ export const brainBased: Service = {
       { value: 'Tailored', label: 'Built on your own neurological exam' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
+    // Owner (Dec 10): no photo fit; lead with a patient's words. RightEye is saved for Functional Neurology.
+    feature: {
+      label: 'A patient’s story',
+      quote: 'After a frustrating search for help with a neurological disorder for over 2 years with no end in sight and no one in the conventional neurological world seeming to care in the slightest, I decided to try a different route… I’m only half way through my initial treatment but am feeling so much better already.',
+      name: 'Michelle R.',
+      source: 'Google review',
+    },
   },
   about: {
     eyebrow: 'What it is',
@@ -93,11 +100,6 @@ export const brainBased: Service = {
   },
   reviews: [
     {
-      quote: 'After a frustrating search for help with a neurological disorder for over 2 years with no end in sight… I’m only half way through my initial treatment but am feeling so much better already.',
-      name: 'Michelle R.',
-      source: 'Google review',
-    },
-    {
       quote: '…a previous traumatic incident with a chiropractor left me terrified of ever allowing anyone to perform an adjustment again… his gentle, specialized approach to functional neurology and spinal care completely changed everything.',
       name: 'Patricia P.',
       source: 'Google review',
@@ -107,10 +109,15 @@ export const brainBased: Service = {
       name: 'Jenean H.',
       source: 'Google review',
     },
+    {
+      quote: 'Dr. Olson has been incredible—he really took the time to listen, understand what was going on, and create a plan that actually worked for me… I’m feeling better, more balanced, and more informed about my health than I’ve felt in a long time.',
+      name: 'Jordan M.',
+      source: 'Google review',
+    },
   ],
   offerQuote: {
-    quote: 'I’m feeling better, more balanced, and more informed about my health than I’ve felt in a long time.',
-    name: 'Jordan M.',
+    quote: 'He’s really a brilliant and knowledgeable doctor and he’s got a heart of gold to boot!',
+    name: 'Michelle R.',
     source: 'Google review',
   },
   related: {
