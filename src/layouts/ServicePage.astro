@@ -100,7 +100,7 @@ const graph = [
         )}
         {s.about.imageCaption && <p class="about-caption">{s.about.imageCaption}</p>}
         {s.about.note && (
-          <div class="note">
+          <div class:list={['note', { 'note--video': s.about.video }]}>
             <svg class="note-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.6" r="0.5" fill="currentColor"/></svg>
             <p class="note-title">{s.about.note.title}</p>
             <p>{s.about.note.body}</p>
@@ -312,7 +312,9 @@ const graph = [
     .facts { display: none; }
     .hero-img { margin-bottom: clamp(36px, 8vw, 48px); }
     .facts-line { display: flex; }
-    .hero-img.portrait { max-width: 250px; } /* uncropped portrait, a little narrower so the hero stays short */
+    .hero-img.portrait { max-width: 250px; }
+    /* Pages with a video: on phones the video carries "What is…", so the note is hidden */
+    .note--video { display: none; } /* uncropped portrait, a little narrower so the hero stays short */
     .about-img { aspect-ratio: 4 / 3 !important; object-position: 50% 30%; }
     /* Related services: a carousel, one card at a time, with arrows and dots */
     .related { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 100%; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
