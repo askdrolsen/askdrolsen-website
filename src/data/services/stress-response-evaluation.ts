@@ -51,7 +51,7 @@ export const stressResponseEvaluation: Service = {
     eyebrow: 'What to expect',
     title: 'How it works',
     items: [
-      { title: 'Get set up', body: 'Painless sensors are placed on your head, hands and shoulders. There are no needles.' },
+      { title: 'Get set up', body: 'Painless sensors are placed on your head, hands and shoulders.' },
       { title: 'Rest, then a stress challenge', body: 'We record your baseline, then take you through a brief, mild stress task while the sensors measure how your body responds.' },
       { title: 'Recovery', body: 'We keep recording as you relax, to see how well your system settles back down.' },
       { title: 'Review with Dr. Olsen', body: 'He’ll go over your results with you, explain where your nervous system may be getting stuck, and use that to guide your care plan.' },
