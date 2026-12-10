@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Concept C: Calm and grounded, brand colors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,SOFT,WONK,wght@9..144,0..100,0..1,400;9..144,0..100,0..1,500&family=Figtree:wght@400;500;700&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.w{max-width:1200px;margin-inline:auto;padding-inline:max(20px,4vw)}
+.top{position:sticky;top:0;z-index:10}
+.top-in{display:flex;align-items:center;gap:28px;min-height:76px}
+.logo img{width:190px}
+.nav{display:flex;gap:26px;margin-left:auto;font-size:16px}
+.nav a{text-decoration:none}
+.tel{font-weight:700;text-decoration:none;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:700;font-size:16.5px;line-height:1.2;text-align:center}
+.btn-s{min-height:44px;padding:0 20px;font-size:15px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 16px}
+.rating{display:flex;align-items:center;gap:8px;font-size:15.5px}
+.rating .stars{display:inline-flex;gap:2px;color:var(--star)}
+.rating a{text-underline-offset:3px}
+.tried{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:18px}
+.tried s{text-decoration-thickness:2px;text-decoration-color:var(--strike)}
+@media (prefers-reduced-motion:no-preference){
+  .tried s{text-decoration-color:transparent;animation:strike .35s ease-out forwards;animation-delay:calc(300ms + var(--i)*380ms)}
+  @keyframes strike{to{text-decoration-color:var(--strike)}}
+}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.steps h3{margin:10px 0 8px}
+.sec{padding-block:clamp(64px,8vw,112px)}
+@media (max-width:900px){.nav,.tel{display:none}.top-in{justify-content:space-between}.steps{grid-template-columns:1fr;gap:28px}}
+@media (max-width:600px){.acts .btn{width:100%}.logo img{width:150px}}
+.concept-bar{background:#111c22;color:#fff;font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 12px}
+:root{--bg:#f3f7f9;--ink:#24313d;--deep:#133055;--sea:#e3eef3;--sea-2:#d3e5ee;--plum:#133055;--blue:#007498;--green:#009344;--line:#dde6eb;--strike:#009344;--star:#b7790b;--focus:#007498;
+--serif:"Fraunces",Georgia,serif;--sans:"Figtree","Helvetica Neue",Arial,sans-serif}
+.top{background:var(--bg)}
+.logo img{mix-blend-mode:multiply}
+.btn{border-radius:999px}
+.btn-s{background:var(--deep);color:#fff}
+.hero{padding-block:clamp(32px,5vw,72px) clamp(56px,7vw,104px);overflow-x:clip}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:center}
+.tried{color:#6f7d79;font-size:18px}
+h1{font-family:var(--serif);font-weight:400;font-variation-settings:"SOFT" 100,"WONK" 0;font-size:clamp(44px,5.8vw,80px);line-height:1.02;letter-spacing:-.02em;color:var(--deep);text-wrap:balance}
+.lede{margin-top:24px;max-width:31em;font-size:19px;color:#45524f}
+.btn-p{background:var(--plum);color:#fff}
+.btn-p:hover{background:#0b2140}
+.btn-o{border:1.5px solid var(--deep);color:var(--deep)}
+.rating a{color:#45524f}
+.arch{position:relative;margin:0}
+.arch img{width:100%;height:auto;border-radius:6px;box-shadow:0 18px 44px rgba(19,48,85,.14)}
+.arch figcaption{margin-top:12px;font-size:14.5px;color:#5c6b78}
+.white{background:#fff}
+.white h2,.how h2{font-family:var(--serif);font-weight:400;font-variation-settings:"SOFT" 100;font-size:clamp(32px,3.8vw,50px);line-height:1.08;color:var(--deep);max-width:15em;margin-bottom:40px}
+.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.qs figure{margin:0}
+.qs blockquote{margin:0;font-family:var(--serif);font-variation-settings:"SOFT" 100;font-size:21px;line-height:1.45;color:var(--deep)}
+.qs blockquote::before{content:"“";display:block;font-size:64px;line-height:.6;color:var(--green);margin-bottom:10px}
+.qs figcaption{margin-top:14px;font-size:14.5px;color:#6f7d79}
+.qs .stars{display:inline-flex;gap:2px;color:var(--star);margin-left:8px;vertical-align:-3px}
+.steps .n{display:inline-flex;width:48px;height:48px;border-radius:50%;align-items:center;justify-content:center;background:var(--sea-2);color:var(--deep);font-family:var(--serif);font-size:22px}
+.steps h3{font-family:var(--serif);font-weight:500;font-variation-settings:"SOFT" 100;font-size:24px;color:var(--deep)}
+.steps p{color:#4d5a57}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.arch{max-width:560px}.qs{grid-template-columns:1fr;gap:28px}}
+</style></head><body>
+<div class="concept-bar">Concept C: Calm and grounded, brand colors (design concept, preview only)</div>
+<header class="top"><div class="w top-in">
+  <a href="#" class="logo"><img src="../../images/ocih-logo.png" width="525" height="149" alt="OC Integrative Health"></a>
+  <nav class="nav" aria-label="Main"><a href="#">About</a><a href="#">Conditions</a><a href="#">Services</a><a href="#">Reviews</a></nav>
+  <a class="tel" href="tel:9498595192">(949) 859-5192</a>
+  <a class="btn btn-s" href="#">Schedule</a>
+</div></header>
+<main>
+<section class="hero"><div class="w hero-grid">
+  <div><p class="tried"><span class="sr">You may have already tried: </span><s style="--i:0">Another specialist.</s><s style="--i:1">Another round of tests.</s><s style="--i:2">“Everything looks normal.”</s></p><h1>Still not feeling better? Let’s find out why.</h1><p class="lede">Dr. Greg Olsen, D.C. hears your whole story, looks at how your body’s systems affect each other, and builds one plan aimed at the cause, not only the symptom. In Lake Forest, CA since 1994.</p><div class="acts">
+  <a class="btn btn-p" href="#">Schedule your $99 exam</a>
+  <a class="btn btn-o" href="tel:9498595192">Call or text (949) 859-5192</a>
+</div>
+<p class="rating"><span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg></span><b>5.0</b> <a href="#">from 129 Google reviews</a></p></div>
+  <figure class="arch"><img src="../../images/dr-olsen-and-team-front-door.webp" width="989" height="633" alt="Dr. Greg Olsen, D.C. with two team members at the office door"><figcaption>Dr. Olsen and the team at the office in Lake Forest.</figcaption></figure>
+</div></section>
+<section class="sec white"><div class="w"><h2>When someone finally looks at the whole picture</h2>
+  <div class="qs"><figure><blockquote>Dr. Olsen is the only medical professional to get a complete picture and build a proactive, individualised treatment plan.</blockquote><figcaption>O S., Google review <span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg></span></figcaption></figure><figure><blockquote>Dr. Olsen has been able to find things that were brushed off or not considered by other doctors.</blockquote><figcaption>Dejah B., Google review <span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg></span></figcaption></figure><figure><blockquote>Focusing on identifying and addressing the root causes of symptoms rather than simply managing them.</blockquote><figcaption>Anastasia N., Google review <span class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg></span></figcaption></figure></div>
+</div></section>
+<section class="sec how"><div class="w"><h2>Your first visit is about answers</h2><ol class="steps "><li><span class="n" aria-hidden="true">1</span><h3>Tell your whole story</h3><p>A thorough history: what you feel, what you’ve tried, and what has been ruled out. Nothing gets dismissed.</p></li><li><span class="n" aria-hidden="true">2</span><h3>Get a full evaluation</h3><p>An exam that draws on functional medicine, functional neurology, chiropractic and applied kinesiology, focused on your case.</p></li><li><span class="n" aria-hidden="true">3</span><h3>Leave with one plan</h3><p>Care layered in the order your body can absorb, and adjusted as you improve.</p></li></ol></div></section>
+</main></body></html>
