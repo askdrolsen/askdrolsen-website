@@ -86,7 +86,6 @@ export const stressResponseEvaluation: Service = {
   benefits: {
     eyebrow: 'Why get evaluated',
     title: 'What it can help you with',
-    intro: 'Seven objective measurements of how your brain and nervous system handle stress and recover, turned into a plan.',
     items: [
       { title: 'Understand why you feel this way', body: 'Instead of guessing, you see how your nervous system actually reacts to stress and whether it settles back down. For many people it’s the first real explanation for feeling wired, exhausted or unable to switch off.' },
       { title: 'Know which way you’re stuck', body: 'Some people are stuck “on,” in fight-or-flight. Others are stuck low, worn down and under-responsive. They can feel similar but need different care, and the evaluation shows which one fits you.' },
