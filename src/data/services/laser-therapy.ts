@@ -2,7 +2,7 @@ import type { Service } from './types';
 
 // Facts from the current askdrolsen.com Laser Therapy page (low-level / cold laser, infrared light,
 // 30 seconds to several minutes per area, its condition list). Its unsourced claims (Harvard, NASA,
-// "70 countries", "one of the top in California") are left out. Session count and length per visit
+// "70 countries", "one of the top in California") are left out. Photos: Google Business Profile export. Session count and length per visit
 // are open questions for Dr. Olsen (DECISIONS.md).
 export const laser: Service = {
   slug: 'laser-therapy',
@@ -18,11 +18,11 @@ export const laser: Service = {
     lede:
       'Low-level laser therapy uses gentle light energy to help injured tissue repair itself. Dr. Olsen makes it one part of a single, coordinated plan, alongside chiropractic care, shockwave, PEMF and nutrition when your case calls for it.',
     image: {
-      src: '/images/library/laser-therapy-session.webp',
-      alt: 'Dr. Greg Olsen giving laser therapy to a patient’s neck at OC Integrative Health in Lake Forest, CA',
-      width: 600,
-      height: 400,
-      ratio: '3 / 2',
+      src: '/images/laser-therapy-head-red-light.webp',
+      alt: 'A patient relaxing under a hands-free laser therapy head at OC Integrative Health in Lake Forest, CA',
+      width: 494,
+      height: 468,
+      ratio: '494 / 468', // uncropped
     },
     facts: [
       { value: 'Painless', label: 'Most people feel little or nothing' },
@@ -39,6 +39,13 @@ export const laser: Service = {
       'It is also called low-level laser therapy (LLLT), cold laser or photobiomodulation. When cells absorb the light, it sets off a chain of events that helps calm inflammation, ease pain and support damaged nerves and soft tissue as they recover.',
       'At OC Integrative Health, Dr. Olsen combines laser with chiropractic care, shockwave, PEMF and functional nutrition, so the tissue heals and the reason it was injured gets addressed too.',
     ],
+    image: {
+      src: '/images/laser-therapy-body-heads.webp',
+      alt: 'Laser therapy heads positioned over a patient’s abdomen during a session',
+      width: 508,
+      height: 490,
+      ratio: '508 / 490', // uncropped
+    },
     note: {
       title: 'Quick, gentle and easy to fit in',
       body: 'The laser is held over each area for anywhere from 30 seconds to a few minutes. Most people feel little or nothing, and you go straight back to your day.',
