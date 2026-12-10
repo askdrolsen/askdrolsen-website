@@ -37,4 +37,11 @@ const { eyebrow, title, intro, items, bg = 'bg-white' } = Astro.props;
   .value { padding: 20px 0; border-bottom: 1px solid var(--line); }
   .value h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--navy-900); margin-bottom: 6px; }
   .value p { color: var(--ink-3); font-size: 16.5px; }
+  /* Phones: a tighter list */
+  @media (max-width: 600px) {
+    .benefits { gap: 20px; }
+    .value { padding: 14px 0; }
+    .value h3 { font-size: 18px; margin-bottom: 2px; }
+    .value p { font-size: 15.5px; line-height: 1.5; }
+  }
 </style>
