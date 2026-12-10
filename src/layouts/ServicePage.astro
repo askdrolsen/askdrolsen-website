@@ -113,18 +113,18 @@ const graph = [
 
   <Reviews reviews={s.reviews} bg="bg-sky" />
 
-  {order === 'test-benefits' && <ServiceBenefits {...s.benefits} />}
+  {order === 'test-benefits' && s.benefits && <ServiceBenefits {...s.benefits} />}
   {s.testMenu && <TestMenu {...s.testMenu} />}
   {order === 'test-conditions' && <ServiceConditions {...s.conditions} />}
 
   <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} cta bg={order === 'therapy' ? 'bg-white' : 'bg-alt'} />
 
   {order === 'test-benefits' && <ServiceConditions {...s.conditions} />}
-  {order === 'test-conditions' && <ServiceBenefits {...s.benefits} />}
+  {order === 'test-conditions' && s.benefits && <ServiceBenefits {...s.benefits} />}
 
   {order === "therapy" && <ServiceConditions {...s.conditions} />}
 
-  {order === 'therapy' && <ServiceBenefits {...s.benefits} />}
+  {order === 'therapy' && s.benefits && <ServiceBenefits {...s.benefits} />}
 
   <OfferBand quote={s.offerQuote} />
 

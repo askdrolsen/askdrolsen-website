@@ -72,15 +72,6 @@ export const rootCauseLabTesting: Service = {
     ],
     note: 'Not sure whether testing makes sense for you? Call or text the office.',
   },
-  benefits: {
-    eyebrow: 'Why test',
-    title: 'What testing can help you with',
-    items: [
-      { title: 'Stop guessing', body: 'Objective information to weigh alongside how you feel, instead of assumptions.' },
-      { title: 'Find what “normal” results miss', body: 'Patterns in areas like gut health, nutrients and energy production that standard tests may overlook.' },
-      { title: 'A plan that fits you', body: 'Your results guide your care, so it fits your body rather than a one-size-fits-all approach.' },
-    ],
-  },
   testMenu: {
     eyebrow: 'Our testing',
     title: 'What we can test',

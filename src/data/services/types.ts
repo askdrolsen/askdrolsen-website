@@ -32,8 +32,8 @@ export type Service = {
   steps: { eyebrow: string; title: string; intro?: string; items: Step[]; figure?: StepsFigure };
   // Either one list (`items`) or titled lists side by side (`groups`, e.g. risk factors and symptoms).
   conditions: { eyebrow: string; title: string; intro: string; items?: string[]; groups?: { title: string; items: string[] }[]; note?: string; disclaimer?: string };
-  benefits: { eyebrow: string; title: string; intro?: string; items: { title: string; body: string }[] };
-  testMenu?: { eyebrow: string; title: string; intro?: string; items: { title: string; body: string }[]; note?: string }; // optional grid of test areas, after the benefits
+  benefits?: { eyebrow: string; title: string; intro?: string; items: { title: string; body: string }[] };
+  testMenu?: { eyebrow: string; title: string; intro?: string; items: { title: string; body: string }[]; note?: string }; // optional grid of test areas, after the benefits (or right after the reviews when there are none)
   reviews: Review[];
   offerQuote?: Review; // one short review shown in the $99 band
   related: { title: string; items: { label: string; href: string; body: string }[] };
