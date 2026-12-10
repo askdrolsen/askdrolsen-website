@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" role="img" aria-label="Illustration of a lab results panel covering gut health, hormones, heart and metabolic health, nutrients, toxins and mold, food sensitivities, immune and brain health, with a test tube">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1c2b33" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fd0f7"/>
+      <stop offset="1" stop-color="#0a6d9c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- soft shapes behind -->
+  <circle cx="540" cy="110" r="96" fill="#d3e8ef"/>
+  <circle cx="86" cy="440" r="54" fill="#e3f2f7"/>
+
+  <!-- results card -->
+  <g filter="url(#sh)">
+    <rect x="40" y="44" width="452" height="432" rx="22" fill="#ffffff"/>
+  </g>
+  <rect x="40" y="44" width="452" height="64" rx="22" fill="#0a6d9c"/>
+  <rect x="40" y="86" width="452" height="22" fill="#0a6d9c"/>
+  <circle cx="74" cy="76" r="9" fill="#38a868"/>
+  <text x="94" y="82" font-family="Lato, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Your lab panel</text>
+  <rect x="356" y="64" width="112" height="24" rx="12" fill="#ffffff" fill-opacity="0.18"/>
+  <text x="412" y="81" text-anchor="middle" font-family="Lato, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Root cause</text>
+
+  <g font-family="Lato, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#1c2b33">
+    <!-- each row: label, track, optimal zone, marker -->
+    <g transform="translate(0,138)">
+      <text x="68" y="5">Gut health</text>
+      <rect x="248" y="-6" width="212" height="10" rx="5" fill="#e3f2f7"/><rect x="310" y="-6" width="88" height="10" rx="5" fill="#cdebd9"/>
+      <circle cx="384" cy="-1" r="8" fill="#38a868" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g transform="translate(0,180)">
+      <text x="68" y="5">Hormones</text>
+      <rect x="248" y="-6" width="212" height="10" rx="5" fill="#e3f2f7"/><rect x="310" y="-6" width="88" height="10" rx="5" fill="#cdebd9"/>
+      <circle cx="292" cy="-1" r="8" fill="#c27c00" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g transform="translate(0,222)">
+      <text x="68" y="5">Heart &amp; metabolic</text>
+      <rect x="248" y="-6" width="212" height="10" rx="5" fill="#e3f2f7"/><rect x="310" y="-6" width="88" height="10" rx="5" fill="#cdebd9"/>
+      <circle cx="352" cy="-1" r="8" fill="#38a868" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g transform="translate(0,264)">
+      <text x="68" y="5">Nutrients</text>
+      <rect x="248" y="-6" width="212" height="10" rx="5" fill="#e3f2f7"/><rect x="310" y="-6" width="88" height="10" rx="5" fill="#cdebd9"/>
+      <circle cx="330" cy="-1" r="8" fill="#38a868" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g transform="translate(0,306)">
+      <text x="68" y="5">Toxins &amp; mold</text>
+      <rect x="248" y="-6" width="212" height="10" rx="5" fill="#e3f2f7"/><rect x="310" y="-6" width="88" height="10" rx="5" fill="#cdebd9"/>
+      <circle cx="424" cy="-1" r="8" fill="#c27c00" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g transform="translate(0,348)">
+      <text x="68" y="5">Food sensitivities</text>
+      <rect x="248" y="-6" width="212" height="10" rx="5" fill="#e3f2f7"/><rect x="310" y="-6" width="88" height="10" rx="5" fill="#cdebd9"/>
+      <circle cx="372" cy="-1" r="8" fill="#38a868" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g transform="translate(0,390)">
+      <text x="68" y="5">Immune</text>
+      <rect x="248" y="-6" width="212" height="10" rx="5" fill="#e3f2f7"/><rect x="310" y="-6" width="88" height="10" rx="5" fill="#cdebd9"/>
+      <circle cx="340" cy="-1" r="8" fill="#38a868" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g transform="translate(0,432)">
+      <text x="68" y="5">Brain &amp; nerves</text>
+      <rect x="248" y="-6" width="212" height="10" rx="5" fill="#e3f2f7"/><rect x="310" y="-6" width="88" height="10" rx="5" fill="#cdebd9"/>
+      <circle cx="364" cy="-1" r="8" fill="#38a868" stroke="#fff" stroke-width="3"/>
+    </g>
+  </g>
+
+  <!-- test tube -->
+  <g transform="translate(548 196) rotate(14)">
+    <g filter="url(#sh)">
+      <rect x="-30" y="0" width="60" height="250" rx="30" fill="#ffffff"/>
+    </g>
+    <path d="M-22 120 H22 V220 A22 22 0 0 1 -22 220 Z" fill="url(#liquid)"/>
+    <rect x="-30" y="0" width="60" height="250" rx="30" fill="none" stroke="#bfdde7" stroke-width="3"/>
+    <rect x="-38" y="-18" width="76" height="34" rx="10" fill="#1c2b33"/>
+    <rect x="-14" y="150" width="28" height="4" rx="2" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="-14" y="170" width="20" height="4" rx="2" fill="#ffffff" fill-opacity="0.55"/>
+  </g>
+</svg>

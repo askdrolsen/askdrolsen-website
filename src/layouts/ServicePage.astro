@@ -10,6 +10,7 @@ import ContactSection from '../components/ContactSection.astro';
 import Faq from '../components/Faq.astro';
 import ServiceBenefits from '../components/ServiceBenefits.astro';
 import ServiceConditions from '../components/ServiceConditions.astro';
+import TestMenu from '../components/TestMenu.astro';
 import { site, ids } from '../data/site';
 import { faqSchema, breadcrumbSchema } from '../data/schema';
 import type { Service } from '../data/services/types';
@@ -113,6 +114,7 @@ const graph = [
   <Reviews reviews={s.reviews} bg="bg-sky" />
 
   {order === 'test-benefits' && <ServiceBenefits {...s.benefits} />}
+  {s.testMenu && <TestMenu {...s.testMenu} />}
   {order === 'test-conditions' && <ServiceConditions {...s.conditions} />}
 
   <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} cta bg={order === 'therapy' ? 'bg-white' : 'bg-alt'} />

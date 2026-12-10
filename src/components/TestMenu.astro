@@ -1,0 +1,47 @@
+---
+// "What we can test": a grid of test areas (Root Cause Lab Testing). On phones it shows the
+// first six with a "Show all" button (see [data-collapse] in global.css).
+interface Props {
+  eyebrow: string;
+  title: string;
+  intro?: string;
+  items: { title: string; body: string }[];
+  note?: string;
+}
+const { eyebrow, title, intro, items, note } = Astro.props;
+---
+<section class="section bg-sky">
+  <div class="wrap">
+    <p class="eyebrow">{eyebrow}</p>
+    <h2 class="h2 tm-h">{title}</h2>
+    {intro && <p class="body-2 tm-intro">{intro}</p>}
+    <div data-collapse>
+      <ul class="tm-grid">
+        {items.map((t, i) => (
+          <li class:list={{ more: i >= 6 }}>
+            <h3>{t.title}</h3>
+            <p>{t.body}</p>
+          </li>
+        ))}
+      </ul>
+      {items.length > 6 && <button type="button" class="read-more" aria-expanded="false" data-more={`Show all ${items.length} test areas`} data-less="Show fewer">{`Show all ${items.length} test areas`}</button>}
+    </div>
+    {note && <p class="tm-note">{note}</p>}
+  </div>
+</section>
+
+<style>
+  .tm-h { max-width: 22em; }
+  .tm-intro { max-width: 40em; margin: -8px 0 clamp(28px, 4vw, 40px); }
+  .tm-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+  .tm-grid li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 20px 22px; }
+  .tm-grid h3 { font-family: var(--font-serif); font-weight: 600; font-size: 19px; line-height: 1.3; color: var(--navy-900); margin-bottom: 6px; }
+  .tm-grid p { color: var(--ink-3); font-size: 15.5px; line-height: 1.55; }
+  .tm-note { margin-top: 24px; color: var(--ink-muted); font-size: 14.5px; max-width: 46em; }
+  @media (max-width: 600px) {
+    .tm-grid { gap: 10px; }
+    .tm-grid li { padding: 14px 16px; }
+    .tm-grid h3 { font-size: 17.5px; margin-bottom: 2px; }
+    .tm-grid p { font-size: 15px; }
+  }
+</style>

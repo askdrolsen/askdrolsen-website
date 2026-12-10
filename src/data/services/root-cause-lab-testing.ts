@@ -2,7 +2,8 @@ import type { Service } from './types';
 
 // Content from the owner's "Power of Testing" page design and the "Organic Acids Test (OAT)
 // – Website Page" doc (claude.ai artifacts Q5PJ8gHknsunebmG1xfac9 and 88seSiiNbjCdADQbzhy54p).
-// Benefit first, as on the other service pages; the OAT is the featured test.
+// Benefit first. Covers the full testing suite (areas based on the Vibrant Wellness menu the
+// owner pointed to, Dec 10 2026); the OAT is one test among many, not the focus. Labs are out of pocket.
 export const rootCauseLabTesting: Service = {
   slug: 'root-cause-lab-testing',
   name: 'Root Cause Lab Testing',
@@ -11,23 +12,24 @@ export const rootCauseLabTesting: Service = {
   meta: {
     title: 'Root Cause Lab Testing in Lake Forest, CA | OC Integrative Health',
     description:
-      'Functional lab testing in Lake Forest, CA with Dr. Greg Olsen, D.C., including the Organic Acids Test, to find what is behind your symptoms and guide a personalized plan.',
+      'Comprehensive functional lab testing in Lake Forest, CA with Dr. Greg Olsen, D.C.: gut, hormones, toxins, nutrients, food sensitivities and more, to find what is behind your symptoms.',
   },
   hero: {
     h1: 'Root Cause Lab Testing in Lake Forest, CA',
     hook: 'Told your tests are “normal,” but you still don’t feel well? The right testing can show what’s really going on.',
     lede:
-      'Dr. Olsen chooses the tests that fit your case, such as the Organic Acids Test, and reads them alongside your history and exam to guide one personalized plan.',
+      'Dr. Olsen chooses from a comprehensive suite of functional lab tests, from gut and hormones to toxins and nutrients, and reads them alongside your history and exam to guide one personalized plan.',
     image: {
-      src: '/images/library/dr-olsen-consultation-desk.webp',
-      alt: 'Dr. Greg Olsen, D.C. talking with a patient at his desk at OC Integrative Health in Lake Forest, CA',
-      width: 600,
-      height: 400,
+      src: '/images/lab-testing-hero.svg',
+      alt: 'Illustration of a lab results panel covering gut health, hormones, heart and metabolic health, nutrients, toxins and mold, food sensitivities, immune and brain health',
+      width: 640,
+      height: 520,
+      ratio: '640 / 520',
     },
     facts: [
-      { value: 'Collect at home', label: 'Kit with step-by-step instructions' },
-      { value: '76 markers', label: 'From one Organic Acids Test' },
-      { value: '5–10 days', label: 'Typical OAT turnaround (business days)' },
+      { value: '12 test areas', label: 'From gut health to genetics' },
+      { value: 'Blood or at-home', label: 'Collection options' },
+      { value: '2–3 weeks', label: 'Typical time to results' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
   },
@@ -40,8 +42,8 @@ export const rootCauseLabTesting: Service = {
       'Testing isn’t about ordering every test available. Dr. Olsen chooses the right information to answer the right questions, then uses it alongside your history, symptoms and exam to guide your care.',
     ],
     note: {
-      title: 'Featured: the Organic Acids Test',
-      body: '76 markers from one urine sample, collected at home: gut and microbial balance, energy production, brain chemistry, nutrient status, detoxification and toxic exposure.',
+      title: '“Would you rather guess or test?”',
+      body: 'Dr. Olsen’s question for every patient. Testing gives objective information to weigh alongside your history, symptoms, lifestyle and goals.',
     },
   },
   steps: {
@@ -49,8 +51,8 @@ export const rootCauseLabTesting: Service = {
     title: 'How testing works',
     items: [
       { title: 'Choose the right tests', body: 'It starts with the $99 New Patient Consultation & Exam. Dr. Olsen reviews your history and symptoms and recommends only the tests that will answer your questions.' },
-      { title: 'Collect at home', body: 'You get a kit with step-by-step instructions, and we go over any food, supplement or medication guidance first. Collecting a urine sample takes just a few minutes.' },
-      { title: 'Ship it back', body: 'Use the prepaid packaging in the kit. Organic Acids Test results usually come back within 5–10 business days.' },
+      { title: 'Collect your sample', body: 'Depending on the test, that’s a quick blood draw or an at-home kit with step-by-step instructions. We go over any food, supplement or medication guidance first.' },
+      { title: 'Send it to the lab', body: 'Kits come with a return label. Results typically come back in 2–3 weeks.' },
       { title: 'Review with Dr. Olsen', body: 'He goes through your results in the context of your history and exam, and explains what they mean for your care plan.' },
     ],
   },
@@ -77,6 +79,25 @@ export const rootCauseLabTesting: Service = {
       { title: 'Stop guessing', body: 'Objective information to weigh alongside how you feel, instead of assumptions.' },
       { title: 'Find what “normal” results miss', body: 'Patterns in areas like gut health, nutrients and energy production that standard tests may overlook.' },
       { title: 'A plan that fits you', body: 'Your results guide your care, so it fits your body rather than a one-size-fits-all approach.' },
+    ],
+  },
+  testMenu: {
+    eyebrow: 'Our testing',
+    title: 'What we can test',
+    intro: 'A comprehensive suite of functional lab tests. Dr. Olsen recommends only the ones your case calls for.',
+    items: [
+      { title: 'Gut health', body: 'Microbiome balance, pathogens, inflammation, digestion and gut permeability.' },
+      { title: 'Hormones', body: 'Hormone levels and how your body processes and clears them.' },
+      { title: 'Heart and metabolic', body: 'Inflammatory, metabolic, lipid and genetic drivers of heart disease.' },
+      { title: 'Food sensitivities', body: 'Foods that may be adding to digestive strain, inflammation or other symptoms.' },
+      { title: 'Toxins and mold', body: 'Heavy metals, mold toxins, industrial chemicals and PFAS, plus your detox capacity.' },
+      { title: 'Nutrients', body: 'Vitamins, minerals, amino acids and fatty acids, and how well your body uses them.' },
+      { title: 'Cellular health and energy', body: 'Mitochondria, oxidative stress, detox and neurotransmitter patterns behind energy and mood.' },
+      { title: 'Immune and autoimmune', body: 'Autoantibodies across the body’s systems, organized in one report.' },
+      { title: 'Brain and nerves', body: 'Immune reactivity to brain and nerve tissue behind complex neurological symptoms.' },
+      { title: 'Hidden infections', body: 'Tick-borne and other hidden infections that can drive persistent, unexplained symptoms.' },
+      { title: 'Genetics', body: 'Inherited tendencies in clotting, detox, heart risk, nutrient metabolism and immunity.' },
+      { title: 'Whole-body baseline', body: 'Core metabolic, heart, hormone, immune and genetic markers in one view.' },
     ],
   },
   reviews: [
@@ -114,11 +135,12 @@ export const rootCauseLabTesting: Service = {
   faqs: {
     title: 'Common questions about lab testing',
     items: [
-      { q: 'What can testing look at?', a: 'Depending on your needs, testing may give insight into hormones and thyroid function, nutritional status and nutrient deficiencies, metabolic health, digestive and gut health, inflammation, food and environmental factors, brain and cognitive function, stress and nervous system function, and body composition and overall health markers.' },
-      { q: 'What is the Organic Acids Test?', a: 'The Organic Acids Test (OAT), from Mosaic Diagnostics, measures 76 markers from a single urine sample. Organic acids are byproducts your body makes as it turns food into energy, processes nutrients, makes brain chemicals and clears out waste. Results are organized into six areas: gut and microbial balance, energy production, brain chemistry, nutrient status, detoxification and toxic exposure.' },
+      { q: 'Which tests will I need?', a: 'That depends on your symptoms, history and goals. Testing isn’t about ordering every test available: at your $99 New Patient Consultation & Exam, Dr. Olsen recommends only the tests that will answer your questions and change your plan.' },
+      { q: 'How are samples collected?', a: 'It depends on the test: some need a quick blood draw, and others use an at-home kit with step-by-step instructions and a return label.' },
+      { q: 'How long do results take?', a: 'Results typically come back in 2–3 weeks. Then Dr. Olsen reviews them with you.' },
+      { q: 'Is lab testing covered by insurance?', a: 'No, lab testing is out of pocket. Dr. Olsen recommends only the tests your case calls for, and our team walks you through costs before anything is ordered.' },
       { q: 'Do I need to stop any medications or supplements?', a: 'We go over any food, supplement or medication guidance before you collect your sample. Please don’t stop any prescribed medication without talking to your provider first.' },
-      { q: 'How long do results take?', a: 'For the Organic Acids Test, results usually come back within 5–10 business days. Then Dr. Olsen reviews them with you.' },
-      { q: 'Is it a diagnosis?', a: 'No. Functional tests like the OAT give insight into how your body is working and help guide a personalized plan. They don’t diagnose disease on their own, and your results are always interpreted alongside your full clinical picture.' },
+      { q: 'Is it a diagnosis?', a: 'No. Functional tests give insight into how your body is working and help guide a personalized plan. They don’t diagnose disease on their own, and your results are always interpreted alongside your full clinical picture.' },
       { q: 'How do I get started?', a: 'Start with the $99 New Patient Consultation & Exam, a comprehensive evaluation. Dr. Olsen reviews your history and symptoms and tells you which tests, if any, make sense for you.' },
     ],
   },
