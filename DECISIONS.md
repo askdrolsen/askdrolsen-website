@@ -17,7 +17,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | PEMF intro offer | The current PEMF page advertises "Introductory Offer only $199". Confirm whether it carries over when the PEMF page is built. |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
 | Ask Dr. Olsen (video or chat) | Owner idea (Dec 10): a video "ask" or chat with Dr. Olsen on service pages. If added, it can replace the hero photo on phones. |
-| Laser Therapy details | Built from the current page (30 seconds to a few minutes per area, low-level/cold laser). Confirm: which laser, typical visit length, a typical number of visits, and whether it is billed separately. Photos are the owner's two profile picks at about 500px; full-size originals would be sharper. |
+| Laser Therapy details | Built from the current page (30 seconds to a few minutes per area, low-level/cold laser). The other site draft says "Class IV Low Level Laser", "3 to 15 minutes" and "relief after 1 to 3 sessions"; none used until confirmed. Confirm: which laser, typical visit length, a typical number of visits, and whether it is billed separately. Photos are the owner's two profile picks at about 500px; full-size originals would be sharper. |
+| Condition pages: symptoms | Owner note (Dec 10): when building the condition pages, think about the symptom list, e.g. a "Do these sound familiar?" checklist or a short symptom quiz like the one on the other site draft (GoHighLevel, Dec 10). Decide format and whether answers are stored (if so, HIPAA rules apply). |
 
 ## Design
 
@@ -86,6 +87,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-10 · Laser Therapy sells harder.** The owner liked how the other site draft sells laser. Borrowed its structure, not its unverified claims: a "How laser therapy helps you heal" section (inflammation, nerve pain, tissue repair, blood flow), the laser + shockwave pairing, a four-step session ending "Each visit builds on the last", a pain-medication FAQ, and Lulu J.'s shoulder review. Left out: Harvard/NASA/"70 countries", Class IV, minutes and session counts.
 
 **2026-12-10 · Laser Therapy page.** Fifth service page, from the current page's facts. Benefit-first hook; the old page's unsourced claims (Harvard, NASA, "70 countries", "one of the top in California") are dropped. No visit counts until Dr. Olsen confirms them. Reviews are pain and injury reviews (none mention laser by name). Photos: the owner's two picks from the Google Business Profile (patient under a hands-free laser head; laser heads over the abdomen), uncropped.
 
