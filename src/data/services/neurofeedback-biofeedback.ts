@@ -65,7 +65,8 @@ export const neurofeedback: Service = {
       width: 1200,
       height: 900,
       caption: 'Sensors are placed on the scalp. They only read brain waves; nothing is sent into the body.',
-      maxWidth: 560, // landscape crop: a centered portrait looked odd under four steps on desktop
+      maxWidth: 560,
+      phoneOnly: true, // owner (Dec 10): awkward under the four steps on desktop; on phones it sits naturally after the list
     },
   },
   conditions: {
