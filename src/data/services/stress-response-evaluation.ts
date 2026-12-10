@@ -87,9 +87,9 @@ export const stressResponseEvaluation: Service = {
     eyebrow: 'Why get evaluated',
     title: 'What it can help you with',
     items: [
-      { title: 'Understand why you feel this way', body: 'Instead of guessing, you see how your nervous system actually reacts to stress and whether it settles back down. For many people it’s the first real explanation for feeling wired, exhausted or unable to switch off.' },
-      { title: 'Know which way you’re stuck', body: 'Some people are stuck “on,” in fight-or-flight. Others are stuck low, worn down and under-responsive. They can feel similar but need different care, and the evaluation shows which one fits you.' },
-      { title: 'A plan built on your results', body: 'Dr. Olsen uses your results to choose what will help, such as biofeedback, neurofeedback or brain-based therapy, instead of a one-size-fits-all stress plan.' },
+      { title: 'Understand why you feel this way', body: 'See how your nervous system actually reacts to stress, and whether it settles back down, instead of guessing.' },
+      { title: 'Know which way you’re stuck', body: 'Stuck “on” in fight-or-flight, or stuck low and worn down. They can feel similar but need different care.' },
+      { title: 'A plan built on your results', body: 'Dr. Olsen uses them to choose your care, such as biofeedback, neurofeedback or brain-based therapy.' },
     ],
   },
   reviews: [
