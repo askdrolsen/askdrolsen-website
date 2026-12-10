@@ -15,7 +15,7 @@ export const neurofeedback: Service = {
   },
   hero: {
     h1: 'Neurofeedback & Biofeedback in Lake Forest, CA',
-    hook: 'Trouble focusing, anxious, or not sleeping well? Neurofeedback helps your brain learn calmer, more focused patterns, without medication, just by watching a movie.',
+    hook: 'Trouble focusing, anxious, or not sleeping well? Neurofeedback helps your brain learn calmer, more focused patterns, without medication.',
     lede:
       'Neurofeedback is brain training. Painless sensors read your brain waves, and a movie plays when your brain hits the pattern you are training toward, so it gradually learns to settle into it. Dr. Olsen makes it one part of a single, coordinated plan with the rest of your care.',
     image: {
