@@ -5,8 +5,8 @@ import type { Service } from './types';
 // within 10 days", at least twice a week at first, packages, no referral needed, not an insurance
 // provider, certified staff, and its who-should-not list. Left out: "recharge every cell", cell
 // "voltage", NASA, and the FDA history as written (the 2011 depression clearance was for a different
-// technology, and the practice's own device's clearance is unconfirmed). The $199 intro offer is not
-// shown until Dr. Olsen confirms it (DECISIONS.md).
+// technology, and the practice's own device's clearance is unconfirmed). Owner (Dec 10): the $199
+// introductory offer stays, and every new patient starts with the $99 exam.
 export const pemf: Service = {
   slug: 'pemf',
   name: 'PEMF Therapy',
@@ -30,7 +30,7 @@ export const pemf: Service = {
     facts: [
       { value: 'Fully clothed', label: 'Just sit or lie back and relax' },
       { value: 'Drug-free', label: 'No needles or medication' },
-      { value: 'Gentle', label: 'A soft pulsing or tapping' },
+      { value: '$199 intro offer', label: 'For new PEMF patients' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
   },
@@ -130,11 +130,11 @@ export const pemf: Service = {
       { q: 'Is it safe if I have a joint replacement or metal hardware?', a: 'Yes. Metal screws, plates, rods and joint replacements do not stop you from having PEMF.' },
       { q: 'Who should not have PEMF?', a: 'PEMF is not an option if you have a pacemaker or any implanted electronic device, are pregnant, or have a history of seizures. Ask us about other therapies that may help.' },
       { q: 'How will I feel afterward?', a: 'Most people feel relaxed and well. If you feel tired or achy afterward, let us know so we can make your next session gentler. Drinking plenty of water before and after helps.' },
-      { q: 'Do I need a referral?', a: 'No. Many patients come at their doctor’s suggestion, but a referral is not required.' },
+      { q: 'Do I need a referral?', a: 'No. Many patients come at their doctor’s suggestion, but a referral is not required. Every new patient starts with the $99 New Patient Consultation & Exam, so Dr. Olsen can make sure PEMF is right for you.' },
       {
-        q: 'Does insurance cover PEMF?',
-        a: 'We are not an in-network provider for insurance companies, so PEMF sessions are paid directly. You can ask your insurer about reimbursement, or check whether your Health Savings Account can be used. See our insurance and payment page for details.',
-        html: 'We are not an in-network provider for insurance companies, so PEMF sessions are paid directly. You can ask your insurer about reimbursement, or check whether your Health Savings Account can be used. See our <a href="/insurance/">insurance and payment page</a> for details.',
+        q: 'What does PEMF cost, and does insurance cover it?',
+        a: 'Every new patient starts with the $99 New Patient Consultation & Exam. After that, PEMF has a $199 introductory offer for new PEMF patients; our team will walk you through what it includes and any costs before you begin. We are not an in-network provider for insurance companies, so PEMF sessions are paid directly. You can ask your insurer about reimbursement, or check whether your Health Savings Account can be used. See our insurance and payment page for details.',
+        html: 'Every new patient starts with the $99 New Patient Consultation & Exam. After that, PEMF has a $199 introductory offer for new PEMF patients; our team will walk you through what it includes and any costs before you begin. We are not an in-network provider for insurance companies, so PEMF sessions are paid directly. You can ask your insurer about reimbursement, or check whether your Health Savings Account can be used. See our <a href="/insurance/">insurance and payment page</a> for details.',
       },
     ],
   },
