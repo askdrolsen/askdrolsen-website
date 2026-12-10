@@ -20,11 +20,11 @@ export const brainBased: Service = {
     lede:
       'Your brain controls everything your body does. When parts of it are not communicating well, symptoms can show up almost anywhere. Dr. Olsen uses a detailed neurological exam to find where, then gentle, targeted therapies to help restore balance.',
     image: {
-      src: '/images/brain-loop-diagram.svg',
-      alt: 'Diagram of the brain loop. In balance, the cerebellum sends strong signals to the left and right brain, which keep the brain stem calm. Out of balance, a weak signal means less calming, so the brain stem over-fires, which can show up as headaches, dizziness, pain or poor sleep.',
-      width: 640,
-      height: 590,
-      ratio: '640 / 590', // illustration, uncropped
+      src: '/images/righteye-eye-tracking-station.webp',
+      alt: 'The RightEye eye-tracking test station used in neurological exams at OC Integrative Health in Lake Forest, CA',
+      width: 1200,
+      height: 900,
+      ratio: '4 / 3',
     },
     facts: [
       { value: 'Drug-free', label: 'No medication or surgery' },
@@ -41,14 +41,6 @@ export const brainBased: Service = {
       'Your brain runs on a loop. The cerebellum sends signals to the left and right sides of the brain, which in turn help keep the brain stem calm and in check. Physical, chemical and emotional stress can weaken one part of that loop. When that happens, the brain stem can over-fire, and symptoms such as headaches, dizziness, pain, numbness or trouble sleeping can follow.',
       'Dr. Olsen chooses each therapy from what your exam shows: precise adjustments, hands-on work, balance and eye-movement exercises, and light, sound, smell or heat. Some are given to one side of the body, because each side is controlled by the opposite side of the brain, so the area that needs support gets the right input.',
     ],
-    image: {
-      src: '/images/righteye-eye-tracking-station.webp',
-      alt: 'The RightEye eye-tracking test station at OC Integrative Health',
-      width: 1200,
-      height: 900,
-      ratio: '4 / 3',
-    },
-    imageCaption: 'The RightEye eye-tracking test: how your eyes move shows a lot about how your brain is working.',
     note: {
       title: 'Specific to you, and gentle',
       body: 'No two plans look alike. Every therapy is chosen from your own exam, and nothing about it is forceful.',

@@ -34,7 +34,6 @@ Images pulled from the current askdrolsen.com on 2026-12-02 (from its sitemaps: 
 | `chiropractic-office-treatment.webp` | 350×350 | 175px | Dr. Greg Olsen treating a patient on the table | `2025_02_best-chiropractic-office-in-lake-forest-CA.png` |
 | `functional-nutrition-supplements.webp` | 350×466 | 175px | Team member holding supplements in the nutrition dispensary | `2025_04_Functional-Nutrition-Dr-Olsen-350.jpg` |
 | `thermography-feet-neuropathy.webp` | 350×350 | 175px | Thermal image of feet used in peripheral neuropathy evaluation | `2025_02_peripheral-neuropathy.png` |
-| `brain-loop-diagram.svg` | drawn for the site (replaces the old normal/abnormal brain function diagrams) | 640 × 590 | Brain-Based Therapy hero |
 | `integrative-health-therapy-device.webp` | 350×350 | 175px | Dr. Greg Olsen with a patient beside a therapy device | `2025_02_integrative-health.png` |
 
 Already in `public/images/` before this pull: `shockwave-dr-olsen.webp` (replaced Dec 8 by sharper Google photos and removed), `dr-olsen-treating-patient.webp`, `dr-olsen-portrait.webp`, logos.
@@ -66,8 +65,7 @@ Used so far:
 | `pemf-therapy-room.webp` | profile photo `media-CIHM0ogKEICAgIC827mkXQ` (4032 × 3024) | 1200 × 900 | PEMF "What it is" |
 | `neurofeedback-sensor-placement.webp` | profile photo `media-CIABIhADycKzkCXwvmgGwuoADaby` (1536 × 2048) | 1200 × 900 (4:3 crop) | Neurofeedback "How it works" figure |
 | `video-hrv-explained.webp` | YouTube thumbnail of k_kF7BRukbo | 640 × 360 | Neurofeedback video thumbnail |
-| `brain-loop-diagram.svg` | drawn for the site (replaces the old normal/abnormal brain function diagrams) | 640 × 590 | Brain-Based Therapy hero |
-| `righteye-eye-tracking-station.webp` | profile photo `media-AF1QipO7_tU4td4ixwbPpc9CCVm0wJ4QdRfSCDMPhKzs` (2909 × 2181) | 1200 × 900 | Brain-Based Therapy "What it is" |
+| `righteye-eye-tracking-station.webp` | profile photo `media-AF1QipO7_tU4td4ixwbPpc9CCVm0wJ4QdRfSCDMPhKzs` (2909 × 2181) | 1200 × 900 | Brain-Based Therapy hero |
 
 Rejected by the owner for the Shockwave hero: `media-CIABIhCQyYcFErm5sREm3eRUMoED` (Dr. Olsen beside the Shock Wave machine, "an odd photo") and `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` (Dr. Olsen hunched over the handpiece; "a weird photo").
 
