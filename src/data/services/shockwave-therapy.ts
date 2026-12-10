@@ -32,7 +32,7 @@ export const shockwave: Service = {
     eyebrow: 'What it is',
     title: 'What is shockwave therapy?',
     paragraphs: [
-      'Shockwave therapy is a drug-free, non-invasive treatment that helps restart healing in injuries that have stalled, and many patients find relief from pain they’ve lived with for months or years. It delivers high-energy sound waves through the skin and into injured tissue, creating a controlled micro-stress: the signal your body needs to start a fresh healing response.',
+      'Shockwave therapy is an innovative treatment that helps restart healing in injuries that have stalled, and many patients find relief from pain they’ve lived with for months or years. It delivers high-energy sound waves through the skin and into injured tissue, creating a controlled micro-stress: the signal your body needs to start a fresh healing response.',
       'When an injury becomes chronic, the tissue often gets stuck: circulation drops, scar tissue builds up, and the repair process stalls months or years after the original injury. Shockwave therapy is designed to interrupt that stall — increasing blood flow, helping break down adhesions and calcification, and stimulating the cells that rebuild tendon, muscle and fascia.',
       'At OC Integrative Health, Dr. Olsen combines shockwave with chiropractic care, laser, PEMF and functional nutrition so the tissue heals and the reason it broke down gets addressed.',
     ],
