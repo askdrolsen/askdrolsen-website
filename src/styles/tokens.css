@@ -67,7 +67,7 @@
 
   /* Radius */
   --radius-none: 0;
-  --radius-btn: 6px;
+  --radius-btn: 999px;   /* pill buttons (owner, Dec 10) */
   --radius-photo: 10px;
   --radius-card: 12px;
   --radius-review: 14px;

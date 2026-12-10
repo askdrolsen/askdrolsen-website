@@ -111,7 +111,7 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
 .btn--cta {
   background: var(--cyan-500);
   color: var(--cyan-ink);
-  border-radius: var(--radius-none);
+  border-radius: var(--radius-btn);
   font-weight: 900;
   letter-spacing: 0.09em;
   text-transform: uppercase;

@@ -72,7 +72,7 @@ Three Google Fonts, loaded once in `src/layouts/Base.astro`.
 | `.lede` | Lato 400 | 18–20px, lh 1.5 | |
 | Card / FAQ text | Lato 400 | 16–16.5px | |
 | Buttons | Lato 600 | 15–16px | Sentence case. |
-| `.btn--cta` | Lato 900, 0.09em, uppercase | 15px | Cyan, square. |
+| `.btn--cta` | Lato 900, 0.09em, uppercase | 15px | Cyan pill. |
 | `.eyebrow` | Lato 700, 0.24em, uppercase | 13px | Above every h2. |
 | Labels, "sees" lines | Lato 700, 0.12em, uppercase | 13px | |
 | Fine print | Lato 400 | 13.5px | Nothing smaller than 13px anywhere. |
@@ -81,7 +81,7 @@ Headings use `text-wrap: balance`; paragraphs use `text-wrap: pretty`.
 
 ## 4. Shape, depth and layout
 
-- **Radius:** buttons `--radius-btn` (6px); photos `--radius-photo` (10px); cards `--radius-card` (12px); review cards `--radius-review` (14px); the cyan CTA buttons, form panel and inputs are deliberately **square**; discs and dots are round.
+- **Radius:** every button is a pill (`--radius-btn`, 999px), including the cyan CTA buttons; photos `--radius-photo` (10px); cards `--radius-card` (12px); review cards `--radius-review` (14px); the form panel and inputs are deliberately **square**; discs and dots are round.
 - **Depth:** flat with hairlines. Shadows only on review cards and the desktop dropdown (`--shadow-review`), focused inputs (`--shadow-focus`) and the mobile call bar (`--shadow-callbar`).
 - **Widths:** content `--content-max` (1120px, class `.wrap`); header and hero 1200px (`.wrap--wide`); FAQ 860px (`.wrap--narrow`); intros `--prose-max` (760px).
 - **Sections:** full-width color bands, class `.section` (padding `clamp(56px, 7vw, 96px)`).
