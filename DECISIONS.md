@@ -22,6 +22,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-10 · Laser: benefits right after the reviews.** Owner: "How laser therapy helps you heal" should be higher. Treatment pages can now set `lead: 'benefits'`; Laser goes What it is → Reviews → How it helps → How a session works → Conditions.
+
 **2026-12-10 · Test menu goes white after the reviews.** With the benefits section gone, "What we can test" sat right under the sky reviews band, so two sky sections ran together. When a page has no benefits it is white, with sky-tinted cards.
 
 **2026-12-10 · Qualifying words instead of a separate "results vary".** An expectation worded with a qualifier ("Many patients notice improvement…") already says results are not universal, so it needs no extra "Results vary" (owner). Testimonials keep "Individual results vary." beside them, and the footer keeps it too.

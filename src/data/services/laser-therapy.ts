@@ -7,6 +7,7 @@ import type { Service } from './types';
 export const laser: Service = {
   slug: 'laser-therapy',
   name: 'Laser Therapy',
+  lead: 'benefits', // "How laser therapy helps you heal" right after the reviews (owner, Dec 10)
   meta: {
     title: 'Laser Therapy in Lake Forest, CA | OC Integrative Health',
     description:

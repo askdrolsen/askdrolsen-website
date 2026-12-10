@@ -18,10 +18,11 @@ import type { Service } from '../data/services/types';
 interface Props { service: Service }
 const { service: s } = Astro.props;
 const url = `https://www.askdrolsen.com/${s.slug}/`;
-// Section order. Treatment pages: steps, conditions, benefits. Test pages lead with the reader's
-// reason to care, right after the reviews: `lead: 'benefits'` (default, e.g. Carotid's 5 reasons)
-// or `lead: 'conditions'` (e.g. Stress Response Evaluation's "Who it can help").
-const order = s.kind !== 'test' ? 'therapy' : s.lead === 'conditions' ? 'test-conditions' : 'test-benefits';
+// Section order. Treatment pages: steps, conditions, benefits, unless they set `lead`. Test pages lead
+// with the reader's reason to care, right after the reviews: `lead: 'benefits'` (default, e.g. Carotid's
+// 5 reasons) or `lead: 'conditions'` (e.g. Stress Response Evaluation's "Who it can help"). A treatment
+// page with `lead: 'benefits'` (e.g. Laser) gets the same order: reviews, benefits, steps, conditions.
+const order = s.lead === 'conditions' ? 'test-conditions' : s.kind === 'test' || s.lead === 'benefits' ? 'test-benefits' : 'therapy';
 
 const graph = [
   {
