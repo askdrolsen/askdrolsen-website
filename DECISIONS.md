@@ -16,6 +16,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Photos | Shot list in `docs/photo-shot-list.md` (carotid scan, 1000px+ portrait of Dr. Olsen, and photos for upcoming pages). |
 | PEMF intro offer | The current PEMF page advertises "Introductory Offer only $199". Confirm whether it carries over when the PEMF page is built. |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
+| Ask Dr. Olsen (video or chat) | Owner idea (Dec 10): a video "ask" or chat with Dr. Olsen on service pages. If added, it can replace the hero photo on phones. |
 
 ## Design
 

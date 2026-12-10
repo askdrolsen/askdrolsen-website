@@ -50,6 +50,9 @@ const graph = [
           <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
         </div>
         <RatingBadge />
+        <ul class="facts-line" aria-label="Quick facts">
+          {s.hero.facts.map((f) => <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>{f.value}</li>)}
+        </ul>
       </div>
       <figure class:list={['hero-img', { portrait: s.hero.image.height > s.hero.image.width }]}>
         <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} style={[s.hero.image.position && `object-position: ${s.hero.image.position}`, s.hero.image.ratio && `aspect-ratio: ${s.hero.image.ratio}`].filter(Boolean).join('; ') || undefined} fetchpriority="high" />
@@ -283,6 +286,9 @@ const graph = [
   .related a:hover { border-color: var(--blue-600); }
   .r-title { font-family: var(--font-serif); font-weight: 600; font-size: 20px; color: var(--navy-900); line-height: 1.3; }
   .r-body { font-size: 15.5px; line-height: 1.55; }
+  .facts-line { display: none; flex-wrap: wrap; gap: 6px 16px; margin: -6px 0 0; padding: 0; list-style: none; font-size: 15px; font-weight: 700; color: var(--navy-900); }
+  .facts-line li { display: inline-flex; align-items: center; gap: 6px; }
+  .facts-line svg { color: var(--teal-600); flex: none; }
   .r-nav { display: none; }
   .r-arrow { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--surface); color: var(--navy-900); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
   .r-arrow:hover { border-color: var(--blue-600); color: var(--blue-600); }
@@ -302,6 +308,10 @@ const graph = [
     .facts dd { font-size: 14px; }
     /* Shorter hero on phones: the lede repeats in "What is…", and the photo is cropped square */
     .hero .lede { display: none; }
+    /* Phones: the four facts become one compact line under the rating; the blocks are hidden */
+    .facts { display: none; }
+    .hero-img { margin-bottom: clamp(36px, 8vw, 48px); }
+    .facts-line { display: flex; }
     .hero-img.portrait { max-width: 250px; } /* uncropped portrait, a little narrower so the hero stays short */
     .about-img { aspect-ratio: 4 / 3 !important; object-position: 50% 30%; }
     /* Related services: a carousel, one card at a time, with arrows and dots */
