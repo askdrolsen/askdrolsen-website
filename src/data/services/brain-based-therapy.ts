@@ -4,8 +4,7 @@ import type { Service } from './types';
 // hemispheres → brain stem), stress disrupting it, a thorough neurological exam, therapies given to one
 // side of the body to stimulate the opposite side of the brain, gentle hands-on work and precise
 // adjustments or instruments, plus visual, sound, smell, heat and eye-movement stimulation; its
-// condition list. Left out: "Early Alzheimer's symptoms", "MS symptoms" and "Low immunity" from that list
-// (they read as treatment claims for serious diseases), and the other draft's quiz scores, "fixes the
+// condition list (owner, Dec 10: keep it as it was). Left out: the other draft's quiz scores, "fixes the
 // loop", "permanent" and made-up statistics.
 export const brainBased: Service = {
   slug: 'brain-based-therapy',
@@ -21,11 +20,11 @@ export const brainBased: Service = {
     lede:
       'Your brain controls everything your body does. When parts of it are not communicating well, symptoms can show up almost anywhere. Dr. Olsen uses a detailed neurological exam to find where, then gentle, targeted therapies to help restore balance.',
     image: {
-      src: '/images/brain-based-therapy-hands-on.webp',
-      alt: 'Dr. Greg Olsen giving gentle hands-on treatment to a patient’s head and neck at OC Integrative Health in Lake Forest, CA',
-      width: 960,
-      height: 1110,
-      ratio: '960 / 1110', // portrait; top strip with a camera "HDR" label cropped off
+      src: '/images/brain-based-therapy-consultation.webp',
+      alt: 'Dr. Greg Olsen talking with a patient in the treatment room at OC Integrative Health in Lake Forest, CA',
+      width: 1200,
+      height: 675,
+      ratio: '16 / 9',
     },
     facts: [
       { value: 'Drug-free', label: 'No medication or surgery' },
@@ -43,12 +42,13 @@ export const brainBased: Service = {
       'Because each side of the body is controlled by the opposite side of the brain, Dr. Olsen can target the part that needs support. He gives specific, gentle input to one side of the body: precise adjustments, hands-on work, and light, sound, smell, heat or eye-movement exercises, so the weaker area gets the stimulation it needs.',
     ],
     image: {
-      src: '/images/brain-based-therapy-sensory-stimulation.webp',
-      alt: 'Dr. Greg Olsen using gentle sensory stimulation with a patient lying on the treatment table',
-      width: 960,
-      height: 533,
-      ratio: '960 / 533',
+      src: '/images/righteye-eye-tracking-station.webp',
+      alt: 'The RightEye eye-tracking test station at OC Integrative Health',
+      width: 1200,
+      height: 900,
+      ratio: '4 / 3',
     },
+    imageCaption: 'The RightEye eye-tracking test: how your eyes move shows a lot about how your brain is working.',
     note: {
       title: 'Specific to you, and gentle',
       body: 'No two plans look alike. Every therapy is chosen from your own exam, and nothing about it is forceful.',
@@ -58,10 +58,10 @@ export const brainBased: Service = {
     eyebrow: 'What to expect',
     title: 'How brain-based therapy works',
     items: [
-      { title: 'A detailed neurological exam', body: 'Your first visit is the $99 New Patient Consultation & Exam. Dr. Olsen checks balance, eye movements, reflexes, coordination and more to see which areas of your brain are under- or over-firing.' },
-      { title: 'A plan for your brain', body: 'He explains what he found in plain language and builds a plan around it, often alongside nutrition and other care.' },
-      { title: 'Gentle, targeted therapy', body: 'Treatment is given to one side of the body to stimulate the opposite side of the brain, with precise adjustments and sensory exercises.' },
-      { title: 'Each visit builds on the last', body: 'The brain adapts with repetition. Dr. Olsen re-checks as you go and adjusts the plan as your nervous system responds.' },
+      { title: 'A detailed neurological exam', body: 'Your $99 first visit checks balance, eye movements, reflexes and coordination.' },
+      { title: 'A plan for your brain', body: 'Dr. Olsen explains what he found in plain language.' },
+      { title: 'Gentle, targeted therapy', body: 'Precise input to one side of the body to help the opposite side of the brain.' },
+      { title: 'Each visit builds on the last', body: 'He re-checks as you go and adjusts the plan.' },
     ],
   },
   conditions: {
@@ -83,7 +83,9 @@ export const brainBased: Service = {
       'Restless legs',
       'Tremors and dystonia',
       'Trouble sleeping',
-      'Memory and focus concerns',
+      'Early Alzheimer’s symptoms',
+      'MS symptoms',
+      'Low immunity',
     ],
     note: 'Not sure whether your symptoms are a fit? Call or text the office and we will tell you straight.',
   },
