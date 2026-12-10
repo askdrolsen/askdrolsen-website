@@ -17,7 +17,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | PEMF intro offer | The current PEMF page advertises "Introductory Offer only $199". Confirm whether it carries over when the PEMF page is built. |
 | Vector logo | Only PNGs exist. An SVG original is wanted. |
 | Ask Dr. Olsen (video or chat) | Owner idea (Dec 10): a video "ask" or chat with Dr. Olsen on service pages. If added, it can replace the hero photo on phones. |
-| Laser Therapy details | Built from the current page (30 seconds to a few minutes per area, low-level/cold laser). The other site draft says "Class IV Low Level Laser", "3 to 15 minutes" and "relief after 1 to 3 sessions"; none used until confirmed. Confirm: which laser, typical visit length, a typical number of visits, and whether it is billed separately. Photos are the owner's two profile picks at about 500px; full-size originals would be sharper. |
+| Laser Therapy details | Built from the current page (30 seconds to a few minutes per area, low-level/cold laser). The other site draft says "Class IV Low Level Laser", "3 to 15 minutes" and "relief after 1 to 3 sessions"; none used until confirmed. Confirm: which laser (make and model) and whether it is FDA-cleared, typical visit length, a typical number of visits, and whether it is billed separately. Optional: two or three sentences in Dr. Olsen's own words on when he uses laser (a "Why Dr. Olsen recommends it" note), and a research source to link, in place of the other draft's Harvard/NASA/Navy badges. Photos are the owner's two profile picks at about 500px; full-size originals would be sharper. |
 | Condition pages: symptoms | Owner note (Dec 10): when building the condition pages, think about the symptom list, e.g. a "Do these sound familiar?" checklist or a short symptom quiz like the one on the other site draft (GoHighLevel, Dec 10). Decide format and whether answers are stored (if so, HIPAA rules apply). |
 
 ## Design
@@ -93,6 +93,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-10 · Laser: "How does laser therapy work?" FAQ.** The other site draft has a full "cellular level" section in jargon (cytochrome c oxidase, C-fiber nociceptors). One plain-language FAQ answer covers the science instead. Its "trusted worldwide" badges (Harvard, NASA, US Navy, pro sports) are not used: unsourced, and they imply endorsement.
 
 **2026-12-10 · Root Cause Lab Testing explainer video.** A 45-second animated video (Remotion; source kept outside the repo) in the "What is" side column: labs "normal" but you don't feel right → normal vs. optimal range ("Spot changes early, while there's time to act") → "A plan built on your results" → "Would you rather guess or test?" and the $99 exam. Benefit-first, clean minimal style, burned-in captions, designed thumbnail. Self-hosted at `public/videos/` (1.25 MB), plays in place on click. Says "standard labs", never "Western medicine", and stays non-adversarial. Dr. Olsen should approve the wording before launch.
 

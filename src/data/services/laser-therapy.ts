@@ -123,6 +123,7 @@ export const laser: Service = {
     title: 'Common questions about laser therapy',
     items: [
       { q: 'Does laser therapy hurt?', a: 'No. Most people feel nothing at all, or a gentle warmth over the area. It is a low-level (“cold”) laser, so it does not cut or burn the skin.' },
+      { q: 'How does laser therapy work?', a: 'Specific wavelengths of red and near-infrared light pass through the skin into the injured area. Your cells absorb that light in their mitochondria, the part of the cell that makes energy, and use it to power repair. That is why laser can help calm inflammation, ease pain and support healing tissue. The approach is called photobiomodulation, and it has been studied for decades.' },
       { q: 'How long does it take?', a: 'The laser is held over each area for anywhere from 30 seconds to a few minutes, depending on the injury and how many areas we treat. It is often done in the same visit as your other care.' },
       { q: 'How many sessions will I need?', a: 'It depends on the injury and how long you have had it. Recent injuries usually need fewer visits than long-standing ones. Dr. Olsen will give you a specific recommendation after your evaluation, and he will not stretch treatment out longer than your case calls for.' },
       { q: 'Is it safe?', a: 'Low-level laser therapy is non-invasive and well tolerated. It is not used over the eyes, and we review your full health history first, including pregnancy, cancer history and medications that make you sensitive to light.' },
