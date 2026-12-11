@@ -61,6 +61,15 @@ export const functionalMedicine: Service = {
       'Your body works as one system. A gut problem can show up as fatigue, brain fog or joint pain. Hormones, blood sugar, nutrients, stress and toxins all affect each other. Dr. Olsen spends real time on your history, examines you, and uses testing when it will answer a question.',
       'Then he builds a plan to fix the cause: nutrition, targeted supplements, lifestyle and stress changes, and other natural therapies, so your body can heal and stay well.',
     ],
+    image: {
+      src: '/images/library/circle-of-health-diagram.webp',
+      alt: 'The Circle of Health: the nervous system, hormonal signaling, immune and inflammation, emotions, structural patterns, and gut health and toxic load, all connected',
+      width: 600,
+      height: 600,
+      ratio: '1 / 1',
+      whole: true, // a diagram: never crop it on phones
+    },
+    imageCaption: 'The Circle of Health: six systems that affect each other, which Dr. Olsen looks at together.',
     compare: {
       left: { label: 'A typical short visit', question: 'Which treatment fits this symptom?', body: 'Usually a quick appointment focused on naming the problem and treating the symptom.' },
       right: { label: 'Functional medicine', question: 'Why is this happening in your body?', body: 'A longer look at your history, your lifestyle and, when needed, your labs, to find and fix what is driving your symptoms.' },

@@ -3,7 +3,7 @@ import type { Review } from '../../components/Reviews.astro';
 import type { Step, StepsFigure } from '../../components/Steps.astro';
 
 /** `position`: CSS object-position for the 3:2 crop, e.g. '50% 0%' to keep a face in frame. */
-export type Img = { src: string; alt: string; width: number; height: number; position?: string; ratio?: string };
+export type Img = { src: string; alt: string; width: number; height: number; position?: string; ratio?: string; whole?: boolean }; // whole: never crop (diagrams), even on phones
 // `ratio`: CSS aspect-ratio instead of the default 3:2 crop, e.g. '4 / 5' for a portrait photo.
 
 /** Everything one Service / Therapy page needs. One file per service. */

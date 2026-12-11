@@ -112,7 +112,7 @@ const graph = [
           </figure>
         )}
         {!s.about.video && s.about.image && (
-          <img class="about-img" src={s.about.image.src} alt={s.about.image.alt} width={s.about.image.width} height={s.about.image.height} style={[s.about.image.position && `object-position: ${s.about.image.position}`, s.about.image.ratio && `aspect-ratio: ${s.about.image.ratio}`].filter(Boolean).join('; ') || undefined} loading="lazy" />
+          <img class:list={['about-img', { whole: s.about.image.whole }]} src={s.about.image.src} alt={s.about.image.alt} width={s.about.image.width} height={s.about.image.height} style={[s.about.image.position && `object-position: ${s.about.image.position}`, s.about.image.ratio && `aspect-ratio: ${s.about.image.ratio}`].filter(Boolean).join('; ') || undefined} loading="lazy" />
         )}
         {s.about.imageCaption && <p class="about-caption">{s.about.imageCaption}</p>}
         {s.about.note && (
@@ -352,7 +352,7 @@ const graph = [
     .hero-img.portrait { max-width: 250px; }
     /* Pages with a video: on phones the video carries "What is…", so the note is hidden */
     .note--video { display: none; } /* uncropped portrait, a little narrower so the hero stays short */
-    .about-img { aspect-ratio: 4 / 3 !important; object-position: 50% 30%; }
+    .about-img:not(.whole) { aspect-ratio: 4 / 3 !important; object-position: 50% 30%; }
     /* Related services: a carousel, one card at a time, with arrows and dots */
     .related { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 100%; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
     .related::-webkit-scrollbar { display: none; }
