@@ -62,12 +62,7 @@ export const pelvicFloorTherapy: Service = {
       'Bladder control is not only about strength. When you cough, laugh or lift, your nervous system has to fire those muscles in a split second. If that signal is slow, a strong muscle still reacts too late. That is why endless Kegels often don’t fix the problem.',
       'With the Gazelle Chair, you sit fully clothed for about 20 minutes while it stimulates your whole pelvic floor, with far more contractions than you could do on your own. It is designed to strengthen the muscles and retrain the timing between your brain and your pelvic floor. With extensive postgraduate training in functional neurology, Dr. Olsen looks at that nervous system side too, as part of one plan. We are the only Gazelle provider in Orange County.',
     ],
-    image: {
-      src: '/images/library/dr-olsen-consultation-desk.webp',
-      alt: 'Dr. Greg Olsen talking with a patient in a consultation at OC Integrative Health in Lake Forest, CA',
-      width: 600,
-      height: 400,
-    },
+    // No photo of a patient on this page (owner, Dec 11): it could suggest that person is being treated for incontinence.
     note: {
       title: 'Private and comfortable',
       body: 'You stay fully dressed and simply sit. Most people read, listen to music or rest during a session.',

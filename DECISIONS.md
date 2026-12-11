@@ -113,6 +113,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-11 · Pelvic Floor Therapy: no patient photos.** Owner, given the nature of the page: the consultation photo (Dr. Olsen with a patient) is removed; it could suggest that person is being treated for incontinence. The page shows only the Gazelle chair photo. Apply the same rule to any sensitive condition page.
+
 **2026-12-11 · Pelvic Floor Therapy: Gazelle in the headline.** Headline and page title now "Gazelle Pelvic Floor Therapy in Lake Forest, CA" (page title adds "| OC Integrative Health"). Keeps the search phrase whole, catches searches for the brand, and signals the only-in-Orange-County device. The title runs a little over 60 characters; acceptable.
 
 **2026-12-11 · Pelvic Floor Therapy: low back, hip and tailbone link.** Owner liked pelvicsanity.com's point that the pelvic floor is often the missing piece in low back, hip or tailbone pain. Added to "What it is" ("part of your core… as a chiropractor, Dr. Olsen looks at both together") and as a condition ("Low back, hip or tailbone pain that may involve the pelvic floor"). Worded so it doesn't claim the chair itself treats back pain.
