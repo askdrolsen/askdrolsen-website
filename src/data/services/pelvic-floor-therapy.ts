@@ -56,12 +56,8 @@ export const pelvicFloorTherapy: Service = {
       'You look for the restroom as soon as you walk in somewhere',
       'You’ve stopped running, jumping or lifting because of leaks',
       'You wear pads or dark clothes, just in case',
-      'You get up at night to use the bathroom',
-      'You cut back on coffee or water so you won’t have to go',
-      'You avoid long drives, flights or day trips',
       'You were told it’s normal after having kids or with age',
       'You’ve tried Kegels and nothing changed',
-      'It feels too embarrassing to bring up, even with a doctor',
     ],
   },
   about: {
