@@ -35,6 +35,13 @@ export const chiropractor: Service = {
       { value: 'All ages', label: 'Athletes, kids and moms-to-be' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
+    // Owner (Dec 11): no adjustment photo worked in the hero; lead with a patient's result.
+    feature: {
+      label: 'A patient’s story',
+      quote: 'When I first visited conventional doctors, they recommended surgery, but I wanted to explore other options… He started by focusing on the tendons in my legs for several months before even addressing my back, and once he got to the root of the problem, the improvement was incredible.',
+      name: 'Riley H.',
+      source: 'Google review',
+    },
   },
   signs: {
     eyebrow: 'Is this you?',
@@ -90,8 +97,8 @@ export const chiropractor: Service = {
   },
   reviews: [
     {
-      quote: 'When I first visited conventional doctors, they recommended surgery, but I wanted to explore other options… He started by focusing on the tendons in my legs for several months before even addressing my back, and once he got to the root of the problem, the improvement was incredible.',
-      name: 'Riley H.',
+      quote: 'I have had neck pain for most of my adult life. I didn’t realize that I didn’t have to live that way… Now I can turn my head when changing lanes and the streets are a safer place for everyone.',
+      name: 'Terri R.',
       source: 'Google review',
     },
     {
