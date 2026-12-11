@@ -5,7 +5,7 @@ import type { Service } from './types';
 // full health-history review and testing if needed; a plan built on nutrition, activity, stress,
 // toxic exposures, supplements; patient and doctor work together; Dr. Olsen spends extensive time;
 // natural therapies that avoid surgery or medication where possible. Same plain-words layout as
-// Functional Neurology (owner, Dec 11).
+// Functional Neurology (owner, Dec 11). Complex-case positioning (owner, Dec 11).
 export const functionalMedicine: Service = {
   slug: 'functional-medicine',
   name: 'Functional Medicine',
@@ -27,7 +27,7 @@ export const functionalMedicine: Service = {
       ratio: '16 / 9',
     },
     facts: [
-      { value: 'Root cause', label: 'Not just symptom relief' },
+      { value: 'Complex cases', label: 'When other care hasn’t found answers' },
       { value: 'Whole body', label: 'Gut, hormones, energy and more' },
       { value: 'Time to listen', label: 'Unhurried visits with Dr. Olsen' },
       { value: 'Since 1994', label: 'Serving Orange County' },
@@ -58,7 +58,8 @@ export const functionalMedicine: Service = {
     title: 'Functional medicine, in plain words',
     paragraphs: [
       'Functional medicine asks one simple question: why? Instead of matching a symptom to a medication, it looks for what is driving your symptoms, across your whole body.',
-      'Your body works as one system. A gut problem can show up as fatigue, brain fog or joint pain. Hormones, blood sugar, nutrients, stress and toxins all affect each other. Dr. Olsen spends real time on your history, examines you, and uses testing when it will answer a question.',
+      'Your body works as one system. A gut problem can show up as fatigue, brain fog or joint pain. Hormones, blood sugar, nutrients, stress and toxins all affect each other.',
+      'Many of Dr. Olsen’s patients arrive after years of being told their labs are “normal.” With 30+ years in practice and postgraduate training in functional medicine, he spends real time on your history, reviews the tests you’ve already had, examines you, and orders new testing only when it will answer a question.',
       'Then he builds a plan to fix the cause: nutrition, targeted supplements, lifestyle and stress changes, and other natural therapies, so your body can heal and stay well.',
     ],
     image: {
@@ -96,7 +97,13 @@ export const functionalMedicine: Service = {
     ],
     note: 'Not sure whether functional medicine is a fit for you? Call or text the office and we will tell you straight.',
   },
+  reviewsTitle: 'Patients who’d looked everywhere else first.',
   reviews: [
+    {
+      quote: 'Doctor Olsen is the only doctor out of several that has been able to verify the gist of the issues I was having… Thanks to Dr. Olsen, I didn’t have to go on a handful of medications as a specialist had proposed… I can’t thank Dr. Olsen enough for giving me my life back.',
+      name: 'Tara G.',
+      source: 'Google review',
+    },
     {
       quote: 'We figured out that I had leaky gut… All of that explained my exhaustion, foggy brain, anxiety attacks, and generally not feeling like myself… My brain fog is all gone now. I generally have much more energy.',
       name: 'Ambika S.',
@@ -110,6 +117,11 @@ export const functionalMedicine: Service = {
     {
       quote: 'With utmost compassion, he has given me hope and clarity with my overall health where other doctors in the past have failed me, and helped me make sense of the past by spending extensive time reviewing prior labs/testing.',
       name: 'M P.',
+      source: 'Google review',
+    },
+    {
+      quote: 'Working with Dr. Olsen has been life-changing for me… With the proper knowledge from various tests, Dr. Olsen is treating my whole body, and it is healing itself.',
+      name: 'Jj J.',
       source: 'Google review',
     },
   ],
@@ -131,6 +143,7 @@ export const functionalMedicine: Service = {
     title: 'Common questions about functional medicine',
     items: [
       { q: 'How is this different from my regular doctor?', a: 'Regular care is often built around diagnosing a disease and treating its symptoms, usually in a short visit. Functional medicine spends more time looking for why the symptoms are happening, across the whole body, and treats that cause, mostly with nutrition, supplements and lifestyle changes. The two can work side by side.' },
+      { q: 'I’ve been told my labs are normal. Can you still help?', a: 'Often, yes. Standard ranges are built to catch disease, so you can feel unwell and still test “normal.” Bring your past results; Dr. Olsen will review them, look at how your body’s systems affect each other, and tell you honestly whether he can help.' },
       { q: 'Will I need lab tests?', a: 'Only if they will answer a real question. Dr. Olsen recommends the tests that fit your case and goes through the results with you. See our Root Cause Lab Testing page for the kinds of testing we offer.', html: 'Only if they will answer a real question. Dr. Olsen recommends the tests that fit your case and goes through the results with you. See our <a href="/root-cause-lab-testing/">Root Cause Lab Testing</a> page for the kinds of testing we offer.' },
       { q: 'Will I have to stop my medications?', a: 'Never stop or change a medication without talking to the doctor who prescribed it. Functional medicine works alongside your other care.' },
       { q: 'How long until I feel better?', a: 'It depends on what is driving your symptoms and how long they have been there. Many patients notice changes within the first weeks of their plan, while long-standing problems take longer. Dr. Olsen re-checks as you go.' },
