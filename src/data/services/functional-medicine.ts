@@ -69,7 +69,6 @@ export const functionalMedicine: Service = {
       ratio: '1 / 1',
       whole: true, // a diagram: never crop it on phones
     },
-    imageCaption: 'The Circle of Health: six systems that affect each other, which Dr. Olsen looks at together.',
     compare: {
       left: { label: 'A typical short visit', question: 'Which treatment fits this symptom?', body: 'Usually a quick appointment focused on naming the problem and treating the symptom.' },
       right: { label: 'Functional medicine', question: 'Why is this happening in your body?', body: 'A longer look at your history, your lifestyle and, when needed, your labs, to find and fix what is driving your symptoms.' },
