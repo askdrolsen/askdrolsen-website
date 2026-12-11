@@ -36,9 +36,9 @@ export const braintap: Service = {
     eyebrow: 'What it is',
     title: 'What is BrainTap?',
     paragraphs: [
-      'BrainTap is an easy, drug-free way to calm a stressed nervous system, and many patients say they leave feeling rested, clearer and more relaxed. You simply lie back with a headset on, close your eyes and listen.',
-      'When you are stuck in fight-or-flight, your body stays tense, sleep suffers and it is harder to heal. BrainTap combines soft light pulses through the visor with layered sound and a guided audio session. Together they help your brain slow down and settle into deep relaxation, what is known as the relaxation response.',
-      'Think of it as a very effective power nap. Dr. Olsen uses BrainTap on its own for stress, sleep and focus, and alongside chiropractic care and other therapies, so your body is relaxed and ready to respond.',
+      'BrainTap is an easy, drug-free way to **calm a stressed nervous system**, and many patients say they leave feeling rested, clearer and more relaxed. You simply lie back with a headset on, close your eyes and listen.',
+      'When you are stuck in fight-or-flight, your body stays tense, sleep suffers and it is harder to heal. BrainTap combines soft light pulses through the visor with layered sound and a guided audio session. Together they help your brain slow down and **settle into deep relaxation**, what is known as the relaxation response.',
+      'Think of it as **a very effective power nap**. Dr. Olsen uses BrainTap on its own for stress, sleep and focus, and alongside chiropractic care and other therapies, so your body is relaxed and ready to respond.',
     ],
     image: {
       src: '/images/braintap-headset-session.webp',

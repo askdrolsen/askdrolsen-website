@@ -58,10 +58,10 @@ export const functionalNutrition: Service = {
     eyebrow: 'What it is',
     title: 'Functional nutrition, in plain words',
     paragraphs: [
-      'Functional nutrition means eating for your body, not for a trend. The same food can help one person and hurt another, so the right plan depends on how your body is working.',
-      'Dr. Olsen looks at your symptoms, history and, when it helps, testing such as food sensitivities and nutrient levels. Then he recommends which foods to avoid, which meals will give you energy and support your immune system, and which supplements, if any, will actually help.',
-      'Many patients come after trying diets, cleanses and supplements on their own. With extensive postgraduate training in functional nutrition, Dr. Olsen connects what you eat to the rest of your health, from your gut and hormones to inflammation and energy, so nutrition becomes part of fixing the cause, not another diet.',
-      'He works with you to find a plan you can stick with, not the strictest one possible. For weight loss, he offers programs customized to your goals.',
+      'Functional nutrition means **eating for your body, not for a trend**. The same food can help one person and hurt another, so the right plan depends on how your body is working.',
+      'Dr. Olsen looks at your symptoms, history and, when it helps, testing such as food sensitivities and nutrient levels. Then he recommends which foods to avoid, which meals will give you energy and support your immune system, and **which supplements, if any, will actually help**.',
+      'Many patients come after trying diets, cleanses and supplements on their own. With extensive postgraduate training in functional nutrition, Dr. Olsen connects what you eat to the rest of your health, from your gut and hormones to inflammation and energy, so **nutrition becomes part of fixing the cause, not another diet**.',
+      'He works with you to find **a plan you can stick with**, not the strictest one possible. For weight loss, he offers programs customized to your goals.',
     ],
     image: {
       src: '/images/functional-nutrition-dispensary.webp',

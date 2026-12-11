@@ -37,9 +37,9 @@ export const rootCauseLabTesting: Service = {
     eyebrow: 'What it is',
     title: 'What is root cause lab testing?',
     paragraphs: [
-      'Root cause lab testing gives Dr. Olsen objective information about what’s happening inside your body, so your care targets the cause instead of guessing from symptoms. Would you rather guess, or test?',
-      'Two people can have very similar symptoms but completely different underlying factors behind them. Testing can reveal patterns that may otherwise be overlooked, in areas such as hormones and thyroid, gut health, nutrient status, inflammation and the brain.',
-      'Testing isn’t about ordering every test available. Dr. Olsen chooses the right information to answer the right questions, then uses it alongside your history, symptoms and exam to guide your care.',
+      'Root cause lab testing gives Dr. Olsen objective information about what’s happening inside your body, **so your care targets the cause instead of guessing from symptoms**. Would you rather guess, or test?',
+      'Two people can have very similar symptoms but **completely different underlying factors** behind them. Testing can reveal patterns that may otherwise be overlooked, in areas such as hormones and thyroid, gut health, nutrient status, inflammation and the brain.',
+      'Testing isn’t about ordering every test available. Dr. Olsen chooses **the right information to answer the right questions**, then uses it alongside your history, symptoms and exam to guide your care.',
     ],
     video: {
       src: '/videos/root-cause-lab-testing-explainer.mp4', // 45 s, captions burned in (made for this page, Dec 10)

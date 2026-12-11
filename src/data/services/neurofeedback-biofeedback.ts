@@ -36,9 +36,9 @@ export const neurofeedback: Service = {
     eyebrow: 'What it is',
     title: 'What is neurofeedback?',
     paragraphs: [
-      'Neurofeedback is a gentle, drug-free way to help your brain work better, and many patients use it to feel calmer, focus more easily and sleep better. Much like exercise trains your body, neurofeedback trains your brain to regulate itself.',
-      'Painless sensors on your scalp read your brain waves and show them on a screen. They only listen: no electrical current goes into your body. As you train, feedback such as a video or sound plays smoothly when your brain produces the target pattern and pauses when it drifts away. Your brain likes the reward, and over many sessions it learns to settle into that pattern on its own.',
-      'Biofeedback uses the same idea with your body’s signals, such as heart rate variability (HRV), breathing and muscle tension, to help you shift out of stress. Dr. Olsen is certified in neurofeedback and combines it with functional neurology, nutrition and chiropractic care.',
+      'Neurofeedback is a gentle, drug-free way to help your brain work better, and many patients use it to feel calmer, focus more easily and sleep better. Much like exercise trains your body, neurofeedback **trains your brain to regulate itself**.',
+      'Painless sensors on your scalp read your brain waves and show them on a screen. They only listen: no electrical current goes into your body. As you train, feedback such as a video or sound plays smoothly when your brain produces the target pattern and pauses when it drifts away. Your brain likes the reward, and over many sessions **it learns to settle into that pattern on its own**.',
+      'Biofeedback uses the same idea with your body’s signals, such as heart rate variability (HRV), breathing and muscle tension, to **help you shift out of stress**. Dr. Olsen is certified in neurofeedback and combines it with functional neurology, nutrition and chiropractic care.',
     ],
     video: {
       youtubeId: 'k_kF7BRukbo',

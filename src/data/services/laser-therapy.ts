@@ -35,9 +35,9 @@ export const laser: Service = {
     eyebrow: 'What it is',
     title: 'What is laser therapy?',
     paragraphs: [
-      'Laser therapy is a gentle, non-invasive way to support healing, and many patients find it eases pain and inflammation that rest and medication haven’t fixed. Specific wavelengths of light pass through the skin into the injured area, where your cells absorb the light energy.',
-      'It is also called low-level laser therapy (LLLT), cold laser or photobiomodulation. When cells absorb the light, it sets off a chain of events that helps calm inflammation, ease pain and support damaged nerves and soft tissue as they recover.',
-      'For stubborn injuries, Dr. Olsen often pairs laser with shockwave therapy. Laser helps calm pain and inflammation, while shockwave restarts the healing response in tissue that has stalled. Together with chiropractic care and nutrition, the tissue heals and the reason it was injured gets addressed too.',
+      'Laser therapy is a gentle, non-invasive way to support healing, and many patients find it **eases pain and inflammation that rest and medication haven’t fixed**. Specific wavelengths of light pass through the skin into the injured area, where your cells absorb the light energy.',
+      'It is also called low-level laser therapy (LLLT), cold laser or photobiomodulation. When cells absorb the light, it sets off a chain of events that **helps calm inflammation, ease pain and support damaged nerves and soft tissue** as they recover.',
+      'For stubborn injuries, Dr. Olsen often **pairs laser with shockwave therapy**. Laser helps calm pain and inflammation, while shockwave restarts the healing response in tissue that has stalled. Together with chiropractic care and nutrition, the tissue heals and the reason it was injured gets addressed too.',
     ],
     image: {
       src: '/images/laser-therapy-body-heads.webp',

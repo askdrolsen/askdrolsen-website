@@ -36,9 +36,9 @@ export const carotidUltrasound: Service = {
     eyebrow: 'What it is',
     title: 'What is carotid intima media thickness testing?',
     paragraphs: [
-      'A CIMT scan can show plaque building up in your arteries before it causes symptoms, so you can act while prevention matters most. It’s a painless, non-invasive ultrasound that measures the inner lining of your carotid arteries, the major blood vessels in your neck that supply blood to your brain.',
-      'Thickening of that lining is one of the earliest signs of atherosclerosis (plaque buildup). CIMT testing helps identify those changes early, giving a clear picture of your cardiovascular disease risk.',
-      'At OC Integrative Health, your results aren’t just a number on a page. Dr. Olsen uses them to guide a personalized prevention strategy — nutrition, lifestyle and targeted support — and to track your progress over time.',
+      'A CIMT scan can show **plaque building up in your arteries before it causes symptoms**, so you can act while prevention matters most. It’s a painless, non-invasive ultrasound that measures the inner lining of your carotid arteries, the major blood vessels in your neck that supply blood to your brain.',
+      'Thickening of that lining is **one of the earliest signs of atherosclerosis** (plaque buildup). CIMT testing helps identify those changes early, giving a clear picture of your cardiovascular disease risk.',
+      'At OC Integrative Health, your results aren’t just a number on a page. Dr. Olsen uses them to guide **a personalized prevention strategy** — nutrition, lifestyle and targeted support — and to track your progress over time.',
     ],
     image: {
       src: '/images/cimt-scan-carotid-long-view.webp',

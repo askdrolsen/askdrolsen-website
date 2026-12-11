@@ -58,10 +58,10 @@ export const functionalMedicine: Service = {
     eyebrow: 'What it is',
     title: 'Functional medicine, in plain words',
     paragraphs: [
-      'Functional medicine asks one simple question: why? Instead of matching a symptom to a medication, it looks for what is driving your symptoms, across your whole body.',
-      'Your body works as one system. A gut problem can show up as fatigue, brain fog or joint pain. Hormones, blood sugar, nutrients, stress and toxins all affect each other.',
-      'Many of Dr. Olsen’s patients arrive after years of being told their labs are “normal.” With 30+ years in practice and extensive postgraduate training in functional medicine, he spends real time on your history, reviews the tests you’ve already had, examines you, and orders new testing only when it will answer a question.',
-      'Then he builds a plan to fix the cause: nutrition, targeted supplements, lifestyle and stress changes, and other natural therapies, so your body can heal and stay well.',
+      'Functional medicine asks one simple question: why? Instead of matching a symptom to a medication, **it looks for what is driving your symptoms**, across your whole body.',
+      '**Your body works as one system.** A gut problem can show up as fatigue, brain fog or joint pain. Hormones, blood sugar, nutrients, stress and toxins all affect each other.',
+      'Many of Dr. Olsen’s patients arrive after **years of being told their labs are “normal.”** With 30+ years in practice and extensive postgraduate training in functional medicine, he spends real time on your history, reviews the tests you’ve already had, examines you, and orders new testing only when it will answer a question.',
+      'Then he **builds a plan to fix the cause**: nutrition, targeted supplements, lifestyle and stress changes, and other natural therapies, so your body can heal and stay well.',
     ],
     image: {
       src: '/images/library/circle-of-health-diagram.webp',

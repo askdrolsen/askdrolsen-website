@@ -113,6 +113,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-11 · Bold key phrases on all service and Integrative Care pages.** Owner liked the Pelvic Floor trial and set the general rule: if you bold, bold what is most important in the section, what it is about. Each "What it is" paragraph on the four Integrative Care pages and eleven service pages now bolds at most one phrase: the point of that paragraph (the benefit, the cause, or what is different here). Home and Our Approach unchanged.
+
 **2026-12-11 · Pelvic Floor Therapy: no "Is this you?" label.** Owner removed the small label above "You don't have to suffer with leakage anymore" so the heading stands out. The checklist's eyebrow is now optional.
 
 **2026-12-11 · Bold key phrases (trial on Pelvic Floor Therapy).** Owner liked how pelvicsanity.com bolds important phrases. Added `**…**` support for "What it is" paragraphs and the checklist intro (`src/lib/rich.ts`; all other characters are escaped). Pelvic Floor bolds six phrases: "They can leave you frustrated, embarrassed or brushed off." (owner: the section is about empathy, so bold that, not "common, but they aren't normal"), "non-surgical treatment for bladder leaks", "the only Gazelle provider in Orange County", "control is not only about strength", "strengthen the muscles and retrain that timing", "extensive postgraduate training in functional neurology". Roll out to other pages if the owner likes it.

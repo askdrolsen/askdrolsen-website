@@ -42,9 +42,9 @@ export const traction: Service = {
     eyebrow: 'What it is',
     title: 'What is spinal traction therapy?',
     paragraphs: [
-      'Spinal traction is a gentle, non-surgical way to take pressure off painful discs and pinched nerves, and many patients find relief from back pain, neck pain and sciatica they’ve had for months or years. A motorized table slowly stretches and relaxes the spine, creating space between the vertebrae.',
-      'With age, injury or years of sitting and lifting, the discs between your vertebrae can bulge, herniate or wear down. That can press on nearby nerves and cause pain, stiffness, and numbness or tingling down an arm or leg. Traction is designed to relieve that pressure and let water, oxygen and nutrients back into the discs so they can heal.',
-      'At OC Integrative Health, Dr. Olsen combines traction with chiropractic care, laser, PEMF, exercises and nutrition, so your spine gets relief now and the support to stay that way.',
+      'Spinal traction is a gentle, non-surgical way to **take pressure off painful discs and pinched nerves**, and many patients find relief from back pain, neck pain and sciatica they’ve had for months or years. A motorized table slowly stretches and relaxes the spine, creating space between the vertebrae.',
+      'With age, injury or years of sitting and lifting, the discs between your vertebrae can bulge, herniate or wear down. That can press on nearby nerves and cause pain, stiffness, and numbness or tingling down an arm or leg. Traction is designed to relieve that pressure and **let water, oxygen and nutrients back into the discs** so they can heal.',
+      'At OC Integrative Health, Dr. Olsen combines traction with chiropractic care, laser, PEMF, exercises and nutrition, so your spine gets **relief now and the support to stay that way**.',
     ],
     image: {
       src: '/images/library/spinal-traction-session.webp',
