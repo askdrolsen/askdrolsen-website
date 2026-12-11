@@ -11,6 +11,8 @@ import Faq from '../components/Faq.astro';
 import ServiceBenefits from '../components/ServiceBenefits.astro';
 import ServiceConditions from '../components/ServiceConditions.astro';
 import TestMenu from '../components/TestMenu.astro';
+import SignsChecklist from '../components/SignsChecklist.astro';
+import PlainCompare from '../components/PlainCompare.astro';
 import { site, ids } from '../data/site';
 import { faqSchema, breadcrumbSchema } from '../data/schema';
 import type { Service } from '../data/services/types';
@@ -80,6 +82,8 @@ const graph = [
     </div>
   </section>
 
+  {s.signs && <SignsChecklist {...s.signs} />}
+
   <!-- What it is -->
   <section class="section bg-white">
     <div class="wrap two-col about">
@@ -121,6 +125,7 @@ const graph = [
         )}
       </div>
     </div>
+    {s.about.compare && <div class="wrap"><PlainCompare {...s.about.compare} /></div>}
   </section>
 
   <Reviews reviews={s.reviews} bg="bg-sky" />

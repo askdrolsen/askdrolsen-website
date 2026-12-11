@@ -1,0 +1,45 @@
+---
+// "Does this sound like you?" — a short checklist of relatable signs, right after the hero, so the
+// reader recognizes themselves before any explanation. Used by ServicePage when a page sets `signs`.
+import { site } from '../data/site';
+interface Props {
+  eyebrow: string;
+  title: string;
+  items: string[];
+  note?: string;
+}
+const { eyebrow, title, items, note } = Astro.props;
+---
+<section class="section bg-alt signs">
+  <div class="wrap">
+    <p class="eyebrow">{eyebrow}</p>
+    <h2 class="h2">{title}</h2>
+    <ul class="signs-grid">
+      {items.map((t) => (
+        <li>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.4l2.8 2.8 5.6-6"/></svg>
+          <span>{t}</span>
+        </li>
+      ))}
+    </ul>
+    {note && (
+      <div class="signs-note">
+        <p>{note}</p>
+        <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  .signs .h2 { max-width: 20em; }
+  .signs-grid { list-style: none; margin: clamp(24px, 3vw, 36px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 12px 28px; }
+  .signs-grid li { display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 17px; line-height: 1.45; color: var(--navy-900); }
+  .signs-grid svg { flex: none; color: var(--teal-700); margin-top: 1px; }
+  .signs-note { margin-top: clamp(28px, 3.5vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding: clamp(20px, 2.5vw, 28px); background: #fff; border: 1px solid var(--line); border-radius: var(--radius-card); }
+  .signs-note p { flex: 1 1 380px; margin: 0; font-size: 17px; line-height: 1.55; color: var(--ink-2, var(--navy-900)); }
+  @media (max-width: 600px) {
+    .signs-grid li { padding: 11px 0; font-size: 16px; }
+    .signs-note .btn { width: 100%; justify-content: center; }
+  }
+</style>

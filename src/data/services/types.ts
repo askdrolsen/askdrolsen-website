@@ -30,7 +30,9 @@ export type Service = {
     imageCaption?: string; // small caption under the side column, e.g. explaining a scan image
     video?: { youtubeId?: string; src?: string; title: string; caption?: string; thumbnail?: { src: string; width: number; height: number; playY?: string } }; // shown in the side column instead of an image; `youtubeId` for YouTube, or `src` for a self-hosted MP4 in public/videos/
     note?: { title: string; body: string }; // "a gentle, honest expectation"
+    compare?: { left: { label: string; question: string; body: string }; right: { label: string; question: string; body: string }; analogy?: string }; // "in plain words" side-by-side under the section
   };
+  signs?: { eyebrow: string; title: string; items: string[]; note?: string }; // "Does this sound like you?" checklist right after the hero
   steps: { eyebrow: string; title: string; intro?: string; items: Step[]; figure?: StepsFigure };
   // Either one list (`items`) or titled lists side by side (`groups`, e.g. risk factors and symptoms).
   conditions: { eyebrow: string; title: string; intro: string; items?: string[]; groups?: { title: string; items: string[] }[]; note?: string; disclaimer?: string };
