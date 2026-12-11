@@ -1,4 +1,5 @@
 ---
+import { rich } from '../lib/rich';
 import RatingBadge from '../components/RatingBadge.astro';
 // The Service / Therapy page template. Each service page passes one
 // `service` object (see src/data/services/) and gets the full page.
@@ -90,7 +91,7 @@ const graph = [
         <p class="eyebrow">{s.about.eyebrow}</p>
         <h2 class="h2">{s.about.title}</h2>
         <div class="about-copy" data-collapse>
-          {s.about.paragraphs.map((p, i) => <p class:list={['body-2', { more: i > 0 }]}>{p}</p>)}
+          {s.about.paragraphs.map((p, i) => <p class:list={['body-2', { more: i > 0 }]} set:html={rich(p)} />)}
           {s.about.paragraphs.length > 1 && <button type="button" class="read-more" aria-expanded="false" data-more="Read more" data-less="Show less">Read more</button>}
         </div>
       </div>

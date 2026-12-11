@@ -2,6 +2,7 @@
 // "Does this sound like you?" — a short checklist of relatable signs, right after the hero, so the
 // reader recognizes themselves before any explanation. Used by ServicePage when a page sets `signs`.
 import { site } from '../data/site';
+import { rich } from '../lib/rich';
 interface Props {
   eyebrow: string;
   title: string;
@@ -15,7 +16,7 @@ const { eyebrow, title, intro, items, note } = Astro.props;
   <div class="wrap">
     <p class="eyebrow">{eyebrow}</p>
     <h2 class="h2">{title}</h2>
-    {intro && <p class="signs-intro">{intro}</p>}
+    {intro && <p class="signs-intro" set:html={rich(intro)} />}
     <ul class="signs-grid">
       {items.map((t) => (
         <li>
@@ -35,6 +36,7 @@ const { eyebrow, title, intro, items, note } = Astro.props;
 
 <style>
   .signs .h2 { max-width: 20em; }
+  .signs-intro :global(strong) { color: var(--navy-900); font-weight: 600; }
   .signs-intro { max-width: 40em; margin: 16px 0 0; font-size: clamp(17px, 1.35vw, 18.5px); line-height: 1.6; color: var(--ink-2, var(--navy-900)); }
   .signs-grid { list-style: none; margin: clamp(24px, 3vw, 36px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 12px 28px; }
   .signs-grid li { display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 17px; line-height: 1.45; color: var(--navy-900); }
