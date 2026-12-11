@@ -61,8 +61,8 @@ export const chiropractor: Service = {
     eyebrow: 'What it is',
     title: 'Chiropractic care, in plain words',
     paragraphs: [
-      'Your spine protects the main highway of your nervous system. When joints in the spine are not moving or lined up well, the result can be pain, stiffness, and problems elsewhere in the body, because the messages between your brain and body are not getting through cleanly.',
-      'Dr. Olsen starts with a spinal and posture screening and a full exam to find where the problem really starts. Sometimes the sore spot is not the source: a knee, a foot or tight tendons can be pulling everything out of line.',
+      'Your spine doesn’t move on its own. Muscles hold it in place, and your nervous system tells those muscles when to work. When some aren’t switching on properly, others overwork to make up for it, joints get pulled out of line, and pain or stiffness keeps coming back, even after an adjustment.',
+      'Dr. Olsen starts with a full exam that includes applied kinesiology: simple muscle tests that show which muscles aren’t firing the way they should. Sometimes the sore spot isn’t the source. A knee, a foot or a weak muscle somewhere else can be pulling everything out of line.',
       'Then he uses gentle adjustments, by hand or with a precise instrument, to help your body move back into place, and pairs them with laser, PEMF, traction and nutrition when your case calls for it.',
     ],
     image: {
