@@ -70,7 +70,7 @@ Used so far:
 | `video-is-it-your-brain.webp` | YouTube thumbnail of tGykaOSH1rI (subtitle cropped off) | 640 × 298 | Functional Neurology video thumbnail |
 | `dr-olsen-patient-consultation.webp` | profile photo `media-CIABIhAGbzaqXxHFmmgH6A8AAwEg` (1600 × 900) | 1200 × 675 | Functional Medicine share image (the hero shows a review) |
 | `functional-nutrition-dispensary.webp` | profile photo `media-CIABIhADycKzkCXwvmgGyg4ACsqB` | 531 × 609 | Functional Nutrition "What it is" |
-| `chiropractic-dr-olsen-smiling.webp` | profile photo `media-CIABIhCZTsrY7GLgGVyNA35Ny2do` | 500 × 699 | Chiropractic hero |
+| `chiropractic-adjustment-table.webp` | profile photo `media-CIABIhADycKzCRwc5mfYcHkAAoht` | 952 × 505 | Chiropractic hero (owner rejected an earlier pick) |
 | `chiropractic-instrument-adjustment.webp` | profile photo `media-CIHM0ogKEICAgIC82-X9bw` (1800 × 1200) | 1200 × 800 | Chiropractic "What it is" |
 | `righteye-eye-tracking-station.webp` | profile photo `media-AF1QipO7_tU4td4ixwbPpc9CCVm0wJ4QdRfSCDMPhKzs` (2909 × 2181) | 1200 × 900 | not shown right now (was the Functional Neurology hero) |
 

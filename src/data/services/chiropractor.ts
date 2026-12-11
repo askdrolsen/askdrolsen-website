@@ -21,11 +21,11 @@ export const chiropractor: Service = {
     hook: 'Back or neck pain that keeps coming back, no matter how many adjustments you get? Dr. Olsen finds why it returns, then uses gentle care to fix the cause, so the relief lasts.',
     lede: 'Gentle chiropractic care that looks for the cause, not just the sore spot.',
     image: {
-      src: '/images/chiropractic-dr-olsen-smiling.webp',
-      alt: 'Dr. Greg Olsen smiling as he treats a patient’s back at OC Integrative Health in Lake Forest, CA',
-      width: 500,
-      height: 699,
-      ratio: '500 / 699', // uncropped portrait
+      src: '/images/chiropractic-adjustment-table.webp',
+      alt: 'Dr. Greg Olsen giving a gentle chiropractic adjustment to a patient on the table at OC Integrative Health in Lake Forest, CA',
+      width: 952,
+      height: 505,
+      ratio: '952 / 505', // uncropped
     },
     facts: [
       { value: 'Gentle', label: 'Hands-on and instrument adjustments' },
