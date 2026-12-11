@@ -62,12 +62,12 @@ export const pelvicFloorTherapy: Service = {
     ],
   },
   about: {
-    eyebrow: 'What it is',
-    title: 'Pelvic floor therapy, in plain words',
+    eyebrow: 'The solution',
+    title: 'Meet the Gazelle Chair',
     paragraphs: [
-      'Your pelvic floor is a hammock of muscles at the base of your pelvis that supports your bladder and other organs. Pregnancy, childbirth, aging, hormonal changes, heavy lifting or past surgery can weaken it. Because it is part of your core, it can also be the missing piece in low back, hip or tailbone pain, and as a chiropractor, Dr. Olsen looks at both together.',
-      'Bladder control is not only about strength. When you cough, laugh or lift, your nervous system has to fire those muscles in a split second. If that signal is slow, a strong muscle still reacts too late. That is why endless Kegels often don’t fix the problem.',
-      'With the Gazelle Chair, you sit fully clothed for about 22 minutes while it stimulates your whole pelvic floor, with far more contractions than you could do on your own. It is designed to strengthen the muscles and retrain the timing between your brain and your pelvic floor. With extensive postgraduate training in functional neurology, Dr. Olsen looks at that nervous system side too, as part of one plan. We are the only Gazelle provider in Orange County.',
+      'The Gazelle Chair is a non-surgical treatment for bladder leaks. You sit fully clothed for about 22 minutes while it works your whole pelvic floor, with far more contractions than you could ever do on your own. We are the only Gazelle provider in Orange County.',
+      'Your pelvic floor is a hammock of muscles that supports your bladder. Pregnancy, childbirth, aging, hormonal changes, heavy lifting or past surgery can weaken it. But control is not only about strength: when you cough, laugh or lift, your nervous system has to fire those muscles in a split second. If that signal is slow, a strong muscle still reacts too late, which is why endless Kegels often don’t fix the problem. The Gazelle Chair is designed to strengthen the muscles and retrain that timing.',
+      'That nervous system side is where Dr. Olsen’s extensive postgraduate training in functional neurology comes in, so your care looks at more than the muscle. And because the pelvic floor is part of your core, it can be the missing piece in low back, hip or tailbone pain too; as a chiropractor, he looks at both together.',
     ],
     // No photo of a patient on this page (owner, Dec 11): it could suggest that person is being treated for incontinence.
     // Manufacturer's image (Bedrock Bioscience), shared by the owner Dec 11 like the hero photo; credit kept.
@@ -82,7 +82,7 @@ export const pelvicFloorTherapy: Service = {
     sideCenter: true, // owner: the image looked stranded at the top on desktop
     compare: {
       left: { label: 'Kegels on your own', question: 'How hard can you squeeze?', body: 'Hard to do correctly, easy to stop doing, and strength alone may not fix muscles that react too late.' },
-      right: { label: 'Pelvic floor therapy here', question: 'Do the muscles fire when you need them?', body: 'The chair does the work, aiming at both strength and timing, and Dr. Olsen checks the nervous system side.' },
+      right: { label: 'The Gazelle Chair here', question: 'Do the muscles fire when you need them?', body: 'The chair does the work, aiming at both strength and timing, and Dr. Olsen checks the nervous system side.' },
     },
   },
   // Benefit over feature (owner): what the patient gets back, worded as aims, not promises.
