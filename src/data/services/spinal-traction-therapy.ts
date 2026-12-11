@@ -14,7 +14,7 @@ export const traction: Service = {
   },
   hero: {
     h1: 'Spinal Traction Therapy in Lake Forest, CA',
-    hook: 'Back pain, neck pain or sciatica that won’t let up? Gentle spinal traction takes pressure off your discs and nerves, so you can move and sleep without pain, and without surgery.',
+    hook: 'Back pain, neck pain or sciatica that won’t let up, even after physical therapy or injections? Gentle spinal traction takes pressure off your discs and nerves, so you can move and sleep without pain, and without surgery.',
     lede:
       'Spinal traction, also called spinal decompression, gently stretches the spine on a motorized table to relieve pressure on the discs and the nerves around them. Dr. Olsen makes it one part of a single, coordinated plan, alongside chiropractic care, laser, PEMF and nutrition when your case calls for it.',
     image: {

@@ -14,7 +14,7 @@ export const laser: Service = {
   },
   hero: {
     h1: 'Laser Therapy in Lake Forest, CA',
-    hook: 'Sore joints, an injury that’s slow to heal, or pain that keeps coming back? Laser therapy can help calm inflammation and ease pain while your body heals, without pills, needles or downtime.',
+    hook: 'Sore joints, an injury that’s slow to heal, or pain that keeps coming back after other treatments? Laser therapy can help calm inflammation and ease pain while your body heals, without pills, needles or downtime.',
     lede:
       'Low-level laser therapy uses gentle light energy to help injured tissue repair itself. Dr. Olsen makes it one part of a single, coordinated plan, alongside chiropractic care, shockwave, PEMF and nutrition when your case calls for it.',
     image: {
