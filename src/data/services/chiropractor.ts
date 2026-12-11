@@ -49,8 +49,6 @@ export const chiropractor: Service = {
     items: [
       'Back or neck pain keeps coming back',
       'Adjustments elsewhere help for a day, then wear off',
-      'Headaches that start in your neck or shoulders',
-      'You can’t turn your head or bend without stiffness',
       'You’ve tried physical therapy, medication or injections, and nothing lasted',
       'Pain, numbness or tingling runs down a leg',
       'An old injury or accident never fully healed',

@@ -113,6 +113,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-11 · Checklists: six items at most.** After trimming Pelvic Floor and Functional Neurology, the owner agreed to trim the rest. Chiropractic drops "Headaches that start in your neck or shoulders" and "You can't turn your head or bend without stiffness" (both in its conditions list); Functional Medicine drops "Your weight won't budge" and "Food seems to make you feel worse" (in its conditions groups); Functional Nutrition drops "Sugar or carb cravings" and "You take supplements but aren't sure" (covered by "changed your diet on your own"). Six is now the maximum in `DESIGN.md`.
+
 **2026-12-11 · Functional Neurology: checklist trimmed to six.** Owner asked if the list was too long. Dropped "Numbness, tingling or nerve pain that won't settle down" (it stays in the conditions list) and "Medication or therapy helped for a while, then stopped working" (covered by "seen several doctors"). Same six-item length as Pelvic Floor.
 
 **2026-12-11 · Bold key phrases on all service and Integrative Care pages.** Owner liked the Pelvic Floor trial and set the general rule: if you bold, bold what is most important in the section, what it is about. Each "What it is" paragraph on the four Integrative Care pages and eleven service pages now bolds at most one phrase: the point of that paragraph (the benefit, the cause, or what is different here). Home and Our Approach unchanged.
