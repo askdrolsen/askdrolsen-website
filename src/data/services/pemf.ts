@@ -13,7 +13,7 @@ export const pemf: Service = {
   meta: {
     title: 'PEMF Therapy in Lake Forest, CA | OC Integrative Health',
     description:
-      'Relaxing, drug-free PEMF (pulsed electromagnetic field) therapy in Lake Forest, CA with Dr. Greg Olsen, D.C. to support pain relief, recovery and energy. Fully clothed.',
+      'Relaxing, drug-free PEMF (pulsed electromagnetic field) therapy in Lake Forest, CA with Dr. Greg Olsen, D.C. to support pain relief, recovery and energy.',
   },
   hero: {
     h1: 'PEMF Therapy in Lake Forest, CA',
@@ -28,7 +28,7 @@ export const pemf: Service = {
       ratio: '3 / 4', // uncropped portrait
     },
     facts: [
-      { value: 'Fully clothed', label: 'Just sit or lie back and relax' },
+      { value: 'Relaxing', label: 'Just sit or lie back' },
       { value: 'Drug-free', label: 'No needles or medication' },
       { value: '$199 intro offer', label: 'For new PEMF patients' },
       { value: 'Since 1994', label: 'Serving Orange County' },
