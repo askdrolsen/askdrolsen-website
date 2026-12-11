@@ -116,7 +116,7 @@ export const cfr: Service = {
     },
   ],
   offerQuote: {
-    quote: 'That’s the other great thing about this doctor, he doesn’t drag out his treatments if he doesn’t have to.',
+    quote: 'Have you seen or heard about Cranial Facial Release? It looks crazy, but the results are even more “out of this world.”',
     name: 'Heath B.',
     source: 'Google review',
   },
