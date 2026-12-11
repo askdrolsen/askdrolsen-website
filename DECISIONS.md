@@ -113,6 +113,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-11 · Pelvic Floor Therapy: Gazelle in the headline.** Headline and page title now "Gazelle Pelvic Floor Therapy in Lake Forest, CA" (page title adds "| OC Integrative Health"). Keeps the search phrase whole, catches searches for the brand, and signals the only-in-Orange-County device. The title runs a little over 60 characters; acceptable.
+
 **2026-12-11 · Pelvic Floor Therapy: low back, hip and tailbone link.** Owner liked pelvicsanity.com's point that the pelvic floor is often the missing piece in low back, hip or tailbone pain. Added to "What it is" ("part of your core… as a chiropractor, Dr. Olsen looks at both together") and as a condition ("Low back, hip or tailbone pain that may involve the pelvic floor"). Worded so it doesn't claim the chair itself treats back pain.
 
 **2026-12-11 · Pelvic Floor Therapy: "Does this sound familiar?" checklist.** Owner pointed to pelvicsanity.com (an Orange County pelvic floor physical therapy clinic) for ideas. Borrowed the approach, not the wording: name the everyday embarrassment and the "it's normal" / "just do Kegels" advice. The items come from Dr. Olsen's own Sept 2026 blog post (crossing legs before a laugh, finding the restroom first, dark clothes, skipping the trampoline). Not borrowed: their wider list (pelvic pain, sexual pain, constipation, pregnancy care), since the Gazelle treatment here is confirmed only for bladder leaks and urgency.

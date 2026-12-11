@@ -15,12 +15,12 @@ export const pelvicFloorTherapy: Service = {
   slug: 'pelvic-floor-therapy',
   name: 'Pelvic Floor Therapy',
   meta: {
-    title: 'Pelvic Floor Therapy in Lake Forest, CA | OC Integrative Health',
+    title: 'Gazelle Pelvic Floor Therapy in Lake Forest, CA | OC Integrative Health',
     description:
       'Non-surgical pelvic floor therapy with the Gazelle Chair in Lake Forest, CA, the only Gazelle provider in Orange County: for bladder leaks and urgency, fully clothed.',
   },
   hero: {
-    h1: 'Pelvic Floor Therapy in Lake Forest, CA',
+    h1: 'Gazelle Pelvic Floor Therapy in Lake Forest, CA',
     hook: 'Leaking when you laugh, sneeze or exercise? It’s common, but it’s not something you have to live with, and you don’t need surgery to treat it.',
     lede: 'A non-surgical, non-invasive treatment for bladder leaks and pelvic floor weakness.',
     // Manufacturer's photo (Bedrock Bioscience), used with permission (owner, Dec 11); keep its credit line.
