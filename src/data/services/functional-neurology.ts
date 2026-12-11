@@ -76,7 +76,7 @@ export const functionalNeurology: Service = {
     title: 'How functional neurology works',
     items: [
       { title: 'Consultation & exam', body: 'A comprehensive first visit: your history, then eye movements, balance, reflexes and coordination.' },
-      { title: 'Treatment program', body: 'A plan built for you: targeted exercises for your eyes, balance and senses, in just the right amount.' },
+      { title: 'Treatment program', body: 'A plan built for you: targeted treatment for your symptoms.' },
       { title: 'Re-check', body: 'Dr. Olsen re-tests as you go, so you can see what is improving.' },
     ],
   },
