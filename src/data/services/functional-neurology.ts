@@ -76,7 +76,7 @@ export const functionalNeurology: Service = {
     eyebrow: 'What to expect',
     title: 'How functional neurology works',
     items: [
-      { title: 'Consultation & exam', body: 'A comprehensive $99 first visit: your history, then eye movements, balance, reflexes and coordination.' },
+      { title: 'Consultation & exam', body: 'A comprehensive first visit: your history, then eye movements, balance, reflexes and coordination.' },
       { title: 'Train', body: 'Targeted exercises for your eyes, balance and senses, in just the right amount.' },
       { title: 'Re-check', body: 'Dr. Olsen re-tests as you go, so you can see what is improving.' },
     ],

@@ -56,7 +56,7 @@ export const braintap: Service = {
     eyebrow: 'What to expect',
     title: 'How a session works',
     items: [
-      { title: 'Consultation & exam', body: 'A comprehensive $99 first visit sets your goals: stress, sleep or focus.' },
+      { title: 'Consultation & exam', body: 'A comprehensive first visit sets your goals: stress, sleep or focus.' },
       { title: 'Get comfortable', body: 'Relax in a comfortable chair or on a table.' },
       { title: 'Headset and visor on', body: 'Close your eyes and listen as gentle light and sound guide you.' },
       { title: 'Leave recharged', body: 'Most people feel calm and clear right afterward.' },
