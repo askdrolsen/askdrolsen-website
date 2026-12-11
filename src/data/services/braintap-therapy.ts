@@ -83,14 +83,14 @@ export const braintap: Service = {
   },
   reviews: [
     {
-      quote: 'Feeling stressed, overwhelmed go to Dr. Olsen, BrainTap is another tool he uses and it’s so soothing.',
-      name: 'Mascha V.',
-      source: 'Yelp review',
-    },
-    {
       quote: 'If you want to find a way to relieve stress and anxiety, as well as aches and pains that you have been “living with” for awhile, I HIGHLY recommend you call and get in for a consultation!!',
       name: 'Erin S.',
       source: 'Google review',
+    },
+    {
+      quote: 'Feeling stressed, overwhelmed go to Dr. Olsen, BrainTap is another tool he uses and it’s so soothing.',
+      name: 'Mascha V.',
+      source: 'Yelp review',
     },
     {
       quote: 'Dr. Olsen has fixed what ails me with chiropractic care, Kinesiology, diet (still working on this one), and stress management.',
