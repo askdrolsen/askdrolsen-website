@@ -10,7 +10,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
 | Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. All current pages are decided. |
 | Other profiles | Facebook, YouTube, Healthgrades etc. for `site.sameAs`, if any. |
-| Pelvic Floor Therapy details | FDA clearance (whether it can be stated); any pelvic floor patient reviews; |
+| Pelvic Floor Therapy details | FDA line from Gazelle's template ("utilizes FDA-cleared ExMI technology (510(k) K973096) indicated for the treatment of urinary incontinence") and its three studies: verify on the FDA database / PubMed before adding (the check could not run from this session). Gazelle's three video testimonials: patients of other practices, no transcripts yet; use only if clearly labelled as such, after checking what they say. Any pelvic floor patient reviews. |
 | Blog share images | Featured images are WebP; some social networks prefer JPG/PNG for link previews. Revisit if previews don't show. |
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
@@ -112,6 +112,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-11 · Pelvic Floor Therapy: facts from Gazelle's page template.** Owner shared Gazelle's own service-page template and confirmed: sessions about 22 minutes, the number of sessions depends on the person (the template's 24-session plan is not stated), and treatment is self-pay. Added from the template, in our own words (it is shared with every Gazelle practice, so copying it would duplicate their pages): the safety list (pregnancy, implanted electronic devices, copper or metal IUD, non-titanium metal implants, atrial fibrillation, active pelvic cancer), what it feels like (tingling, rhythmic tightening, tapping, possible mild soreness), the session format (two 10-minute rounds with a rest), an options comparison FAQ, and two checklist items. Not taken: the women-only wording, its URL and title pattern, technical detail (frequencies, depth, contraction counts), and the FDA line and studies until they are verified.
 
 **2026-12-11 · Pelvic Floor Therapy: no patient photos.** Owner, given the nature of the page: the consultation photo (Dr. Olsen with a patient) is removed; it could suggest that person is being treated for incontinence. The page shows only the Gazelle chair photo (hero) and the maker's illustration of the chair's field ("What it is", shared by the owner the same day). Apply the same rule to any sensitive condition page.
 
