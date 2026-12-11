@@ -113,6 +113,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-11 · Functional Neurology: checklist trimmed to six.** Owner asked if the list was too long. Dropped "Numbness, tingling or nerve pain that won't settle down" (it stays in the conditions list) and "Medication or therapy helped for a while, then stopped working" (covered by "seen several doctors"). Same six-item length as Pelvic Floor.
+
 **2026-12-11 · Bold key phrases on all service and Integrative Care pages.** Owner liked the Pelvic Floor trial and set the general rule: if you bold, bold what is most important in the section, what it is about. Each "What it is" paragraph on the four Integrative Care pages and eleven service pages now bolds at most one phrase: the point of that paragraph (the benefit, the cause, or what is different here). Home and Our Approach unchanged.
 
 **2026-12-11 · Pelvic Floor Therapy: no "Is this you?" label.** Owner removed the small label above "You don't have to suffer with leakage anymore" so the heading stands out. The checklist's eyebrow is now optional.
