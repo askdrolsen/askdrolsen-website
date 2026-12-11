@@ -113,6 +113,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-11 · Pelvic Floor Therapy: "You don't have to suffer with leakage anymore."** Owner liked the opening section on pelvicsanity.com and chose this heading for ours. The checklist section now opens with it and a short paragraph in our own words (common but not normal; frustrated, embarrassed or brushed off; working around it for years; told to "just do Kegels"), then "Does any of this sound familiar?" and the six items. New optional `signs.intro` for the paragraph.
+
 **2026-12-11 · "What it is" side column can be centered.** Owner: the Gazelle illustration on Pelvic Floor Therapy sat awkwardly at the top on desktop, with empty space below it beside the long copy. New option `about.sideCenter` centers the side column against the text on desktop; phones are unchanged (it stacks). Only Pelvic Floor uses it.
 
 **2026-12-11 · Pelvic Floor Therapy: checklist trimmed to six.** Owner: ten items was too long, especially on phones. Kept: crossing legs before a laugh, finding the restroom first, stopped running or lifting, pads or dark clothes, told it's normal, tried Kegels. Dropped: getting up at night (already in the conditions list), cutting back on drinks, avoiding long trips, too embarrassing to bring up.
