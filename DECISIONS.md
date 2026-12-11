@@ -243,6 +243,8 @@ Our pages were softened to match: Laser's hook, "What is", "How it helps" ("Rebu
 
 **2026-12-01 · Not yet placed in the sitemap:** drafted pages for Clinical Thermography, RightEye, CNS Vital Signs, SinusKey and the Healthspan Program. Suggested home: a "Diagnostic Testing" group under Services.
 
+**2026-12-11 · Internal linking: hub-and-spoke plan.** Owner asked about the hub-and-spoke (topic cluster) idea for SEO and AI search. Adopted as the linking plan in `DESIGN.md` section 7: Conditions pages are the main hubs, Integrative Care pages a second layer, Services and blog posts the spokes, with a working map of which services sit under which condition. Built into the Conditions pages as they're made; blog posts get a template "Related care" box driven by a topic tag. Evidence that this helps AI answers specifically is thinner than for search rankings; it's done for SEO first.
+
 ## Technical
 
 **2026-12-02 · Redirects file.** `public/_redirects` (Cloudflare Pages format) holds every old-URL redirect decided so far; `docs/current-site-urls.md` tracks the plan.
