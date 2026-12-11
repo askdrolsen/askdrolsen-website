@@ -57,12 +57,13 @@ export const chiropractor: Service = {
     ],
   },
   about: {
-    eyebrow: 'What it is',
-    title: 'Chiropractic care, in plain words',
+    eyebrow: 'What’s different here',
+    title: 'Why patients come to Dr. Olsen when nothing else has worked',
     paragraphs: [
-      'Your spine doesn’t move on its own. Muscles hold it in place, and your nervous system tells those muscles when to work. When some aren’t switching on properly, others overwork to make up for it, joints get pulled out of line, and pain or stiffness keeps coming back, even after an adjustment.',
-      'Dr. Olsen starts with a full exam that includes applied kinesiology: simple muscle tests that show which muscles aren’t firing the way they should. Sometimes the sore spot isn’t the source. A knee, a foot or a weak muscle somewhere else can be pulling everything out of line.',
-      'Then he uses gentle adjustments, by hand or with a precise instrument, to help your body move back into place, and pairs them with laser, PEMF, traction and nutrition when your case calls for it.',
+      'Your spine doesn’t move on its own. Muscles hold it in place, and your nervous system tells those muscles when to work. When some aren’t switching on properly, others overwork to make up for it, joints get pulled out of line, and the pain keeps coming back, even after an adjustment.',
+      'Most chiropractic visits focus on where it hurts. Dr. Olsen reads your health history before you arrive, then tests how your spine, joints, muscles and nerves work together, using orthopedic, applied kinesiology and functional neurology testing, and explains what is actually causing your pain.',
+      'Often the sore spot isn’t the source. For one patient who’d been told surgery was next, care started with the tendons in the legs, months before the back.',
+      'Then come gentle adjustments, by hand or with a precise instrument, paired with laser, PEMF, traction and nutrition when your case calls for it. After 30+ years in practice and postgraduate training in functional neurology, functional medicine and applied kinesiology, he is used to the cases others couldn’t solve.',
     ],
     image: {
       src: '/images/chiropractic-instrument-adjustment.webp',
