@@ -42,7 +42,7 @@ export const pelvicFloorTherapy: Service = {
     facts: [
       { value: 'Non-surgical', label: 'No recovery time; back to your day' },
       { value: 'Fully clothed', label: 'Nothing to undress, nothing internal' },
-      { value: 'About 22 minutes', label: 'Easy to fit into your day' },
+      { value: 'FDA-cleared technology', label: 'Built on ExMI, cleared for incontinence' },
       { value: 'OC exclusive', label: 'The only Gazelle provider in Orange County' },
     ],
   },
@@ -65,7 +65,7 @@ export const pelvicFloorTherapy: Service = {
     eyebrow: 'The solution',
     title: 'Meet the Gazelle Chair',
     paragraphs: [
-      'The Gazelle Chair is a **non-surgical treatment for bladder leaks**. You sit fully clothed for about 22 minutes while it works your whole pelvic floor, with far more contractions than you could ever do on your own. We are **the only Gazelle provider in Orange County**.',
+      'The Gazelle Chair is a non-surgical treatment for bladder leaks, built on **FDA-cleared ExMI technology**: the magnetic pelvic floor technology the FDA first cleared for urinary incontinence in 1998. You sit fully clothed, with nothing internal, for about 22 minutes while it delivers thousands of deep pelvic floor contractions, far more and far stronger than you could ever do on your own. We are **the only Gazelle provider in Orange County**.',
       'Your pelvic floor is a hammock of muscles that supports your bladder. Pregnancy, childbirth, aging, hormonal changes, heavy lifting or past surgery can weaken it. But **control is not only about strength**: when you cough, laugh or lift, your nervous system has to fire those muscles in a split second. If that signal is slow, a strong muscle still reacts too late, which is why endless Kegels often don’t fix the problem. The Gazelle Chair is designed to **strengthen the muscles and retrain that timing**.',
       'That nervous system side is where Dr. Olsen’s **extensive postgraduate training in functional neurology** comes in, so your care looks at more than the muscle. And because the pelvic floor is part of your core, it can be the missing piece in low back, hip or tailbone pain too; as a chiropractor, he looks at both together.',
     ],
