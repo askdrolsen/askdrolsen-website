@@ -78,6 +78,7 @@ export const pelvicFloorTherapy: Service = {
       ratio: '1366 / 768',
       whole: true, // never crop: keeps the maker's credit line visible
     },
+    sideCenter: true, // owner: the image looked stranded at the top on desktop
     compare: {
       left: { label: 'Kegels on your own', question: 'How hard can you squeeze?', body: 'Hard to do correctly, easy to stop doing, and strength alone may not fix muscles that react too late.' },
       right: { label: 'Pelvic floor therapy here', question: 'Do the muscles fire when you need them?', body: 'The chair does the work, aiming at both strength and timing, and Dr. Olsen checks the nervous system side.' },

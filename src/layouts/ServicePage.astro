@@ -94,7 +94,7 @@ const graph = [
           {s.about.paragraphs.length > 1 && <button type="button" class="read-more" aria-expanded="false" data-more="Read more" data-less="Show less">Read more</button>}
         </div>
       </div>
-      <div class="about-side">
+      <div class:list={['about-side', { 'about-side--center': s.about.sideCenter }]}>
         {s.about.video && (
           <figure class="about-video">
             <div class:list={['video-frame', { 'has-thumb': s.about.video.thumbnail }]} data-yt={s.about.video.youtubeId} data-src={s.about.video.src} data-title={s.about.video.title} style={s.about.video.thumbnail ? `--thumb-ratio: ${s.about.video.thumbnail.width} / ${s.about.video.thumbnail.height}${s.about.video.thumbnail.playY ? `; --play-y: ${s.about.video.thumbnail.playY}` : ''}` : undefined}>
@@ -276,6 +276,7 @@ const graph = [
   .about { align-items: start; }
   .about .body-2 + .body-2 { margin-top: var(--space-gap-sm); }
   .about-side { display: grid; gap: 20px; max-width: 460px; }
+  .about-side--center { align-self: center; } /* a single image beside long copy: sit level with the middle of the text */
   .about-video { margin: 0; display: grid; gap: 10px; }
   .video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius-photo); overflow: hidden; background: var(--slate-800); }
   /* :global because the player iframe is added by the click script, outside Astro's scoped styles */

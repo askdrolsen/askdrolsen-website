@@ -113,6 +113,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-11 · "What it is" side column can be centered.** Owner: the Gazelle illustration on Pelvic Floor Therapy sat awkwardly at the top on desktop, with empty space below it beside the long copy. New option `about.sideCenter` centers the side column against the text on desktop; phones are unchanged (it stacks). Only Pelvic Floor uses it.
+
 **2026-12-11 · Pelvic Floor Therapy: checklist trimmed to six.** Owner: ten items was too long, especially on phones. Kept: crossing legs before a laugh, finding the restroom first, stopped running or lifting, pads or dark clothes, told it's normal, tried Kegels. Dropped: getting up at night (already in the conditions list), cutting back on drinks, avoiding long trips, too embarrassing to bring up.
 
 **2026-12-11 · Pelvic Floor Therapy: two FAQs for search.** Added "What are the types of bladder leakage?" (stress, urge / overactive bladder, mixed) and "Where can I get Gazelle treatment in Orange County?" (address and phone from `site.ts`, only provider in Orange County). They cover the two searches Gazelle's template targets that our page didn't: "stress vs urge incontinence" and "Gazelle near me".
