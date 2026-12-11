@@ -95,28 +95,27 @@ export const chiropractor: Service = {
     ],
     note: 'Not sure whether chiropractic is a fit for you? Call or text the office and we will tell you straight.',
   },
-  reviewsTitle: 'Patients who’d tried other chiropractors first.',
   reviews: [
     {
-      quote: 'I’ve been to allot of different Chiropractors in my history and none have been as effective and have so many valuable techniques to really get the body functioning properly again as fast and efficiently as Dr. Olsen.',
-      name: 'J D.',
+      quote: 'I have had neck pain for most of my adult life. I didn’t realize that I didn’t have to live that way… Now I can turn my head when changing lanes and the streets are a safer place for everyone.',
+      name: 'Terri R.',
       source: 'Google review',
     },
     {
-      quote: 'After going regularly to 2 different chiropractors that were on my insurance plan and not really noticing anything get better, I decided to bite the bullet and go outside of my plan. I’m very glad I did. Dr. Olson does much more than “crack your back” and send you on your way.',
-      name: 'Cathy J.',
+      quote: 'I have had the cervical problems since I was in sixth grade… About 12 years ago, another chiropractor introduced me to Dr. Olsen because he was unable to treat me effectively.',
+      name: 'Jenean H.',
       source: 'Google review',
     },
     {
-      quote: 'If you are looking for the best of the best then you need to go see Dr. Olsen. He is hands down the best chiropractor I have ever been too and I have been to many.',
-      name: 'Jaime S.',
-      source: 'Yelp review',
+      quote: 'His treatment is not a typical chiropractic one and it’s a deeper holistic approach… Because of him, I can finally live a normal life again.',
+      name: 'Kalay K.',
+      source: 'Google review',
     },
   ],
   offerQuote: {
-    quote: 'I’ve seen a few chiropractors prior to him and they focus on the classic popping and turning you loose technique. Dr. Olsen however, takes his time to pay attention to your body’s cues, then works from there.',
-    name: 'Stacey S.',
-    source: 'Yelp review',
+    quote: 'In the past, I have seen a couple other Chiropractors. The experience that I have with Dr. Olsen is much better.',
+    name: 'Joshua T.',
+    source: 'Google review',
   },
   related: {
     title: 'Often paired with chiropractic care',

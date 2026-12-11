@@ -39,7 +39,6 @@ export type Service = {
   benefits?: { eyebrow: string; title: string; intro?: string; items: { title: string; body: string }[] };
   testMenu?: { eyebrow: string; title: string; intro?: string; items: { title: string; body: string }[]; note?: string }; // optional grid of test areas, after the benefits (or right after the reviews when there are none)
   reviews: Review[];
-  reviewsTitle?: string; // reviews heading for this page (default "When someone finally looks at the whole picture.")
   offerQuote?: Review; // one short review shown in the $99 band
   related: { title: string; items: { label: string; href: string; body: string }[] };
   faqs: { title: string; items: FaqItem[] };
