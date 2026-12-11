@@ -68,6 +68,7 @@ Used so far:
 | `video-cranial-facial-release.webp` | YouTube thumbnail of HdEW-aBCpUU | 640 × 360 | CFR video thumbnail |
 | `braintap-headset-session.webp` | profile photo `media-CIABIhADycKzkCXwvmgG0EYAAEUi` | 787 × 531 | BrainTap "What it is" |
 | `video-is-it-your-brain.webp` | YouTube thumbnail of tGykaOSH1rI (subtitle cropped off) | 640 × 298 | Functional Neurology video thumbnail |
+| `dr-olsen-patient-consultation.webp` | profile photo `media-CIABIhAGbzaqXxHFmmgH6A8AAwEg` (1600 × 900) | 1200 × 675 | Functional Medicine share image (the hero shows a review) |
 | `righteye-eye-tracking-station.webp` | profile photo `media-AF1QipO7_tU4td4ixwbPpc9CCVm0wJ4QdRfSCDMPhKzs` (2909 × 2181) | 1200 × 900 | not shown right now (was the Functional Neurology hero) |
 
 Rejected by the owner for the Shockwave hero: `media-CIABIhCQyYcFErm5sREm3eRUMoED` (Dr. Olsen beside the Shock Wave machine, "an odd photo") and `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` (Dr. Olsen hunched over the handpiece; "a weird photo").
