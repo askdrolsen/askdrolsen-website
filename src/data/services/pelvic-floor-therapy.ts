@@ -58,7 +58,7 @@ export const pelvicFloorTherapy: Service = {
     eyebrow: 'What it is',
     title: 'Pelvic floor therapy, in plain words',
     paragraphs: [
-      'Your pelvic floor is a hammock of muscles at the base of your pelvis that supports your bladder and other organs. Pregnancy, childbirth, aging, hormonal changes, heavy lifting or past surgery can weaken it.',
+      'Your pelvic floor is a hammock of muscles at the base of your pelvis that supports your bladder and other organs. Pregnancy, childbirth, aging, hormonal changes, heavy lifting or past surgery can weaken it. Because it is part of your core, it can also be the missing piece in low back, hip or tailbone pain, and as a chiropractor, Dr. Olsen looks at both together.',
       'Bladder control is not only about strength. When you cough, laugh or lift, your nervous system has to fire those muscles in a split second. If that signal is slow, a strong muscle still reacts too late. That is why endless Kegels often don’t fix the problem.',
       'With the Gazelle Chair, you sit fully clothed for about 20 minutes while it stimulates your whole pelvic floor, with far more contractions than you could do on your own. It is designed to strengthen the muscles and retrain the timing between your brain and your pelvic floor. With extensive postgraduate training in functional neurology, Dr. Olsen looks at that nervous system side too, as part of one plan. We are the only Gazelle provider in Orange County.',
     ],
@@ -110,6 +110,7 @@ export const pelvicFloorTherapy: Service = {
       'Weakness after pregnancy and childbirth',
       'Weakness with age or hormonal changes',
       'Weakness after pelvic surgery',
+      'Low back, hip or tailbone pain that may involve the pelvic floor',
     ],
     note: 'Not sure whether pelvic floor therapy is a fit for you? Call or text the office and we will tell you straight.',
   },
