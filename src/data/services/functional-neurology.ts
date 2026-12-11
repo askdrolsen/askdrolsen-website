@@ -17,7 +17,7 @@ export const functionalNeurology: Service = {
   },
   hero: {
     h1: 'Functional Neurology in Lake Forest, CA',
-    hook: 'Dizzy, foggy or in pain, and told your tests are normal? Functional neurology finds the part of your nervous system that isn’t working as it should, then trains it to work better, without medication.',
+    hook: 'Dizzy, foggy or in pain, and told your tests are normal? Functional neurology finds the part of your nervous system that isn’t working as it should, then trains it to work better.',
     lede:
       'Think of it as physical therapy for your brain and nerves. Dr. Olsen measures how they are working, then uses specific exercises to strengthen what is weak.',
     image: {
