@@ -34,7 +34,7 @@ const graph = [
     image: `https://www.askdrolsen.com${s.hero.image.src}`,
     provider: { '@id': ids.practice },
   },
-  breadcrumbSchema([['Services', null], [s.name, `/${s.slug}/`]]),
+  breadcrumbSchema([[s.section ?? 'Services', null], [s.name, `/${s.slug}/`]]),
   faqSchema(s.faqs.items),
 ];
 ---
@@ -43,7 +43,7 @@ const graph = [
   <section class="hero bg-sky">
     <div class="wrap wrap--wide hero-grid">
       <div class="hero-text">
-        <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Services · {s.name}</nav>
+        <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · {s.section ?? 'Services'} · {s.name}</nav>
         <h1 class="h1">{s.hero.h1}</h1>
         <p class="hook">{s.hero.hook}</p>
         <p class="lede">{s.hero.lede}</p>

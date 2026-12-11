@@ -10,6 +10,7 @@ export type Img = { src: string; alt: string; width: number; height: number; pos
 export type Service = {
   slug: string; // URL, e.g. 'shockwave-therapy' -> /shockwave-therapy/
   name: string; // short name for breadcrumbs and menus
+  section?: string; // menu section for the breadcrumb, default 'Services' (e.g. 'Integrative Care')
   meta: { title: string; description: string };
   kind?: 'therapy' | 'test'; // structured data: MedicalTherapy (default) or DiagnosticProcedure
   lead?: 'benefits' | 'conditions'; // which section comes right after the reviews (default benefits)
