@@ -242,6 +242,8 @@ const graph = [
   .crumbs a { color: var(--blue-700); text-decoration: none; }
   .hook { font-family: var(--font-serif); font-size: clamp(20px, 1.9vw, 23px); line-height: 1.45; color: var(--navy-900); max-width: 34em; }
   .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+  /* Desktop: the hook is the hero's only paragraph, so give it room above and below (owner, Dec 11). */
+  @media (min-width: 952px) { .hook { margin-block: 10px 16px; } }
   /* Photos from the current site are only 600px wide: keep them small enough to stay sharp. */
   .hero-img { margin: 0; justify-self: end; width: 100%; max-width: 420px; }
   .hero-img img { width: 100%; border-radius: var(--radius-photo); aspect-ratio: 3 / 2; object-fit: cover; }
