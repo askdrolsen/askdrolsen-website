@@ -42,6 +42,7 @@ export const chiropractor: Service = {
       source: 'Google review',
     },
   },
+  signsAfterAbout: true,
   signs: {
     eyebrow: 'Is this you?',
     title: 'Does this sound familiar?',
@@ -62,7 +63,6 @@ export const chiropractor: Service = {
     paragraphs: [
       'Your spine doesn’t move on its own. Muscles hold it in place, and your nervous system tells those muscles when to work. When some aren’t switching on properly, others overwork to make up for it, joints get pulled out of line, and the pain keeps coming back, even after an adjustment.',
       'Most chiropractic visits focus on where it hurts. Dr. Olsen reads your health history before you arrive, then tests how your spine, joints, muscles and nerves work together, using orthopedic, applied kinesiology and functional neurology testing, and explains what is actually causing your pain.',
-      'Often the sore spot isn’t the source. For one patient who’d been told surgery was next, care started with the tendons in the legs, months before the back.',
       'Then come gentle adjustments, by hand or with a precise instrument, paired with laser, PEMF, traction and nutrition when your case calls for it. After 30+ years in practice and postgraduate training in functional neurology, functional medicine and applied kinesiology, he is used to the cases others couldn’t solve.',
     ],
     image: {
