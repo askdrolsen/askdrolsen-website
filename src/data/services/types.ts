@@ -17,7 +17,7 @@ export type Service = {
   hero: {
     h1: string;
     hook: string; // one bold line under the headline
-    lede: string;
+    lede: string; // not shown (owner, Dec 11: the hero is headline + hook only); kept as source copy
     image: Img;
     facts: { value: string; label: string }[]; // up to 4 quick facts
     feature?: Review & { label?: string }; // a standout review shown in the hero instead of the photo (the photo then goes to `about.image`)

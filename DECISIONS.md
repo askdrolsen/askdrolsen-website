@@ -27,6 +27,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-11 · Service heroes: headline and hook only.** Owner: drop the second hero paragraph on desktop too, as on phones. It mostly repeated "What it is"; the hero now has one message (headline, hook, buttons) and matches phones. Functional Neurology's "physical therapy for your brain and nerves" line moved into its "in plain words" section.
+
 **2026-12-11 · Grouped condition lists collapse on phones.** Owner: Functional Neurology's "Conditions we see" was too long on mobile. Grouped lists now show the first two items per group with one "Show all N conditions" button (about 1,065px tall instead of nearly twice that); also applies to Carotid's two groups. Desktop unchanged.
 
 **2026-12-10 · Neurofeedback sensor photo: phones only.** Owner: on desktop the photo under the four steps is an awkward placement. New `steps.figure.phoneOnly` hides it above 600px; on phones it follows the step list.

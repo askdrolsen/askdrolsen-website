@@ -48,7 +48,6 @@ const graph = [
         <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · {s.section ?? 'Services'} · {s.name}</nav>
         <h1 class="h1">{s.hero.h1}</h1>
         <p class="hook">{s.hero.hook}</p>
-        <p class="lede">{s.hero.lede}</p>
         <div class="hero-btns">
           <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
           <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
@@ -242,7 +241,6 @@ const graph = [
   .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
   .crumbs a { color: var(--blue-700); text-decoration: none; }
   .hook { font-family: var(--font-serif); font-size: clamp(20px, 1.9vw, 23px); line-height: 1.45; color: var(--navy-900); max-width: 34em; }
-  .hero .lede { max-width: 36em; font-size: 18px; line-height: 1.6; }
   .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
   /* Photos from the current site are only 600px wide: keep them small enough to stay sharp. */
   .hero-img { margin: 0; justify-self: end; width: 100%; max-width: 420px; }
@@ -345,7 +343,6 @@ const graph = [
     .facts dt { font-size: 19px; }
     .facts dd { font-size: 14px; }
     /* Shorter hero on phones: the lede repeats in "What is…", and the photo is cropped square */
-    .hero .lede { display: none; }
     /* Phones: the four facts become one compact line under the rating; the blocks are hidden */
     .facts { display: none; }
     .hero-img, .hero-quote { margin-bottom: clamp(36px, 8vw, 48px); }

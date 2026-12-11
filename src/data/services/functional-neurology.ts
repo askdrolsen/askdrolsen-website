@@ -57,7 +57,7 @@ export const functionalNeurology: Service = {
     eyebrow: 'What it is',
     title: 'Functional neurology, in plain words',
     paragraphs: [
-      'Your brain and nerves run everything you do: balance, vision, movement, pain, sleep and focus. Functional neurology checks how well they are working, not only whether something is damaged.',
+      'Think of functional neurology as physical therapy for your brain and nerves. They run everything you do: balance, vision, movement, pain, sleep and focus. Functional neurology checks how well they are working, not only whether something is damaged.',
       'Like muscles, the connections in your nervous system get stronger with the right exercise. Dr. Olsen finds which areas are weak or working too hard, then gives them targeted exercises for your eyes, balance and senses, in just the right amount.',
       'Because your brain also needs the right fuel, the plan is supported by nutrition and functional medicine.',
     ],
