@@ -10,7 +10,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
 | Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. All current pages are decided. |
 | Other profiles | Facebook, YouTube, Healthgrades etc. for `site.sameAs`, if any. |
-| Pelvic Floor Therapy details | FDA clearance (whether it can be stated); any pelvic floor patient reviews; ideas from pelvicsanity.com once that site can be read. |
+| Pelvic Floor Therapy details | FDA clearance (whether it can be stated); any pelvic floor patient reviews; whether the low back, hip or tailbone link to the pelvic floor (a point pelvicsanity.com makes) is worth a line, given Dr. Olsen's chiropractic work. |
 | Blog share images | Featured images are WebP; some social networks prefer JPG/PNG for link previews. Revisit if previews don't show. |
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
@@ -112,6 +112,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-11 · Pelvic Floor Therapy: "Does this sound familiar?" checklist.** Owner pointed to pelvicsanity.com (an Orange County pelvic floor physical therapy clinic) for ideas. Borrowed the approach, not the wording: name the everyday embarrassment and the "it's normal" / "just do Kegels" advice. The items come from Dr. Olsen's own Sept 2026 blog post (crossing legs before a laugh, finding the restroom first, dark clothes, skipping the trampoline). Not borrowed: their wider list (pelvic pain, sexual pain, constipation, pregnancy care), since the Gazelle treatment here is confirmed only for bladder leaks and urgency.
 
 **2026-12-11 · Pelvic Floor Therapy: owner's answers.** Confirmed: the practice is the only Gazelle provider in Orange County (now a hero fact, in "What it is" and the meta description); men are treated too (conditions intro "For women and men…", new FAQ); the number of sessions depends on the person. Hook shortened to "Leaking when you laugh, sneeze or exercise? It's common, but it's not something you have to live with, and you don't need surgery to treat it." Hero photo is now the manufacturer's Gazelle photo (used with permission, credit kept); the consultation photo moves to "What it is".
 

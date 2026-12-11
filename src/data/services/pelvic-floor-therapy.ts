@@ -38,6 +38,22 @@ export const pelvicFloorTherapy: Service = {
       { value: 'OC exclusive', label: 'The only Gazelle provider in Orange County' },
     ],
   },
+  // Everyday moments from Dr. Olsen's blog post; idea of naming the embarrassment and "just do Kegels"
+  // from pelvicsanity.com (owner's suggestion), in our own words.
+  signs: {
+    eyebrow: 'Is this you?',
+    title: 'Does this sound familiar?',
+    items: [
+      'You cross your legs before you laugh, cough or sneeze',
+      'You look for the restroom as soon as you walk in somewhere',
+      'You’ve stopped running, jumping or lifting because of leaks',
+      'You wear pads or dark clothes, just in case',
+      'You get up at night to use the bathroom',
+      'You were told it’s normal after having kids or with age',
+      'You’ve tried Kegels and nothing changed',
+      'It feels too embarrassing to bring up, even with a doctor',
+    ],
+  },
   about: {
     eyebrow: 'What it is',
     title: 'Pelvic floor therapy, in plain words',
