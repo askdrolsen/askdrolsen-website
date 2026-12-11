@@ -5,7 +5,7 @@ import type { Service } from './types';
 // avoid and healthy meals to raise energy and support immunity; vitamins and supplements; customized
 // weight-loss programs; knowing which foods each body handles; its condition list. Left out: "tell
 // with certainty", "permanently lose weight" and "reversal of type II diabetes" (overstated). Same
-// plain-words layout as Functional Neurology and Functional Medicine.
+// plain-words layout as Functional Neurology and Functional Medicine. Complex-case positioning (owner, Dec 11).
 export const functionalNutrition: Service = {
   slug: 'functional-nutrition',
   name: 'Functional Nutrition',
@@ -17,7 +17,7 @@ export const functionalNutrition: Service = {
   },
   hero: {
     h1: 'Functional Nutrition in Lake Forest, CA',
-    hook: 'Tired, bloated, or stuck at a weight no diet will move? Functional nutrition finds what your body actually needs, and what it doesn’t, so you can feel better and stay that way.',
+    hook: 'Tired, bloated, or stuck at a weight no diet will move, even after trying everything on your own? Functional nutrition finds what your body actually needs, and what it doesn’t, so you can feel better and stay that way.',
     lede: 'Nutrition and supplements matched to your body, not a one-size-fits-all diet.',
     image: {
       src: '/images/functional-nutrition-dispensary.webp',
@@ -27,7 +27,7 @@ export const functionalNutrition: Service = {
       ratio: '531 / 609', // uncropped portrait
     },
     facts: [
-      { value: 'Made for you', label: 'Not a one-size diet' },
+      { value: 'Complex cases', label: 'When diets and supplements haven’t worked' },
       { value: 'Food first', label: 'Plus the right supplements' },
       { value: 'Weight-loss plans', label: 'Customized to your goals' },
       { value: 'Since 1994', label: 'Serving Orange County' },
@@ -50,7 +50,7 @@ export const functionalNutrition: Service = {
       'Sugar or carb cravings run your day',
       'You’ve tried diets that worked for a while, then stopped',
       'You take supplements but aren’t sure they’re the right ones',
-      'Conflicting nutrition advice leaves you confused',
+      'You’ve changed your diet on your own and still don’t feel right',
     ],
   },
   about: {
@@ -59,6 +59,7 @@ export const functionalNutrition: Service = {
     paragraphs: [
       'Functional nutrition means eating for your body, not for a trend. The same food can help one person and hurt another, so the right plan depends on how your body is working.',
       'Dr. Olsen looks at your symptoms, history and, when it helps, testing such as food sensitivities and nutrient levels. Then he recommends which foods to avoid, which meals will give you energy and support your immune system, and which supplements, if any, will actually help.',
+      'Many patients come after trying diets, cleanses and supplements on their own. With extensive postgraduate training in functional medicine, Dr. Olsen connects what you eat to the rest of your health, from your gut and hormones to inflammation and energy, so nutrition becomes part of fixing the cause, not another diet.',
       'He works with you to find a plan you can stick with, not the strictest one possible. For weight loss, he offers programs customized to your goals.',
     ],
     image: {
@@ -95,7 +96,18 @@ export const functionalNutrition: Service = {
     ],
     note: 'Not sure whether nutrition can help in your case? Call or text the office and we will tell you straight.',
   },
+  reviewsTitle: 'Patients who’d already tried the diets.',
   reviews: [
+    {
+      quote: 'I have been to so many doctors and they just gave me a pill… I even lost weight over 55 pounds with NO exercise just changing my eating habits and focusing on my body mind and soul.',
+      name: 'Shanda W.',
+      source: 'Google review',
+    },
+    {
+      quote: 'I made the mistake of self-diagnosing symptoms. I altered my diet and took many supplements, but was missing crucial information… With the proper knowledge from various tests, Dr. Olsen is treating my whole body, and it is healing itself.',
+      name: 'Jj J.',
+      source: 'Google review',
+    },
     {
       quote: 'He found food sensitivities that were causing inflammation in my body that were adding to the pain. What a difference! He keeps me healthy through supplements my body needs instead of medications that patch the problem.',
       name: 'Catherine C.',
@@ -104,11 +116,6 @@ export const functionalNutrition: Service = {
     {
       quote: 'He eliminated certain foods he didn’t know were contributing to the growth of the candida and added supplements to help his intestines to heal naturally.',
       name: 'Vicki M.',
-      source: 'Google review',
-    },
-    {
-      quote: 'I even lost weight over 55 pounds with NO exercise just changing my eating habits and focusing on my body mind and soul.',
-      name: 'Shanda W.',
       source: 'Google review',
     },
   ],
@@ -130,6 +137,7 @@ export const functionalNutrition: Service = {
     title: 'Common questions about functional nutrition',
     items: [
       { q: 'Is this a diet?', a: 'Not a one-size-fits-all one. Your plan is built for your body and your life, and Dr. Olsen helps you choose options you can stick with.' },
+      { q: 'I’ve already tried lots of diets and supplements. What’s different?', a: 'Most diets are built for the average person, and supplements bought on your own are a guess. Dr. Olsen starts with what your body is actually doing, through your history, exam and testing when it helps, and connects it to the rest of your health, so the plan targets the cause.' },
       { q: 'Will I need testing?', a: 'Sometimes. Food sensitivity and nutrient testing can show what your body reacts to or is missing. Dr. Olsen only recommends tests that will change your plan.' },
       { q: 'Do you offer weight-loss programs?', a: 'Yes. Dr. Olsen offers weight-loss programs customized to your goals and needs, built around which foods your body handles well.' },
       { q: 'Do I have to take a lot of supplements?', a: 'No. Food comes first. Supplements are recommended only where they will help, and your plan is adjusted as you improve.' },
