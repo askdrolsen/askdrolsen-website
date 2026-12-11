@@ -12,7 +12,7 @@ export type Service = {
   name: string; // short name for breadcrumbs and menus
   section?: string; // menu section for the breadcrumb, default 'Services' (e.g. 'Integrative Care')
   meta: { title: string; description: string };
-  kind?: 'therapy' | 'test'; // structured data: MedicalTherapy (default) or DiagnosticProcedure
+  kind?: 'therapy' | 'test' | 'condition'; // structured data: MedicalTherapy (default), DiagnosticProcedure, or MedicalCondition (Conditions pages)
   lead?: 'benefits' | 'conditions'; // which section comes right after the reviews (default benefits)
   hero: {
     h1: string;
@@ -43,7 +43,7 @@ export type Service = {
   reviews: Review[]; // more than three become a carousel with arrows
   reviewsTitle?: string; // reviews heading for this page (default "When someone finally looks at the whole picture.")
   offerQuote?: Review; // one short review shown in the $99 band
-  related: { title: string; items: { label: string; href: string; body: string }[] };
+  related: { eyebrow?: string; title: string; items: { label: string; href: string; body: string }[] }; // eyebrow defaults to "Integrative care"
   faqs: { title: string; items: FaqItem[] };
   contactTitle: string;
 };

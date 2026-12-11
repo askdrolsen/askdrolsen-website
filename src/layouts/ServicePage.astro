@@ -28,15 +28,25 @@ const url = `https://www.askdrolsen.com/${s.slug}/`;
 const order = s.lead === 'conditions' ? 'conditions-first' : 'benefits-first';
 
 const graph = [
-  {
-    '@type': s.kind === 'test' ? 'DiagnosticProcedure' : 'MedicalTherapy',
-    '@id': `${url}#${s.kind === 'test' ? 'test' : 'therapy'}`,
-    name: s.name,
-    description: s.meta.description,
-    url,
-    image: `https://www.askdrolsen.com${s.hero.image.src}`,
-    provider: { '@id': ids.practice },
-  },
+  s.kind === 'condition'
+    ? {
+        '@type': 'MedicalCondition',
+        '@id': `${url}#condition`,
+        name: s.name,
+        description: s.meta.description,
+        url,
+        image: `https://www.askdrolsen.com${s.hero.image.src}`,
+        possibleTreatment: s.related.items.map((r) => ({ '@type': 'MedicalTherapy', name: r.label, url: `https://www.askdrolsen.com${r.href}` })),
+      }
+    : {
+        '@type': s.kind === 'test' ? 'DiagnosticProcedure' : 'MedicalTherapy',
+        '@id': `${url}#${s.kind === 'test' ? 'test' : 'therapy'}`,
+        name: s.name,
+        description: s.meta.description,
+        url,
+        image: `https://www.askdrolsen.com${s.hero.image.src}`,
+        provider: { '@id': ids.practice },
+      },
   breadcrumbSchema([[s.section ?? 'Services', null], [s.name, `/${s.slug}/`]]),
   faqSchema(s.faqs.items),
 ];
@@ -144,7 +154,7 @@ const graph = [
   <!-- Related services -->
   <section class="section bg-alt">
     <div class="wrap">
-      <p class="eyebrow">Integrative care</p>
+      <p class="eyebrow">{s.related.eyebrow ?? 'Integrative care'}</p>
       <h2 class="h2 related-h">{s.related.title}</h2>
       <ul class="related" aria-label="Related services">
         {s.related.items.map((r) => (
