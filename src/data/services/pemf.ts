@@ -17,7 +17,7 @@ export const pemf: Service = {
   },
   hero: {
     h1: 'PEMF Therapy in Lake Forest, CA',
-    hook: 'Worn down by pain, fatigue or a slow recovery that nothing else has fixed? PEMF uses gentle magnetic pulses to support your body’s own healing while you simply relax, fully clothed.',
+    hook: 'Worn down by pain, fatigue or a slow recovery that nothing else has fixed? PEMF uses gentle magnetic pulses to support your body’s own healing while you simply relax.',
     lede:
       'Pulsed electromagnetic field (PEMF) therapy sends gentle, pulsing magnetic fields deep into the body to support circulation, recovery and relaxation. Dr. Olsen makes it one part of a single, coordinated plan, alongside chiropractic care, laser, nutrition and the rest of your care.',
     image: {
