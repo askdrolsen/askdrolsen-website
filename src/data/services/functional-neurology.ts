@@ -40,6 +40,7 @@ export const functionalNeurology: Service = {
       source: 'Yelp review',
     },
   },
+  signsAfterAbout: true,
   signs: {
     eyebrow: 'Is this you?',
     title: 'Does this sound familiar?',

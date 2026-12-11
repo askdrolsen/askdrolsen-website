@@ -119,7 +119,6 @@ export const nav: NavGroup[] = [
       { label: 'Functional Nutrition', href: '/functional-nutrition/' },
       { label: 'Functional Medicine', href: '/functional-medicine/' },
       { label: 'Chiropractic Care', href: '/chiropractor/' },
-      { label: 'Pelvic Floor Therapy', href: '/pelvic-floor-therapy/' },
     ],
   },
   {
@@ -142,6 +141,7 @@ export const nav: NavGroup[] = [
       { label: 'Laser Therapy', href: '/laser-therapy/' },
       { label: 'Cranial Facial Release', href: '/cranial-facial-release/' },
       { label: 'Spinal Traction Therapy', href: '/spinal-traction-therapy/' },
+      { label: 'Pelvic Floor Therapy', href: '/pelvic-floor-therapy/' },
       { label: 'Root Cause Lab Testing', href: '/root-cause-lab-testing/' },
       { label: 'Stress Response Evaluation', href: '/stress-response-evaluation/' },
       { label: 'Brain Tap Therapy', href: '/braintap-therapy/' },

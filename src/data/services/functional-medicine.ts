@@ -39,6 +39,7 @@ export const functionalMedicine: Service = {
       source: 'Google review',
     },
   },
+  signsAfterAbout: true,
   signs: {
     eyebrow: 'Is this you?',
     title: 'Does this sound familiar?',
