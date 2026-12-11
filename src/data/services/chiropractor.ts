@@ -88,10 +88,10 @@ export const chiropractor: Service = {
   conditions: {
     eyebrow: 'Who it helps',
     title: 'Who we see for chiropractic care',
-    intro: 'From everyday aches to old injuries, for every stage of life.',
+    intro: 'Especially when other care hasn’t worked.',
     groups: [
+      { title: 'Cases other care hasn’t fixed', items: ['Pain that keeps coming back after adjustments elsewhere', 'Told you need surgery', 'Pain that’s still there after surgery', 'Problems you’ve had for years or decades', 'Old injuries and accidents', 'Pain that comes with other symptoms no one has connected'] },
       { title: 'Spine and joints', items: ['Low back pain', 'Neck pain', 'Sciatica', 'Headaches and migraines', 'Shoulder, hip, knee and ankle pain', 'TMJ'] },
-      { title: 'Life and work', items: ['Sports injuries', 'Desk and posture strain', 'Back pain and sciatica in pregnancy', 'Kids and teens: posture and scoliosis checks'] },
     ],
     note: 'Not sure whether chiropractic is a fit for you? Call or text the office and we will tell you straight.',
   },
