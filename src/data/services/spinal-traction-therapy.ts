@@ -62,7 +62,7 @@ export const traction: Service = {
     eyebrow: 'What to expect',
     title: 'How a session works',
     items: [
-      { title: 'We find the real source', body: 'Your $99 first visit checks whether traction is right for you, and where.' },
+      { title: 'Consultation & exam', body: 'A comprehensive $99 first visit checks whether traction is right for you, and where.' },
       { title: 'Settle in comfortably', body: 'Lie on the padded table; soft straps hold your neck or lower back.' },
       { title: 'A gentle stretch and release', body: 'The table slowly pulls and relaxes in cycles, set to your comfort.' },
       { title: 'Each visit builds on the last', body: 'Often paired with adjustments, laser or PEMF and simple exercises.' },

@@ -52,7 +52,7 @@ export const shockwave: Service = {
     eyebrow: 'What to expect',
     title: 'How a session works',
     items: [
-      { title: 'We find the real source', body: 'Your $99 first visit pinpoints what is actually driving your pain.' },
+      { title: 'Consultation & exam', body: 'A comprehensive $99 first visit pinpoints what is actually driving your pain.' },
       { title: 'Treatment, 10–20 minutes', body: 'Gel, then rapid acoustic pulses over the area, set to your comfort.' },
       { title: 'Back to your day', body: 'No recovery time. You may feel mildly sore for a day.' },
     ],

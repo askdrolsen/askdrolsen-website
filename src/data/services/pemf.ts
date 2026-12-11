@@ -58,7 +58,7 @@ export const pemf: Service = {
     eyebrow: 'What to expect',
     title: 'How a session works',
     items: [
-      { title: 'We find the real source', body: 'Your $99 first visit decides whether PEMF fits your goals, and how.' },
+      { title: 'Consultation & exam', body: 'A comprehensive $99 first visit decides whether PEMF fits your goals, and how.' },
       { title: 'Settle in, fully clothed', body: 'Relax on the PEMF table or in the reclining chair.' },
       { title: 'Gentle pulsing', body: 'A soft pulsing set to your comfort, for 30, 60 or 90 minutes.' },
       { title: 'Each visit builds on the last', body: 'Most people start with three 1-hour sessions within about 10 days.' },

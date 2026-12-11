@@ -64,7 +64,7 @@ export const brainBased: Service = {
     eyebrow: 'What to expect',
     title: 'How brain-based therapy works',
     items: [
-      { title: 'A detailed neurological exam', body: 'Your $99 first visit checks balance, eye movements, reflexes and coordination.' },
+      { title: 'Consultation & exam', body: 'A comprehensive $99 first visit: your history, then a detailed neurological exam.' },
       { title: 'A plan for your brain', body: 'Dr. Olsen explains what he found in plain language.' },
       { title: 'Gentle, targeted therapy', body: 'Therapies chosen for what your exam found, from precise adjustments to eye and balance exercises.' },
       { title: 'Each visit builds on the last', body: 'He re-checks as you go and adjusts the plan.' },

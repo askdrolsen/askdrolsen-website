@@ -60,7 +60,7 @@ export const cfr: Service = {
     eyebrow: 'What to expect',
     title: 'How CFR works',
     items: [
-      { title: 'A thorough evaluation', body: 'Your $99 first visit checks your breathing, history and nervous system.' },
+      { title: 'Consultation & exam', body: 'A comprehensive $99 first visit checks your history, breathing and nervous system.' },
       { title: 'A small balloon', body: 'It is gently placed in one nasal passage.' },
       { title: 'A quick inflation', body: 'A few seconds of strong pressure, then it is removed.' },
       { title: 'A short series', body: 'Different passages on different visits; Dr. Olsen won’t drag it out.' },

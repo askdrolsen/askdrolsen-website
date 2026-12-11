@@ -55,7 +55,7 @@ export const rootCauseLabTesting: Service = {
     eyebrow: 'What to expect',
     title: 'How testing works',
     items: [
-      { title: 'Choose the right tests', body: 'Your $99 first visit decides which tests will answer your questions.' },
+      { title: 'Consultation & exam', body: 'A comprehensive $99 first visit decides which tests will answer your questions.' },
       { title: 'Collect your sample', body: 'A quick blood draw or an at-home kit, with clear instructions.' },
       { title: 'Send it to the lab', body: 'Kits include a return label. Results usually take 2–3 weeks.' },
       { title: 'Review with Dr. Olsen', body: 'He explains what your results mean for your care plan.' },

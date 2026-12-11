@@ -54,7 +54,7 @@ export const neurofeedback: Service = {
     eyebrow: 'What to expect',
     title: 'How neurofeedback works',
     items: [
-      { title: 'We find the real source', body: 'Your $99 first visit looks at your history, symptoms and goals.' },
+      { title: 'Consultation & exam', body: 'A comprehensive $99 first visit looks at your history, symptoms and goals.' },
       { title: 'Painless sensors', body: 'Sensors on your scalp read your brain waves. Nothing is sent in.' },
       { title: 'Train with feedback', body: 'Feedback rewards your brain each time it hits the target pattern.' },
       { title: 'Each session builds on the last', body: 'Like any skill, it takes repetition. Dr. Olsen tracks your progress.' },
