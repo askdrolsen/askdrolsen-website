@@ -1,0 +1,25 @@
+---
+// TEST ONLY: the practice's Adit web form, to check it loads, fits the design and loads no trackers
+// before it replaces the contact form. Not linked anywhere, noindex, left out of the sitemap.
+// Do not link to this page or go live with the form until Adit confirms in writing that the BAA covers
+// web form submissions (see DECISIONS.md, "Contact form backend").
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Form test | OC Integrative Health" description="Internal test page." noindex>
+  <section class="section bg-white">
+    <div class="wrap">
+      <p class="eyebrow">Internal test</p>
+      <h1 class="h2">Adit web form test</h1>
+      <p class="body-2" style="margin-bottom: 24px;">Test page only. To test a submission, use a clearly fake name such as “TEST – please ignore”.</p>
+      <div class="adit-form">
+        <aditAppForm id="aditAppWebForm_10845fe0-f5a4-4e47-8e8f-57bbabf6731a"></aditAppForm>
+        <script is:inline src="/vendor/jquery-3.7.1.min.js"></script>
+        <!-- The embed calls two jQuery add-ons it doesn't load (heapbox, jQuery UI datepicker). Both are only
+             used for scheduling fields this form doesn't show (state, preferred date and time), so do-nothing
+             stand-ins keep its script from stopping. -->
+        <script is:inline>jQuery.fn.heapbox = jQuery.fn.heapbox || function () { return this; }; jQuery.fn.datepicker = jQuery.fn.datepicker || function () { return this; };</script>
+        <script is:inline type="text/javascript" defer src="https://webform.adit.com/webform/embed/10845fe0-f5a4-4e47-8e8f-57bbabf6731a" data-role="form"></script>
+      </div>
+    </div>
+  </section>
+</Base>

@@ -6,7 +6,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 | Question | Status / default until decided |
 | --- | --- |
-| Contact form backend | Form shows a thank-you but sends nothing. Before launch: connect to a HIPAA-compliant form service (signed BAA, no tracking on the page) **or** remove the "What's been going on?" field. |
+| Contact form backend | Form shows a thank-you but sends nothing. Candidate: the practice's Adit web form (tested Dec 11 on the unlinked `/form-test/` page, see below). Before launch: Adit confirms in writing that the BAA covers web form submissions, the form's website URL is fixed in Adit, and a test entry is checked in Adit; **or** remove the "What's been going on?" field. |
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
 | Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. All current pages are decided. |
 | Other profiles | Facebook, YouTube, Healthgrades etc. for `site.sameAs`, if any. |
@@ -287,6 +287,8 @@ Our pages were softened to match: Laser's hook, "What is", "How it helps" ("Rebu
 **2026-12-01 · Not yet placed in the sitemap:** drafted pages for Clinical Thermography, RightEye, CNS Vital Signs, SinusKey and the Healthspan Program. Suggested home: a "Diagnostic Testing" group under Services.
 
 ## Technical
+
+**2026-12-11 · Adit web form tested (`/form-test/`, unlinked, noindex, not in the sitemap).** Owner shared the embed code for the practice's Adit web form. Findings: fields are First Name*, Last Name, Email*, Phone*, Comments; it posts straight to webform.adit.com over HTTPS; Google reCAPTCHA is switched off, so nothing goes to Google; it sets one first-party cookie (`AditWEB_referrer`, the referral source) and loads no ad or analytics scripts. It needs jQuery on the page (now a local copy, `public/vendor/jquery-3.7.1.min.js`) and calls two add-ons it doesn't load (heapbox, jQuery UI datepicker), used only for scheduling fields this form lacks; do-nothing stand-ins cover them. **Blocking issue in Adit's settings:** the form is locked to the practice's domain, but the domain is stored as "askdrolsen.com" without "https://", which its own check can't read, so it shows "Oops! Invalid Host URL" on every site, including askdrolsen.com. Fix in Adit: set the form's website URL to https://www.askdrolsen.com. Until then it can't be seen working anywhere, and no test entry has been sent.
 
 **2026-12-02 · Redirects file.** `public/_redirects` (Cloudflare Pages format) holds every old-URL redirect decided so far; `docs/current-site-urls.md` tracks the plan.
 
