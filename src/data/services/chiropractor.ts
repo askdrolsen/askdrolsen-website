@@ -1,0 +1,135 @@
+import type { Service } from './types';
+
+// Facts from the current askdrolsen.com Chiropractic Care page: gentle adjustments and instruments;
+// the spine as the main highway of the nervous system; misalignment can interrupt brain-body
+// communication; spinal and posture screening first; care for athletes, children and expectant
+// mothers; treats and helps prevent neck, back, shoulder, knee and ankle injuries. Left out: the
+// pediatric disease list (asthma, colic, ADHD, bed wetting, ear infections and so on) and the
+// pregnancy outcome claims (shorter labor, less pain medication, less postpartum) as unsupported.
+// Same plain-words layout as the other Integrative Care pages.
+export const chiropractor: Service = {
+  slug: 'chiropractor',
+  name: 'Chiropractic Care',
+  section: 'Integrative Care',
+  meta: {
+    title: 'Chiropractor in Lake Forest, CA | Dr. Greg Olsen, D.C. | OC Integrative Health',
+    description:
+      'Gentle chiropractic care in Lake Forest, CA with Dr. Greg Olsen, D.C., since 1994: back pain, neck pain, sciatica, headaches and sports injuries, with care that finds why the pain keeps coming back.',
+  },
+  hero: {
+    h1: 'Chiropractor in Lake Forest, CA',
+    hook: 'Back or neck pain that keeps coming back, no matter how many adjustments you get? Dr. Olsen finds why it returns, then uses gentle care to fix the cause, so the relief lasts.',
+    lede: 'Gentle chiropractic care that looks for the cause, not just the sore spot.',
+    image: {
+      src: '/images/chiropractic-dr-olsen-smiling.webp',
+      alt: 'Dr. Greg Olsen smiling as he treats a patient’s back at OC Integrative Health in Lake Forest, CA',
+      width: 500,
+      height: 699,
+      ratio: '500 / 699', // uncropped portrait
+    },
+    facts: [
+      { value: 'Gentle', label: 'Hands-on and instrument adjustments' },
+      { value: 'Root cause', label: 'Not just the sore spot' },
+      { value: 'All ages', label: 'Athletes, kids and moms-to-be' },
+      { value: 'Since 1994', label: 'Serving Orange County' },
+    ],
+  },
+  signs: {
+    eyebrow: 'Is this you?',
+    title: 'Does this sound familiar?',
+    items: [
+      'Back or neck pain keeps coming back',
+      'Adjustments elsewhere help for a day, then wear off',
+      'Headaches that start in your neck or shoulders',
+      'You can’t turn your head or bend without stiffness',
+      'Long hours at a desk leave you sore and tight',
+      'Pain, numbness or tingling runs down a leg',
+      'An old sports injury or car accident never fully healed',
+      'You’ve been told surgery may be next',
+    ],
+  },
+  about: {
+    eyebrow: 'What it is',
+    title: 'Chiropractic care, in plain words',
+    paragraphs: [
+      'Your spine protects the main highway of your nervous system. When joints in the spine are not moving or lined up well, the result can be pain, stiffness, and problems elsewhere in the body, because the messages between your brain and body are not getting through cleanly.',
+      'Dr. Olsen starts with a spinal and posture screening and a full exam to find where the problem really starts. Sometimes the sore spot is not the source: a knee, a foot or tight tendons can be pulling everything out of line.',
+      'Then he uses gentle adjustments, by hand or with a precise instrument, to help your body move back into place, and pairs them with laser, PEMF, traction and nutrition when your case calls for it.',
+    ],
+    image: {
+      src: '/images/chiropractic-instrument-adjustment.webp',
+      alt: 'Dr. Greg Olsen using a gentle adjusting instrument on a patient’s hip',
+      width: 1200,
+      height: 800,
+    },
+    compare: {
+      left: { label: 'A quick adjustment', question: 'Where does it hurt?', body: 'Adjust the sore spot, and repeat whenever the pain comes back.' },
+      right: { label: 'Chiropractic care here', question: 'Why does it keep coming back?', body: 'A full exam of how your spine, joints, muscles and nerves work together, then gentle care for the cause.' },
+    },
+  },
+  steps: {
+    eyebrow: 'What to expect',
+    title: 'How chiropractic care works',
+    items: [
+      { title: 'Consultation & exam', body: 'A comprehensive first visit, including a spinal and posture screening.' },
+      { title: 'Treatment program', body: 'Gentle adjustments plus the therapies your case needs.' },
+      { title: 'Re-check', body: 'Dr. Olsen re-checks as you go, so the relief holds.' },
+    ],
+  },
+  conditions: {
+    eyebrow: 'Who it helps',
+    title: 'Who we see for chiropractic care',
+    intro: 'From everyday aches to old injuries, for every stage of life.',
+    groups: [
+      { title: 'Spine and joints', items: ['Low back pain', 'Neck pain', 'Sciatica', 'Headaches and migraines', 'Shoulder, hip, knee and ankle pain', 'TMJ'] },
+      { title: 'Life and work', items: ['Sports injuries', 'Desk and posture strain', 'Back pain and sciatica in pregnancy', 'Kids and teens: posture and scoliosis checks'] },
+    ],
+    note: 'Not sure whether chiropractic is a fit for you? Call or text the office and we will tell you straight.',
+  },
+  reviews: [
+    {
+      quote: 'When I first visited conventional doctors, they recommended surgery, but I wanted to explore other options… He started by focusing on the tendons in my legs for several months before even addressing my back, and once he got to the root of the problem, the improvement was incredible.',
+      name: 'Riley H.',
+      source: 'Google review',
+    },
+    {
+      quote: 'I have had the cervical problems since I was in sixth grade… About 12 years ago, another chiropractor introduced me to Dr. Olsen because he was unable to treat me effectively.',
+      name: 'Jenean H.',
+      source: 'Google review',
+    },
+    {
+      quote: 'His treatment is not a typical chiropractic one and it’s a deeper holistic approach… Because of him, I can finally live a normal life again.',
+      name: 'Kalay K.',
+      source: 'Google review',
+    },
+  ],
+  offerQuote: {
+    quote: 'In the past, I have seen a couple other Chiropractors. The experience that I have with Dr. Olsen is much better.',
+    name: 'Joshua T.',
+    source: 'Google review',
+  },
+  related: {
+    title: 'Often paired with chiropractic care',
+    items: [
+      { label: 'Spinal Traction Therapy', href: '/spinal-traction-therapy/', body: 'Gentle decompression for back and neck pain.' },
+      { label: 'Laser Therapy', href: '/laser-therapy/', body: 'Light energy that calms inflammation and supports repair.' },
+      { label: 'Functional Neurology', href: '/functional-neurology/', body: 'Helps your brain and nervous system work better.' },
+      { label: 'Shockwave Therapy', href: '/shockwave-therapy/', body: 'Sound waves that restart healing in stubborn injuries.' },
+    ],
+  },
+  faqs: {
+    title: 'Common questions about chiropractic care',
+    items: [
+      { q: 'Do adjustments hurt?', a: 'No. Dr. Olsen’s adjustments are gentle, and he can use a precise hand-held instrument instead of twisting or cracking. He adjusts to what you are comfortable with.' },
+      { q: 'How is this different from other chiropractors I’ve seen?', a: 'Many patients come to us after other chiropractic care. The difference is the exam: Dr. Olsen looks for why the problem keeps coming back, across your spine, joints, muscles and nervous system, and treats that, often alongside other therapies and nutrition.' },
+      { q: 'Do you see kids and pregnant women?', a: 'Yes. Dr. Olsen sees patients of all ages, including children and expectant mothers, and adjusts his approach to be gentle and appropriate for each.' },
+      { q: 'How many visits will I need?', a: 'It depends on what the exam finds and how long the problem has been there. Dr. Olsen will give you a specific recommendation and will not stretch treatment out longer than your case calls for.' },
+      {
+        q: 'What does it cost, and do you take insurance?',
+        a: 'Your first visit is the $99 New Patient Consultation & Exam. Our team will walk you through costs and insurance before you begin. See our insurance and payment page for details.',
+        html: 'Your first visit is the $99 New Patient Consultation & Exam. Our team will walk you through costs and insurance before you begin. See our <a href="/insurance/">insurance and payment page</a> for details.',
+      },
+    ],
+  },
+  contactTitle: 'Questions about chiropractic care? We’ll tell you honestly if it’s right for you.',
+};
