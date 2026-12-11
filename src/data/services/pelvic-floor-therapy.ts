@@ -51,7 +51,7 @@ export const pelvicFloorTherapy: Service = {
   signs: {
     // No eyebrow (owner): lets the heading stand out.
     title: 'You don’t have to suffer with leakage anymore',
-    intro: 'Bladder leaks are **common, but they aren’t normal**, and they aren’t something you have to live with. They can leave you frustrated, embarrassed or brushed off. Many people quietly work around them for years, give up things they love, or are told to “just do Kegels.” Does any of this sound familiar?',
+    intro: 'Bladder leaks are common, but they aren’t normal, and they aren’t something you have to live with. **They can leave you frustrated, embarrassed or brushed off.** Many people quietly work around them for years, give up things they love, or are told to “just do Kegels.” Does any of this sound familiar?',
     items: [
       'You cross your legs before you laugh, cough or sneeze',
       'You look for the restroom as soon as you walk in somewhere',
