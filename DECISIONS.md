@@ -10,6 +10,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
 | Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. All current pages are decided. |
 | Other profiles | Facebook, YouTube, Healthgrades etc. for `site.sameAs`, if any. |
+| Pelvic Floor Therapy details | A photo of the Gazelle Chair in the office (the hero uses a consultation photo for now); whether men are treated too; the usual number of sessions; whether "exclusive provider in Orange County" (in the Sept 2026 blog post) and FDA clearance can be stated; any pelvic floor patient reviews. |
 | Blog share images | Featured images are WebP; some social networks prefer JPG/PNG for link previews. Revisit if previews don't show. |
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
 | Repo visibility | Repo is public. Fine for a website; can be made private in GitHub settings. |
@@ -111,6 +112,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-11 · Pelvic Floor Therapy page.** Built as a service page (moved to Services). Facts from the current page (bladder leaks and urgency, causes, stress and urge incontinence, about 20 minutes, not painful, fully clothed, plans vary) and Dr. Olsen's Sept 2026 blog post on the Gazelle Chair: bladder control depends on timing and the nervous system, not only strength, which is why Kegels alone often fall short. That angle ties the page to functional neurology and the complex-case positioning: hook "told it's just normal after childbirth or with age?", conditions intro "Especially if you've been told leaks are just something to live with", a Kegels-vs-here side-by-side. "Fully clothed" stays here (unlike PEMF): for this treatment it answers the first worry. No pelvic floor reviews exist yet, so the reviews section is "Patients who finally felt heard." with reviews about how Dr. Olsen listens (Shivanayaki S., Dejah B., Steve L.), nothing implying pelvic results. Left out as unconfirmed: "exclusive provider in Orange County", FDA clearance, "44+ studies", "75%+ lasting at 12 months", "up to 4 inches deep", and the other draft's extra conditions (prolapse, sexual dysfunction, post-prostate surgery, hemorrhoids). Hero photo is a placeholder (consultation at the desk).
 
 **2026-12-11 · Internal linking: hub-and-spoke plan.** Owner asked about the hub-and-spoke (topic cluster) idea for SEO and AI search. Adopted as the linking plan in `DESIGN.md` section 7: Conditions pages are the main hubs, Integrative Care pages a second layer, Services and blog posts the spokes, with a working map of which services sit under which condition. Built into the Conditions pages as they're made; blog posts get a template "Related care" box driven by a topic tag. Evidence that this helps AI answers specifically is thinner than for search rankings; it's done for SEO first.
 
