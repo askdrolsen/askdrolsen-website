@@ -20,7 +20,7 @@ export const chiropractor: Service = {
   },
   hero: {
     h1: 'Lake Forest Chiropractor with 30+ Years of Experience',
-    hook: 'Back or neck pain that keeps coming back? With extensive postgraduate training, Dr. Greg Olsen finds why it returns, then fixes the cause, so the relief lasts.',
+    hook: 'Back or neck pain that keeps coming back? Patients call Dr. Greg Olsen one of the best in his field. With extensive postgraduate training, he finds why it returns, then fixes the cause, so the relief lasts.',
     lede: 'Gentle chiropractic care that looks for the cause, not just the sore spot.',
     image: {
       src: '/images/chiropractic-adjustment-table.webp',
