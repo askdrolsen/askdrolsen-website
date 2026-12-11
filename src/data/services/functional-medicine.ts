@@ -74,10 +74,6 @@ export const functionalMedicine: Service = {
       left: { label: 'A typical short visit', question: 'Which treatment fits this symptom?', body: 'Usually a quick appointment focused on naming the problem and treating the symptom.' },
       right: { label: 'Functional medicine', question: 'Why is this happening in your body?', body: 'A longer look at your history, your lifestyle and, when needed, your labs, to find and fix what is driving your symptoms.' },
     },
-    note: {
-      title: 'You’ll be heard',
-      body: 'Patients are often surprised by how much time Dr. Olsen spends asking about their diet, symptoms, history and exposures.',
-    },
   },
   steps: {
     eyebrow: 'What to expect',
