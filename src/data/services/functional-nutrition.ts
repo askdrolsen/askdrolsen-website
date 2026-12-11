@@ -97,13 +97,13 @@ export const functionalNutrition: Service = {
   },
   reviews: [
     {
-      quote: 'He eliminated certain foods he didn’t know were contributing to the growth of the candida and added supplements to help his intestines to heal naturally.',
-      name: 'Vicki M.',
+      quote: 'He found food sensitivities that were causing inflammation in my body that were adding to the pain. What a difference! He keeps me healthy through supplements my body needs instead of medications that patch the problem.',
+      name: 'Catherine C.',
       source: 'Google review',
     },
     {
-      quote: 'He found food sensitivities that were causing inflammation in my body that were adding to the pain. What a difference! He keeps me healthy through supplements my body needs instead of medications that patch the problem.',
-      name: 'Catherine C.',
+      quote: 'He eliminated certain foods he didn’t know were contributing to the growth of the candida and added supplements to help his intestines to heal naturally.',
+      name: 'Vicki M.',
       source: 'Google review',
     },
     {
