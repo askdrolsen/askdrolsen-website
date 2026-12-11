@@ -6,7 +6,9 @@ import type { Service } from './types';
 // mothers; treats and helps prevent neck, back, shoulder, knee and ankle injuries. Left out: the
 // pediatric disease list (asthma, colic, ADHD, bed wetting, ear infections and so on) and the
 // pregnancy outcome claims (shorter labor, less pain medication, less postpartum) as unsupported.
-// Same plain-words layout as the other Integrative Care pages.
+// Same plain-words layout as the other Integrative Care pages. Hero sells Dr. Olsen's experience and
+// training (owner, Dec 11): LACC 1994; postgraduate training in functional medicine, functional
+// neurology, applied kinesiology and neuro-endocrine assessment (from the Our Approach page).
 export const chiropractor: Service = {
   slug: 'chiropractor',
   name: 'Chiropractic Care',
@@ -17,8 +19,8 @@ export const chiropractor: Service = {
       'Gentle chiropractic care in Lake Forest, CA with Dr. Greg Olsen, D.C., since 1994: back pain, neck pain, sciatica, headaches and sports injuries, with care that finds why the pain keeps coming back.',
   },
   hero: {
-    h1: 'Chiropractor in Lake Forest, CA',
-    hook: 'Back or neck pain that keeps coming back, no matter how many adjustments you get? Dr. Olsen finds why it returns, then uses gentle care to fix the cause, so the relief lasts.',
+    h1: 'Lake Forest Chiropractor with 30+ Years of Experience',
+    hook: 'Back or neck pain that keeps coming back? With postgraduate training in functional neurology and functional medicine, Dr. Greg Olsen finds why it returns, then fixes the cause, so the relief lasts.',
     lede: 'Gentle chiropractic care that looks for the cause, not just the sore spot.',
     image: {
       src: '/images/chiropractic-adjustment-table.webp',
@@ -29,7 +31,7 @@ export const chiropractor: Service = {
     },
     facts: [
       { value: 'Gentle', label: 'Hands-on and instrument adjustments' },
-      { value: 'Root cause', label: 'Not just the sore spot' },
+      { value: 'Postgraduate trained', label: 'Functional neurology, functional medicine, applied kinesiology' },
       { value: 'All ages', label: 'Athletes, kids and moms-to-be' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
