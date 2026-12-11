@@ -59,14 +59,14 @@ Used so far:
 | `stress-response-evaluation-sensors.webp` | owner upload (Dec 9), Dr. Olsen wearing the evaluation sensors | 600 × 600 | Stress Response Evaluation "How it works" (shown at 420px) |
 | `stress-response-evaluation-session.webp` | profile photo `media-CIABIhCjtGnFoE9OhBWZQbeGj4VJ` | 884 × 573 | Stress Response Evaluation hero |
 | `shockwave-shoulder-treatment.webp` | profile photo `media-CIABIhADydVgTAiII2gG34cABem2` | 960 × 1139 | Shockwave "What it is" (uncropped) |
-| `laser-therapy-head-red-light.webp` | profile photo `media-CIABIhADycKzkCXwvmgGygoACUgw` (owner pick) | 494 × 468 | Laser Therapy hero (uncropped; low-res, a larger original would be sharper) |
+| `laser-therapy-head-red-light.webp` | profile photo `media-CIABIhADycKzkCXwvmgGygoACUgw` (owner pick) | 494 × 468 | Laser Therapy hero and BrainTap hero (uncropped; low-res, a larger original would be sharper) |
 | `laser-therapy-body-heads.webp` | profile photo `media-CIABIhADycKzkCXwvmgGyg4ADyEx` (owner pick) | 508 × 490 | Laser Therapy "What it is" (uncropped; low-res) |
 | `pemf-chair-dr-olsen.webp` | profile photo `media-CIABIhAGbwNQVC_VJmgH6A8ACpnU` (2448 × 3264) | 960 × 1280 | PEMF hero (uncropped 3:4) |
 | `pemf-therapy-room.webp` | profile photo `media-CIHM0ogKEICAgIC827mkXQ` (4032 × 3024) | 1200 × 900 | PEMF "What it is" |
 | `neurofeedback-sensor-placement.webp` | profile photo `media-CIABIhADycKzkCXwvmgGwuoADaby` (1536 × 2048) | 1200 × 900 (4:3 crop) | Neurofeedback "How it works" figure |
 | `video-hrv-explained.webp` | YouTube thumbnail of k_kF7BRukbo | 640 × 360 | Neurofeedback video thumbnail |
 | `video-cranial-facial-release.webp` | YouTube thumbnail of HdEW-aBCpUU | 640 × 360 | CFR video thumbnail |
-| `braintap-headset-session.webp` | profile photo `media-CIABIhADycKzkCXwvmgG0EYAAEUi` | 787 × 531 | BrainTap hero |
+| `braintap-headset-session.webp` | profile photo `media-CIABIhADycKzkCXwvmgG0EYAAEUi` | 787 × 531 | BrainTap "What it is" |
 | `righteye-eye-tracking-station.webp` | profile photo `media-AF1QipO7_tU4td4ixwbPpc9CCVm0wJ4QdRfSCDMPhKzs` (2909 × 2181) | 1200 × 900 | Brain-Based Therapy hero |
 
 Rejected by the owner for the Shockwave hero: `media-CIABIhCQyYcFErm5sREm3eRUMoED` (Dr. Olsen beside the Shock Wave machine, "an odd photo") and `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` (Dr. Olsen hunched over the handpiece; "a weird photo").

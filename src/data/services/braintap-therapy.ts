@@ -19,11 +19,11 @@ export const braintap: Service = {
     lede:
       'BrainTap is a headset that pairs gentle light and sound with a guided audio session to lead you into deep relaxation. Dr. Olsen uses it on its own and alongside your other care, because a calm nervous system heals better.',
     image: {
-      src: '/images/braintap-headset-session.webp',
-      alt: 'A patient relaxing with eyes closed in a BrainTap headset and visor at OC Integrative Health in Lake Forest, CA',
-      width: 787,
-      height: 531,
-      ratio: '787 / 531', // uncropped
+      src: '/images/laser-therapy-head-red-light.webp',
+      alt: 'A patient relaxing in a BrainTap headset during a session at OC Integrative Health in Lake Forest, CA',
+      width: 494,
+      height: 468,
+      ratio: '494 / 468', // uncropped; same photo as the Laser Therapy hero (BrainTap during laser)
     },
     facts: [
       { value: 'Drug-free', label: 'Nothing to take' },
@@ -40,6 +40,13 @@ export const braintap: Service = {
       'When you are stuck in fight-or-flight, your body stays tense, sleep suffers and it is harder to heal. BrainTap combines soft light pulses through the visor with layered sound and a guided audio session. Together they help your brain slow down and settle into deep relaxation, what is known as the relaxation response.',
       'Think of it as a very effective power nap. Dr. Olsen uses BrainTap on its own for stress, sleep and focus, and alongside chiropractic care and other therapies, so your body is relaxed and ready to respond.',
     ],
+    image: {
+      src: '/images/braintap-headset-session.webp',
+      alt: 'A patient relaxing with eyes closed in a BrainTap headset and visor',
+      width: 787,
+      height: 531,
+      ratio: '787 / 531', // uncropped
+    },
     note: {
       title: 'All you do is relax',
       body: 'Headset on, eyes closed, and the light and sound do the rest. Many patients drift into a deeply restful state.',
