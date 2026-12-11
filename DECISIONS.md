@@ -28,6 +28,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-11 · Reviews carousel; Chiropractic gets six reviews.** Owner: add the reviews about how he compares with other chiropractors in a carousel and rename the section. Reviews with more than three entries become a carousel (arrows on desktop, swipe and dots on phones). Chiropractic's section is titled "Patients who'd tried other chiropractors first." with J D., Cathy J., Jaime S. (Yelp), Jenean H., Kalay K. and Terri R.; Joshua T. stays in the $99 band and Riley H. in the hero.
+
 **2026-12-11 · Portrait photos in "What it is" are not cropped on phones.** Owner: the Functional Nutrition photo was too cropped on mobile. Portrait photos (Functional Nutrition, Spinal Traction) now keep their full shape on phones; landscape photos still crop to 4:3.
 
 **2026-12-11 · Service heroes: headline and hook only.** Owner: drop the second hero paragraph on desktop too, as on phones. It mostly repeated "What it is"; the hero now has one message (headline, hook, buttons) and matches phones. Functional Neurology's "physical therapy for your brain and nerves" line moved into its "in plain words" section. On desktop the hook gets extra space above and below.

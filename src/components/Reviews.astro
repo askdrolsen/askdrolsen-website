@@ -12,13 +12,22 @@ const {
   eyebrow = 'Patient experiences',
   title = 'When someone finally looks at the whole picture.',
 } = Astro.props;
+const many = reviews.length > 3; // more than three: a carousel with arrows on every screen size
 const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
 ---
 <section class:list={['section', 'reviews-sec', bg]}>
   <div class="wrap">
     <p class="eyebrow">{eyebrow}</p>
-    <h2 class="h2 reviews-h">{title}</h2>
-    <div class:list={['reviews', { single: reviews.length === 1 }]} data-carousel role="region" aria-label="Patient reviews" tabindex="0">
+    <div class="reviews-head">
+      <h2 class="h2 reviews-h">{title}</h2>
+      {many && (
+        <div class="rv-arrows">
+          <button type="button" class="rv-arrow" data-dir="-1" aria-label="Previous reviews"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="rv-arrow" data-dir="1" aria-label="Next reviews"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      )}
+    </div>
+    <div class:list={['reviews', { single: reviews.length === 1, many }]} data-carousel role="region" aria-label="Patient reviews" tabindex="0">
       {reviews.map((r) => (
         <figure class="review">
           <div class="stars" role="img" aria-label="Rated 5 out of 5 stars">
@@ -64,6 +73,18 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
   .who { display: flex; flex-direction: column; line-height: 1.35; }
   .name { font-weight: 700; font-size: 15.5px; color: var(--navy-900); }
   .src { font-size: 13.5px; color: var(--ink-muted); }
+  .reviews-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+  .rv-arrows { display: flex; gap: 10px; flex: none; margin-bottom: clamp(20px, 2.5vw, 30px); }
+  .rv-arrow { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--surface); color: var(--navy-900); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+  .rv-arrow:hover { border-color: var(--blue-600); color: var(--blue-600); }
+  .rv-arrow:disabled { opacity: 0.35; cursor: default; }
+  @media (max-width: 700px) { .rv-arrows { display: none; } } /* phones swipe, with dots */
+  /* Desktop carousel when there are more than three reviews: three at a time, arrows to move */
+  @media (min-width: 701px) {
+    .reviews.many { display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 6px 4px 28px; margin: -6px -4px -16px; }
+    .reviews.many::-webkit-scrollbar { display: none; }
+    .reviews.many .review { flex: 0 0 calc((100% - 56px) / 3); scroll-snap-align: start; }
+  }
   .reviews-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 18px; font-size: 13.5px; color: var(--ink-muted); }
   @media (max-width: 600px) {
     .review { padding: 20px 20px 18px; gap: 10px; }
@@ -89,6 +110,21 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
 </style>
 
 <script>
+  // Arrows (more than three reviews): move one card at a time.
+  document.querySelectorAll<HTMLElement>('.reviews-sec').forEach((sec) => {
+    const track = sec.querySelector<HTMLElement>('.reviews.many');
+    const btns = sec.querySelectorAll<HTMLButtonElement>('.rv-arrow');
+    if (!track || !btns.length) return;
+    const step = () => (track.firstElementChild as HTMLElement).getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || '0');
+    const update = () => {
+      btns[0].disabled = track.scrollLeft < 4;
+      btns[1].disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 4;
+    };
+    btns.forEach((b) => b.addEventListener('click', () => track.scrollBy({ left: Number(b.dataset.dir) * step(), behavior: 'smooth' })));
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
   // Light up the dot for the review currently in view (phones only).
   document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((track) => {
     const dots = track.parentElement?.querySelectorAll('.dot');
