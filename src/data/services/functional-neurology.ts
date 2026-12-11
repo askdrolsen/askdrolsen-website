@@ -70,7 +70,6 @@ export const functionalNeurology: Service = {
     compare: {
       left: { label: 'A standard exam or scan', question: 'Is anything damaged?', body: 'It looks for disease or injury, like a tumor, a bleed or a pinched nerve. If nothing shows up, you are often told everything is normal.' },
       right: { label: 'Functional neurology', question: 'Is everything working as well as it should?', body: 'It measures how your nervous system performs, through your eye movements, balance, reflexes and coordination, and finds what can be improved.' },
-      analogy: 'Think of a phone with full signal bars that still drops calls. Nothing is broken, but the connection is not working well. Functional neurology looks for those weak connections and strengthens them.',
     },
   },
   steps: {
