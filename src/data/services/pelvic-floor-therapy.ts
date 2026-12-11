@@ -40,9 +40,9 @@ export const pelvicFloorTherapy: Service = {
       ratio: '1080 / 1350', // uncropped portrait
     },
     facts: [
-      { value: 'Non-surgical', label: 'No needles, medication or downtime' },
-      { value: 'Fully clothed', label: 'Private and comfortable' },
-      { value: 'About 22 minutes', label: 'Per session, sitting down' },
+      { value: 'Non-surgical', label: 'No recovery time; back to your day' },
+      { value: 'Fully clothed', label: 'Nothing to undress, nothing internal' },
+      { value: 'About 22 minutes', label: 'Easy to fit into your day' },
       { value: 'OC exclusive', label: 'The only Gazelle provider in Orange County' },
     ],
   },
@@ -85,14 +85,15 @@ export const pelvicFloorTherapy: Service = {
       right: { label: 'Pelvic floor therapy here', question: 'Do the muscles fire when you need them?', body: 'The chair does the work, aiming at both strength and timing, and Dr. Olsen checks the nervous system side.' },
     },
   },
+  // Benefit over feature (owner): what the patient gets back, worded as aims, not promises.
   benefits: {
-    eyebrow: 'Why patients choose it',
-    title: 'Why patients choose pelvic floor therapy',
+    eyebrow: 'What it can give you back',
+    title: 'Stop planning your life around leaks',
     items: [
-      { title: 'No surgery, no medication', body: 'A non-invasive option, with no recovery time. You go straight back to your day.' },
-      { title: 'Nothing to get right', body: 'No exercises to remember or do perfectly. You sit, and the chair does the work.' },
-      { title: 'Strength and timing', body: 'Aimed at how quickly your muscles respond, not only how strong they are.' },
-      { title: 'Private and easy', body: 'Fully clothed, about 22 minutes, and not painful.' },
+      { title: 'Laugh, sneeze and move without bracing', body: 'Stronger pelvic floor muscles that react on time are what keep you dry when pressure hits.' },
+      { title: 'Get back to what you gave up', body: 'Running, tennis, lifting, a long day out. The goal is to stop working around your bladder.' },
+      { title: 'Fewer urgent dashes and nights up', body: 'Better control can mean fewer sudden trips to the bathroom, day and night.' },
+      { title: 'No surgery, no recovery', body: 'Sit fully clothed for about 22 minutes, then go straight back to your day.' },
     ],
   },
   steps: {
