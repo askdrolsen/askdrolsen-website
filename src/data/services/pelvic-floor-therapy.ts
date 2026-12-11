@@ -1,4 +1,5 @@
 import type { Service } from './types';
+import { site } from '../site';
 
 // Facts from the current askdrolsen.com Pelvic Floor Therapy page (non-surgical, non-invasive; bladder
 // leaks with coughing, sneezing, laughing or exercise; urges; nighttime urination; causes: pregnancy and
@@ -164,6 +165,11 @@ export const pelvicFloorTherapy: Service = {
       { q: 'How long is a session, and how many will I need?', a: 'Sessions take about 22 minutes: two 10-minute rounds with a 2-minute rest. The number you need depends on the person: your symptoms and how your body responds. Dr. Olsen gives you a specific recommendation after your exam.' },
       { q: 'I already do Kegels. Why would this help?', a: 'Kegels are hard to do correctly and build strength, but bladder control also depends on how fast the muscles respond when you cough, laugh or lift. The chair works the whole pelvic floor and is designed to help with that timing, and Dr. Olsen looks at the nervous system side as well.' },
       { q: 'Who should not use it?', a: 'Because the chair uses a magnetic field, it isn’t used if you are pregnant; have a pacemaker, defibrillator, spinal stimulator or other implanted electronic device; have a copper or other metal IUD; have metal implants that aren’t titanium; have atrial fibrillation; or have an active pelvic cancer. Tell us about any implant or device, even if you aren’t sure what it is made of.' },
+      { q: 'What are the types of bladder leakage?', a: 'Stress incontinence is leaking when pressure hits your bladder: a cough, sneeze, laugh, jump or lift. Urge incontinence is a sudden, strong need to go that you can’t always hold; when it happens often, day and night, it is also called overactive bladder. Mixed incontinence is both. Pelvic floor therapy is used for all three.' },
+      {
+        q: 'Where can I get Gazelle treatment in Orange County?',
+        a: `At OC Integrative Health, ${site.address.street}, ${site.address.city}, ${site.address.region} ${site.address.zip}. We are the only Gazelle provider in Orange County. Call or text ${site.phone} to schedule.`,
+      },
       { q: 'Is it FDA-cleared?', a: 'Gazelle is built on ExMI (extracorporeal magnetic innervation), according to its maker. The original ExMI chair was cleared by the FDA in 1998 for urinary incontinence (510(k) K973096). Magnetic pelvic floor stimulation has been studied since the late 1990s, including a 2020 randomized trial in women with stress incontinence. Results vary from person to person.' },
       { q: 'How does it compare with other options?', a: 'Pads manage leaks but don’t treat the cause. Kegels are free but hard to do correctly and take daily effort. Medication can calm urgency but doesn’t build muscle. Surgery means anesthesia and recovery time. Pelvic floor physical therapy offers hands-on guidance and can be used alongside the chair. The chair works the muscles for you, fully clothed, over a series of sessions.' },
       { q: 'Is it right for me?', a: 'Your first visit is a comprehensive consultation and exam. Dr. Olsen reviews your symptoms and health history and tells you honestly whether this treatment fits your case.' },
