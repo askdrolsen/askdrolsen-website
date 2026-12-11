@@ -93,16 +93,6 @@ export const functionalNeurology: Service = {
     ],
     note: 'Not sure whether your symptoms are a fit? Call or text the office and we will tell you straight.',
   },
-  benefits: {
-    eyebrow: 'Why come in',
-    title: 'Why patients come in',
-    items: [
-      { title: 'An explanation, finally', body: 'Find out why you feel this way, even when other tests came back normal.' },
-      { title: 'Care made for your brain', body: 'Exercises chosen from your own exam, not a one-size-fits-all routine.' },
-      { title: 'Progress you can see', body: 'Re-testing shows what is improving, visit by visit.' },
-      { title: 'No medication needed', body: 'Works with your brain’s natural ability to adapt and get stronger.' },
-    ],
-  },
   reviews: [
     {
       quote: 'He discovered my son’s CNS system wasn’t functioning properly. His knowledge and treatment helped us through one of the most difficult times of our life.',
