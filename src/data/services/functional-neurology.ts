@@ -4,8 +4,8 @@ import type { Service } from './types';
 // nervous system to catch subtle changes before they become disease; three keys (where the failure is,
 // the right stimulation, the right amount); Dr. Olsen uses vision, sound, smell, movement and balance
 // to retrain the brain; supported by functional medicine (metabolism, diet and nutrition); without
-// medication; its condition list (same as Brain-Based Therapy). The RightEye eye-tracking test is shown
-// as one of the assessments (owner, Dec 10).
+// medication; its condition list (same as Brain-Based Therapy). RightEye eye tracking is mentioned only
+// as one tool among several (owner, Dec 11); the hero leads with a patient's words instead.
 export const functionalNeurology: Service = {
   slug: 'functional-neurology',
   name: 'Functional Neurology',
@@ -13,7 +13,7 @@ export const functionalNeurology: Service = {
   meta: {
     title: 'Functional Neurology in Lake Forest, CA | OC Integrative Health',
     description:
-      'Drug-free functional neurology in Lake Forest, CA with Dr. Greg Olsen, D.C. for dizziness, balance problems, headaches, brain fog, nerve pain and more, including eye-tracking assessment.',
+      'Drug-free functional neurology in Lake Forest, CA with Dr. Greg Olsen, D.C. for dizziness, balance problems, headaches, brain fog, nerve pain and more.',
   },
   hero: {
     h1: 'Functional Neurology in Lake Forest, CA',
@@ -21,18 +21,23 @@ export const functionalNeurology: Service = {
     lede:
       'Think of it as physical therapy for your brain and nerves. Dr. Olsen measures how they are working, then uses specific exercises to strengthen what is weak.',
     image: {
-      src: '/images/righteye-eye-tracking-station.webp',
-      alt: 'The RightEye eye-tracking test station used in functional neurology exams at OC Integrative Health in Lake Forest, CA',
-      width: 1200,
-      height: 900,
-      ratio: '4 / 3',
+      src: '/images/video-is-it-your-brain.webp',
+      alt: 'Dr. Greg Olsen talking with a patient in his office at OC Integrative Health in Lake Forest, CA',
+      width: 640,
+      height: 298,
     },
     facts: [
       { value: 'Drug-free', label: 'No medication or surgery' },
-      { value: 'Measured', label: 'Eye-tracking and neurological exams' },
+      { value: 'Measured', label: 'Eyes, balance, reflexes and more' },
       { value: 'Targeted', label: 'Exercises for your own brain' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
+    feature: {
+      label: 'A patient’s story',
+      quote: 'I have seen over 10 doctors for my balance disorder, vestibular migraine and deregulated nervous system (anxiety & panic attacks) and I can honestly say Dr. Olsen was the first doctor who took his time hearing my concerns.',
+      name: 'Maria B.',
+      source: 'Yelp review',
+    },
   },
   signs: {
     eyebrow: 'Is this you?',
@@ -72,7 +77,7 @@ export const functionalNeurology: Service = {
     eyebrow: 'What to expect',
     title: 'How functional neurology works',
     items: [
-      { title: 'Measure', body: 'Your $99 first visit tests eye movements, balance, reflexes and coordination, including RightEye eye tracking.' },
+      { title: 'Measure', body: 'Your $99 first visit tests eye movements, balance, reflexes and coordination.' },
       { title: 'Train', body: 'Targeted exercises for your eyes, balance and senses, in just the right amount.' },
       { title: 'Re-check', body: 'Dr. Olsen re-tests as you go, so you can see what is improving.' },
     ],
@@ -134,7 +139,7 @@ export const functionalNeurology: Service = {
     title: 'Common questions about functional neurology',
     items: [
       { q: 'How is this different from seeing a neurologist?', a: 'A neurologist looks mainly for disease or damage, often with scans, and treats it, often with medication. Functional neurology looks at how well your nervous system is working, finds the areas that are under-performing, and trains them with targeted exercises. The two can work side by side.' },
-      { q: 'What is the RightEye test?', a: 'It is a quick, computer-based eye-tracking test. You watch a screen while it records how your eyes move. Eye movements are controlled by many parts of the brain, so the results help show which areas need support.' },
+      { q: 'What happens at the exam?', a: 'Dr. Olsen checks how your nervous system performs: eye movements, balance, reflexes, coordination and more. He may use tools such as RightEye, a computer-based eye-tracking test, along with hands-on testing. Together the results show which areas need support.' },
       { q: 'How is it different from brain-based therapy?', a: 'Functional neurology is the overall approach: measuring how your nervous system works and planning care around it. Brain-based therapy is the hands-on, targeted treatment Dr. Olsen uses within that plan.' },
       { q: 'How many visits will I need?', a: 'It depends on what the exam finds and how your nervous system responds. Dr. Olsen re-tests as you go, gives you a specific recommendation, and will not stretch treatment out longer than your case calls for.' },
       { q: 'Can I keep seeing my other doctors?', a: 'Yes. Functional neurology works alongside your other care. Never stop or change a medication without talking to the doctor who prescribed it.' },
