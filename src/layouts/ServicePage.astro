@@ -127,7 +127,7 @@ const graph = [
     {s.about.compare && <div class="wrap"><PlainCompare {...s.about.compare} /></div>}
   </section>
 
-  <Reviews reviews={s.reviews} bg="bg-sky" />
+  <Reviews reviews={s.reviews} title={s.reviewsTitle} bg="bg-sky" />
 
   {order === 'benefits-first' && s.benefits && <ServiceBenefits {...s.benefits} />}
   {s.testMenu && <TestMenu {...s.testMenu} bg={s.benefits ? 'bg-sky' : 'bg-white'} />}
