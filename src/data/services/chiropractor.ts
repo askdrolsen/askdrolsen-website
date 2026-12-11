@@ -2,12 +2,11 @@ import type { Service } from './types';
 
 // Facts from the current askdrolsen.com Chiropractic Care page: gentle adjustments and instruments;
 // the spine as the main highway of the nervous system; misalignment can interrupt brain-body
-// communication; spinal and posture screening first; care for athletes, children and expectant
-// mothers; treats and helps prevent neck, back, shoulder, knee and ankle injuries. Left out: the
+// communication; spinal and posture screening first; treats and helps prevent neck, back, shoulder, knee and ankle injuries. Left out: the
 // pediatric disease list (asthma, colic, ADHD, bed wetting, ear infections and so on) and the
 // pregnancy outcome claims (shorter labor, less pain medication, less postpartum) as unsupported.
 // Same plain-words layout as the other Integrative Care pages. Hero sells Dr. Olsen's experience and
-// training (owner, Dec 11): LACC 1994; postgraduate training in functional medicine, functional
+// training (owner, Dec 11). Positioned for complex cases, not demographics (owner, Dec 11): LACC 1994; postgraduate training in functional medicine, functional
 // neurology, applied kinesiology and neuro-endocrine assessment (from the Our Approach page).
 export const chiropractor: Service = {
   slug: 'chiropractor',
@@ -16,11 +15,11 @@ export const chiropractor: Service = {
   meta: {
     title: 'Chiropractor in Lake Forest, CA | Dr. Greg Olsen, D.C. | OC Integrative Health',
     description:
-      'Gentle chiropractic care in Lake Forest, CA with Dr. Greg Olsen, D.C., since 1994: back pain, neck pain, sciatica, headaches and sports injuries, with care that finds why the pain keeps coming back.',
+      'Gentle chiropractic care in Lake Forest, CA with Dr. Greg Olsen, D.C., since 1994: back pain, neck pain, sciatica and headaches, especially when other care hasn’t worked, with care that finds why the pain keeps coming back.',
   },
   hero: {
     h1: 'Lake Forest Chiropractor with 30+ Years of Experience',
-    hook: 'Back or neck pain that keeps coming back? Dr. Olsen is one of the best in his field. With extensive postgraduate training, he finds why your symptoms return, then fixes the cause, so the relief lasts.',
+    hook: 'Back or neck pain that keeps coming back, even after other treatments? Dr. Olsen is one of the best in his field. With extensive postgraduate training, he finds why your symptoms return, then fixes the cause, so the relief lasts.',
     lede: 'Gentle chiropractic care that looks for the cause, not just the sore spot.',
     image: {
       src: '/images/chiropractic-adjustment-table.webp',
@@ -32,7 +31,7 @@ export const chiropractor: Service = {
     facts: [
       { value: 'Gentle', label: 'Hands-on and instrument adjustments' },
       { value: 'Postgraduate trained', label: 'Functional neurology, functional medicine, applied kinesiology' },
-      { value: 'All ages', label: 'Athletes, kids and moms-to-be' },
+      { value: 'Complex cases', label: 'When other care hasn’t worked' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
     // Owner (Dec 11): no adjustment photo worked in the hero; lead with a patient's result.
@@ -51,9 +50,9 @@ export const chiropractor: Service = {
       'Adjustments elsewhere help for a day, then wear off',
       'Headaches that start in your neck or shoulders',
       'You can’t turn your head or bend without stiffness',
-      'Long hours at a desk leave you sore and tight',
+      'You’ve tried physical therapy, medication or injections, and nothing lasted',
       'Pain, numbness or tingling runs down a leg',
-      'An old sports injury or car accident never fully healed',
+      'An old injury or accident never fully healed',
       'You’ve been told surgery may be next',
     ],
   },
@@ -95,8 +94,18 @@ export const chiropractor: Service = {
     ],
     note: 'Not sure whether chiropractic is a fit for you? Call or text the office and we will tell you straight.',
   },
-  reviewsTitle: 'Patients who’d tried other chiropractors first.',
+  reviewsTitle: 'Patients who’d tried everything else first.',
   reviews: [
+    {
+      quote: 'I’ve suffered with low back and sciatica pain for more than 10 years… I still had bad, constant low back pain and trouble moving well even a year and half after surgery… his treatments have changed my life.',
+      name: 'Robbie W.',
+      source: 'Google review',
+    },
+    {
+      quote: 'I’ve visited numerous doctors, physical therapists, chiropractors, and acupuncturists in search of relief — but nothing worked… Today, I’m able to jog again, get back to my workouts… it’s truly been life-changing.',
+      name: 'Ty L.',
+      source: 'Google review',
+    },
     {
       quote: 'I’ve been to allot of different Chiropractors in my history and none have been as effective and have so many valuable techniques to really get the body functioning properly again as fast and efficiently as Dr. Olsen.',
       name: 'J D.',
@@ -147,7 +156,7 @@ export const chiropractor: Service = {
     items: [
       { q: 'Do adjustments hurt?', a: 'No. Dr. Olsen’s adjustments are gentle, and he can use a precise hand-held instrument instead of twisting or cracking. He adjusts to what you are comfortable with.' },
       { q: 'How is this different from other chiropractors I’ve seen?', a: 'Many patients come to us after other chiropractic care. The difference is the exam: Dr. Olsen looks for why the problem keeps coming back, across your spine, joints, muscles and nervous system, and treats that, often alongside other therapies and nutrition.' },
-      { q: 'Do you see kids and pregnant women?', a: 'Yes. Dr. Olsen sees patients of all ages, including children and expectant mothers, and adjusts his approach to be gentle and appropriate for each.' },
+      { q: 'My case is complicated. Can you still help?', a: 'Complex, long-standing cases are much of what Dr. Olsen sees, including people who have already tried other chiropractors, physical therapy, medication or surgery. Your first visit is a comprehensive consultation and exam, and he will tell you honestly whether he can help.' },
       { q: 'How many visits will I need?', a: 'It depends on what the exam finds and how long the problem has been there. Dr. Olsen will give you a specific recommendation and will not stretch treatment out longer than your case calls for.' },
       {
         q: 'What does it cost, and do you take insurance?',
