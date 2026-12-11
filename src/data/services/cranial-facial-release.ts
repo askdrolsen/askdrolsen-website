@@ -44,7 +44,7 @@ export const cfr: Service = {
     paragraphs: [
       'Cranial Facial Release is a non-surgical treatment that can help you breathe more freely and relieve pressure in your head, and patients often notice clearer breathing right away. The skull is made of many bones joined by flexible seams. Injury, concussion or old sports blows can leave them stuck, narrowing the airway and putting tension on the tissue around the brain.',
       'CFR works from the inside. A small balloon is gently placed in one nasal passage and briefly inflated, then removed. That quick pressure helps the bones of the face and skull move and settle, opening the airway and easing tension, including around the pituitary, the gland that helps run the thyroid.',
-      'Before treating, Dr. Olsen does a thorough evaluation to find which problem matters most to you and whether CFR is the right tool. He often combines it with brain-based therapy, nutrition and chiropractic care.',
+      'Before treating, Dr. Olsen does a thorough evaluation to find which problem matters most to you and whether CFR is the right tool.',
     ],
     video: {
       youtubeId: 'HdEW-aBCpUU',
