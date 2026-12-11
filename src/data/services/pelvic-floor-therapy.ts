@@ -6,8 +6,8 @@ import type { Service } from './types';
 // urge incontinence; about 20-minute sessions; not painful; fully clothed; plans vary) and Dr. Olsen's
 // blog post "The Hidden Reality of Losing Bladder Control" (Sept 2026: the Gazelle Chair; control
 // depends on timing and the nervous system, not only strength; why Kegels alone often fall short;
-// neuromuscular re-education while you sit). Left out, unconfirmed: "exclusive provider in Orange
-// County", FDA clearance, "44+ studies", "75%+ lasting at 12 months", "up to 4 inches deep", and the
+// neuromuscular re-education while you sit). Owner confirmed (Dec 11): exclusive Gazelle provider in
+// Orange County; men are treated too; sessions depend on the person. Left out, unconfirmed: FDA clearance, "44+ studies", "75%+ lasting at 12 months", "up to 4 inches deep", and the
 // other draft's extra conditions (prolapse, sexual dysfunction, post-prostate surgery, hemorrhoids).
 // Moved to Services (owner, Dec 11). No pelvic floor reviews yet, so the reviews are about how
 // Dr. Olsen listens, and are labelled that way.
@@ -17,24 +17,25 @@ export const pelvicFloorTherapy: Service = {
   meta: {
     title: 'Pelvic Floor Therapy in Lake Forest, CA | OC Integrative Health',
     description:
-      'Non-surgical pelvic floor therapy with the Gazelle Chair in Lake Forest, CA with Dr. Greg Olsen, D.C.: for bladder leaks and urgency, in 20-minute sessions, fully clothed.',
+      'Non-surgical pelvic floor therapy with the Gazelle Chair in Lake Forest, CA, the only Gazelle provider in Orange County: for bladder leaks and urgency, fully clothed.',
   },
   hero: {
     h1: 'Pelvic Floor Therapy in Lake Forest, CA',
-    hook: 'Leaking when you laugh, sneeze or exercise, and told it’s just normal after childbirth or with age? Pelvic floor therapy with the Gazelle Chair strengthens and retrains the muscles that control your bladder, without surgery, while you simply sit.',
+    hook: 'Leaking when you laugh, sneeze or exercise? It’s common, but it’s not something you have to live with, and you don’t need surgery to treat it.',
     lede: 'A non-surgical, non-invasive treatment for bladder leaks and pelvic floor weakness.',
-    // Placeholder until there is a photo of the Gazelle Chair in the office.
+    // Manufacturer's photo (Bedrock Bioscience), used with permission (owner, Dec 11); keep its credit line.
     image: {
-      src: '/images/library/dr-olsen-consultation-desk.webp',
-      alt: 'Dr. Greg Olsen talking with a patient in a consultation at OC Integrative Health in Lake Forest, CA',
-      width: 600,
-      height: 400,
+      src: '/images/pelvic-floor-gazelle-chair.webp',
+      alt: 'The Gazelle pelvic floor therapy chair and its control unit',
+      width: 1080,
+      height: 1350,
+      ratio: '1080 / 1350', // uncropped portrait
     },
     facts: [
       { value: 'Non-surgical', label: 'No needles, medication or downtime' },
       { value: 'Fully clothed', label: 'Private and comfortable' },
       { value: 'About 20 minutes', label: 'Per session, sitting down' },
-      { value: 'Since 1994', label: 'Serving Orange County' },
+      { value: 'OC exclusive', label: 'The only Gazelle provider in Orange County' },
     ],
   },
   about: {
@@ -43,8 +44,14 @@ export const pelvicFloorTherapy: Service = {
     paragraphs: [
       'Your pelvic floor is a hammock of muscles at the base of your pelvis that supports your bladder and other organs. Pregnancy, childbirth, aging, hormonal changes, heavy lifting or past surgery can weaken it.',
       'Bladder control is not only about strength. When you cough, laugh or lift, your nervous system has to fire those muscles in a split second. If that signal is slow, a strong muscle still reacts too late. That is why endless Kegels often don’t fix the problem.',
-      'With the Gazelle Chair, you sit fully clothed for about 20 minutes while it stimulates your whole pelvic floor, with far more contractions than you could do on your own. It is designed to strengthen the muscles and retrain the timing between your brain and your pelvic floor. With extensive postgraduate training in functional neurology, Dr. Olsen looks at that nervous system side too, as part of one plan.',
+      'With the Gazelle Chair, you sit fully clothed for about 20 minutes while it stimulates your whole pelvic floor, with far more contractions than you could do on your own. It is designed to strengthen the muscles and retrain the timing between your brain and your pelvic floor. With extensive postgraduate training in functional neurology, Dr. Olsen looks at that nervous system side too, as part of one plan. We are the only Gazelle provider in Orange County.',
     ],
+    image: {
+      src: '/images/library/dr-olsen-consultation-desk.webp',
+      alt: 'Dr. Greg Olsen talking with a patient in a consultation at OC Integrative Health in Lake Forest, CA',
+      width: 600,
+      height: 400,
+    },
     note: {
       title: 'Private and comfortable',
       body: 'You stay fully dressed and simply sit. Most people read, listen to music or rest during a session.',
@@ -77,7 +84,7 @@ export const pelvicFloorTherapy: Service = {
   conditions: {
     eyebrow: 'Who it helps',
     title: 'Who we see for pelvic floor therapy',
-    intro: 'Especially if you’ve been told leaks are just something to live with.',
+    intro: 'For women and men, especially if you’ve been told leaks are just something to live with.',
     items: [
       'Leaks when you cough, sneeze or laugh',
       'Leaks during exercise or lifting',
@@ -127,7 +134,8 @@ export const pelvicFloorTherapy: Service = {
     items: [
       { q: 'Is it painful?', a: 'No. Pelvic floor therapy is not painful. You simply sit, and many people read, listen to music or rest during the session.' },
       { q: 'Do I have to undress?', a: 'No. You stay fully clothed the whole time and simply sit in the chair.' },
-      { q: 'How long is a session, and how many will I need?', a: 'Sessions take about 20 minutes. The number you need depends on your symptoms and how your body responds; Dr. Olsen gives you a specific recommendation after your exam.' },
+      { q: 'Is it for men too?', a: 'Yes. Men and women both have a pelvic floor, and both can have leaks or urgency. Pelvic floor therapy works the same way for both.' },
+      { q: 'How long is a session, and how many will I need?', a: 'Sessions take about 20 minutes. The number you need depends on the person: your symptoms and how your body responds. Dr. Olsen gives you a specific recommendation after your exam.' },
       { q: 'I already do Kegels. Why would this help?', a: 'Kegels are hard to do correctly and build strength, but bladder control also depends on how fast the muscles respond when you cough, laugh or lift. The chair works the whole pelvic floor and is designed to help with that timing, and Dr. Olsen looks at the nervous system side as well.' },
       { q: 'Is it right for me?', a: 'Your first visit is a comprehensive consultation and exam. Dr. Olsen reviews your symptoms and health history and tells you honestly whether this treatment fits your case.' },
       {

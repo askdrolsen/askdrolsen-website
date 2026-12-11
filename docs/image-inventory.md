@@ -96,3 +96,4 @@ Also in that project: `cimt-report.png` (a sample VasoLabs report, both sides "n
 | `dr-greg-olsen-portrait-white-coat.webp` | owner upload, Dec 9 2026 | 804 × 1000 | not used yet (Home now uses the team photo) |
 | `office-waiting-room-panorama.webp` | owner's iPhone panorama, Dec 9 2026 (arrived at 1600px; full size wanted) | 1600 × 671 | Home hero |
 | `dr-olsen-and-team-front-door.webp` | Google profile photo, Dr. Olsen and two team members at the front door | 989 × 633 | Home "Your doctor" |
+| `pelvic-floor-gazelle-chair.webp` | Manufacturer's photo (© Bedrock Bioscience 2026, credit kept in the image), used with permission per owner, Dec 11 2026 | 1080 × 1350 | Pelvic Floor Therapy hero |
