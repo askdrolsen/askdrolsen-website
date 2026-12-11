@@ -28,6 +28,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-11 · Portrait photos in "What it is" are not cropped on phones.** Owner: the Functional Nutrition photo was too cropped on mobile. Portrait photos (Functional Nutrition, Spinal Traction) now keep their full shape on phones; landscape photos still crop to 4:3.
+
 **2026-12-11 · Service heroes: headline and hook only.** Owner: drop the second hero paragraph on desktop too, as on phones. It mostly repeated "What it is"; the hero now has one message (headline, hook, buttons) and matches phones. Functional Neurology's "physical therapy for your brain and nerves" line moved into its "in plain words" section. On desktop the hook gets extra space above and below.
 
 **2026-12-11 · Grouped condition lists collapse on phones.** Owner: Functional Neurology's "Conditions we see" was too long on mobile. Grouped lists now show the first two items per group with one "Show all N conditions" button (about 1,065px tall instead of nearly twice that); also applies to Carotid's two groups. Desktop unchanged.
