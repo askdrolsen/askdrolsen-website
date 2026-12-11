@@ -52,7 +52,6 @@ export const functionalNeurology: Service = {
       'Medication or therapy helped for a while, then stopped working',
       'Your sleep, mood or energy feel off for no clear reason',
     ],
-    note: 'Sound like you? That’s exactly what functional neurology looks for.',
   },
   about: {
     eyebrow: 'What it is',
