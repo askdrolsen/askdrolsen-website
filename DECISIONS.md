@@ -27,6 +27,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-11 · Grouped condition lists collapse on phones.** Owner: Functional Neurology's "Conditions we see" was too long on mobile. Grouped lists now show the first two items per group with one "Show all N conditions" button (about 1,065px tall instead of nearly twice that); also applies to Carotid's two groups. Desktop unchanged.
+
 **2026-12-10 · Neurofeedback sensor photo: phones only.** Owner: on desktop the photo under the four steps is an awkward placement. New `steps.figure.phoneOnly` hides it above 600px; on phones it follows the step list.
 
 **2026-12-10 · Spinal Traction leads with Shawn D.'s review.** Owner: the review is strong enough to headline. New optional `hero.feature` puts a review card where the hero photo goes; the traction photo moves to "What it is". Emily K. (car accident, neck) replaces Shawn D. in the reviews row so the review isn't repeated. Note for Dr. Olsen: Shawn's care also included PEMF, adjustments and other treatments, not traction alone; the review is quoted as written, with "Individual results vary."
