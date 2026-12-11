@@ -63,9 +63,14 @@ export const pelvicFloorTherapy: Service = {
       'With the Gazelle Chair, you sit fully clothed for about 20 minutes while it stimulates your whole pelvic floor, with far more contractions than you could do on your own. It is designed to strengthen the muscles and retrain the timing between your brain and your pelvic floor. With extensive postgraduate training in functional neurology, Dr. Olsen looks at that nervous system side too, as part of one plan. We are the only Gazelle provider in Orange County.',
     ],
     // No photo of a patient on this page (owner, Dec 11): it could suggest that person is being treated for incontinence.
-    note: {
-      title: 'Private and comfortable',
-      body: 'You stay fully dressed and simply sit. Most people read, listen to music or rest during a session.',
+    // Manufacturer's image (Bedrock Bioscience), shared by the owner Dec 11 like the hero photo; credit kept.
+    image: {
+      src: '/images/pelvic-floor-gazelle-chair-field.webp',
+      alt: 'Illustration of the Gazelle chair, with a glowing field rising from the seat to show where the stimulation works',
+      width: 1366,
+      height: 768,
+      ratio: '1366 / 768',
+      whole: true, // never crop: keeps the maker's credit line visible
     },
     compare: {
       left: { label: 'Kegels on your own', question: 'How hard can you squeeze?', body: 'Hard to do correctly, easy to stop doing, and strength alone may not fix muscles that react too late.' },

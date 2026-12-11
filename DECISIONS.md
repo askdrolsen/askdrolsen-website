@@ -113,7 +113,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
-**2026-12-11 · Pelvic Floor Therapy: no patient photos.** Owner, given the nature of the page: the consultation photo (Dr. Olsen with a patient) is removed; it could suggest that person is being treated for incontinence. The page shows only the Gazelle chair photo. Apply the same rule to any sensitive condition page.
+**2026-12-11 · Pelvic Floor Therapy: no patient photos.** Owner, given the nature of the page: the consultation photo (Dr. Olsen with a patient) is removed; it could suggest that person is being treated for incontinence. The page shows only the Gazelle chair photo (hero) and the maker's illustration of the chair's field ("What it is", shared by the owner the same day). Apply the same rule to any sensitive condition page.
 
 **2026-12-11 · Pelvic Floor Therapy: Gazelle in the headline.** Headline and page title now "Gazelle Pelvic Floor Therapy in Lake Forest, CA" (page title adds "| OC Integrative Health"). Keeps the search phrase whole, catches searches for the brand, and signals the only-in-Orange-County device. The title runs a little over 60 characters; acceptable.
 
