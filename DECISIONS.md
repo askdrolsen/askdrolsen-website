@@ -105,6 +105,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-11 · "Why" sections only where they add something.** After Functional Neurology's was cut, the benefits section was removed from Brain-Based Therapy (it mirrored Functional Neurology) and Neurofeedback (half its points repeated the hero facts). Shockwave and Spinal Traction keep their "before surgery" points but drop "Part of a whole-person plan" (and Shockwave's "Drug-free relief"), which repeated the hero. Laser, CFR, Carotid, Stress Response, BrainTap and PEMF keep theirs.
+
 **2026-12-11 · Functional Neurology: no "Why patients come in".** Owner: it didn't add much; the checklist and the plain-words side-by-side already make the case. The page goes reviews → conditions → How it works → $99.
 
 **2026-12-11 · Step 1 everywhere: "Consultation & exam".** Owner: the first visit is always the comprehensive consultation and exam. Step 1 of "How it works" on every service page is now titled "Consultation & exam" and starts "A comprehensive first visit…" (no price there; owner: the $99 band right below covers it).

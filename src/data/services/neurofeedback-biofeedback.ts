@@ -88,16 +88,6 @@ export const neurofeedback: Service = {
     ],
     note: 'Not sure whether neurofeedback is a fit for you or your child? Call or text the office and we will tell you straight.',
   },
-  benefits: {
-    eyebrow: 'Why neurofeedback',
-    title: 'Why patients choose neurofeedback',
-    items: [
-      { title: 'No medication', body: 'A drug-free option for focus, mood and sleep. Nothing to take.' },
-      { title: 'Your brain does the learning', body: 'It trains your brain’s own ability to regulate itself, rather than covering symptoms.' },
-      { title: 'Easy for kids and adults', body: 'Painless and non-invasive: just sit back and watch.' },
-      { title: 'Part of a whole-person plan', body: 'Combined with functional neurology, nutrition and chiropractic care.' },
-    ],
-  },
   reviews: [
     {
       quote: 'I feel so much calmer after getting treatment for my ADHD. Definitely recommend.',

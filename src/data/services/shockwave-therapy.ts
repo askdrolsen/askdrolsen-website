@@ -83,9 +83,7 @@ export const shockwave: Service = {
     intro: 'A conservative, drug-free option that fits into a real schedule — and into a plan that looks at the whole picture.',
     items: [
       { title: 'Before injections or surgery', body: 'A conservative option worth trying first — nothing about it closes the door on other care later.' },
-      { title: 'Drug-free relief', body: 'No prescriptions, no steroids, no masking the pain while the cause stays untouched.' },
       { title: 'Fits a real schedule', body: 'Short appointments with no downtime, so treatment doesn’t cost you work or training time.' },
-      { title: 'Part of a whole-person plan', body: 'Paired with adjustments, nutrition and nervous-system care so the tissue has what it needs to rebuild.' },
     ],
   },
   reviews: [

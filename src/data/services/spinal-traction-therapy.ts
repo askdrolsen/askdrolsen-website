@@ -91,7 +91,6 @@ export const traction: Service = {
       { title: 'Relief without surgery', body: 'A conservative option worth trying first: no incisions, no anesthesia and no recovery time.' },
       { title: 'Takes pressure off the nerve', body: 'Creating space in the spine can ease the pain, numbness and tingling that come from a pinched nerve.' },
       { title: 'Helps discs heal', body: 'Decompression is designed to draw water and nutrients back into worn or bulging discs.' },
-      { title: 'Part of a whole-person plan', body: 'Paired with adjustments, laser and exercises, so the relief lasts.' },
     ],
   },
   reviews: [

@@ -95,16 +95,6 @@ export const brainBased: Service = {
     ],
     note: 'Not sure whether your symptoms are a fit? Call or text the office and we will tell you straight.',
   },
-  benefits: {
-    eyebrow: 'Why brain-based therapy',
-    title: 'Why patients choose brain-based therapy',
-    items: [
-      { title: 'Answers when scans look normal', body: 'It looks at how your nervous system is working, which is often where unexplained symptoms come from.' },
-      { title: 'No medication', body: 'A drug-free approach that works with your brain’s ability to adapt and heal.' },
-      { title: 'Gentle and precise', body: 'Targeted, comfortable therapies, even for patients who are wary of forceful adjustments.' },
-      { title: 'Part of a whole-person plan', body: 'Combined with nutrition, neurofeedback and other care when your case calls for it.' },
-    ],
-  },
   reviews: [
     {
       quote: '…a previous traumatic incident with a chiropractor left me terrified of ever allowing anyone to perform an adjustment again… his gentle, specialized approach to functional neurology and spinal care completely changed everything.',
