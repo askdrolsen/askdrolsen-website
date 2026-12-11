@@ -10,7 +10,12 @@ import type { Service } from './types';
 // Orange County; men are treated too; sessions depend on the person. Left out, unconfirmed: FDA clearance, "44+ studies", "75%+ lasting at 12 months", "up to 4 inches deep", and the
 // other draft's extra conditions (prolapse, sexual dysfunction, post-prostate surgery, hemorrhoids).
 // Gazelle's own page template (Sept 2026, shared by owner Dec 11): safety list, what it feels like,
-// 22-minute sessions, self-pay, options compared; its FDA 510(k) line and studies are held until verified.
+// 22-minute sessions, self-pay, options compared; FDA line verified Dec 11 on openFDA: K973096 = Neotonus Model 1000
+// Muscle Stimulator System (the original ExMI chair), cleared 1998-06-12, product code KPI (non-implantable
+// stimulator for incontinence). No clearance under the Gazelle or Bedrock name, so the page says Gazelle is
+// built on ExMI "according to its maker". Studies checked on PubMed: Galloway 1999 Urology (PMID 10367836)
+// and Weber-Rajek 2020 BioMed Res Int (PMID 32016111) as cited; Fujishiro 2000 is in J Urol, not Urology,
+// and tested sacral-root stimulation, not the chair, so it is not cited.
 // Moved to Services (owner, Dec 11). No pelvic floor reviews yet, so the reviews are about how
 // Dr. Olsen listens, and are labelled that way.
 export const pelvicFloorTherapy: Service = {
@@ -159,6 +164,7 @@ export const pelvicFloorTherapy: Service = {
       { q: 'How long is a session, and how many will I need?', a: 'Sessions take about 22 minutes: two 10-minute rounds with a 2-minute rest. The number you need depends on the person: your symptoms and how your body responds. Dr. Olsen gives you a specific recommendation after your exam.' },
       { q: 'I already do Kegels. Why would this help?', a: 'Kegels are hard to do correctly and build strength, but bladder control also depends on how fast the muscles respond when you cough, laugh or lift. The chair works the whole pelvic floor and is designed to help with that timing, and Dr. Olsen looks at the nervous system side as well.' },
       { q: 'Who should not use it?', a: 'Because the chair uses a magnetic field, it isn’t used if you are pregnant; have a pacemaker, defibrillator, spinal stimulator or other implanted electronic device; have a copper or other metal IUD; have metal implants that aren’t titanium; have atrial fibrillation; or have an active pelvic cancer. Tell us about any implant or device, even if you aren’t sure what it is made of.' },
+      { q: 'Is it FDA-cleared?', a: 'Gazelle is built on ExMI (extracorporeal magnetic innervation), according to its maker. The original ExMI chair was cleared by the FDA in 1998 for urinary incontinence (510(k) K973096). Magnetic pelvic floor stimulation has been studied since the late 1990s, including a 2020 randomized trial in women with stress incontinence. Results vary from person to person.' },
       { q: 'How does it compare with other options?', a: 'Pads manage leaks but don’t treat the cause. Kegels are free but hard to do correctly and take daily effort. Medication can calm urgency but doesn’t build muscle. Surgery means anesthesia and recovery time. Pelvic floor physical therapy offers hands-on guidance and can be used alongside the chair. The chair works the muscles for you, fully clothed, over a series of sessions.' },
       { q: 'Is it right for me?', a: 'Your first visit is a comprehensive consultation and exam. Dr. Olsen reviews your symptoms and health history and tells you honestly whether this treatment fits your case.' },
       {
