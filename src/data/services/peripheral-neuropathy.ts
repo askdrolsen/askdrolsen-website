@@ -24,7 +24,7 @@ export const peripheralNeuropathy: Service = {
     h1: 'Peripheral Neuropathy Treatment in Lake Forest, CA',
     hook: 'Burning, tingling or numb feet that keep you up at night? Dr. Olsen looks for why your nerves are misfiring, then helps them heal instead of just masking the pain.',
     lede: 'A root-cause approach to neuropathy.',
-    // Share image only (the hero shows Kalay K.'s review).
+    // Share image only (the hero shows Jason D.'s review).
     image: {
       src: '/images/light-therapy-legs-session.webp',
       alt: 'A patient relaxing during a light therapy session on her legs at OC Integrative Health in Lake Forest, CA',
@@ -37,10 +37,11 @@ export const peripheralNeuropathy: Service = {
       { value: 'Complex cases', label: 'When pills haven’t helped' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
+    // Owner (Dec 12): a general review about Dr. Olsen here, since none is about neuropathy itself.
     feature: {
-      label: 'A patient’s story',
-      quote: 'I injured my sciatic nerve to the extreme that I could not even feel my leg for a month at least and after a month the pain was 24/7 to the extent that no pain killers worked… Because of him, I can finally live a normal life again.',
-      name: 'Kalay K.',
+      label: 'What patients say',
+      quote: 'Best doctor I’ve ever met in my life. I’ve been to so many different doctors, chiropractors, massage therapists, physical therapists, and Dr.Olsen is without question, on a whole other level as far as being able to identify and correct the problems with the body.',
+      name: 'Jason D.',
       source: 'Google review',
     },
   },
