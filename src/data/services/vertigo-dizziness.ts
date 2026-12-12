@@ -96,10 +96,10 @@ export const vertigoDizziness: Service = {
     areas: [
       {
         title: 'Nervous system',
-        body: 'Balance is a team effort: your inner ear, the cranial nerves that steer your eyes and carry balance signals, and your brain’s balance center (the cerebellum) all have to work together. When one falls out of step, you feel it.',
+        body: 'Your inner ear, the cranial nerves that steer your eyes and your brain’s balance center (the cerebellum) have to work as a team.',
         tools: [{ label: 'Functional neurology', href: '/functional-neurology/' }, { label: 'Brain-based therapy', href: '/brain-based-therapy/' }, { label: 'Neurofeedback', href: '/neurofeedback-biofeedback/' }],
       },
-      { title: 'Structural patterns', body: 'Neck problems and old whiplash can scramble the position signals your neck sends to your brain, and stuck bones in the head and face can add pressure.', tools: [{ label: 'Chiropractic care', href: '/chiropractor/' }, { label: 'Cranial Facial Release', href: '/cranial-facial-release/' }, { label: 'Laser', href: '/laser-therapy/' }] },
+      { title: 'Structural patterns', body: 'Neck problems, old whiplash or stuck bones in the head and face can scramble the signals your brain uses for balance.', tools: [{ label: 'Chiropractic care', href: '/chiropractor/' }, { label: 'Cranial Facial Release', href: '/cranial-facial-release/' }, { label: 'Laser', href: '/laser-therapy/' }] },
       { title: 'Hormonal signaling', body: 'Blood sugar swings, blood pressure that drops when you stand up, and stress hormones can all make you light-headed.', tools: [{ label: 'Functional medicine', href: '/functional-medicine/' }, { label: 'Stress Response Evaluation', href: '/stress-response-evaluation/' }] },
       { title: 'Immune and inflammation', body: 'Inflammation, including after an illness, can affect the nerves that carry balance signals.', tools: [{ label: 'Lab testing', href: '/root-cause-lab-testing/' }, { label: 'Anti-inflammatory nutrition', href: '/functional-nutrition/' }] },
       { title: 'Gut health and toxic load', body: 'Dehydration, low minerals and food sensitivities can leave you light-headed and foggy.', tools: [{ label: 'Lab testing', href: '/root-cause-lab-testing/' }, { label: 'Functional nutrition', href: '/functional-nutrition/' }] },

@@ -131,6 +131,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 **2026-12-12 · Concussion nervous-system row trimmed.** Owner asked if it was too much text: now one sentence (cranial nerves for the eyes, balance, focus, memory, mood); the five tools stay (they are short links, and PEMF is in the hero facts).
 
+**2026-12-12 · Circle of Health rows: one short sentence each.** Owner felt the six-areas rows carried too much text across the Conditions pages. Each area is now one sentence of about 20 words at most (Vertigo, Thyroid, Neuropathy and Concussion trimmed; Chronic Pain was already short). The explanation stays because it is what makes the section useful (why each area matters for this condition); only the extra clauses went.
+
 **2026-12-12 · Concussion: "Nervous system" as one row too.** Owner, for consistency with Vertigo. One row naming the cranial nerves that steer the eyes, the brain's balance center, and the areas behind focus, memory and mood, with functional neurology, brain-based therapy, transcranial laser, PEMF and neurofeedback. Only Chronic Pain keeps a dropdown (structural parts with different treatments).
 
 **2026-12-12 · Vertigo: no dropdown under "Nervous system".** Owner asked whether the three extra parts were needed. They weren't: "How we help" already explains the inner ear, eyes and brain, and all three parts listed the same treatments. "Nervous system" is now one row naming the inner ear, the cranial nerves and the cerebellum, with functional neurology, brain-based therapy and neurofeedback. The dropdown is kept where the parts have different treatments (Chronic Pain's structural patterns).
