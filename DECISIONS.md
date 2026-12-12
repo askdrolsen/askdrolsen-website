@@ -10,6 +10,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
 | Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. All current pages are decided. |
 | Other profiles | Facebook, YouTube, Healthgrades etc. for `site.sameAs`, if any. |
+| Chronic Pain tools | Confirm that orthotics (in the July 2026 blog post) and myofascial release (on the current page) are part of Dr. Olsen's care; both are named in "What keeps pain going". |
 | Pelvic Floor Therapy details | Gazelle's three video testimonials: patients of other practices, no transcripts yet; use only if clearly labelled as such, after checking what they say. Any pelvic floor patient reviews. |
 | Blog share images | Featured images are WebP; some social networks prefer JPG/PNG for link previews. Revisit if previews don't show. |
 | Legal pages | Privacy Policy, Notice of Privacy Practices, Accessibility: linked in the footer, not written. |
@@ -112,6 +113,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 **2026-12-01 · Three contrast shortfalls kept.** Teal eyebrows/header button (4.39:1), fine print (4.44:1) and cyan step numerals (2.4:1) come from the approved page. Flagged in `DESIGN.md` with passing alternatives.
 
 ## Content
+
+**2026-12-12 · Chronic Pain: "What keeps pain going", by the Circle of Health.** Owner asked whether the page should explain how pain is solved (myofascial pain, the tools, the contributing factors) and suggested organizing it around the Circle of Health, while making sure structure is covered and it isn't overwhelming. New section after the reviews ("Six areas we check, not just the spot that hurts"): structural patterns first, broken into muscles and fascia (myofascial pain), your foundation, and discs and joints; then nervous system, immune and inflammation, gut health and toxic load, hormonal signaling, emotions. Each names its tools, linked to their pages. It replaces the list of treatments in "How we help". Phones show the first two areas with "Show all 6 areas". Rule added to `DESIGN.md`: the Circle of Health is the common thread on Conditions pages and Functional Medicine, once per page, not on every service page. To confirm with Dr. Olsen: orthotics and myofascial release.
 
 **2026-12-12 · "How we help" instead of "The solution".** Owner questioned the "The solution" label on Chronic Pain; it read like a sales template right after the empathy section. Both pages that used it (Chronic Pain, Pelvic Floor Therapy) now say "How we help". Use this on later Conditions pages.
 

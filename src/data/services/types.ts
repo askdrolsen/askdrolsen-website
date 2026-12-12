@@ -34,6 +34,8 @@ export type Service = {
     compare?: { left: { label: string; question: string; body: string }; right: { label: string; question: string; body: string }; analogy?: string }; // "in plain words" side-by-side under the section
   };
   signs?: { eyebrow?: string; title: string; intro?: string; items: string[]; note?: string }; // "Does this sound like you?" checklist right after the hero
+  // Conditions pages: what keeps the condition going, organized by the Circle of Health (CircleFactors.astro), right after the reviews.
+  circle?: { eyebrow: string; title: string; intro?: string; areas: { title: string; body?: string; tools?: { label: string; href?: string }[]; parts?: { title: string; body: string; tools?: { label: string; href?: string }[] }[] }[] };
   signsAfterAbout?: boolean; // put the checklist after "What it is" instead (Chiropractic: the why-Dr.-Olsen section leads)
   steps: { eyebrow: string; title: string; intro?: string; items: Step[]; figure?: StepsFigure };
   // Either one list (`items`) or titled lists side by side (`groups`, e.g. risk factors and symptoms).

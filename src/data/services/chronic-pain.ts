@@ -61,7 +61,7 @@ export const chronicPain: Service = {
     paragraphs: [
       'Pain is your body’s alarm. When it keeps going off for months, the answer is rarely in the spot that hurts. **Dr. Olsen looks at your whole body as one connected system**, because the source is often somewhere else: unstable feet pulling your hips and back out of line, deep core muscles like the psoas not doing their job, or even an irritated organ sending pain to a muscle.',
       'Your nervous system matters too. Pain is felt in the brain, and after months of it the brain can stay on high alert. Depending on your case, the exam can include functional neurology testing, RightEye eye tracking, balance testing, a cognitive assessment and lab work, **so the plan targets the cause, not just the pain.**',
-      'Then Dr. Olsen combines the treatments your case needs, such as gentle chiropractic care, functional neurology exercises, laser, PEMF, shockwave, spinal traction and anti-inflammatory nutrition. With 30+ years in practice and extensive postgraduate training, **he is used to the pain other care couldn’t fix.**',
+      'Then Dr. Olsen treats each piece that is keeping your pain going, in one plan (see below). With 30+ years in practice and extensive postgraduate training, **he is used to the pain other care couldn’t fix.**',
     ],
     image: {
       src: '/images/shockwave-knee-dr-olsen.webp',
@@ -74,6 +74,30 @@ export const chronicPain: Service = {
       left: { label: 'Managing the pain', question: 'How do we make it hurt less?', body: 'Pills, injections or rest that quiet the symptom for a while.' },
       right: { label: 'Treating the cause here', question: 'Why does it keep hurting?', body: 'A whole-body exam to find what keeps the pain going, then care aimed at that.' },
     },
+  },
+  // What keeps pain going, by the Circle of Health (owner, Dec 12); structural first, since that is where
+  // most pain shows up. Tools from the current Chronic Pain page, Dr. Olsen's July 2026 blog post and the
+  // service pages. To confirm with Dr. Olsen: orthotics (in the blog post), myofascial release (on the
+  // current page).
+  circle: {
+    eyebrow: 'What keeps pain going',
+    title: 'Six areas we check, not just the spot that hurts',
+    intro: 'Pain rarely has one cause. Dr. Olsen looks at all six areas of the Circle of Health, **so every piece that keeps your pain going gets treated.**',
+    areas: [
+      {
+        title: 'Structural patterns',
+        parts: [
+          { title: 'Muscles and fascia (myofascial pain)', body: 'Tight bands and trigger points that send pain to other places.', tools: [{ label: 'Myofascial release' }, { label: 'Laser', href: '/laser-therapy/' }, { label: 'Shockwave', href: '/shockwave-therapy/' }] },
+          { title: 'Your foundation', body: 'Feet, hips and pelvis out of balance pull everything above them out of line.', tools: [{ label: 'Chiropractic care', href: '/chiropractor/' }, { label: 'Applied kinesiology muscle testing' }, { label: 'Orthotics' }] },
+          { title: 'Discs and joints', body: 'Pressure on discs and nerves, and joints that have worn or stiffened.', tools: [{ label: 'Spinal traction', href: '/spinal-traction-therapy/' }, { label: 'Laser', href: '/laser-therapy/' }, { label: 'Adjustments', href: '/chiropractor/' }] },
+        ],
+      },
+      { title: 'Nervous system', body: 'After months of pain, the brain can keep the alarm on even as tissue heals.', tools: [{ label: 'Functional neurology', href: '/functional-neurology/' }, { label: 'Brain-based therapy', href: '/brain-based-therapy/' }, { label: 'PEMF', href: '/pemf/' }] },
+      { title: 'Immune and inflammation', body: 'Ongoing inflammation keeps tissue sore and slows healing.', tools: [{ label: 'Lab testing', href: '/root-cause-lab-testing/' }, { label: 'Anti-inflammatory nutrition', href: '/functional-nutrition/' }] },
+      { title: 'Gut health and toxic load', body: 'Food sensitivities and a stressed gut can drive inflammation and pain.', tools: [{ label: 'Lab testing', href: '/root-cause-lab-testing/' }, { label: 'Functional nutrition', href: '/functional-nutrition/' }] },
+      { title: 'Hormonal signaling', body: 'Stress hormones, thyroid and other hormones affect healing, sleep and how much pain you feel.', tools: [{ label: 'Functional medicine', href: '/functional-medicine/' }, { label: 'Lab testing', href: '/root-cause-lab-testing/' }] },
+      { title: 'Emotions', body: 'Stress and past trauma keep muscles guarded and turn pain up.', tools: [{ label: 'Stress Response Evaluation', href: '/stress-response-evaluation/' }, { label: 'BrainTap', href: '/braintap-therapy/' }] },
+    ],
   },
   reviewsTitle: 'Patients who’d lived with pain for years.',
   reviews: [

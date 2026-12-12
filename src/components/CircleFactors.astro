@@ -1,0 +1,94 @@
+---
+// "What keeps it going": a condition's contributing factors, organized by the Circle of Health
+// (the practice's six-area model, also on Functional Medicine). Circle graphic sticky on the left,
+// the areas listed on the right; the area that matters most for this condition comes first and can
+// break into parts. Each area names the tools used for it, linking to their pages (the hub links of
+// DESIGN.md section 7). Used by ServicePage when a page sets `circle`.
+import { rich } from '../lib/rich';
+interface Tool { label: string; href?: string }
+interface Part { title: string; body: string; tools?: Tool[] }
+interface Area { title: string; body?: string; tools?: Tool[]; parts?: Part[] }
+interface Props {
+  eyebrow: string;
+  title: string;
+  intro?: string;
+  areas: Area[];
+  bg?: 'bg-white' | 'bg-alt' | 'bg-sky';
+}
+const { eyebrow, title, intro, areas, bg = 'bg-white' } = Astro.props;
+---
+<section class:list={['section', bg]}>
+  <div class="wrap two-col circle">
+    <div class="circle-intro">
+      <p class="eyebrow">{eyebrow}</p>
+      <h2 class="h2">{title}</h2>
+      {intro && <p class="body-2" set:html={rich(intro)} />}
+      <img class="circle-img" src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy"
+        alt="The Circle of Health: the nervous system, hormonal signaling, immune and inflammation, emotions, structural patterns, and gut health and toxic load, all connected" />
+    </div>
+    <div class="areas-wrap" data-areas>
+    <ol class="areas">
+      {areas.map((a, i) => (
+        <li class:list={['area', { 'area--lead': i === 0 && a.parts, 'area--more': i >= 2 }]}>
+          <h3>{a.title}</h3>
+          {a.body && <p>{a.body}</p>}
+          {a.parts && (
+            <ul class="parts">
+              {a.parts.map((p) => (
+                <li>
+                  <h4>{p.title}</h4>
+                  <p>{p.body}</p>
+                  {p.tools && <p class="tools"><span>How we treat it:</span> {p.tools.map((t, k) => <>{k > 0 && ' · '}{t.href ? <a href={t.href}>{t.label}</a> : t.label}</>)}</p>}
+                </li>
+              ))}
+            </ul>
+          )}
+          {a.tools && <p class="tools"><span>How we treat it:</span> {a.tools.map((t, k) => <>{k > 0 && ' · '}{t.href ? <a href={t.href}>{t.label}</a> : t.label}</>)}</p>}
+        </li>
+      ))}
+    </ol>
+    {areas.length > 2 && <button type="button" class="areas-more" aria-expanded="false">Show all {areas.length} areas</button>}
+    </div>
+  </div>
+</section>
+
+<script>
+  // Phones: show the first two areas, the rest behind a button (desktop shows all; the button is hidden there).
+  document.querySelectorAll<HTMLElement>('[data-areas]').forEach((wrap) => {
+    const btn = wrap.querySelector<HTMLButtonElement>('.areas-more');
+    btn?.addEventListener('click', () => {
+      const open = wrap.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'Show fewer' : `Show all ${wrap.querySelectorAll('.area').length} areas`;
+    });
+  });
+</script>
+
+<style>
+  .circle { align-items: start; }
+  @media (min-width: 880px) { .circle-intro { position: sticky; top: 112px; } }
+  .circle-img { display: block; width: 100%; max-width: 360px; height: auto; margin-top: clamp(20px, 3vw, 32px); }
+  .areas { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .area { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .area h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--navy-900); margin-bottom: 6px; }
+  .area p { color: var(--ink-3); font-size: 16.5px; line-height: 1.55; }
+  .area--lead { padding-top: 24px; }
+  .area--lead h3 { font-size: 23px; }
+  .parts { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 12px; }
+  .parts li { padding: 14px 16px; background: var(--sky-50, #f2f8fb); border-left: 3px solid var(--teal-600); }
+  .parts h4 { margin: 0 0 3px; }
+  .parts h4 { font-family: var(--font-sans); font-weight: 700; font-size: 16px; color: var(--navy-900); margin-bottom: 3px; }
+  .tools { margin-top: 6px; font-size: 15px !important; }
+  .tools span { font-weight: 700; color: var(--navy-900); }
+  .tools a { color: var(--blue-700); text-decoration: underline; text-underline-offset: 2px; }
+  @media (max-width: 879px) { .circle-img { max-width: 300px; margin-inline: auto; } }
+  .areas-more { display: none; }
+  @media (max-width: 600px) {
+    .areas-wrap:not(.open) .area--more { display: none; }
+    .areas-more { display: inline-block; margin-top: 16px; background: none; border: 0; padding: 6px 0; font: 700 16px/1.3 var(--font-sans); color: var(--blue-700); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+    .area { padding: 14px 0; }
+    .area h3 { font-size: 18px; margin-bottom: 2px; }
+    .area--lead h3 { font-size: 20px; }
+    .area p { font-size: 15.5px; line-height: 1.5; }
+  }
+</style>
