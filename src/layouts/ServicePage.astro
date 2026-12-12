@@ -159,6 +159,11 @@ const graph = [
 
   {s.circle && <CircleFactors {...s.circle} />}
 
+  {/* Conditions pages: the payoff ("Get back to living…") and the $99 offer come right after the six areas,
+      so the offer isn't buried under the conditions list and steps (owner, Dec 12). */}
+  {s.kind === 'condition' && s.benefits && <ServiceBenefits {...s.benefits} bg="bg-alt" />}
+  {s.kind === 'condition' && <OfferBand quote={s.offerQuote} />}
+
   {order === 'benefits-first' && s.benefits && s.kind !== 'condition' && <ServiceBenefits {...s.benefits} />}
   {s.testMenu && <TestMenu {...s.testMenu} bg={s.benefits ? 'bg-sky' : 'bg-white'} />}
   <ServiceConditions {...s.conditions} />
@@ -166,10 +171,7 @@ const graph = [
 
   <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg="bg-alt" />
 
-  {/* Conditions pages: the payoff ("Get back to living…") comes right before the $99 offer (owner, Dec 12). */}
-  {s.kind === 'condition' && s.benefits && <ServiceBenefits {...s.benefits} />}
-
-  <OfferBand quote={s.offerQuote} />
+  {s.kind !== 'condition' && <OfferBand quote={s.offerQuote} />}
 
   <!-- Related services (Conditions pages leave it out: their circle section already links every treatment) -->
   {s.related && (
