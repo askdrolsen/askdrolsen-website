@@ -129,7 +129,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 **2026-12-12 · About-section side column centred on every page.** Owner: the images beside "What it is" / "How we help" looked off-centre on many pages (top-aligned, and hugging the left of their column). The side column (photo, video, note, diagram) now sits in the middle of its column and level with the middle of the copy on desktop, on every service and condition page. The per-page `about.sideCenter` option (Pelvic Floor only) is removed because it is now the default.
 
-**2026-12-12 · Concussion nervous-system row trimmed.** Owner asked if it was too much text: now one sentence (cranial nerves for the eyes, balance, focus, memory, mood) and four tools (PEMF dropped; it stays in the general care).
+**2026-12-12 · Concussion nervous-system row trimmed.** Owner asked if it was too much text: now one sentence (cranial nerves for the eyes, balance, focus, memory, mood); the five tools stay (they are short links, and PEMF is in the hero facts).
 
 **2026-12-12 · Concussion: "Nervous system" as one row too.** Owner, for consistency with Vertigo. One row naming the cranial nerves that steer the eyes, the brain's balance center, and the areas behind focus, memory and mood, with functional neurology, brain-based therapy, transcranial laser, PEMF and neurofeedback. Only Chronic Pain keeps a dropdown (structural parts with different treatments).
 
