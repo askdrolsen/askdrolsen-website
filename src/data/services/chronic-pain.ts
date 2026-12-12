@@ -59,9 +59,8 @@ export const chronicPain: Service = {
     eyebrow: 'How we help',
     title: 'Find out why it won’t go away',
     paragraphs: [
-      'Pain is your body’s alarm. When it keeps going off for months, the answer is rarely in the spot that hurts. **Dr. Olsen looks at your whole body as one connected system**, because the source is often somewhere else: unstable feet pulling your hips and back out of line, deep core muscles like the psoas not doing their job, or even an irritated organ sending pain to a muscle.',
-      'Your nervous system matters too. Pain is felt in the brain, and after months of it the brain can stay on high alert. Depending on your case, the exam can include functional neurology testing, RightEye eye tracking, balance testing, a cognitive assessment and lab work, **so the plan targets the cause, not just the pain.**',
-      'Then Dr. Olsen treats each piece that is keeping your pain going, in one plan (see below). With 30+ years in practice and extensive postgraduate training, **he is used to the pain other care couldn’t fix.**',
+      'Pain is your body’s alarm. When it keeps going off for months, the answer is rarely in the spot that hurts. **Dr. Olsen looks at your whole body as one connected system**, because the source is often somewhere else: unstable feet pulling your hips and back out of line, deep core muscles like the psoas not doing their job, or a nervous system that keeps the alarm on.',
+      'With 30+ years in practice and extensive postgraduate training, **he is used to the pain other care couldn’t fix.** He checks six areas, below, and treats every one that is keeping your pain going, in one plan.',
     ],
     image: {
       src: '/images/shockwave-knee-dr-olsen.webp',
@@ -69,10 +68,6 @@ export const chronicPain: Service = {
       width: 960,
       height: 1176,
       ratio: '960 / 1176', // uncropped portrait
-    },
-    compare: {
-      left: { label: 'Managing the pain', question: 'How do we make it hurt less?', body: 'Pills, injections or rest that quiet the symptom for a while.' },
-      right: { label: 'Treating the cause here', question: 'Why does it keep hurting?', body: 'A whole-body exam to find what keeps the pain going, then care aimed at that.' },
     },
   },
   // What keeps pain going, by the Circle of Health (owner, Dec 12); structural first, since that is where
@@ -132,7 +127,6 @@ export const chronicPain: Service = {
     title: 'Types of chronic pain we see',
     intro: 'Especially pain that other care hasn’t fixed.',
     groups: [
-      { title: 'Hard cases', items: ['Pain that’s still there after surgery', 'Pain from old injuries or accidents', 'Pain no scan can explain', 'Pain that keeps coming back'] },
       { title: 'Spine and joints', items: ['Low back pain', 'Neck pain', 'Sciatica', 'Arthritis and joint pain', 'Knee, hip and shoulder pain'] },
       { title: 'Head, nerves and muscles', items: ['Headaches and migraines', 'Nerve pain and neuropathy', 'Fibromyalgia', 'Muscle pain (myalgia)'] },
     ],
@@ -153,21 +147,7 @@ export const chronicPain: Service = {
     name: 'J D.',
     source: 'Google review',
   },
-  // Hub links (DESIGN.md section 7): the services that treat chronic pain.
-  related: {
-    eyebrow: 'How we treat it',
-    title: 'Treatments for chronic pain',
-    items: [
-      { label: 'Chiropractic Care', href: '/chiropractor/', body: 'Finds why the pain keeps coming back, then fixes the cause.' },
-      { label: 'Spinal Traction Therapy', href: '/spinal-traction-therapy/', body: 'Gentle decompression for disc and nerve pain.' },
-      { label: 'Laser Therapy', href: '/laser-therapy/', body: 'Light energy that calms inflammation and supports repair.' },
-      { label: 'Shockwave Therapy', href: '/shockwave-therapy/', body: 'Sound waves that restart healing in stubborn injuries.' },
-      { label: 'PEMF Therapy', href: '/pemf/', body: 'Gentle magnetic pulses that support your body’s own healing.' },
-      { label: 'Functional Neurology', href: '/functional-neurology/', body: 'Calms a nervous system stuck on high alert.' },
-      { label: 'Brain-Based Therapy', href: '/brain-based-therapy/', body: 'Targeted care for pain that comes from the nervous system.' },
-      { label: 'Functional Nutrition', href: '/functional-nutrition/', body: 'Food and supplements that calm inflammation.' },
-    ],
-  },
+  // No related cards: the circle section links every treatment (owner, Dec 12).
   faqs: {
     title: 'Common questions about chronic pain',
     items: [

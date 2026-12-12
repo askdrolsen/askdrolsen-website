@@ -28,6 +28,13 @@ const url = `https://www.askdrolsen.com/${s.slug}/`;
 // (no page uses it now). Steps sit right above the $99 band, so they carry no booking prompt of their own.
 const order = s.lead === 'conditions' ? 'conditions-first' : 'benefits-first';
 
+// Treatments a condition page links to: from its circle section (deduplicated by page), else its related links.
+const treatments = s.circle
+  ? s.circle.areas.flatMap((a) => [...(a.parts ?? []).flatMap((p) => p.tools ?? []), ...(a.tools ?? [])])
+      .filter((t, i, all) => t.href && all.findIndex((u) => u.href === t.href) === i)
+      .map((t) => ({ label: t.label, href: t.href as string }))
+  : (s.related?.items ?? []);
+
 const graph = [
   s.kind === 'condition'
     ? {
@@ -37,7 +44,7 @@ const graph = [
         description: s.meta.description,
         url,
         image: `https://www.askdrolsen.com${s.hero.image.src}`,
-        possibleTreatment: s.related.items.map((r) => ({ '@type': 'MedicalTherapy', name: r.label, url: `https://www.askdrolsen.com${r.href}` })),
+        possibleTreatment: treatments.map((r) => ({ '@type': 'MedicalTherapy', name: r.label, url: `https://www.askdrolsen.com${r.href}` })),
       }
     : {
         '@type': s.kind === 'test' ? 'DiagnosticProcedure' : 'MedicalTherapy',
@@ -154,7 +161,8 @@ const graph = [
 
   <OfferBand quote={s.offerQuote} />
 
-  <!-- Related services -->
+  <!-- Related services (Conditions pages leave it out: their circle section already links every treatment) -->
+  {s.related && (
   <section class="section bg-alt">
     <div class="wrap">
       <p class="eyebrow">{s.related.eyebrow ?? 'Integrative care'}</p>
@@ -177,6 +185,7 @@ const graph = [
       </div>
     </div>
   </section>
+  )}
 
   <Faq title={s.faqs.title} items={s.faqs.items} />
 

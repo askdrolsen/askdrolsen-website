@@ -45,7 +45,7 @@ export type Service = {
   reviews: Review[]; // more than three become a carousel with arrows
   reviewsTitle?: string; // reviews heading for this page (default "When someone finally looks at the whole picture.")
   offerQuote?: Review; // one short review shown in the $99 band
-  related: { eyebrow?: string; title: string; items: { label: string; href: string; body: string }[] }; // eyebrow defaults to "Integrative care"
+  related?: { eyebrow?: string; title: string; items: { label: string; href: string; body: string }[] }; // eyebrow defaults to "Integrative care"
   faqs: { title: string; items: FaqItem[] };
   contactTitle: string;
 };
