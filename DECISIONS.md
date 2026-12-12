@@ -114,6 +114,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-12 · Concussion: "Nervous system" as one row too.** Owner, for consistency with Vertigo. One row naming the cranial nerves that steer the eyes, the brain's balance center, and the areas behind focus, memory and mood, with functional neurology, brain-based therapy, transcranial laser, PEMF and neurofeedback. Only Chronic Pain keeps a dropdown (structural parts with different treatments).
+
 **2026-12-12 · Vertigo: no dropdown under "Nervous system".** Owner asked whether the three extra parts were needed. They weren't: "How we help" already explains the inner ear, eyes and brain, and all three parts listed the same treatments. "Nervous system" is now one row naming the inner ear, the cranial nerves and the cerebellum, with functional neurology, brain-based therapy and neurofeedback. The dropdown is kept where the parts have different treatments (Chronic Pain's structural patterns).
 
 **2026-12-12 · Vertigo: cranial nerves and Cranial Facial Release added.** Owner's note. In the nervous system dropdown, "Eyes and eye movements" became "Eye movements and cranial nerves" (cranial nerves steer the eyes and carry balance signals from the inner ear; Dr. Olsen's podcast names cranial nerve findings as key). Cranial Facial Release, which lists vertigo and dizziness among its conditions, joins the structural area ("stuck bones in the head and face can add pressure"). Concussion already had both. Functional Neurology (owner, same day): its exam now names the cranial nerves (side-by-side card, first step, exam FAQ); it already links to Cranial Facial Release.
