@@ -123,6 +123,7 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
           <p>When something needs a medical doctor’s attention, he sends you to them.</p>
         </li>
       </ul>
+      <button type="button" class="cards-toggle link-caps" aria-expanded="false">Show all 6</button>
       <p class="work-more"><a class="link-caps" href="/our-approach/">See how his approach works →</a></p>
     </div>
   </section>
@@ -180,6 +181,14 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
       btn.setAttribute('aria-expanded', String(open));
       btn.textContent = open ? 'Show less' : 'Read more';
     });
+    // Phones: the six care cards are compact rows, three shown, the rest behind "Show all 6".
+    const cbtn = document.querySelector<HTMLButtonElement>('.cards-toggle');
+    const grid = document.querySelector('.work-grid');
+    cbtn?.addEventListener('click', () => {
+      const open = grid?.classList.toggle('is-open') ?? false;
+      cbtn.setAttribute('aria-expanded', String(open));
+      cbtn.textContent = open ? 'Show less' : 'Show all 6';
+    });
   </script>
 </Base>
 
@@ -226,11 +235,26 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
   .work-grid h4 { font-family: var(--font-serif); font-weight: 500; font-size: 20px; line-height: 1.3; color: var(--navy-900); margin-bottom: 8px; }
   .work-grid p { font-size: 16px; line-height: 1.6; color: var(--ink-3); }
   .work-more { margin-top: 24px; }
+  .cards-toggle + .work-more { margin-top: 18px; }
   .work-rest .body-2 { margin-top: var(--space-gap-sm); }
-  .work-toggle { display: none; margin-top: 14px; padding: 0; border: 0; background: none; cursor: pointer; }
+  .cards-toggle { display: none; margin-top: 14px; padding: 0; border: 0; background: none; cursor: pointer; color: var(--blue-700); font-family: inherit; }
+  .work-toggle { display: none; margin-top: 14px; padding: 0; border: 0; background: none; cursor: pointer; color: var(--blue-700); font-family: inherit; }
   @media (max-width: 879px) {
     .work-rest:not(.is-open) { display: none; }
     .work-toggle { display: inline-block; }
+    /* care cards become compact rows on phones */
+    .work-grid { gap: 0; border-top: 1px solid var(--line); }
+    .work-grid li { background: none; box-shadow: none; border-radius: 0; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .work-grid h4 { font-size: 18px; margin-bottom: 4px; }
+    .work-grid p { font-size: 15px; line-height: 1.5; }
+    .work-grid:not(.is-open) li:nth-child(n+4) { display: none; }
+    .cards-toggle { display: inline-block; }
+    /* credential highlights become compact rows too */
+    .hl-grid { gap: 0; border-top: 1px solid var(--line); }
+    .hl-grid .hl { background: none; box-shadow: none; border-radius: 0; border-top: 0; padding: 11px 0; border-bottom: 1px solid var(--line); }
+    .hl-grid .hl .c-name { font-size: 15px; }
+    .hl-grid .hl .c-meta { font-size: 13px; }
+    #credentials .cred-intro { margin-bottom: 18px; }
   }
 
   .cred-intro { max-width: var(--prose-max); margin-bottom: clamp(28px, 4vw, 44px); }
