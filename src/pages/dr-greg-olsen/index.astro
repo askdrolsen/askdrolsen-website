@@ -11,7 +11,7 @@ import Faq from '../../components/Faq.astro';
 import ContactSection from '../../components/ContactSection.astro';
 import { site, ids } from '../../data/site';
 import { faqSchema, breadcrumbSchema } from '../../data/schema';
-import { credentialGroups, education, honors, memberships } from '../../data/credentials';
+import { credentialGroups, education, honors, memberships, highlights } from '../../data/credentials';
 
 // Reviews that rave about Dr. Olsen himself (more than three become a carousel). Verbatim, ellipses only.
 const reviews = [
@@ -97,46 +97,33 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
         <h2 class="h2">Always learning, for the cases others couldn’t solve</h2>
         <p class="body-2">Dr. Olsen keeps training every year, so he can find answers when standard care hasn’t. His care also draws on the Bredesen Protocol and his training with Dr. Datis Kharrazian.</p>
       </div>
-      <div class="cred-grid">
-        {credentialGroups.map((g) => (
-          <div class="cred-card">
-            <h3>{g.title}</h3>
-            <ul>
-              {g.items.map((c) => (
-                <li>
-                  <span class="c-name">{c.href ? <a href={c.href}>{c.name}</a> : c.name}</span>
-                  {(c.org || c.year) && <span class="c-meta">{[c.org, c.year].filter(Boolean).join(' · ')}</span>}
-                </li>
-              ))}
-            </ul>
-          </div>
+      <ul class="hl-grid">
+        {highlights.map((c) => (
+          <li class="hl">
+            <span class="c-name">{c.href ? <a href={c.href}>{c.name}</a> : c.name}</span>
+            {(c.org || c.year) && <span class="c-meta">{[c.org, c.year].filter(Boolean).join(' · ')}</span>}
+          </li>
         ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section bg-white">
-    <div class="wrap">
-      <div class="cred-intro">
-        <p class="eyebrow">Education and honors</p>
-        <h2 class="h2">Recognized from the start</h2>
-      </div>
-      <div class="cred-grid cred-grid--plain">
-        {[['Education', education], ['Honors', honors], ['Memberships', memberships]].map(([title, list]) => (
-          <div class="cred-card">
-            <h3>{title as string}</h3>
-            <ul>
-              {(list as typeof education).map((c) => (
-                <li>
-                  <span class="c-name">{c.name}</span>
-                  {(c.org || c.year) && <span class="c-meta">{[c.org, c.year].filter(Boolean).join(' · ')}</span>}
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
-      <p class="ce-note">Recent continuing education includes clinical neuroscience, neurological examination, traumatic brain injury and brain MRI, chronic pain, myofascial pain, methylation and botanical support for cognitive health.</p>
+      </ul>
+      <details class="cred-more">
+        <summary>See full list of training, education and honors</summary>
+        <div class="cred-grid">
+          {[...credentialGroups.map((g) => [g.title, g.items] as const), ['Education', education] as const, ['Honors', honors] as const, ['Memberships', memberships] as const].map(([title, list]) => (
+            <div class="cred-card">
+              <h3>{title}</h3>
+              <ul>
+                {list.map((c) => (
+                  <li>
+                    <span class="c-name">{c.name}</span>
+                    {(c.org || c.year) && <span class="c-meta">{[c.org, c.year].filter(Boolean).join(' · ')}</span>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <p class="ce-note">Recent continuing education includes clinical neuroscience, neurological examination, traumatic brain injury and brain MRI, chronic pain, myofascial pain, methylation and botanical support for cognitive health.</p>
+      </details>
     </div>
   </section>
 
@@ -185,9 +172,16 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
 
   .cred-intro { max-width: var(--prose-max); margin-bottom: clamp(28px, 4vw, 44px); }
   .cred-intro .h2 { margin-bottom: 14px; }
+  .hl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+  .hl { display: grid; gap: 4px; align-content: start; background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); padding: 20px 22px; border-top: 3px solid var(--teal-700); }
+  .cred-more { margin-top: 28px; }
+  .cred-more summary { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 700; color: var(--blue-700); list-style: none; padding: 10px 0; }
+  .cred-more summary::-webkit-details-marker { display: none; }
+  .cred-more summary::after { content: '+'; font-size: 20px; line-height: 1; }
+  .cred-more[open] summary::after { content: '−'; }
+  .cred-more .cred-grid { margin-top: 16px; }
   .cred-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
   /* four groups: two by two on desktop, so none is left alone on a row */
-  @media (min-width: 880px) { .cred-grid:not(.cred-grid--plain) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .cred-card { background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); padding: 26px 26px 18px; }
   .cred-grid--plain .cred-card { box-shadow: none; border: 1px solid var(--line); }
   .cred-card h3 { font-family: var(--font-serif); font-weight: 500; font-size: 21px; line-height: 1.3; color: var(--navy-900); margin-bottom: 10px; }

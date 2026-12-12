@@ -2,16 +2,16 @@
 // askdrolsen.com bio. Full notes in docs/dr-olsen-credentials.md. Names are written as on the CV;
 // `cert: true` marks a certification (used in the Person structured data as hasCredential).
 
-export type Credential = { name: string; org?: string; year?: string; href?: string; cert?: boolean };
+export type Credential = { name: string; org?: string; year?: string; href?: string; cert?: boolean; highlight?: boolean }; // highlight: shown up front on Meet Dr. Olsen
 export type CredentialGroup = { title: string; items: Credential[] };
 
 export const credentialGroups: CredentialGroup[] = [
   {
     title: 'Brain and nervous system',
     items: [
-      { name: 'Clinical Elite Brain Health Certification', org: 'Amen Clinics', year: '2025', href: '/cognitive-decline/', cert: true },
-      { name: 'Montreal Cognitive Assessment (MoCA) Certification', year: '2025', href: '/cognitive-decline/', cert: true },
-      { name: 'Certified Brain Based Chiropractic Office', year: '2025', href: '/brain-based-therapy/', cert: true },
+      { name: 'Clinical Elite Brain Health Certification', org: 'Amen Clinics', year: '2025', href: '/cognitive-decline/', cert: true, highlight: true },
+      { name: 'Montreal Cognitive Assessment (MoCA) Certification', year: '2025', href: '/cognitive-decline/', cert: true, highlight: true },
+      { name: 'Certified Brain Based Chiropractic Office', year: '2025', href: '/brain-based-therapy/', cert: true, highlight: true },
       { name: 'Mastering Brain Chemistry', org: 'APEX, University of Bridgeport', year: '2016, 2022' },
       { name: 'Advanced Bio and Neurofeedback Training and Programs', org: 'NeuroInfiniti', year: '2016–2017', href: '/neurofeedback-biofeedback/' },
     ],
@@ -19,16 +19,16 @@ export const credentialGroups: CredentialGroup[] = [
   {
     title: 'Functional medicine and lab testing',
     items: [
-      { name: 'G6 Certification: Genetic/Methylation Functional Testing', org: 'Optimal Health Systems', year: '2020', href: '/root-cause-lab-testing/', cert: true },
+      { name: 'G6 Certification: Genetic/Methylation Functional Testing', org: 'Optimal Health Systems', year: '2020', href: '/root-cause-lab-testing/', cert: true, highlight: true },
       { name: '6 Steps to Wellness Functional Testing Certification', org: 'Optimal Health Systems', year: '2020', href: '/root-cause-lab-testing/', cert: true },
-      { name: 'Mastering the Thyroid Certificate', year: '2016', href: '/thyroid-transformation/', cert: true },
+      { name: 'Mastering the Thyroid Certificate', year: '2016', href: '/thyroid-transformation/', cert: true, highlight: true },
       { name: 'Neuro-Endocrine Imbalances Certification (Assessing, Monitoring and Correcting)', org: 'Sanesco Labs', year: '2011', href: '/stress-response-evaluation/', cert: true },
     ],
   },
   {
     title: 'Chiropractic and applied kinesiology',
     items: [
-      { name: 'Professional Applied Kinesiology Certification', org: 'International College of Applied Kinesiology', cert: true, href: '/chiropractor/' },
+      { name: 'Professional Applied Kinesiology Certification', org: 'International College of Applied Kinesiology', cert: true, href: '/chiropractor/', highlight: true },
       { name: 'Postgraduate Applied Kinesiology Certification', org: 'International College of Applied Kinesiology', year: '1993', cert: true },
       { name: 'Practical Proficiency Certification', org: 'International College of Applied Kinesiology', year: '1993', cert: true },
       { name: 'Receptor Tonus Method, Certificate of Proficiency', year: '1991', href: '/chronic-pain/', cert: true },
@@ -37,8 +37,8 @@ export const credentialGroups: CredentialGroup[] = [
   {
     title: 'Therapies and sleep',
     items: [
-      { name: 'Cranial Facial Release Advanced Certification', year: '2020', href: '/cranial-facial-release/', cert: true },
-      { name: 'BioPosture Certified Sleep Specialist', year: '2023', cert: true },
+      { name: 'Cranial Facial Release Advanced Certification', year: '2020', href: '/cranial-facial-release/', cert: true, highlight: true },
+      { name: 'BioPosture Certified Sleep Specialist', year: '2023', cert: true, highlight: true },
       { name: 'Level 1 PEMF Certified Training', org: 'Pulse Centers', year: '2018', href: '/pemf/' },
       { name: 'Electro-Acuscope', org: 'Institute of Bio-Molecular Education and Research', year: '1988' },
     ],
@@ -68,6 +68,8 @@ export const memberships: Credential[] = [
   { name: 'Optimal Health Systems Optimal Health Providers', year: 'appointed 2020' },
   { name: 'International Foundation for Nutrition and Health, associate member', year: '2004' },
 ];
+
+export const highlights = credentialGroups.flatMap((g) => g.items).filter((c) => c.highlight);
 
 /** Certifications for the Person structured data. */
 export const credentialSchema = credentialGroups
