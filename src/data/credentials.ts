@@ -29,7 +29,7 @@ export const credentialGroups: CredentialGroup[] = [
     title: 'Chiropractic and applied kinesiology',
     items: [
       { name: 'Professional Applied Kinesiology Certification', org: 'International College of Applied Kinesiology', cert: true, href: '/chiropractor/' },
-      { name: 'Postgraduate Applied Kinesiology Certification', year: '1993', cert: true },
+      { name: 'Postgraduate Applied Kinesiology Certification', org: 'International College of Applied Kinesiology', year: '1993', cert: true },
       { name: 'Practical Proficiency Certification', org: 'International College of Applied Kinesiology', year: '1993', cert: true },
       { name: 'Receptor Tonus Method, Certificate of Proficiency', year: '1991', href: '/chronic-pain/', cert: true },
     ],

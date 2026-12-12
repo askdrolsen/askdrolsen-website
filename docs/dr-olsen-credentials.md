@@ -22,7 +22,7 @@ From the CV the owner shared on 2026-12-12 ("not fully comprehensive"). This is 
 | University of Bridgeport / APEX Mastering Brain Chemistry | Sep 2016, Sep 2022 | Cognitive Decline, Functional Neurology |
 | Mastering the Thyroid Certificate | May 2016 | Thyroid Transformation |
 | Sanesco Labs Communication System Management Certification: Assessing, Monitoring and Correcting Neuro-Endocrine Imbalances | Feb 2011 | Stress Response Evaluation, Functional Medicine |
-| International College of Applied Kinesiology (ICAK): Postgraduate Applied Kinesiology Certification (May 1993), Practical Proficiency Certification (Jun 1993), Professional Applied Kinesiology Certification; ICAK member 2017–2020 | 1993 | Chiropractic Care |
+| International College of Applied Kinesiology (ICAK): Postgraduate Applied Kinesiology Certification (May 1993; the CV's "International College of Applied Arts" is a typo, owner confirmed), Practical Proficiency Certification (Jun 1993), Professional Applied Kinesiology Certification; ICAK member 2017–2020 | 1993 | Chiropractic Care |
 | Receptor Tonus Method Certificate of Proficiency | Sep 1991 | Chronic Pain (myofascial) |
 | Electro-Acuscope, Institute of Bio-Molecular Education and Research | 1988 | |
 | Prescott Report of Findings Specialist (The Prescott Group) | | (practice management; not for patient pages) |
