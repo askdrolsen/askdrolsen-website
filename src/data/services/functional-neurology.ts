@@ -68,14 +68,14 @@ export const functionalNeurology: Service = {
     },
     compare: {
       left: { label: 'A standard exam or scan', question: 'Is anything damaged?', body: 'It looks for disease or injury, like a tumor, a bleed or a pinched nerve. If nothing shows up, you are often told everything is normal.' },
-      right: { label: 'Functional neurology', question: 'Is everything working as well as it should?', body: 'It measures how your nervous system performs, through your eye movements, balance, reflexes and coordination, and finds what can be improved.' },
+      right: { label: 'Functional neurology', question: 'Is everything working as well as it should?', body: 'It measures how your nervous system performs, through your eye movements, cranial nerves, balance, reflexes and coordination, and finds what can be improved.' },
     },
   },
   steps: {
     eyebrow: 'What to expect',
     title: 'How functional neurology works',
     items: [
-      { title: 'Consultation & exam', body: 'A comprehensive first visit: your history, then eye movements, balance, reflexes and coordination.' },
+      { title: 'Consultation & exam', body: 'A comprehensive first visit: your history, then eye movements, cranial nerves, balance and coordination.' },
       { title: 'Treatment program', body: 'A plan built for you: targeted treatment for your symptoms.' },
       { title: 'Re-check', body: 'Dr. Olsen re-tests as you go, so you can see what is improving.' },
     ],
@@ -139,7 +139,7 @@ export const functionalNeurology: Service = {
     items: [
       { q: 'How is this different from seeing a neurologist?', a: 'A neurologist looks mainly for disease or damage, often with scans, and treats it, often with medication. Functional neurology looks at how well your nervous system is working, finds the areas that are under-performing, and trains them with targeted exercises. The two can work side by side.' },
       { q: 'I’ve already seen several specialists. Can you still help?', a: 'Many of Dr. Olsen’s patients come after seeing other doctors, often with scans and labs that came back normal. Bring what you have; he will review it, run his own exam, and tell you honestly whether he can help.' },
-      { q: 'What happens at the exam?', a: 'Dr. Olsen checks how your nervous system performs: eye movements, balance, reflexes, coordination and more. He may use tools such as RightEye, a computer-based eye-tracking test, along with hands-on testing. Together the results show which areas need support.' },
+      { q: 'What happens at the exam?', a: 'Dr. Olsen checks how your nervous system performs: eye movements, the cranial nerves (which run your eyes, face, hearing and balance), balance, reflexes, coordination and more. He may use tools such as RightEye, a computer-based eye-tracking test, along with hands-on testing. Together the results show which areas need support.' },
       { q: 'How is it different from brain-based therapy?', a: 'Functional neurology is the overall approach: measuring how your nervous system works and planning care around it. Brain-based therapy is the hands-on, targeted treatment Dr. Olsen uses within that plan.' },
       { q: 'How many visits will I need?', a: 'It depends on what the exam finds and how your nervous system responds. Dr. Olsen re-tests as you go, gives you a specific recommendation, and will not stretch treatment out longer than your case calls for.' },
       { q: 'Can I keep seeing my other doctors?', a: 'Yes. Functional neurology works alongside your other care. Never stop or change a medication without talking to the doctor who prescribed it.' },
