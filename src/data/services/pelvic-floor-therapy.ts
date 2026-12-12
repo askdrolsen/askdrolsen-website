@@ -62,7 +62,7 @@ export const pelvicFloorTherapy: Service = {
     ],
   },
   about: {
-    eyebrow: 'The solution',
+    eyebrow: 'How we help',
     title: 'Meet the Gazelle Chair',
     paragraphs: [
       'The Gazelle Chair is a non-surgical treatment for bladder leaks, built on **FDA-cleared ExMI technology**. You sit fully clothed, with nothing internal, for about 22 minutes while it delivers thousands of deep pelvic floor contractions, far more and far stronger than you could ever do on your own. We are **the only Gazelle provider in Orange County**.',

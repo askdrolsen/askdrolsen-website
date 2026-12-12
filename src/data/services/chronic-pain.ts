@@ -56,7 +56,7 @@ export const chronicPain: Service = {
     ],
   },
   about: {
-    eyebrow: 'The solution',
+    eyebrow: 'How we help',
     title: 'Find out why it won’t go away',
     paragraphs: [
       'Pain is your body’s alarm. When it keeps going off for months, the answer is rarely in the spot that hurts. **Dr. Olsen looks at your whole body as one connected system**, because the source is often somewhere else: unstable feet pulling your hips and back out of line, deep core muscles like the psoas not doing their job, or even an irritated organ sending pain to a muscle.',
