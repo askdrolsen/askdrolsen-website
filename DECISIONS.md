@@ -115,6 +115,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-12 · Conditions pages: "How it works" before the conditions list.** After the offer moved up, the dark $99 band sat directly on the dark conditions section. "How it works" (light) now comes right after the band, then the conditions list, then the FAQ.
+
 **2026-12-12 · Conditions pages: the $99 offer moves up.** Owner clarified: the earlier ask was to move the offer up, not the benefits down; the offer sat too low. On Conditions pages the payoff ("Get back to living…") and the $99 band now come right after the six areas: struggle, how we help, reviews, six areas, payoff, $99, types, how it works, FAQ. Service and Integrative Care pages unchanged (their $99 band follows "How it works").
 
 **2026-12-12 · Neuropathy hero: Shawn D.** Owner asked whether Shawn D.'s review would work in the hero; it does, as the closest to the reader's symptom (56 weeks of numbness in his foot, calf and thigh, and all the feeling back). Trimmed to start at "I had numbness…" (his disc details stay on Spinal Traction, where the same review is the hero). Jason D.'s general review moves into the reviews in its place.

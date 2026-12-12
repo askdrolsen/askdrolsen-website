@@ -166,10 +166,13 @@ const graph = [
 
   {order === 'benefits-first' && s.benefits && s.kind !== 'condition' && <ServiceBenefits {...s.benefits} />}
   {s.testMenu && <TestMenu {...s.testMenu} bg={s.benefits ? 'bg-sky' : 'bg-white'} />}
+  {/* Conditions pages put "How it works" (light) right after the dark $99 band, then the dark conditions
+      list, so two dark sections never stack. */}
+  {s.kind === 'condition' && <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg="bg-alt" />}
   <ServiceConditions {...s.conditions} />
   {order === 'conditions-first' && s.benefits && <ServiceBenefits {...s.benefits} />}
 
-  <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg="bg-alt" />
+  {s.kind !== 'condition' && <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg="bg-alt" />}
 
   {s.kind !== 'condition' && <OfferBand quote={s.offerQuote} />}
 
