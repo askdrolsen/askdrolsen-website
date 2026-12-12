@@ -77,7 +77,7 @@ export const chronicPain: Service = {
   circle: {
     eyebrow: 'What keeps pain going',
     title: 'Six areas we check, not just the spot that hurts',
-    intro: 'Pain rarely has one cause. Dr. Olsen looks at all six areas of the Circle of Health, **so every piece that keeps your pain going gets treated.**',
+    intro: 'Pain rarely has one cause. Dr. Olsen is an expert in all six areas of the Circle of Health, **so every piece that keeps your pain going gets treated.**',
     areas: [
       {
         title: 'Structural patterns',
