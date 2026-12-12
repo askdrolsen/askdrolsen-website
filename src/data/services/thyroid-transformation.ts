@@ -64,7 +64,7 @@ export const thyroidTransformation: Service = {
     title: 'Look past a single lab number',
     paragraphs: [
       'A standard thyroid check often looks at one number, TSH. But **most low thyroid is autoimmune (Hashimoto’s)**, where the immune system attacks the thyroid, and TSH alone won’t show it. How well your body uses thyroid hormone also depends on your gut, blood sugar, iron, stress hormones and even your brain.',
-      'Dr. Olsen starts with a detailed health history and a complete thyroid panel, including thyroid antibodies. With 30+ years in practice and extensive postgraduate training in functional medicine, **he treats why your thyroid is struggling, not just the number on your lab report.**',
+      'Dr. Olsen starts with a comprehensive consultation and exam, and may recommend additional testing, such as a complete thyroid panel with thyroid antibodies. With 30+ years in practice and extensive postgraduate training in functional medicine, **he treats why your thyroid is struggling, not just the number on your lab report.**',
     ],
     image: {
       src: '/images/library/dr-olsen-consultation-desk.webp',
@@ -130,7 +130,7 @@ export const thyroidTransformation: Service = {
     title: 'How thyroid care works',
     items: [
       { title: 'Consultation & exam', body: 'A comprehensive first visit: your full health history, symptoms and an exam.' },
-      { title: 'Complete thyroid testing', body: 'TSH, T3, T4, reverse T3 and thyroid antibodies, plus iron, vitamin D and blood sugar as needed.' },
+      { title: 'Testing, if needed', body: 'Such as a complete thyroid panel with antibodies, iron, vitamin D or blood sugar.' },
       { title: 'Treatment program', body: 'Diet, targeted nutrition, gut repair and stress support for your thyroid.' },
       { title: 'Re-test', body: 'Dr. Olsen re-tests as you go, so you can see what is improving.' },
     ],
