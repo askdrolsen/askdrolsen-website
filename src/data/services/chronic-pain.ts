@@ -32,7 +32,7 @@ export const chronicPain: Service = {
     },
     facts: [
       { value: 'Root cause', label: 'Why it hurts, not just where' },
-      { value: 'Drug-free options', label: 'Beyond pills and injections' },
+      { value: 'Drug-free', label: 'Beyond pills and injections' },
       { value: 'Complex cases', label: 'When other care hasn’t worked' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
