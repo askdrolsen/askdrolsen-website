@@ -6,6 +6,7 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 | Question | Status / default until decided |
 | --- | --- |
+| Medical review before launch | Every service, Integrative Care and Conditions page shows "Medically reviewed by Dr. Greg Olsen, D.C. · Last reviewed December 12, 2026" (the default date). Before launch Dr. Olsen reads and approves each page; set each page's `reviewed` date to when he did. The line must not go live on a page he hasn't reviewed. |
 | Contact form backend | Form shows a thank-you but sends nothing. Candidate: the practice's Adit web form, now working and restyled on the unlinked `/form-test/` page (see below). Before it replaces the contact form: Adit confirms in writing that the BAA covers web form submissions; the team sends a test entry (fake name) and checks it arrives in Adit; decide on the phone field (it accepts exactly 10 digits, no spaces or dashes). **Or** remove the "What's been going on?" field. |
 | Cloudflare Pages | Not connected yet. Build `npm run build`, output `dist`. |
 | Old WordPress URL redirects | Decided redirects are in `public/_redirects`; plan in `docs/current-site-urls.md`. All current pages are decided. |
@@ -322,6 +323,8 @@ Our pages were softened to match: Laser's hook, "What is", "How it helps" ("Rebu
 **2026-12-01 · Not yet placed in the sitemap:** drafted pages for Clinical Thermography, RightEye, CNS Vital Signs, SinusKey and the Healthspan Program. Suggested home: a "Diagnostic Testing" group under Services.
 
 ## Technical
+
+**2026-12-12 · "Medically reviewed by" line (AI search and trust).** Owner asked whether the site is good for AI search; the main gap was no visible sign of who stands behind the health content. Every service, Integrative Care and Conditions page now ends its FAQ with "Medically reviewed by Dr. Greg Olsen, D.C. · Last reviewed December 12, 2026", linked to his page, and the page markup carries `reviewedBy` (Dr. Olsen) and `lastReviewed`. The date is a placeholder until he has actually reviewed each page (open question).
 
 **2026-12-11 · Adit web form: domain fixed, restyled.** Owner fixed the form's website URL in Adit (now https://www.askdrolsen.com). Checked in a test browser treating the page as an askdrolsen.com address: the form shows all five fields and Submit, no errors, nothing sent. Its own styles (floats, fixed thirds) spilled into the footer and gave phones three cramped columns, so the test page adds scoped styles matching the site's contact form: two columns on desktop, one on phones, the site's field and label styles, a full-width cyan Submit. Note: the phone field accepts exactly 10 digits with no spaces or dashes (an Adit setting), which may trip people who type "(949) 555-1234". The form only shows on askdrolsen.com addresses, so it can't appear in the preview.
 

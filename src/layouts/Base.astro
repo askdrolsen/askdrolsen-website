@@ -17,8 +17,10 @@ interface Props {
   /** schema.org type of this page, e.g. 'WebPage', 'AboutPage', 'MedicalWebPage'. */
   pageType?: string;
   noindex?: boolean;
+  /** Extra properties for this page's WebPage node, e.g. reviewedBy and lastReviewed. */
+  webPage?: object;
 }
-const { title, description, graph = [], ogImage = '/images/og-default.jpg', pageType = 'WebPage', noindex = false } = Astro.props;
+const { title, description, graph = [], ogImage = '/images/og-default.jpg', pageType = 'WebPage', noindex = false, webPage = {} } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImageUrl = new URL(ogImage, Astro.site).href;
 
@@ -36,6 +38,7 @@ const schema = {
       about: { '@id': ids.practice },
       inLanguage: 'en-US',
       primaryImageOfPage: ogImageUrl,
+      ...webPage,
     },
     ...graph,
   ],

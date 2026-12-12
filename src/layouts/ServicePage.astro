@@ -16,6 +16,7 @@ import SignsChecklist from '../components/SignsChecklist.astro';
 import PlainCompare from '../components/PlainCompare.astro';
 import CircleFactors from '../components/CircleFactors.astro';
 import { site, ids } from '../data/site';
+const DEFAULT_REVIEWED = '2026-12-12';
 import { faqSchema, breadcrumbSchema } from '../data/schema';
 import type { Service } from '../data/services/types';
 
@@ -34,6 +35,12 @@ const treatments = s.circle
       .filter((t, i, all) => t.href && all.findIndex((u) => u.href === t.href) === i)
       .map((t) => ({ label: t.label, href: t.href as string }))
   : (s.related?.items ?? []);
+
+// "Medically reviewed by" line (GEO / trust): shown on every service and condition page, with the
+// reviewed date also in the WebPage markup. Must be true before launch: Dr. Olsen reads and approves
+// each page, then its `reviewed` date is set (see DECISIONS.md).
+const reviewed = s.reviewed ?? DEFAULT_REVIEWED;
+const reviewedLabel = new Date(`${reviewed}T12:00:00`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 
 const graph = [
   s.kind === 'condition'
@@ -59,7 +66,7 @@ const graph = [
   faqSchema(s.faqs.items),
 ];
 ---
-<Base title={s.meta.title} description={s.meta.description} pageType="MedicalWebPage" graph={graph}>
+<Base title={s.meta.title} description={s.meta.description} pageType="MedicalWebPage" graph={graph} webPage={{ reviewedBy: { '@id': ids.doctor }, lastReviewed: reviewed }}>
   <!-- Hero -->
   <section class="hero bg-sky">
     <div class="wrap wrap--wide hero-grid">
@@ -191,6 +198,10 @@ const graph = [
   )}
 
   <Faq title={s.faqs.title} items={s.faqs.items} />
+
+  <div class="reviewed-line">
+    <p class="wrap">Medically reviewed by <a href="/dr-greg-olsen/">{site.doctor}</a> · Last reviewed <time datetime={reviewed}>{reviewedLabel}</time></p>
+  </div>
 
   <ContactSection title={s.contactTitle} />
 </Base>
@@ -343,6 +354,11 @@ const graph = [
   /* Conditions */
 
   /* Benefits */
+
+  /* Medically reviewed line, under the FAQ */
+  .reviewed-line { background: var(--white, #fff); padding: 0 0 clamp(36px, 5vw, 56px); margin-top: calc(-1 * clamp(24px, 4vw, 48px)); }
+  .reviewed-line p { font-size: 14px; color: var(--ink-muted); text-align: center; max-width: var(--prose-max, 760px); }
+  .reviewed-line a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
   /* Related */
   .related-h { margin-bottom: clamp(24px, 3vw, 36px); }
