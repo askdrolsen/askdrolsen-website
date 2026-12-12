@@ -9,7 +9,7 @@ Images pulled from the current askdrolsen.com on 2026-12-02 (from its sitemaps: 
 | File | Pixels | Sharp up to | Description (alt text) | Source on current site |
 | --- | --- | --- | --- | --- |
 | `biofeedback-neurofeedback-session.webp` | 1200×959 | 600px | Dr. Greg Olsen guiding a patient through a biofeedback / neurofeedback session | `2025_05_Biofeedback-Neurofeedback-scaled-e1747693660364.jpg` |
-| `functional-neurology-patient-session.webp` | 1200×1600 | 600px | Patient relaxing in a reclined chair during a functional neurology session | `2025_04_Functional-Neurology-Dr-Olsen-scaled.jpg` |
+| `functional-neurology-patient-session.webp` | 1200×1600 | 600px | Patient relaxing in a reclined chair during a functional neurology session (Cognitive Decline "How we help" and share image, 3:4) | `2025_04_Functional-Neurology-Dr-Olsen-scaled.jpg` |
 | `red-light-therapy-session.webp` | 1200×1600 | 600px | Patient wearing eye protection under a red light therapy panel | `2025_04_Red-Light-Dr-Olsen-scaled.jpg` |
 | `spinal-traction-session.webp` | 1200×1357 | 600px | Patient on the spinal traction table at OC Integrative Health | `2025_04_Traction-Dr-Olsen-resized.jpg` |
 | `team-oc-integrative-health.webp` | 796×462 | 398px | Dr. Greg Olsen with two team members outside the OC Integrative Health office (banner text baked into the image) | `2024_08_OC-Integrative-2024.png` |
