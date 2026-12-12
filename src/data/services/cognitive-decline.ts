@@ -62,7 +62,7 @@ export const cognitiveDecline: Service = {
     title: 'Memory loss has causes worth checking',
     paragraphs: [
       'Memory loss isn’t always just age. **Many things that slow the brain can be found and treated**: blood sugar problems, low B12 or thyroid, poor sleep, inflammation, toxins, an old head injury, or a brain that isn’t getting enough blood flow.',
-      'Dr. Olsen starts with a comprehensive consultation and exam, including how different areas of your brain are working, and may recommend additional testing. His care draws on **the Bredesen Protocol, his certified training with Amen Clinics and his training with Dr. Datis Kharrazian**, plus 30+ years in practice and extensive postgraduate training in functional neurology and functional medicine.',
+      'Dr. Olsen starts with a comprehensive consultation and exam, including how different areas of your brain are working, and may recommend additional testing. His care draws on **the Bredesen Protocol, his Amen Clinics Clinical Elite Brain Health Certification and his training with Dr. Datis Kharrazian**, plus 30+ years in practice and extensive postgraduate training in functional neurology and functional medicine.',
     ],
     image: {
       src: '/images/library/functional-neurology-patient-session.webp',
@@ -144,9 +144,9 @@ export const cognitiveDecline: Service = {
     items: [
       { q: 'Isn’t memory loss just part of getting older?', a: 'Some slowing is normal. But memory changes that others notice, or that keep getting worse, are worth checking. Many causes, such as blood sugar problems, low B12, thyroid problems, poor sleep or inflammation, can be found and treated.' },
       { q: 'Do you treat Alzheimer’s or dementia?', a: 'Alzheimer’s and dementia are diagnosed by a medical doctor or neurologist, and we work alongside that care. What Dr. Olsen does is look for the things that can make memory and thinking worse, and treat them to support your brain.' },
-      { q: 'What is the Bredesen Protocol?', a: 'An approach to cognitive decline developed by Dr. Dale Bredesen. Instead of looking for one cause, it looks for the many things that can wear on the brain, such as inflammation, blood sugar, hormones, nutrients and toxins, and addresses them together. Dr. Olsen uses it alongside what he learned in his certified training with Amen Clinics and his training with Dr. Datis Kharrazian.' },
+      { q: 'What is the Bredesen Protocol?', a: 'An approach to cognitive decline developed by Dr. Dale Bredesen. Instead of looking for one cause, it looks for the many things that can wear on the brain, such as inflammation, blood sugar, hormones, nutrients and toxins, and addresses them together. Dr. Olsen uses it alongside his Amen Clinics brain health certification and his training with Dr. Datis Kharrazian.' },
       { q: 'When should I get help right away?', a: 'Sudden confusion, trouble speaking, weakness or numbness on one side, or a sudden change in memory can be signs of a stroke. Call 911 or go to the emergency room.' },
-      { q: 'What testing will I need?', a: 'Usually a neurological exam of memory, focus and brain function first. Dr. Olsen may recommend lab work, such as blood sugar, B12, thyroid or inflammation markers, only when it will change your plan.' },
+      { q: 'What testing will I need?', a: 'Usually a neurological exam of memory, focus and brain function first. Dr. Olsen is certified in the Montreal Cognitive Assessment (MoCA), a widely used memory and thinking screen. He may recommend lab work, such as blood sugar, B12, thyroid or inflammation markers, only when it will change your plan.' },
       { q: 'Do I have to stop my medication?', a: 'No. Never stop or change a medication without talking to the doctor who prescribed it. Our care works alongside it.' },
       { q: 'How long until I notice a difference?', a: 'It depends on what is driving your symptoms and how long you’ve had them. Think in months, not days. Dr. Olsen re-tests as you go, so you can see what is improving.' },
       {

@@ -13,6 +13,7 @@ The new website for OC Integrative Health (Dr. Greg Olsen, D.C., Lake Forest, CA
 ## Conventions
 
 - Practice facts (phone, address, hours, booking link, menu) come from `src/data/site.ts`.
+- Dr. Olsen's training and certifications come from `docs/dr-olsen-credentials.md` (exact names; "certified" only where it says certification).
 - Use the shared components in `src/components/` and the templates in `src/layouts/`.
 - Service pages: one content file in `src/data/services/` plus a two-line page in `src/pages/<slug>/index.astro`.
 - Photos as WebP in `public/images/` with width and height set.

@@ -64,7 +64,7 @@ export const thyroidTransformation: Service = {
     title: 'Look past a single lab number',
     paragraphs: [
       'A standard thyroid check often looks at one number, TSH. But **most low thyroid is autoimmune (Hashimoto’s)**, where the immune system attacks the thyroid, and TSH alone won’t show it. How well your body uses thyroid hormone also depends on your gut, blood sugar, iron, stress hormones and even your brain.',
-      'Dr. Olsen starts with a comprehensive consultation and exam, and may recommend additional testing, such as a complete thyroid panel with thyroid antibodies. With 30+ years in practice and extensive postgraduate training in functional medicine, **he treats why your thyroid is struggling, not just the number on your lab report.**',
+      'Dr. Olsen starts with a comprehensive consultation and exam, and may recommend additional testing, such as a complete thyroid panel with thyroid antibodies. With 30+ years in practice, extensive postgraduate training in functional medicine and a Mastering the Thyroid certificate, **he treats why your thyroid is struggling, not just the number on your lab report.**',
     ],
     image: {
       src: '/images/library/dr-olsen-consultation-desk.webp',
