@@ -254,6 +254,8 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
     .hl-grid .hl { background: none; box-shadow: none; border-radius: 0; border-top: 0; padding: 11px 0; border-bottom: 1px solid var(--line); }
     .hl-grid .hl .c-name { font-size: 15px; }
     .hl-grid .hl .c-meta { font-size: 13px; }
+    /* phones: four highlights; the full list below includes the rest */
+    .hl-grid .hl:nth-child(n+5) { display: none; }
     #credentials .cred-intro { margin-bottom: 18px; }
   }
 
