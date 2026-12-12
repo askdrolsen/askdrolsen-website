@@ -2,7 +2,7 @@ import type { Service } from './types';
 
 // Facts from the current askdrolsen.com Neurofeedback & Biofeedback page: surface sensors on the scalp
 // that only read brain waves (no current), feedback (the current page says a movie) when the brain produces the target
-// pattern, Dr. Olsen a certified neurofeedback technician, its condition list, "several studies show
+// pattern, Dr. Olsen a certified neurofeedback technician (the CV shows advanced training, so the page says "advanced training"), its condition list, "several studies show
 // neurofeedback can help with ADHD symptoms". Left out from the other site draft: "permanent" results,
 // "highly effective for ADHD", "20 to 40 sessions" (unconfirmed), and the brain-wave jargon.
 export const neurofeedback: Service = {
@@ -11,7 +11,7 @@ export const neurofeedback: Service = {
   meta: {
     title: 'Neurofeedback & Biofeedback in Lake Forest, CA | OC Integrative Health',
     description:
-      'Drug-free neurofeedback and biofeedback in Lake Forest, CA with Dr. Greg Olsen, D.C., certified in neurofeedback, for focus, anxiety, sleep and recovery after concussion.',
+      'Drug-free neurofeedback and biofeedback in Lake Forest, CA with Dr. Greg Olsen, D.C., who has advanced training in neurofeedback, for focus, anxiety, sleep and recovery after concussion.',
   },
   hero: {
     h1: 'Neurofeedback & Biofeedback in Lake Forest, CA',
@@ -38,7 +38,7 @@ export const neurofeedback: Service = {
     paragraphs: [
       'Neurofeedback is a gentle, drug-free way to help your brain work better, and many patients use it to feel calmer, focus more easily and sleep better. Much like exercise trains your body, neurofeedback **trains your brain to regulate itself**.',
       'Painless sensors on your scalp read your brain waves and show them on a screen. They only listen: no electrical current goes into your body. As you train, feedback such as a video or sound plays smoothly when your brain produces the target pattern and pauses when it drifts away. Your brain likes the reward, and over many sessions **it learns to settle into that pattern on its own**.',
-      'Biofeedback uses the same idea with your body’s signals, such as heart rate variability (HRV), breathing and muscle tension, to **help you shift out of stress**. Dr. Olsen is certified in neurofeedback and combines it with functional neurology, nutrition and chiropractic care.',
+      'Biofeedback uses the same idea with your body’s signals, such as heart rate variability (HRV), breathing and muscle tension, to **help you shift out of stress**. Dr. Olsen has advanced training in neurofeedback and combines it with functional neurology, nutrition and chiropractic care.',
     ],
     video: {
       youtubeId: 'k_kF7BRukbo',

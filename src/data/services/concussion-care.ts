@@ -61,7 +61,7 @@ export const concussionCare: Service = {
     title: 'Find out what the injury changed',
     paragraphs: [
       'A concussion is a brain injury, even if you never lost consciousness. Your brain is soft and moves inside your skull, so a hit or a sudden jolt can change how it works. **That change often doesn’t show on a scan, but it shows up in how your eyes move, how you balance and how you think.**',
-      'Dr. Olsen measures those things directly, and checks your neck too, because almost every concussion comes with a neck injury. With 30+ years in practice and extensive postgraduate training in functional neurology, **he knows how to help a brain that has been slow to recover.**',
+      'Dr. Olsen measures those things directly, and checks your neck too, because almost every concussion comes with a neck injury. With 30+ years in practice, extensive postgraduate training in functional neurology and recent coursework on traumatic brain injury, **he knows how to help a brain that has been slow to recover.**',
     ],
     image: {
       src: '/images/dr-olsen-head-treatment.webp',

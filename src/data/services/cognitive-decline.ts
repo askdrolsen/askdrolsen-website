@@ -75,13 +75,13 @@ export const cognitiveDecline: Service = {
   reviewsTitle: 'Patients and families who found answers.',
   reviews: [
     {
-      quote: 'I saw Dr. Olsen for 6 sessions of CFR (Cranial Facial Release). It was quite an amazing transformation. My memory for facts increased (Semantic memory). My energy increased overall.',
-      name: 'Thomas M.',
+      quote: 'I believe this is the great environment for my dad to make meaningful connections and improvements in his health and body. Thank you for your dedication and passion in enhancing people’s lives. I’ve already witnessed progress in my dad since he started coming here.',
+      name: 'Simone P.',
       source: 'Google review',
     },
     {
-      quote: 'I believe this is the great environment for my dad to make meaningful connections and improvements in his health and body. Thank you for your dedication and passion in enhancing people’s lives. I’ve already witnessed progress in my dad since he started coming here.',
-      name: 'Simone P.',
+      quote: 'I saw Dr. Olsen for 6 sessions of CFR (Cranial Facial Release). It was quite an amazing transformation. My memory for facts increased (Semantic memory). My energy increased overall.',
+      name: 'Thomas M.',
       source: 'Google review',
     },
     {

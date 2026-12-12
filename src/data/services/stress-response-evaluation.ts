@@ -35,7 +35,7 @@ export const stressResponseEvaluation: Service = {
     title: 'What is a Stress Response Evaluation?',
     paragraphs: [
       'The Stress Response Evaluation shows **how your nervous system handles stress and how well it recovers**, so your care plan can target exactly where you’re getting stuck. Ideally, your system ramps up to meet a stress, then settles back down so you can rest.',
-      'Think about what should happen to your heart rate, breathing and muscle tension if a fire alarm went off, and then as you lie down for a nap. For many people it doesn’t work that smoothly. Years of stress can leave the nervous system **stuck in “fight or flight,”** or stuck in a low, under-responsive state.',
+      'Think about what should happen to your heart rate, breathing and muscle tension if a fire alarm went off, and then as you lie down for a nap. For many people it doesn’t work that smoothly. Years of stress can leave the nervous system **stuck in “fight or flight,”** or stuck in a low, under-responsive state. Dr. Olsen is certified by Sanesco Labs in assessing and correcting neuro-endocrine (stress hormone) imbalances.',
     ],
     video: {
       youtubeId: 'yfNNUbFUQAA',

@@ -40,7 +40,7 @@ export const pemf: Service = {
     paragraphs: [
       'PEMF therapy is a relaxing, drug-free way to **support your body’s natural healing**, and many patients use it to help with pain, fatigue and recovery after injury or surgery. Gentle magnetic pulses pass through your clothes and deep into muscles, joints and bone while you sit or lie back.',
       'Every cell in your body runs on tiny electrical charges. Injury, inflammation, stress and illness can wear them down. PEMF is designed to support that natural charge, along with circulation and the body’s repair processes, **so your cells have what they need to heal**.',
-      'At OC Integrative Health, we use the Pulse XL Pro system, with a full-body table, a reclining chair, and pads and paddles to focus on one area. Dr. Olsen combines it with chiropractic care, nutrition and other therapies, **so your body gets support from every side**.',
+      'At OC Integrative Health, we use the Pulse XL Pro system, with a full-body table, a reclining chair, and pads and paddles to focus on one area. Dr. Olsen has completed Pulse Centers’ Level 1 PEMF certified training and combines it with chiropractic care, nutrition and other therapies, **so your body gets support from every side**.',
     ],
     image: {
       src: '/images/pemf-therapy-room.webp',

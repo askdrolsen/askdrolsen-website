@@ -1,3 +1,4 @@
+import { credentialSchema } from './credentials';
 // Practice facts used across the site. Change them here once.
 export const site = {
   name: 'OC Integrative Health',
@@ -82,10 +83,16 @@ export const siteSchema = [
     honorificPrefix: 'Dr.',
     honorificSuffix: 'D.C.',
     jobTitle: 'Doctor of Chiropractic',
-    image: `${ORIGIN}/images/dr-olsen-portrait.webp`,
+    image: `${ORIGIN}/images/dr-greg-olsen-portrait-white-coat.webp`,
     url: `${ORIGIN}/dr-greg-olsen/`,
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'Los Angeles College of Chiropractic' },
-    knowsAbout: ['Functional Medicine', 'Functional Neurology', 'Chiropractic', 'Applied Kinesiology', 'Integrative Medicine'],
+    hasCredential: [
+      { '@type': 'EducationalOccupationalCredential', name: 'Doctor of Chiropractic', credentialCategory: 'degree', recognizedBy: { '@type': 'CollegeOrUniversity', name: 'Los Angeles College of Chiropractic' } },
+      ...credentialSchema,
+    ],
+    award: ['American Chiropractic Association Outstanding Senior Award (1994)', 'Delta Sigma Honorary Scholastic Society of the Healing Arts (1994)', 'Sigma Chi Psi National Professional Honorary Society (1991)'],
+    memberOf: [{ '@type': 'Organization', name: 'California Chiropractic Association' }],
+    knowsAbout: ['Functional Medicine', 'Functional Neurology', 'Chiropractic', 'Applied Kinesiology', 'Integrative Medicine', 'Brain Health', 'Cranial Facial Release', 'Neurofeedback'],
     worksFor: { '@id': ids.practice },
     address: { '@type': 'PostalAddress', addressLocality: site.address.city, addressRegion: site.address.region, addressCountry: 'US' },
   },

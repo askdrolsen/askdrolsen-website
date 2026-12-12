@@ -1,0 +1,188 @@
+---
+// Meet Dr. Greg Olsen. Story from the current askdrolsen.com bio (family of electricians, physical therapy
+// then a chiropractic office, "an electrical engineer for the body", Dr. George Goodheart, graduated April
+// 1994); credentials from his CV (src/data/credentials.ts, docs/dr-olsen-credentials.md).
+import Base from '../../layouts/Base.astro';
+import RatingBadge from '../../components/RatingBadge.astro';
+import Reviews from '../../components/Reviews.astro';
+import OfferBand from '../../components/OfferBand.astro';
+import Faq from '../../components/Faq.astro';
+import ContactSection from '../../components/ContactSection.astro';
+import { site, ids } from '../../data/site';
+import { faqSchema, breadcrumbSchema } from '../../data/schema';
+import { credentialGroups, education, honors, memberships } from '../../data/credentials';
+
+const reviews = [
+  { quote: 'Best doctor I’ve ever met in my life. I’ve been to so many different doctors, chiropractors, massage therapists, physical therapists, and Dr.Olsen is without question, on a whole other level as far as being able to identify and correct the problems with the body.', name: 'Jason D.', source: 'Google review' },
+  { quote: 'I have to give it to Dr. Olsen. He really really cares and listens. He doesn’t miss a beat. He listens to every small detail.... He doesn’t leave any stone unturned', name: 'Shivanayaki S.', source: 'Google review' },
+  { quote: 'Dr. Olsen is the only doctor I have seen who has understood things about the body that other physicians don’t have a clue about.', name: 'Doug C.', source: 'Google review' },
+];
+
+const faqs = [
+  { q: 'Is Dr. Olsen a medical doctor?', a: 'No. Dr. Olsen is a Doctor of Chiropractic (D.C.), with extensive postgraduate training in functional neurology, functional medicine and applied kinesiology. He works alongside your medical doctors, and many patients keep seeing them.' },
+  { q: 'How long has Dr. Olsen been in practice?', a: 'Since 1994, when he graduated cum laude from the Los Angeles College of Chiropractic. He has served patients in Lake Forest and across Orange County ever since.' },
+  { q: 'What kinds of cases does he see?', html: 'Mostly complex, long-standing problems that other care hasn’t solved: <a href="/chronic-pain/">chronic pain</a>, <a href="/vertigo-dizziness/">dizziness</a>, <a href="/concussion-care/">concussion</a>, <a href="/peripheral-neuropathy/">neuropathy</a>, <a href="/thyroid-transformation/">thyroid problems</a> and <a href="/cognitive-decline/">memory loss</a>, as well as back and neck pain.', a: 'Mostly complex, long-standing problems that other care hasn’t solved: chronic pain, dizziness, concussion, neuropathy, thyroid problems and memory loss, as well as back and neck pain.' },
+  { q: 'Does he still take new patients?', a: 'Yes. New patients start with the $99 New Patient Consultation & Exam, a comprehensive first visit with Dr. Olsen himself.' },
+];
+
+const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Greg Olsen', '/dr-greg-olsen/']])];
+---
+<Base
+  title="Meet Dr. Greg Olsen, D.C. | Lake Forest, CA | OC Integrative Health"
+  description="Dr. Greg Olsen, D.C.: chiropractor in Lake Forest, CA since 1994, with postgraduate training in functional neurology and functional medicine and Amen Clinics brain health certification."
+  pageType="ProfilePage"
+  webPage={{ mainEntity: { '@id': ids.doctor } }}
+  ogImage="/images/dr-greg-olsen-portrait-white-coat.webp"
+  graph={graph}
+>
+  <section class="hero bg-sky">
+    <div class="wrap wrap--wide hero-grid">
+      <div class="hero-text">
+        <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · About · Meet Dr. Greg Olsen</nav>
+        <h1 class="h1">Meet Dr. Greg Olsen, D.C.</h1>
+        <p class="lede">For more than 30 years, Dr. Olsen has been the doctor people in Orange County see <strong>when other care hasn’t found the answer</strong>. He brings chiropractic, functional neurology and functional medicine together to find what’s really keeping you from getting better.</p>
+        <div class="hero-btns">
+          <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+        <RatingBadge />
+        <dl class="stats">
+          <div><dt>Since 1994</dt><dd>Lake Forest, CA</dd></div>
+          <div><dt>Cum laude</dt><dd>Los Angeles College of Chiropractic</dd></div>
+          <div><dt>Amen Clinics</dt><dd>Brain health certified</dd></div>
+        </dl>
+      </div>
+      <figure class="portrait">
+        <img src="/images/dr-greg-olsen-portrait-white-coat.webp" alt="Dr. Greg Olsen, D.C., in a white coat with a stethoscope" width="804" height="1000" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="section bg-white">
+    <div class="wrap two-col story">
+      <div>
+        <p class="eyebrow">His story</p>
+        <h2 class="h2">An electrical engineer for the body</h2>
+        <p class="body-2">Dr. Olsen grew up in a family of electricians: his grandfather, father, brother and cousin. He learned early how circuits work, and how everything depends on the connections.</p>
+        <p class="body-2">He started college headed for physical therapy, working in a physical therapy office and then a chiropractic office. Watching that chiropractor evaluate patients, and seeing how much better they felt, made him choose chiropractic.</p>
+        <p class="body-2">In chiropractic college he trained in applied kinesiology and other techniques, and realized he was becoming <strong>an “electrical engineer” for the body</strong>: finding where the body’s signals break down and reconnecting them. He graduated cum laude from the Los Angeles College of Chiropractic in April 1994.</p>
+        <p class="body-2">Mentors like Dr. George Goodheart, the founder of applied kinesiology, taught him not just how to treat, but how to think about what the body needs to heal. That drive to keep learning is why his training now spans functional neurology, functional medicine, lab testing and brain health.</p>
+      </div>
+      <figure class="story-quote">
+        <blockquote>“I know that I was truly led to this life path and thank God every day for the joy and privilege of being able to help people.”</blockquote>
+        <figcaption>Dr. Greg Olsen</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section bg-alt" id="credentials">
+    <div class="wrap">
+      <div class="cred-intro">
+        <p class="eyebrow">Training and certifications</p>
+        <h2 class="h2">Always learning, for the cases others couldn’t solve</h2>
+        <p class="body-2">Dr. Olsen keeps training every year, so he can find answers when standard care hasn’t. His care also draws on the Bredesen Protocol and his training with Dr. Datis Kharrazian.</p>
+      </div>
+      <div class="cred-grid">
+        {credentialGroups.map((g) => (
+          <div class="cred-card">
+            <h3>{g.title}</h3>
+            <ul>
+              {g.items.map((c) => (
+                <li>
+                  <span class="c-name">{c.href ? <a href={c.href}>{c.name}</a> : c.name}</span>
+                  {(c.org || c.year) && <span class="c-meta">{[c.org, c.year].filter(Boolean).join(' · ')}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white">
+    <div class="wrap">
+      <div class="cred-intro">
+        <p class="eyebrow">Education and honors</p>
+        <h2 class="h2">Recognized from the start</h2>
+      </div>
+      <div class="cred-grid cred-grid--plain">
+        {[['Education', education], ['Honors', honors], ['Memberships', memberships]].map(([title, list]) => (
+          <div class="cred-card">
+            <h3>{title as string}</h3>
+            <ul>
+              {(list as typeof education).map((c) => (
+                <li>
+                  <span class="c-name">{c.name}</span>
+                  {(c.org || c.year) && <span class="c-meta">{[c.org, c.year].filter(Boolean).join(' · ')}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p class="ce-note">Recent continuing education includes clinical neuroscience, neurological examination, traumatic brain injury and brain MRI, chronic pain, myofascial pain, methylation and botanical support for cognitive health.</p>
+    </div>
+  </section>
+
+  <Reviews reviews={reviews} title="Patients on Dr. Olsen." bg="bg-sky" />
+
+  <OfferBand quote={{ quote: 'His diagnostic skills are exceptional. He will determine what is wrong and make a plan to help you.', name: 'hkymom46', source: 'Google review' }} />
+
+  <Faq title="Questions about Dr. Olsen" items={faqs} />
+
+  <ContactSection />
+</Base>
+
+<style>
+  .hero-grid {
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; align-items: center;
+    padding-block: clamp(40px, 6vw, 72px) clamp(48px, 6vw, 80px);
+  }
+  .hero-text { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .hero .lede { max-width: 600px; }
+  .hero .lede strong { color: var(--ink-strong); font-weight: 600; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 16px 32px; margin: 18px 0 0; padding-top: 22px; border-top: 1px solid var(--sky-300); font-size: 15px; color: var(--ink-3); }
+  .stats div { display: flex; flex-direction: column; gap: 2px; }
+  .stats dt { font-family: var(--font-serif); font-weight: 500; font-size: 20px; color: var(--navy-900); }
+  .stats dd { margin: 0; }
+  .portrait { margin: 0; justify-self: center; max-width: 360px; width: 100%; }
+  .portrait img { display: block; width: 100%; height: auto; border-radius: var(--radius-photo); box-shadow: var(--shadow-review); }
+  @media (min-width: 952px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr) 360px; gap: clamp(56px, 7vw, 120px); }
+    .portrait { justify-self: end; }
+  }
+  /* below desktop the portrait leads, small, so the face shows on the first screen */
+  @media (max-width: 951px) { .portrait { order: -1; max-width: 200px; } .hero-grid { gap: 28px; } }
+
+  .story { align-items: center; }
+  .story .body-2 + .body-2 { margin-top: var(--space-gap-sm); }
+  .story-quote { margin: 0; justify-self: center; max-width: 440px; padding: clamp(28px, 4vw, 40px); background: var(--sky-50); border-left: 4px solid var(--teal-700); border-radius: var(--radius-card); }
+  .story-quote blockquote { margin: 0 0 16px; font-family: var(--font-serif); font-style: italic; font-size: clamp(21px, 2vw, 26px); line-height: 1.45; color: var(--navy-900); }
+  .story-quote figcaption { font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: var(--teal-700); }
+
+  .cred-intro { max-width: var(--prose-max); margin-bottom: clamp(28px, 4vw, 44px); }
+  .cred-intro .h2 { margin-bottom: 14px; }
+  .cred-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+  /* four groups: two by two on desktop, so none is left alone on a row */
+  @media (min-width: 880px) { .cred-grid:not(.cred-grid--plain) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .cred-card { background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); padding: 26px 26px 18px; }
+  .cred-grid--plain .cred-card { box-shadow: none; border: 1px solid var(--line); }
+  .cred-card h3 { font-family: var(--font-serif); font-weight: 500; font-size: 21px; line-height: 1.3; color: var(--navy-900); margin-bottom: 10px; }
+  .cred-card ul { margin: 0; padding: 0; list-style: none; }
+  .cred-card li { padding: 12px 0; border-top: 1px solid var(--line-soft); display: grid; gap: 3px; }
+  .cred-card li:first-child { border-top: 0; }
+  .c-name { font-size: 16px; line-height: 1.45; color: var(--ink-2); font-weight: 600; }
+  .c-name a { color: var(--blue-700); }
+  .c-meta { font-size: 14px; line-height: 1.45; color: var(--ink-muted); }
+  .ce-note { margin-top: 28px; max-width: var(--prose-max); font-size: 16px; color: var(--ink-3); }
+
+  @media (max-width: 600px) {
+    .hero-btns .btn { width: 100%; }
+    .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; font-size: 13px; line-height: 1.35; }
+    .stats dt { font-size: 17px; }
+  }
+</style>
