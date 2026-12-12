@@ -21,7 +21,7 @@ export const vertigoDizziness: Service = {
   },
   hero: {
     h1: 'Vertigo & Dizziness Treatment in Lake Forest, CA',
-    hook: 'Dizzy, spinning or unsteady, and told your tests are normal? Dr. Olsen is an expert at finding which part of your balance system isn’t working, and retraining it.',
+    hook: 'Dizzy, spinning or unsteady, and tired of waiting for the next spell? Dr. Olsen measures how your balance system actually works, then retrains the part that’s off.',
     lede: 'Functional neurology for dizziness other care hasn’t explained.',
     // Share image only (the hero shows Maria B.'s review).
     image: {
