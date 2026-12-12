@@ -114,6 +114,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-12 · Vertigo: photo of a patient taking the RightEye test.** Owner asked for a photo of eye tracking with a patient. The Google profile export has one (a patient at the RightEye station, seen from behind, face not visible); it replaces the empty station in "How we help". Only a 538 × 602 copy exists; a larger original, or a photo with Dr. Olsen running the test, would be better.
+
 **2026-12-12 · Hero hooks: repeated phrases removed.** Owner asked whether heroes need different phrasing. The question-then-answer shape stays everywhere; repeated phrases go. Vertigo & Dizziness: "Dizzy, spinning or unsteady, and tired of waiting for the next spell? Dr. Olsen measures how your balance system actually works, then retrains the part that's off." (it repeated "told your tests are normal" and Chronic Pain's "is an expert at finding"). Laser: "Sore joints or an injury that's slow to heal, even after other treatments?" ("pain that keeps coming back" is Chiropractic's). Rule added to `DESIGN.md` section 1.
 
 **2026-12-12 · Empathy headings written per page.** Owner: "You don't have to…" repeated on every page read like a template. Vertigo & Dizziness is now "When the world won't hold still"; Chronic Pain is "Tired of planning your day around pain?" (its checklist item "You plan your day around your pain" became "You cancel plans when your pain flares" to avoid repeating it). Pelvic Floor keeps the owner's "You don't have to suffer with leakage anymore". Later Conditions pages get their own.

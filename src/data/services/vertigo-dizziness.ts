@@ -63,10 +63,11 @@ export const vertigoDizziness: Service = {
       'Dr. Olsen measures how your balance system actually works, with RightEye eye tracking, electronic balance testing and a hands-on neurological exam, then retrains the part that isn’t working. With 30+ years in practice and extensive postgraduate training in functional neurology, **he is used to the dizziness other care couldn’t explain.**',
     ],
     image: {
-      src: '/images/righteye-eye-tracking-station.webp',
-      alt: 'The RightEye eye-tracking station used to test eye movements and balance at OC Integrative Health',
-      width: 1200,
-      height: 900,
+      src: '/images/righteye-patient-test.webp',
+      alt: 'A patient taking the RightEye eye-tracking test at OC Integrative Health in Lake Forest, CA',
+      width: 538,
+      height: 602,
+      ratio: '538 / 602', // uncropped portrait
     },
   },
   reviewsTitle: 'Patients who finally got answers.',
