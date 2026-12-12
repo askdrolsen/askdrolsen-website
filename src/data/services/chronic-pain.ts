@@ -81,6 +81,7 @@ export const chronicPain: Service = {
     areas: [
       {
         title: 'Structural patterns',
+        body: 'Muscles, joints, discs and the foundation your body stands on. When one is out of balance, it pulls on everything else.',
         parts: [
           { title: 'Muscles and fascia (myofascial pain)', body: 'Tight bands and trigger points that send pain to other places.', tools: [{ label: 'Myofascial release' }, { label: 'Laser', href: '/laser-therapy/' }, { label: 'Shockwave', href: '/shockwave-therapy/' }] },
           { title: 'Your foundation', body: 'Feet, hips and pelvis out of balance pull everything above them out of line.', tools: [{ label: 'Chiropractic care', href: '/chiropractor/' }, { label: 'Applied kinesiology muscle testing' }, { label: 'Orthotics' }] },

@@ -114,6 +114,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-12 · Chronic Pain: "Structural patterns" opens like the other areas.** Owner: the tinted boxes made it chaotic. It now starts with the same plain white row as the other five (title and one line: "Muscles, joints, discs and the foundation your body stands on…"), and all three parts sit behind "See all 3: Muscles and fascia · Your foundation · Discs and joints", shown as plain indented items, no tinted boxes or bigger heading.
+
 **2026-12-12 · Chronic Pain checklist: everyday moments.** Owner questioned the checklist; it repeated the hook and paragraph above it. Rewritten as vivid moments, as on Pelvic Floor: plan your day around pain, can't get comfortable to sleep, stopped doing things you love, hold back from playing with kids or grandkids, told surgery is next, pills take the edge off but the pain is always waiting. Rule for later Conditions pages: checklist items are moments people recognize, not facts about the condition.
 
 **2026-12-12 · Conditions pages: benefits right above the $99 offer.** Owner: the $99 band should come right after "Get back to living, not managing pain". On Conditions pages the benefits section now follows "How it works" and leads straight into the offer. Order: struggle, how we help, reviews, six areas, types of pain, how it works, get back to living, $99, FAQ.
