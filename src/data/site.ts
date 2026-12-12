@@ -83,7 +83,7 @@ export const siteSchema = [
     honorificPrefix: 'Dr.',
     honorificSuffix: 'D.C.',
     jobTitle: 'Doctor of Chiropractic',
-    image: `${ORIGIN}/images/dr-greg-olsen-portrait-white-coat.webp`,
+    image: `${ORIGIN}/images/dr-greg-olsen-portrait-office.webp`,
     url: `${ORIGIN}/dr-greg-olsen/`,
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'Los Angeles College of Chiropractic' },
     hasCredential: [
