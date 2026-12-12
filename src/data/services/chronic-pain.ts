@@ -47,12 +47,12 @@ export const chronicPain: Service = {
     title: 'You don’t have to keep living with pain',
     intro: 'When pain lasts for months or years, it wears you down. **It can leave you exhausted, frustrated and feeling dismissed.** You may have been told it’s just age, handed another prescription, or sent from specialist to specialist. Does any of this sound familiar?',
     items: [
-      'Your pain has lasted more than three months',
-      'You’ve tried physical therapy, medication, injections or other chiropractors',
-      'It eases for a while, then always comes back',
-      'Your scans don’t explain how much it hurts',
+      'You plan your day around your pain',
+      'You can’t get comfortable enough to sleep',
+      'You’ve stopped doing things you love',
+      'You hold back from playing with your kids or grandkids',
       'You’ve been told surgery is the next step',
-      'Pain is taking away things you love',
+      'Pills take the edge off, but the pain is always waiting',
     ],
   },
   about: {

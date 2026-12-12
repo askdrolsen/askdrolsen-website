@@ -114,6 +114,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Content
 
+**2026-12-12 · Chronic Pain checklist: everyday moments.** Owner questioned the checklist; it repeated the hook and paragraph above it. Rewritten as vivid moments, as on Pelvic Floor: plan your day around pain, can't get comfortable to sleep, stopped doing things you love, hold back from playing with kids or grandkids, told surgery is next, pills take the edge off but the pain is always waiting. Rule for later Conditions pages: checklist items are moments people recognize, not facts about the condition.
+
 **2026-12-12 · Conditions pages: benefits right above the $99 offer.** Owner: the $99 band should come right after "Get back to living, not managing pain". On Conditions pages the benefits section now follows "How it works" and leads straight into the offer. Order: struggle, how we help, reviews, six areas, types of pain, how it works, get back to living, $99, FAQ.
 
 **2026-12-12 · Chronic Pain trimmed; it is now the Conditions template.** Owner agreed to trim repetition. "How we help" is two short paragraphs (whole body as one system; why Dr. Olsen, pointing to the six areas); the nervous system and testing paragraph is gone (the circle covers it). Removed: the "Managing the pain vs. treating the cause" comparison, the "Hard cases" conditions group (it repeated the checklist), and the eight "Treatments for chronic pain" cards (the circle already links every treatment; `related` is now optional, and condition markup takes its treatments from the circle). Order: struggle, how we help, reviews, six areas, benefits, types of pain, steps, $99, FAQ.
