@@ -63,7 +63,7 @@ export const peripheralNeuropathy: Service = {
     title: 'Find out why your nerves are misfiring',
     paragraphs: [
       'Neuropathy is a symptom, not just a diagnosis. **Your nerves misfire for a reason**: blood sugar swings, low B12 or other nutrients, poor circulation, inflammation, toxins, a pinched nerve, or a thyroid that’s off. Find the reason, and your nerves have a chance to heal.',
-      'Dr. Olsen looks for every reason at once, with a neurological exam and lab testing, then treats them together. With 30+ years in practice and extensive postgraduate training in functional neurology and functional medicine, **he doesn’t accept “learn to live with it” as the answer.**',
+      'Dr. Olsen considers all the different causes in his evaluation and treatment, with a neurological exam and lab testing. With 30+ years in practice and extensive postgraduate training in functional neurology and functional medicine, **he doesn’t accept “learn to live with it” as the answer.**',
     ],
     image: {
       src: '/images/light-therapy-legs-session.webp',
