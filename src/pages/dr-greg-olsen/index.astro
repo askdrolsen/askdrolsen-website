@@ -86,9 +86,12 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
         <div>
           <p class="eyebrow">His work</p>
           <h2 class="h2" id="work-title">Thirty years of finding what others missed</h2>
-          <p class="body-2">Most of Dr. Olsen’s patients come to him after years of specialists, treatments that didn’t last and tests that came back “normal.” <strong>His job, as he sees it, is to find out why you still aren’t well, and then fix it.</strong></p>
-          <p class="body-2">He grew up in a family of electricians and started college headed for physical therapy. Working in a chiropractic office, he watched a doctor find problems others had missed, and chose chiropractic. He trained under mentors like Dr. George Goodheart, the founder of applied kinesiology, graduated cum laude from the Los Angeles College of Chiropractic in 1994, and has practiced in Lake Forest ever since.</p>
-          <p class="body-2">Since then he has added functional neurology, functional medicine, lab testing and brain health to his chiropractic expertise, allowing him to <strong>look at your spine, nerves, hormones, gut and brain together</strong>, instead of each specialist seeing one piece.</p>
+          <p class="body-2">Most of Dr. Olsen’s patients come to him after years of specialists, treatments that didn’t last and tests that came back “normal.” <strong>He doesn’t stop at “normal.” He finds out why you’re still not well, and treats the cause.</strong></p>
+          <div class="work-rest" id="work-rest">
+            <p class="body-2">He grew up in a family of electricians and started college headed for physical therapy. Working in a chiropractic office, he watched a doctor find problems others had missed, and chose chiropractic. He trained under mentors like Dr. George Goodheart, the founder of applied kinesiology, graduated cum laude from the Los Angeles College of Chiropractic in 1994, and has practiced in Lake Forest ever since.</p>
+            <p class="body-2">Since then he has added functional neurology, functional medicine, lab testing and brain health to his chiropractic expertise, allowing him to <strong>look at your spine, nerves, hormones, gut and brain together</strong>, instead of each specialist seeing one piece.</p>
+          </div>
+          <button type="button" class="work-toggle link-caps" aria-expanded="false" aria-controls="work-rest">Read more</button>
         </div>
         <img class="work-img" src="/images/dr-olsen-treating-patient.webp" alt="Dr. Greg Olsen smiling as he treats a patient's neck at OC Integrative Health" width="600" height="400" loading="lazy" />
       </div>
@@ -168,6 +171,16 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
   <Faq title="Questions about Dr. Olsen" items={faqs} />
 
   <ContactSection />
+  <script>
+    // Phones: the bio shows its first paragraph, the rest behind "Read more" (still in the page text).
+    const btn = document.querySelector<HTMLButtonElement>('.work-toggle');
+    const rest = document.getElementById('work-rest');
+    btn?.addEventListener('click', () => {
+      const open = rest?.classList.toggle('is-open') ?? false;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'Show less' : 'Read more';
+    });
+  </script>
 </Base>
 
 <style>
@@ -213,6 +226,12 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
   .work-grid h4 { font-family: var(--font-serif); font-weight: 500; font-size: 20px; line-height: 1.3; color: var(--navy-900); margin-bottom: 8px; }
   .work-grid p { font-size: 16px; line-height: 1.6; color: var(--ink-3); }
   .work-more { margin-top: 24px; }
+  .work-rest .body-2 { margin-top: var(--space-gap-sm); }
+  .work-toggle { display: none; margin-top: 14px; padding: 0; border: 0; background: none; cursor: pointer; }
+  @media (max-width: 879px) {
+    .work-rest:not(.is-open) { display: none; }
+    .work-toggle { display: inline-block; }
+  }
 
   .cred-intro { max-width: var(--prose-max); margin-bottom: clamp(28px, 4vw, 44px); }
   .cred-intro .h2 { margin-bottom: 14px; }
