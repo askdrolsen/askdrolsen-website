@@ -1,7 +1,7 @@
 ---
 // Meet Dr. Greg Olsen. Story from the current askdrolsen.com bio (family of electricians, physical therapy
 // then a chiropractic office, "an electrical engineer for the body", Dr. George Goodheart, graduated April
-// 1994) and its first-person opening ("what would you change…", kept as "A note from Dr. Olsen");
+// 1994) and its first-person opening ("what would you change…", kept as a short pull quote);
 // credentials from his CV (src/data/credentials.ts, docs/dr-olsen-credentials.md).
 import Base from '../../layouts/Base.astro';
 import RatingBadge from '../../components/RatingBadge.astro';
@@ -68,22 +68,19 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
 
   <section class="section bg-white">
     <div class="wrap story">
-      <aside class="note-card" aria-labelledby="note-title">
-        <p class="eyebrow" id="note-title">A note from Dr. Olsen</p>
-        <p class="note-lead">My name is Dr. Greg Olsen, and I’m here to help you.</p>
-        <p>Let me ask you a question: <strong>what would you change about your health or your life if you could?</strong></p>
-        <p>If you’re living with chronic pain, fibromyalgia, neuropathy, vertigo, back or neck pain, headaches or thyroid problems, I believe we can help.</p>
-        <p>In my experience, problems like these usually come back to three things: toxins and poor nutrition, hormones thrown off by stress, and injuries that have affected the nervous system. That’s where we focus, so you can finally get better.</p>
-        <p>I know that I was truly led to this life path, and I’m grateful every day for the privilege of helping people. My purpose is to help as many people as possible, so I hope you’re next.</p>
-        <p class="note-sign">Dr. Greg Olsen</p>
-      </aside>
+      <figure class="note">
+        <blockquote>
+          <p>“Let me ask you a question: what would you change about your health or your life if you could?</p>
+          <p>My purpose is to help as many people as possible, so I hope you’re next.”</p>
+        </blockquote>
+        <figcaption>Dr. Greg Olsen</figcaption>
+      </figure>
       <div class="story-text">
         <p class="eyebrow">His story</p>
-        <h2 class="h2">An electrical engineer for the body</h2>
-        <p class="body-2">Dr. Olsen grew up in a family of electricians: his grandfather, father, brother and cousin. He learned early how circuits work, and how everything depends on the connections.</p>
-        <p class="body-2">He started college headed for physical therapy, working in a physical therapy office and then a chiropractic office. Watching that chiropractor evaluate patients, and seeing how much better they felt, made him choose chiropractic.</p>
-        <p class="body-2">In chiropractic college he trained in applied kinesiology and other techniques, and realized he was becoming <strong>an “electrical engineer” for the body</strong>: finding where the body’s signals break down and reconnecting them. He graduated cum laude from the Los Angeles College of Chiropractic in April 1994.</p>
-        <p class="body-2">Mentors like Dr. George Goodheart, the founder of applied kinesiology, taught him not just how to treat, but how to think about what the body needs to heal. That drive to keep learning is why his training now spans functional neurology, functional medicine, lab testing and brain health.</p>
+        <h2 class="h2">Why he looks past the spot that hurts</h2>
+        <p class="body-2">Dr. Olsen started college headed for physical therapy, working in a physical therapy office and then a chiropractic office. Watching that chiropractor find what was really wrong, and seeing how much better patients felt, made him choose chiropractic.</p>
+        <p class="body-2">In chiropractic college he trained in applied kinesiology with mentors like Dr. George Goodheart, its founder, who taught him <strong>not just how to treat, but how to think about what the body needs to heal</strong>. He graduated cum laude from the Los Angeles College of Chiropractic in 1994.</p>
+        <p class="body-2">That habit of asking why has kept him learning for more than 30 years, into functional neurology, functional medicine, lab testing and brain health, so he can help the patients other care hasn’t.</p>
       </div>
     </div>
   </section>
@@ -162,13 +159,11 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Meet Dr. Gr
   .story { display: grid; gap: clamp(48px, 6vw, 72px); justify-items: center; }
   .story-text { width: 100%; max-width: 720px; }
   .story .body-2 + .body-2 { margin-top: var(--space-gap-sm); }
-  .note-card { width: 100%; max-width: 720px; padding: clamp(28px, 4vw, 40px); background: var(--sky-50); border-left: 4px solid var(--teal-700); border-radius: var(--radius-card); }
-  .note-card .eyebrow { margin-bottom: 14px; }
-  .note-card p:not(.eyebrow) { font-size: 16.5px; line-height: 1.65; color: var(--ink-2); }
-  .note-card p + p { margin-top: 12px; }
-  .note-card .note-lead { font-family: var(--font-serif); font-size: clamp(21px, 2vw, 24px) !important; line-height: 1.4 !important; color: var(--navy-900) !important; }
-  .note-card strong { color: var(--navy-900); }
-  .note-card .note-sign { margin-top: 18px; font-family: var(--font-serif); font-style: italic; font-size: 20px !important; color: var(--teal-700) !important; }
+  /* A short pull quote in his own words, then the story (owner: the boxed note was too big) */
+  .note { margin: 0; width: 100%; max-width: 760px; text-align: center; }
+  .note blockquote { margin: 0; font-family: var(--font-serif); font-style: italic; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.4; color: var(--navy-900); text-wrap: balance; }
+  .note blockquote p + p { margin-top: 10px; }
+  .note figcaption { margin-top: 18px; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: var(--teal-700); }
 
   .cred-intro { max-width: var(--prose-max); margin-bottom: clamp(28px, 4vw, 44px); }
   .cred-intro .h2 { margin-bottom: 14px; }
