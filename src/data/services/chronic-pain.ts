@@ -21,7 +21,7 @@ export const chronicPain: Service = {
   },
   hero: {
     h1: 'Chronic Pain Treatment in Lake Forest, CA',
-    hook: 'Pain that’s lasted months or years, and nothing has fixed it? Dr. Olsen looks at your whole body to find why it won’t go away, then treats the cause, not just the pain.',
+    hook: 'Pain that’s lasted months or years, and nothing has fixed it? Dr. Olsen is an expert at finding why your pain won’t go away, and treating the cause, not just the pain.',
     lede: 'A whole-body approach to pain that other care hasn’t fixed.',
     // Share image only (the hero shows Ty L.'s review).
     image: {
