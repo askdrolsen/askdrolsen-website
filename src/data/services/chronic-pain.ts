@@ -44,10 +44,10 @@ export const chronicPain: Service = {
     },
   },
   signs: {
-    title: 'You don’t have to keep living with pain',
+    title: 'Tired of planning your day around pain?',
     intro: 'When pain lasts for months or years, it wears you down. **It can leave you exhausted, frustrated and feeling dismissed.** You may have been told it’s just age, handed another prescription, or sent from specialist to specialist. Does any of this sound familiar?',
     items: [
-      'You plan your day around your pain',
+      'You cancel plans when your pain flares',
       'You can’t get comfortable enough to sleep',
       'You’ve stopped doing things you love',
       'You hold back from playing with your kids or grandkids',

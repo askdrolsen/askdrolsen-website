@@ -44,7 +44,7 @@ export const vertigoDizziness: Service = {
     },
   },
   signs: {
-    title: 'You don’t have to live off balance',
+    title: 'When the world won’t hold still',
     intro: 'Dizziness is hard to explain and easy to dismiss. **It can leave you anxious, unsteady and afraid of the next spell.** You may have been told your tests are normal, that it’s just age, or to learn to live with it. Does any of this sound familiar?',
     items: [
       'You reach for the wall or a railing just to feel steady',
