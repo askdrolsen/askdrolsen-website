@@ -96,8 +96,8 @@ export const concussionCare: Service = {
     areas: [
       {
         title: 'Nervous system',
-        body: 'The injury can leave parts of your brain under-performing: the cranial nerves that steer your eyes, your brain’s balance center, and the areas behind focus, memory and mood. Pinpointing which ones guides the whole plan.',
-        tools: [{ label: 'Functional neurology', href: '/functional-neurology/' }, { label: 'Brain-based therapy', href: '/brain-based-therapy/' }, { label: 'Transcranial laser', href: '/laser-therapy/' }, { label: 'PEMF', href: '/pemf/' }, { label: 'Neurofeedback', href: '/neurofeedback-biofeedback/' }],
+        body: 'The injury can leave parts of your brain under-performing, from the cranial nerves that steer your eyes to balance, focus, memory and mood.',
+        tools: [{ label: 'Functional neurology', href: '/functional-neurology/' }, { label: 'Brain-based therapy', href: '/brain-based-therapy/' }, { label: 'Transcranial laser', href: '/laser-therapy/' }, { label: 'Neurofeedback', href: '/neurofeedback-biofeedback/' }],
       },
       { title: 'Structural patterns', body: 'A hit hard enough to cause a concussion almost always strains the neck, and the head and face can be knocked out of line too.', tools: [{ label: 'Chiropractic care', href: '/chiropractor/' }, { label: 'Cranial Facial Release', href: '/cranial-facial-release/' }] },
       { title: 'Immune and inflammation', body: 'Inflammation in the brain after an injury can slow healing.', tools: [{ label: 'Anti-inflammatory nutrition', href: '/functional-nutrition/' }, { label: 'Lab testing', href: '/root-cause-lab-testing/' }] },
