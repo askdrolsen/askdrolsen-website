@@ -152,12 +152,15 @@ const graph = [
 
   {s.circle && <CircleFactors {...s.circle} />}
 
-  {order === 'benefits-first' && s.benefits && <ServiceBenefits {...s.benefits} bg={s.circle ? 'bg-alt' : 'bg-white'} />}
+  {order === 'benefits-first' && s.benefits && s.kind !== 'condition' && <ServiceBenefits {...s.benefits} />}
   {s.testMenu && <TestMenu {...s.testMenu} bg={s.benefits ? 'bg-sky' : 'bg-white'} />}
   <ServiceConditions {...s.conditions} />
   {order === 'conditions-first' && s.benefits && <ServiceBenefits {...s.benefits} />}
 
   <Steps eyebrow={s.steps.eyebrow} title={s.steps.title} intro={s.steps.intro} steps={s.steps.items} figure={s.steps.figure} bg="bg-alt" />
+
+  {/* Conditions pages: the payoff ("Get back to living…") comes right before the $99 offer (owner, Dec 12). */}
+  {s.kind === 'condition' && s.benefits && <ServiceBenefits {...s.benefits} />}
 
   <OfferBand quote={s.offerQuote} />
 
