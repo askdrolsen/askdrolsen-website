@@ -23,7 +23,7 @@ Images pulled from the current askdrolsen.com on 2026-12-02 (from its sitemaps: 
 | `chiropractic-adjustment-neck.webp` | 600×400 | 300px | Dr. Greg Olsen adjusting a patient’s neck | `2025_02_greg-olsen-adjusting-chiropractic-patient.png` |
 | `laser-therapy-session.webp` | 600×400 | 300px | Dr. Greg Olsen performing laser therapy on a patient’s neck | `2025_02_dr-olsen-performing-laser-therapy.png` |
 | `dr-olsen-consultation-standing.webp` | 600×400 | 300px | Dr. Greg Olsen talking with a patient seated in a treatment chair | `2023_03_integrative-health.png` |
-| `dr-olsen-consultation-desk.webp` | 600×400 | 300px | Dr. Greg Olsen in consultation with a patient at his desk | `2023_03_OC-Integrative-Health-chiropractor.png` |
+| `dr-olsen-consultation-desk.webp` | 600×400 | 300px | Dr. Greg Olsen in consultation with a patient at his desk (Thyroid Transformation "How we help" and share image) | `2023_03_OC-Integrative-Health-chiropractor.png` |
 | `dr-olsen-holistic-care.webp` | 600×400 | 300px | Dr. Greg Olsen with a seated patient holding her head | `2023_03_greg-olsen-holistic-care.png` |
 | `circle-of-health-diagram.webp` | 600×600 | 300px | The Circle of Health: nervous system, hormonal signaling, immune and inflammation, emotions, structural patterns, gut health and toxic load | `2026_06_Circle-of-Health-Diagram-Lake-Forest-Functional-Medicine.png` |
 | `normal-brain-function-diagram.webp` | 547×413 | 273px | Diagram of normal brain function | `2018_03_Normal-Brain-Function.jpg` |
