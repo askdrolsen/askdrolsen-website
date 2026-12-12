@@ -33,7 +33,7 @@ export const traction: Service = {
     // Owner (Dec 10): lead with this review; the photo moves to "What it is".
     feature: {
       label: 'A patient’s story',
-      quote: 'They saw I had bulging discs from L2-3-4-5-6 with Stenosis, also I had numbness in my foot calf & thigh for 56 weeks, so I went to Dr Olsen, he was able to mend me back to health… & got all the feeling back in all 3 areas that was numb, my Dr’s were shocked.',
+      quote: 'They saw I had bulging discs from L2-3-4-5-6 with Stenosis, also I had numbness in my foot calf & thigh for 56 weeks, so I went to Dr Olsen, he was able to mend me back to health… & got the all the feeling back in all 3 areas that was numb, my Dr’s were shocked.',
       name: 'Shawn D.',
       source: 'Google review',
     },

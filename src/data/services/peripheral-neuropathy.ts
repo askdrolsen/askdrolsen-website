@@ -24,7 +24,7 @@ export const peripheralNeuropathy: Service = {
     h1: 'Peripheral Neuropathy Treatment in Lake Forest, CA',
     hook: 'Burning, tingling or numb feet that keep you up at night? Dr. Olsen looks for why your nerves are misfiring, then helps them heal instead of just masking the pain.',
     lede: 'A root-cause approach to neuropathy.',
-    // Share image only (the hero shows Jason D.'s review).
+    // Share image only (the hero shows Shawn D.'s review).
     image: {
       src: '/images/light-therapy-legs-session.webp',
       alt: 'A patient relaxing during a light therapy session on her legs at OC Integrative Health in Lake Forest, CA',
@@ -37,11 +37,12 @@ export const peripheralNeuropathy: Service = {
       { value: 'Complex cases', label: 'When pills haven’t helped' },
       { value: 'Since 1994', label: 'Serving Orange County' },
     ],
-    // Owner (Dec 12): a general review about Dr. Olsen here, since none is about neuropathy itself.
+    // Owner (Dec 12): Shawn D.'s numbness story leads (feeling back in his foot, calf and thigh); it is
+    // also the Spinal Traction hero. Jason D.'s general review moves to the reviews.
     feature: {
-      label: 'What patients say',
-      quote: 'Best doctor I’ve ever met in my life. I’ve been to so many different doctors, chiropractors, massage therapists, physical therapists, and Dr.Olsen is without question, on a whole other level as far as being able to identify and correct the problems with the body.',
-      name: 'Jason D.',
+      label: 'A patient’s story',
+      quote: 'I had numbness in my foot calf & thigh for 56 weeks, so I went to Dr Olsen, he was able to mend me back to health… & got the all the feeling back in all 3 areas that was numb, my Dr’s were shocked.',
+      name: 'Shawn D.',
       source: 'Google review',
     },
   },
@@ -74,8 +75,8 @@ export const peripheralNeuropathy: Service = {
   reviewsTitle: 'Patients whose nerve pain finally eased.',
   reviews: [
     {
-      quote: 'They saw I had bulging discs from L2-3-4-5-6 with Stenosis, also I had numbness in my foot calf & thigh for 56 weeks, so I went to Dr Olsen, he was able to mend me back to health… & got all the feeling back in all 3 areas that was numb, my Dr’s were shocked.',
-      name: 'Shawn D.',
+      quote: 'Best doctor I’ve ever met in my life. I’ve been to so many different doctors, chiropractors, massage therapists, physical therapists, and Dr.Olsen is without question, on a whole other level as far as being able to identify and correct the problems with the body.',
+      name: 'Jason D.',
       source: 'Google review',
     },
     {
