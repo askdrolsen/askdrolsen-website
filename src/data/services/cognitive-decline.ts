@@ -8,8 +8,8 @@ import type { Service } from './types';
 // anemia, toxicity, inflammation; memory and brain fog after concussion or brain inflammation), "Boost
 // Your Brain Power" and "Change Your Brain For The Better" (exercise, sleep, food, mental activity), "Why
 // Your Brain Holds the Key to Healing" and his "Golf Courses, Pesticides & Your Brain Health" video
-// (toxins). Left out: the named protocols on the current page (Bredesen, Amen Clinics, Kharrazian) until the
-// owner confirms how to describe them, and any claim to treat Alzheimer's or dementia. Reviews: Rita B.
+// (toxins). Owner (Dec 12): the practice follows the Bredesen Protocol; Dr. Olsen has certified training with
+// Amen Clinics and has trained with Dr. Datis Kharrazian. Left out: any claim to treat Alzheimer's or dementia. Reviews: Rita B.
 // (testing about dementia) leads; the others are about memory, a father's progress and root causes.
 export const cognitiveDecline: Service = {
   slug: 'cognitive-decline',
@@ -62,7 +62,7 @@ export const cognitiveDecline: Service = {
     title: 'Memory loss has causes worth checking',
     paragraphs: [
       'Memory loss isn’t always just age. **Many things that slow the brain can be found and treated**: blood sugar problems, low B12 or thyroid, poor sleep, inflammation, toxins, an old head injury, or a brain that isn’t getting enough blood flow.',
-      'Dr. Olsen starts with a comprehensive consultation and exam, including how different areas of your brain are working, and may recommend additional testing. With 30+ years in practice and extensive postgraduate training in functional neurology and functional medicine, **he looks for every piece that’s wearing on your brain, not just one.**',
+      'Dr. Olsen starts with a comprehensive consultation and exam, including how different areas of your brain are working, and may recommend additional testing. His care draws on **the Bredesen Protocol, his certified training with Amen Clinics and his training with Dr. Datis Kharrazian**, plus 30+ years in practice and extensive postgraduate training in functional neurology and functional medicine.',
     ],
     image: {
       src: '/images/library/functional-neurology-patient-session.webp',
@@ -144,6 +144,7 @@ export const cognitiveDecline: Service = {
     items: [
       { q: 'Isn’t memory loss just part of getting older?', a: 'Some slowing is normal. But memory changes that others notice, or that keep getting worse, are worth checking. Many causes, such as blood sugar problems, low B12, thyroid problems, poor sleep or inflammation, can be found and treated.' },
       { q: 'Do you treat Alzheimer’s or dementia?', a: 'Alzheimer’s and dementia are diagnosed by a medical doctor or neurologist, and we work alongside that care. What Dr. Olsen does is look for the things that can make memory and thinking worse, and treat them to support your brain.' },
+      { q: 'What is the Bredesen Protocol?', a: 'An approach to cognitive decline developed by Dr. Dale Bredesen. Instead of looking for one cause, it looks for the many things that can wear on the brain, such as inflammation, blood sugar, hormones, nutrients and toxins, and addresses them together. Dr. Olsen uses it alongside what he learned in his certified training with Amen Clinics and his training with Dr. Datis Kharrazian.' },
       { q: 'When should I get help right away?', a: 'Sudden confusion, trouble speaking, weakness or numbness on one side, or a sudden change in memory can be signs of a stroke. Call 911 or go to the emergency room.' },
       { q: 'What testing will I need?', a: 'Usually a neurological exam of memory, focus and brain function first. Dr. Olsen may recommend lab work, such as blood sugar, B12, thyroid or inflammation markers, only when it will change your plan.' },
       { q: 'Do I have to stop my medication?', a: 'No. Never stop or change a medication without talking to the doctor who prescribed it. Our care works alongside it.' },
