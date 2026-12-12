@@ -75,6 +75,7 @@ Used so far:
 | `righteye-eye-tracking-station.webp` | profile photo `media-AF1QipO7_tU4td4ixwbPpc9CCVm0wJ4QdRfSCDMPhKzs` (2909 × 2181) | 1200 × 900 | Vertigo & Dizziness share image (was the Functional Neurology hero) |
 | `righteye-patient-test.webp` | Google profile photo `media-CIABIhB2fe_otVMLRAzm665LKeLK` (538 × 602, the largest copy), a patient at the RightEye station, seen from behind | 538 × 602 | Vertigo & Dizziness "How we help" |
 | `dr-olsen-head-treatment.webp` | Google profile photo `media-CIABIhADydERai_kMGfYcFsAA2yo` (960 × 521), Dr. Olsen gently treating a patient's head and face (Cranial Facial Release set-up) | 960 × 521 | Concussion "How we help" |
+| `light-therapy-legs-session.webp` | Google profile photo `media-CIABIh…` #447 in the export index (2048 × 1536), a patient relaxing under a light therapy pad on her legs (masked) | 1200 × 900 | Peripheral Neuropathy "How we help" |
 
 Rejected by the owner for the Shockwave hero: `media-CIABIhCQyYcFErm5sREm3eRUMoED` (Dr. Olsen beside the Shock Wave machine, "an odd photo") and `media-CIABIhCpPne9Z5bOj-XAIs3cwMvu` (Dr. Olsen hunched over the handpiece; "a weird photo").
 
