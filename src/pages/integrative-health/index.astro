@@ -19,10 +19,11 @@ const disciplines = [
   { n: '04', title: 'Applied kinesiology', sees: 'How the body responds in real time', body: 'Muscle testing that helps connect structural, chemical and neurological findings into one picture.' },
 ];
 const values = [
-  { title: 'Nothing gets lost between referrals', body: 'One doctor holds your full history, so findings in one system inform the next.' },
-  { title: 'Connections get seen', body: 'Pain tied to inflammation, fatigue tied to hormones, dizziness tied to the nervous system: patterns that sit between specialties.' },
-  { title: 'One person responsible for the whole', body: 'One doctor is accountable for how everything fits together, and for whether it’s working.' },
-];
+  { title: 'Nutrition and lifestyle', body: 'Changes to food, movement and sleep that fit your life, aimed at what’s driving your symptoms.' },
+  { title: 'Stress management', body: 'Ways to calm a nervous system that’s stuck on alert, so your body can heal.' },
+  { title: 'Supplements and toxins', body: 'Targeted supplements where testing shows a need, and less exposure to toxins like mold or chemicals.' },
+  { title: 'Natural, drug-free care first', body: 'Chiropractic care, functional neurology and therapies like laser and PEMF, alongside your medical care when you need it.' },
+]
 // Reviews about one doctor doing more than one specialty (verbatim; ellipses only).
 const reviews = [
   { quote: 'I had no idea that a chiropractor could have so much extended education, skill and loving concern as Dr. Olsen does. Not only has he helped me tremendously with my spinal problems, but also with my diet, nutrition, food sensitivities, and neurological problems that resulted from having Covid-19.', name: 'Jenean H.', source: 'Google review' },
@@ -83,7 +84,7 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['
         <p class="eyebrow">The problem with fragmented care</p>
         <h2 class="h2">When each specialist sees one piece, the full picture gets missed.</h2>
         <p class="body-2">Many of our patients have already seen several doctors. Each examined the one system they were trained to see, whether the spine, the thyroid, the gut or the brain, and each found nothing clearly wrong.</p>
-        <p class="body-2 desk-only">The problem was real. But chronic conditions usually live <strong>in the interaction between systems</strong>, and care that’s divided by specialty isn’t built to see that.</p>
+        <p class="body-2">The problem was real. But chronic conditions usually live <strong>in the interaction between systems</strong>, and care that’s divided by specialty isn’t built to see that.</p>
       </div>
       <div class="paths desk-only">
         <div class="path path--usual">
@@ -137,13 +138,14 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['
     </div>
   </section>
 
-  <!-- Why it matters -->
+  <!-- Your plan (from the current Integrative Health page: time spent, partnership, lifestyle plan) -->
   <section class="section bg-white">
     <div class="wrap two-col start">
       <div class="sticky-intro">
-        <p class="eyebrow">Why it matters</p>
-        <h2 class="h2">The value of one doctor who sees the whole picture.</h2>
-        <p class="body-2">Seeing four separate specialists isn’t the same as one doctor trained in all four. The difference is in the connections, and in <strong>who’s responsible for putting them together</strong>.</p>
+        <p class="eyebrow">What your plan can include</p>
+        <h2 class="h2">One doctor, and a plan built around you.</h2>
+        <p class="body-2">Patients are often surprised by how much time Dr. Olsen spends with them, asking about their diet, symptoms, exposure to chemicals, family history and past illnesses. <strong>One doctor holds all of it</strong>, so every part of your plan fits together.</p>
+        <p class="body-2">You take an active part in your care, as a partner with Dr. Olsen, not a passive patient.</p>
         <p class="helps"><a class="link-caps" href="/our-approach/">See how he puts it together →</a></p>
       </div>
       <div class="values">
@@ -261,7 +263,7 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['
   .d-sees { margin-bottom: 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan-300); font-weight: 700; line-height: 1.5; }
   .d-body { font-size: 16px; line-height: 1.6; color: var(--on-dark-2); }
 
-  /* Why it matters */
+  /* Your plan (two-column intro + list) */
   @media (min-width: 880px) { .sticky-intro { position: sticky; top: 112px; } }
   .values { border-top: 1px solid var(--line); }
   .value { padding: 20px 0; border-bottom: 1px solid var(--line); }
