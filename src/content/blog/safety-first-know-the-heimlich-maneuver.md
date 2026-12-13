@@ -5,6 +5,7 @@ date: 2021-03-08
 updated: 2020-06-24
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/heimlich-maneuver.webp"
 imageAlt: "Safety First – Know The Heimlich Maneuver"
 imageWidth: 900

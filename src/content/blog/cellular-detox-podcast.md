@@ -5,6 +5,7 @@ date: 2019-02-13
 updated: 2019-02-12
 author: "Dr. Greg Olsen, D.C."
 categories: ["Functional Medicine"]
+topic: gut
 image: "/images/blog/cellular-detox-featured-image.webp"
 imageAlt: "Cellular Detox"
 imageWidth: 600

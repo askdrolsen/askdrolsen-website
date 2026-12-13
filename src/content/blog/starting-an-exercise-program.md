@@ -5,6 +5,7 @@ date: 2026-05-04
 updated: 2026-02-02
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/exercise-program-1.webp"
 imageAlt: "A man and woman lifting weights in a home gym"
 imageWidth: 900

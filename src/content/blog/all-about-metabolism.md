@@ -5,6 +5,7 @@ date: 2020-03-04
 updated: 2020-03-04
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/metabolism.webp"
 imageAlt: "All About Metabolism"
 imageWidth: 900

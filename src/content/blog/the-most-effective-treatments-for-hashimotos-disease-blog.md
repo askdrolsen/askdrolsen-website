@@ -5,6 +5,7 @@ date: 2019-01-23
 updated: 2019-01-21
 author: "Dr. Greg Olsen, D.C."
 categories: ["Thyroid"]
+topic: thyroid
 image: "/images/blog/healthy-couple.webp"
 imageAlt: "The Most Effective Treatments for Hashimoto’s Disease"
 imageWidth: 722

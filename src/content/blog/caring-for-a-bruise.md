@@ -5,6 +5,7 @@ date: 2024-11-04
 updated: 2024-09-18
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/caring-for-a-bruise.webp"
 imageAlt: "Caring For A Bruise"
 imageWidth: 900

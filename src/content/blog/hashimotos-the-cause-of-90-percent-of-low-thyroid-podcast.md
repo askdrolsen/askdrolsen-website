@@ -5,6 +5,7 @@ date: 2019-01-16
 updated: 2019-01-16
 author: "Dr. Greg Olsen, D.C."
 categories: ["Autoimmunity", "Thyroid"]
+topic: thyroid
 image: "/images/blog/hashimotos-featured-image.webp"
 imageAlt: "Hashimoto’s – The Cause of 90% of Low Thyroid"
 imageWidth: 600

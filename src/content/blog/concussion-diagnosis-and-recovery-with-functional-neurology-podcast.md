@@ -5,6 +5,7 @@ date: 2018-06-05
 updated: 2018-06-05
 author: "Dr. Greg Olsen, D.C."
 categories: ["Concussion", "Functional Medicine"]
+topic: concussion
 image: "/images/blog/concussion-and-diagnosis-featured-image.webp"
 imageAlt: "Concussion: Diagnosis and Recovery with Functional Neurology"
 imageWidth: 600

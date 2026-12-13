@@ -5,6 +5,7 @@ date: 2026-06-01
 updated: 2026-02-02
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/hydration.webp"
 imageAlt: "a mother, child and grandfather in a kitchen drinking water for hydration."
 imageWidth: 900

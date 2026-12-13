@@ -5,6 +5,7 @@ date: 2026-01-05
 updated: 2025-09-17
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: stress
 image: "/images/blog/sleep-for-health-and-wellness.webp"
 imageAlt: "Woman sleeping in bed of white sheets"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2020-09-07
 updated: 2020-03-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/inflammation.webp"
 imageAlt: "What Is Inflammation?"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2022-12-05
 updated: 2022-07-18
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/stay-hydrated.webp"
 imageAlt: "Stay Hydrated"
 imageWidth: 900

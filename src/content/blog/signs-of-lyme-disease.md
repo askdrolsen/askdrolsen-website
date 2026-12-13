@@ -5,6 +5,7 @@ date: 2021-06-07
 updated: 2021-01-04
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/lyme-disease.webp"
 imageAlt: "Signs of Lyme Disease"
 imageWidth: 900

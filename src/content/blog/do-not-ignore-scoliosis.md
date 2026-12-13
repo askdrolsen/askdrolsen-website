@@ -5,6 +5,7 @@ date: 2017-01-27
 updated: 2017-01-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Back Pain", "Chiropractic"]
+topic: back
 image: "/images/blog/healthy-family.webp"
 imageAlt: "Healthy Family"
 imageWidth: 800

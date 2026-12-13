@@ -5,6 +5,7 @@ date: 2023-12-04
 updated: 2023-06-01
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: back
 image: "/images/blog/understanding-biomechanics.webp"
 imageAlt: "Understanding Biomechanics"
 imageWidth: 900

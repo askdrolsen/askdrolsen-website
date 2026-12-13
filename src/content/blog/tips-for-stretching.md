@@ -5,6 +5,7 @@ date: 2019-12-19
 updated: 2019-12-19
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: back
 image: "/images/blog/vhwl4x.webp"
 imageAlt: "Tips For Stretching"
 imageWidth: 900

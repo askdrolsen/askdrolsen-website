@@ -5,6 +5,7 @@ date: 2020-05-04
 updated: 2020-03-04
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/appetite.webp"
 imageAlt: "Curb Your Appetite"
 imageWidth: 900

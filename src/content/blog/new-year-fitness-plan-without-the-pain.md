@@ -5,6 +5,7 @@ date: 2017-12-15
 updated: 2017-12-15
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: pain
 image: "/images/blog/new-year-goals.webp"
 imageAlt: "New Year Fitness Plan Without The Pain"
 imageWidth: 700

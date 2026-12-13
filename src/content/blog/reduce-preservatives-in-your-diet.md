@@ -5,6 +5,7 @@ date: 2022-07-05
 updated: 2022-06-15
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/bigstock-reduce-preservatives-in-your-diet.webp"
 imageAlt: "Reduce Preservatives in Your Diet"
 imageWidth: 900

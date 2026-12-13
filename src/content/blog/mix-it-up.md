@@ -5,6 +5,7 @@ date: 2022-03-07
 updated: 2021-08-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/vitamin-d.webp"
 imageAlt: "Are You Getting Enough Vitamin D?"
 imageWidth: 900

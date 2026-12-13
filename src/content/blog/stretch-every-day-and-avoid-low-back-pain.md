@@ -5,6 +5,7 @@ date: 2016-08-30
 updated: 2017-01-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Back Pain", "Chiropractic"]
+topic: back
 image: "/images/blog/stretching.webp"
 imageAlt: "Stretching"
 imageWidth: 800

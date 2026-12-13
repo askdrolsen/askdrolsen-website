@@ -5,6 +5,7 @@ date: 2025-12-01
 updated: 2025-09-17
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: stress
 image: "/images/blog/healthy-ways-to-manage-stress.webp"
 imageAlt: "Group of adults with water bottle, exercising and smiling."
 imageWidth: 900

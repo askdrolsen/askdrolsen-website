@@ -5,6 +5,7 @@ date: 2019-09-20
 updated: 2019-09-20
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: pain
 image: "/images/blog/8kfzhg.webp"
 imageAlt: "Headache Prevention Tips"
 imageWidth: 900

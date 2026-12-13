@@ -5,6 +5,7 @@ date: 2018-10-30
 updated: 2018-10-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Stress"]
+topic: stress
 image: "/images/blog/stress-podcast.webp"
 imageAlt: "Stress and the Stress Response Evaluation"
 imageWidth: 1200

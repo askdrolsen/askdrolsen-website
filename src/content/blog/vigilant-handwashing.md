@@ -5,6 +5,7 @@ date: 2020-12-07
 updated: 2020-04-20
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/washing-hands-4940148-1280.webp"
 imageAlt: "Vigilant Handwashing"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2019-03-06
 updated: 2019-03-06
 author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function", "Nervous System", "Health Tips"]
+topic: nervous
 image: "/images/blog/wellness-and-your-nervous-system-featured-image.webp"
 imageAlt: "Wellness and Your Nervous System"
 imageWidth: 600

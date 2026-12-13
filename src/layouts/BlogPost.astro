@@ -5,6 +5,7 @@ import OfferBand from '../components/OfferBand.astro';
 import PostCard from '../components/PostCard.astro';
 import { site, ids } from '../data/site';
 import { breadcrumbSchema } from '../data/schema';
+import { topics } from '../data/relatedCare';
 
 interface Props {
   post: CollectionEntry<'blog'>;
@@ -17,6 +18,7 @@ const byDoctor = d.author.startsWith('Dr.');
 const fmt = (dt: Date) => dt.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 // Video posts: the featured image is usually a "click to play" poster, so skip it above the real video.
 const hasVideo = (post.body ?? '').includes('class="video"');
+const care = topics[d.topic];
 const showUpdated = d.updated && d.updated.getTime() - d.date.getTime() > 30 * 864e5;
 
 const graph = [
@@ -58,6 +60,17 @@ const graph = [
         <slot />
       </div>
 
+      <aside class="care" aria-labelledby="care-title">
+        <p class="eyebrow">Related care</p>
+        <h2 class="care-title" id="care-title">How Dr. Olsen can help</h2>
+        <ul class="care-list">
+          {care.map((c) => (
+            <li><a href={c.href}><span class="care-label">{c.label} →</span><span class="care-line">{c.line}</span></a></li>
+          ))}
+        </ul>
+        <p class="care-cta">Start with the <a href={site.bookingUrl}>$99 New Patient Consultation &amp; Exam</a>, or call or text <a href={site.phoneHref}>{site.phone}</a>.</p>
+      </aside>
+
       <aside class="author-box" aria-label="About the author">
         <img src="/images/dr-greg-olsen-portrait-office.webp" alt="" width="960" height="1108" loading="lazy" />
         <div>
@@ -96,6 +109,18 @@ const graph = [
   .byline { margin-top: 16px; font-size: 15px; color: var(--ink-muted); }
   .post-body { padding-block: clamp(28px, 4vw, 44px) var(--space-section); }
   .feature { width: 100%; border-radius: var(--radius-photo); margin-bottom: 32px; }
+  /* Related care: the post's hub page and one service (src/data/relatedCare.ts) */
+  .care { margin-top: 44px; padding: clamp(22px, 3vw, 30px); background: var(--sky-50); border-radius: var(--radius-card); border-left: 4px solid var(--teal-700); }
+  .care .eyebrow { margin-bottom: 6px; }
+  .care-title { font-family: var(--font-serif); font-weight: 500; font-size: clamp(22px, 2.2vw, 26px); line-height: 1.25; color: var(--navy-900); margin-bottom: 14px; }
+  .care-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+  .care-list a { display: grid; gap: 4px; height: 100%; padding: 16px 18px; background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); text-decoration: none; }
+  .care-label { font-weight: 700; color: var(--blue-700); font-size: 16.5px; }
+  .care-line { font-size: 15px; line-height: 1.5; color: var(--ink-3); }
+  .care-list a:hover .care-label, .care-list a:focus-visible .care-label { text-decoration: underline; }
+  .care-cta { margin-top: 14px; font-size: 15px; color: var(--ink-2); }
+  .care-cta a { color: var(--blue-700); font-weight: 600; }
+  .care-cta a[href^="tel:"] { white-space: nowrap; }
   .author-box {
     display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 18px; align-items: start;
     margin-top: 48px; padding: 22px; background: var(--sky-50); border: 1px solid var(--sky-300); border-radius: var(--radius-card);

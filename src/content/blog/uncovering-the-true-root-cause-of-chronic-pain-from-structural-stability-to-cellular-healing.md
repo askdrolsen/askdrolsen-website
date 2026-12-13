@@ -5,6 +5,7 @@ date: 2026-07-29
 updated: 2026-07-29
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chronic Pain", "Health Tips"]
+topic: pain
 image: "/images/blog/chronic-pain-relief-blog.webp"
 imageAlt: "Graphic of a man running pain-free showing all internal organs and spine"
 imageWidth: 900

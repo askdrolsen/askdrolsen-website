@@ -5,6 +5,7 @@ date: 2024-04-08
 updated: 2023-10-05
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/what-are-natural-flavors.webp"
 imageAlt: "What Are Natural Flavors?"
 imageWidth: 900

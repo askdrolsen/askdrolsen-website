@@ -5,6 +5,7 @@ date: 2026-04-06
 updated: 2026-02-02
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/mediterranean-diet.webp"
 imageAlt: "A kitchen counter with various bowls of fruit, vegetables, nuts and olive oil as part of the Mediterranean Diet."
 imageWidth: 900

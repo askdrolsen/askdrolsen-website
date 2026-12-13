@@ -5,6 +5,7 @@ date: 2026-07-23
 updated: 2026-07-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Functional Medicine", "Health Tips"]
+topic: nervous
 image: "/images/blog/brain-connection.webp"
 imageAlt: "Graphic of human head showing a brain and connection to organs"
 imageWidth: 900

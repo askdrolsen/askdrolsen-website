@@ -5,6 +5,7 @@ date: 2022-01-03
 updated: 2021-08-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/heat-ice.webp"
 imageAlt: "Heat and Ice"
 imageWidth: 900

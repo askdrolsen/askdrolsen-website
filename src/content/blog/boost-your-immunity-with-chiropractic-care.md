@@ -5,6 +5,7 @@ date: 2017-03-16
 updated: 2017-03-16
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/immunity-and-chiro.webp"
 imageAlt: "Boost Your Immunity With Chiropractic Care"
 imageWidth: 800

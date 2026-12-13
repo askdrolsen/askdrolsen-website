@@ -5,6 +5,7 @@ date: 2024-05-06
 updated: 2024-01-25
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/why-you-should-learn-cpr.webp"
 imageAlt: "Why You Should Learn CPR"
 imageWidth: 900

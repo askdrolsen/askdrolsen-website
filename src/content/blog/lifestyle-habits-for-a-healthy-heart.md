@@ -5,6 +5,7 @@ date: 2026-03-02
 updated: 2026-02-02
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: heart
 image: "/images/blog/adults-brisk-walking-in-a-park.webp"
 imageAlt: "Four adults brisk walking in a park."
 imageWidth: 900

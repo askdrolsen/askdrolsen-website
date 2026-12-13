@@ -5,6 +5,7 @@ date: 2018-05-02
 updated: 2018-05-02
 author: "Dr. Greg Olsen, D.C."
 categories: ["Thyroid"]
+topic: thyroid
 image: "/images/blog/restoring-thyroid-health-featured-image.webp"
 imageAlt: "Restoring Thyroid Health Naturally"
 imageWidth: 600

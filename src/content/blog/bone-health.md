@@ -5,6 +5,7 @@ date: 2024-10-07
 updated: 2025-03-31
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/bone-health.webp"
 imageAlt: "Bone Health"
 imageWidth: 900

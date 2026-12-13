@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { topicNames } from './data/relatedCare';
 
 // Blog posts migrated from WordPress (scripts/migrate-blog.py). One Markdown
 // file per post in src/content/blog/; the file name is the URL (/<slug>/).
@@ -12,6 +13,7 @@ const blog = defineCollection({
     updated: z.coerce.date().optional(),
     author: z.string().default('Dr. Greg Olsen, D.C.'),
     categories: z.array(z.string()).default([]),
+    topic: z.enum(topicNames).default('general'), // picks the "Related care" box (src/data/relatedCare.ts)
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     imageWidth: z.number().optional(),

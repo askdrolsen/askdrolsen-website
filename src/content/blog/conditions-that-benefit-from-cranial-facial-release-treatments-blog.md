@@ -5,6 +5,7 @@ date: 2018-12-04
 updated: 2018-11-28
 author: "Dr. Greg Olsen, D.C."
 categories: ["Cranial Facial Release", "Thyroid"]
+topic: cfr
 image: "/images/blog/man-sitting-at-desk.webp"
 imageAlt: "Conditions That Benefit from Cranial Facial Release Treatments"
 imageWidth: 722

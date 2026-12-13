@@ -5,6 +5,7 @@ date: 2018-11-27
 updated: 2018-11-27
 author: "Dr. Greg Olsen, D.C."
 categories: ["Cranial Facial Release"]
+topic: cfr
 image: "/images/blog/cranial-facial-release-featured-image.webp"
 imageAlt: "What is Cranial Facial Release and How Can it Help You?"
 imageWidth: 600

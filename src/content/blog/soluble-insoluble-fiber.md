@@ -5,6 +5,7 @@ date: 2019-07-22
 updated: 2019-07-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: gut
 image: "/images/blog/ghydkd.webp"
 imageAlt: "Soluble & Insoluble Fiber"
 imageWidth: 900

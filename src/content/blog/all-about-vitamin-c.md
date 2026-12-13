@@ -5,6 +5,7 @@ date: 2023-02-06
 updated: 2022-10-13
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/all-about-vitamin-c.webp"
 imageAlt: "All About Vitamin C"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2019-04-23
 updated: 2019-04-23
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: cfr
 image: "/images/blog/fikdgr.webp"
 imageAlt: "Do You Snore?"
 imageWidth: 900

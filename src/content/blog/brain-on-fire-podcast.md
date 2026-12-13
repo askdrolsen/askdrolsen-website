@@ -5,6 +5,7 @@ date: 2018-05-14
 updated: 2018-05-14
 author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function"]
+topic: nervous
 image: "/images/blog/brain-on-fire-featured-image.webp"
 imageAlt: "Brain on Fire"
 imageWidth: 600

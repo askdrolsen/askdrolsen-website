@@ -5,6 +5,7 @@ date: 2023-08-07
 updated: 2023-01-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/mediterranean-diet.webp"
 imageAlt: "The Mediterranean Diet"
 imageWidth: 900

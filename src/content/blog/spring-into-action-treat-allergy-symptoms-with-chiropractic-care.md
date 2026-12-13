@@ -5,6 +5,7 @@ date: 2017-04-07
 updated: 2017-04-07
 author: "Dr. Greg Olsen, D.C."
 categories: ["Allergies", "Chiropractic", "Health Tips"]
+topic: cfr
 image: "/images/blog/allergy-relief.webp"
 imageAlt: "Spring into Action: Treat Allergy Symptoms with Chiropractic Care"
 imageWidth: 800

@@ -5,6 +5,7 @@ date: 2018-04-30
 updated: 2018-04-25
 author: "Dr. Greg Olsen, D.C."
 categories: ["Thyroid"]
+topic: thyroid
 image: "/images/blog/pain-depressed-man.webp"
 imageAlt: "Thyroid Medication Isn’t Always the Answer"
 imageWidth: 722

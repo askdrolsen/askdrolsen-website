@@ -5,6 +5,7 @@ date: 2017-06-21
 updated: 2017-06-21
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: back
 image: "/images/blog/workplace-ergonomics.webp"
 imageAlt: "Stand Up For Health"
 imageWidth: 800

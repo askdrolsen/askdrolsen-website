@@ -5,6 +5,7 @@ date: 2020-07-06
 updated: 2020-03-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/optimize-your-immunity.webp"
 imageAlt: "Optimize Your Immunity"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2023-04-03
 updated: 2022-10-13
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/teach-healthy-eating-habits.webp"
 imageAlt: "Teach Healthy Eating Habits"
 imageWidth: 900

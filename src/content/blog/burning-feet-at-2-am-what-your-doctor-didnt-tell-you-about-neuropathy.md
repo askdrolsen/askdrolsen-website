@@ -5,6 +5,7 @@ date: 2026-08-31
 updated: 2026-08-31
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips", "Nervous System", "Chronic Pain"]
+topic: neuropathy
 image: "/images/blog/neuropathy-in-lake-forest-ca.webp"
 imageAlt: "Digital graphic of 2 feet with labels pointing to tingling, burning sensation and numbness indicating neuropathy."
 imageWidth: 900

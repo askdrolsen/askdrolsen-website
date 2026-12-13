@@ -5,6 +5,7 @@ date: 2023-11-06
 updated: 2023-06-01
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/5-foods-for-healthier-you.webp"
 imageAlt: "5 Foods For A Healthier You"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2018-12-18
 updated: 2018-12-18
 author: "Dr. Greg Olsen, D.C."
 categories: ["Autoimmunity", "Stress"]
+topic: stress
 image: "/images/blog/stress-man-at-desk-pixabay.webp"
 imageAlt: "Chronic Stress Can Cause an Autoimmune Disorder"
 imageWidth: 722

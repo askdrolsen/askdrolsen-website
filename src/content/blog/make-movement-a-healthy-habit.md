@@ -5,6 +5,7 @@ date: 2025-11-03
 updated: 2025-04-08
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/make-movement-a-healthy-habit.webp"
 imageAlt: "Woman consulting with a trainer to optimize health through movement"
 imageWidth: 900

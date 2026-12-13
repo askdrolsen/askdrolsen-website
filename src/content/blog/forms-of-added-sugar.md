@@ -5,6 +5,7 @@ date: 2021-12-06
 updated: 2021-05-10
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/forms-of-added-sugar.webp"
 imageAlt: "Forms of Added Sugar"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2019-10-20
 updated: 2019-10-20
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: brain
 image: "/images/blog/1zvzdw.webp"
 imageAlt: "Boost Your Brain Power"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2025-09-08
 updated: 2025-04-08
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/foodborne-illness-prevention.webp"
 imageAlt: "Safe grilling of cooked chicken and raw vegetables"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2025-06-02
 updated: 2024-12-06
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/magnesium-and-your-health.webp"
 imageAlt: "Magnesium and Your Health"
 imageWidth: 900

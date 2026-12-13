@@ -5,6 +5,7 @@ date: 2024-07-08
 updated: 2024-01-25
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: stress
 image: "/images/blog/reset-circadian-rhythm-for-sleep.webp"
 imageAlt: "Reset Your Circadian Rhythm For A Better Sleep"
 imageWidth: 900

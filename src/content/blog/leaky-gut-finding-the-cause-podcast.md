@@ -5,6 +5,7 @@ date: 2019-01-02
 updated: 2018-12-18
 author: "Dr. Greg Olsen, D.C."
 categories: ["Functional Medicine"]
+topic: gut
 image: "/images/blog/leaky-gut-finding-the-cause-featured-image.webp"
 imageAlt: "Leaky Gut – Finding the Cause"
 imageWidth: 600

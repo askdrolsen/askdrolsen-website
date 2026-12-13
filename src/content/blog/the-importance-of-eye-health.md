@@ -5,6 +5,7 @@ date: 2026-02-02
 updated: 2025-09-17
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/eye-health.webp"
 imageAlt: "Woman with hand over eye next to an eye chart."
 imageWidth: 900

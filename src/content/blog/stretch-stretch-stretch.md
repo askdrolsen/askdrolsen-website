@@ -5,6 +5,7 @@ date: 2025-07-07
 updated: 2025-04-08
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: back
 image: "/images/blog/flexibility.webp"
 imageAlt: "Stretching for flexibility"
 imageWidth: 900

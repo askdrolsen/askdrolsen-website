@@ -5,6 +5,7 @@ date: 2022-06-06
 updated: 2021-12-23
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/lactic-acid.webp"
 imageAlt: "What is Lactic Acid?"
 imageWidth: 900

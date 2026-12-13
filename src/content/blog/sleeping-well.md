@@ -5,6 +5,7 @@ date: 2022-09-06
 updated: 2022-06-15
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: stress
 image: "/images/blog/bigstock-sleeping-well.webp"
 imageAlt: "Sleeping Well?"
 imageWidth: 900

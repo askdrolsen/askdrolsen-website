@@ -5,6 +5,7 @@ date: 2018-12-11
 updated: 2018-12-10
 author: "Dr. Greg Olsen, D.C."
 categories: ["Autoimmunity"]
+topic: gut
 image: "/images/blog/finding-the-root-cause-of-autoimmunity-featured-image.webp"
 imageAlt: "Finding the Root Cause of Autoimmunity"
 imageWidth: 600

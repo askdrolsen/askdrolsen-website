@@ -5,6 +5,7 @@ date: 2021-09-06
 updated: 2021-01-04
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/calcium-non-dairy.webp"
 imageAlt: "Calcium Rich Foods That Are Non-Dairy"
 imageWidth: 900

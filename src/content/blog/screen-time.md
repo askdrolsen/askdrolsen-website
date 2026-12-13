@@ -5,6 +5,7 @@ date: 2025-04-07
 updated: 2024-12-06
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: brain
 image: "/images/blog/screen-time.webp"
 imageAlt: "Screen Time"
 imageWidth: 900

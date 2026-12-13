@@ -5,6 +5,7 @@ date: 2026-09-22
 updated: 2026-09-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips", "Nervous System", "Pelvic Floor"]
+topic: pelvic
 image: "/images/blog/the-hidden-reality-of-losing-bladder-control.webp"
 imageAlt: "Elderly woman sitting in a chair and looking out the window at 3 children bouncing on a trampoline."
 imageWidth: 900

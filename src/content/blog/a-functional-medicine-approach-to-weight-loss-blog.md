@@ -5,6 +5,7 @@ date: 2019-02-06
 updated: 2019-02-07
 author: "Dr. Greg Olsen, D.C."
 categories: ["Nutrition", "Functional Medicine", "Weight Loss"]
+topic: gut
 image: "/images/blog/diet-weight-loss.webp"
 imageAlt: "A Functional Medicine Approach to Weight Loss"
 imageWidth: 722

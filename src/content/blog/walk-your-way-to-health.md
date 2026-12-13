@@ -5,6 +5,7 @@ date: 2023-09-05
 updated: 2023-06-01
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/walk-your-way-to-health.webp"
 imageAlt: "Walk Your Way To Health"
 imageWidth: 900

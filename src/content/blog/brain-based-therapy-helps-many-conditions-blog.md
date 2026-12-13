@@ -5,6 +5,7 @@ date: 2018-05-24
 updated: 2018-05-24
 author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function"]
+topic: nervous
 image: "/images/blog/neck-pain-and-x-ray.webp"
 imageAlt: "Brain Based Therapy Helps Many Conditions"
 imageWidth: 722

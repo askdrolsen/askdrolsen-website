@@ -5,6 +5,7 @@ date: 2025-08-04
 updated: 2025-04-08
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/back-to-school.webp"
 imageAlt: "Family transitions from summer schedule to back-to-school routine"
 imageWidth: 900

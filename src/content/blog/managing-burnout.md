@@ -5,6 +5,7 @@ date: 2020-02-17
 updated: 2020-02-17
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: stress
 image: "/images/blog/o7s0eb.webp"
 imageAlt: "Managing Burnout"
 imageWidth: 900

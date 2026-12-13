@@ -5,6 +5,7 @@ date: 2023-03-06
 updated: 2022-10-13
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: stress
 image: "/images/blog/managing-stress.webp"
 imageAlt: "Managing Stress"
 imageWidth: 900

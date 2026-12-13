@@ -5,6 +5,7 @@ date: 2024-06-03
 updated: 2024-01-25
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/boost-bone-health.webp"
 imageAlt: "Boost Bone Health"
 imageWidth: 900

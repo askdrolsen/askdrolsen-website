@@ -5,6 +5,7 @@ date: 2023-10-10
 updated: 2023-06-01
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: vertigo
 image: "/images/blog/coordination-and-balance.webp"
 imageAlt: "Tips To Improve Coordination & Balance"
 imageWidth: 900

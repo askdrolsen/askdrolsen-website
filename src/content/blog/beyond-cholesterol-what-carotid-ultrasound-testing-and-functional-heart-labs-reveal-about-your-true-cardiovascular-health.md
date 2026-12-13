@@ -5,6 +5,7 @@ date: 2026-07-16
 updated: 2026-07-15
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic", "Functional Medicine", "Health Tips"]
+topic: heart
 image: "/images/blog/carotid-ultrasound-testing-dr-olsen.webp"
 imageAlt: "Graphic depicting Carotid Ultrasound Testing and Functional Heart Labs at OC Integrative Health in Lake Forest, CA"
 imageWidth: 900

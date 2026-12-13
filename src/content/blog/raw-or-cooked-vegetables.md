@@ -5,6 +5,7 @@ date: 2021-11-01
 updated: 2021-05-10
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/raw-or-cooked-vegetables.webp"
 imageAlt: "Raw or Cooked Vegetables?"
 imageWidth: 900

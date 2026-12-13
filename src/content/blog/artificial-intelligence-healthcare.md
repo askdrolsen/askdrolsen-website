@@ -5,6 +5,7 @@ date: 2024-12-02
 updated: 2024-09-18
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/artificial-intelligence-and-health-care.webp"
 imageAlt: "Artificial Intelligence & Healthcare"
 imageWidth: 900

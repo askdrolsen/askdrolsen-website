@@ -5,6 +5,7 @@ date: 2018-06-20
 updated: 2018-06-20
 author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function", "Concussion", "Functional Medicine", "Functional Neurology"]
+topic: concussion
 image: "/images/blog/sports-football.webp"
 imageAlt: "Functional Neurology Helps Concussion Recovery"
 imageWidth: 722

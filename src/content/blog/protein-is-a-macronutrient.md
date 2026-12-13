@@ -5,6 +5,7 @@ date: 2020-11-09
 updated: 2020-04-20
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/protein.webp"
 imageAlt: "Protein Is A Macronutrient"
 imageWidth: 900

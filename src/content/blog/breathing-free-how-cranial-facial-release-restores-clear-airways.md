@@ -5,6 +5,7 @@ date: 2026-07-09
 updated: 2026-07-07
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic", "Health Tips"]
+topic: cfr
 image: "/images/blog/cranial-facial-release-with-dr-olsen.webp"
 imageAlt: "Dr Olsen performing cranial facial release on a female patient at OC Integrative Health in Lake Forest, CA."
 imageWidth: 900

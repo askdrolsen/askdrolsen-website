@@ -5,6 +5,7 @@ date: 2021-01-04
 updated: 2020-06-24
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/patient-empowerment.webp"
 imageAlt: "Patient Empowerment"
 imageWidth: 900

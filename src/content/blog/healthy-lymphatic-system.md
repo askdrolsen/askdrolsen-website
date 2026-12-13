@@ -5,6 +5,7 @@ date: 2025-03-03
 updated: 2025-03-28
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/healthy-lymphatic-system.webp"
 imageAlt: "Healthy Lymphatic System"
 imageWidth: 900

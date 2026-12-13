@@ -5,6 +5,7 @@ date: 2022-05-02
 updated: 2021-12-23
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/detox-your-home.webp"
 imageAlt: "Detox Your Home"
 imageWidth: 900

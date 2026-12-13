@@ -5,6 +5,7 @@ date: 2021-04-05
 updated: 2020-06-24
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: stress
 image: "/images/blog/circadian-rhythm.webp"
 imageAlt: "Circadian Rhythm"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2023-01-02
 updated: 2022-07-18
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/new-year-better-health.webp"
 imageAlt: "New Year, Better Health"
 imageWidth: 900

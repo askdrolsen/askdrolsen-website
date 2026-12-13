@@ -5,6 +5,7 @@ date: 2024-08-05
 updated: 2025-03-31
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/gut-health.webp"
 imageAlt: "Gut Health"
 imageWidth: 900

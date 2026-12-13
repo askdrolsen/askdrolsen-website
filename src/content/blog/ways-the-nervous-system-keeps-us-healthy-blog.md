@@ -5,6 +5,7 @@ date: 2019-03-20
 updated: 2019-03-13
 author: "Dr. Greg Olsen, D.C."
 categories: ["Brain Function", "Health Tips", "Nervous System"]
+topic: nervous
 image: "/images/blog/workout-recovery.webp"
 imageAlt: "Ways the Nervous System Keeps Us Healthy"
 imageWidth: 722

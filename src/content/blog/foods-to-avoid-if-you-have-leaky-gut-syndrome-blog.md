@@ -5,6 +5,7 @@ date: 2019-01-09
 updated: 2019-01-07
 author: "Dr. Greg Olsen, D.C."
 categories: ["Functional Medicine"]
+topic: gut
 image: "/images/blog/digestive-problems.webp"
 imageAlt: "Foods to Avoid if you Have Leaky Gut Syndrome"
 imageWidth: 722

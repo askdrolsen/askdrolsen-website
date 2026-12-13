@@ -5,6 +5,7 @@ date: 2021-10-04
 updated: 2021-05-10
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/organic-vs-non-organic.webp"
 imageAlt: "Organic vs Non-Organic"
 imageWidth: 900

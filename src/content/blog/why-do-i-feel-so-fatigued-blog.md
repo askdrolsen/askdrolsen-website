@@ -5,6 +5,7 @@ date: 2018-11-20
 updated: 2018-11-19
 author: "Dr. Greg Olsen, D.C."
 categories: ["Fatigue"]
+topic: fatigue
 image: "/images/blog/headache-bigstockphoto.webp"
 imageAlt: "Why Do I Feel so Fatigued?"
 imageWidth: 722

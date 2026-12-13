@@ -5,6 +5,7 @@ date: 2023-05-08
 updated: 2023-01-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/when-to-exercise.webp"
 imageAlt: "When To Exercise"
 imageWidth: 900

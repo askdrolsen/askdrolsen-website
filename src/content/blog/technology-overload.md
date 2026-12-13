@@ -5,6 +5,7 @@ date: 2021-07-05
 updated: 2021-01-04
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: brain
 image: "/images/blog/downside-of-technology.webp"
 imageAlt: "Technology Overload"
 imageWidth: 900

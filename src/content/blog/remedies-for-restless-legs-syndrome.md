@@ -5,6 +5,7 @@ date: 2021-08-09
 updated: 2021-01-04
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: neuropathy
 image: "/images/blog/rls.webp"
 imageAlt: "Remedies For Restless Legs Syndrome"
 imageWidth: 900

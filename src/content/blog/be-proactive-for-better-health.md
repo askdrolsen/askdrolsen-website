@@ -5,6 +5,7 @@ date: 2016-07-28
 updated: 2017-01-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Back Pain", "Chronic Pain", "Health Tips"]
+topic: pain
 image: "/images/blog/joint-pain.webp"
 imageAlt: "Joint Pain"
 imageWidth: 800

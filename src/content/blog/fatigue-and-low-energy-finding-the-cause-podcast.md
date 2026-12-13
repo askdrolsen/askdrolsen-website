@@ -5,6 +5,7 @@ date: 2018-11-13
 updated: 2018-11-12
 author: "Dr. Greg Olsen, D.C."
 categories: ["Fatigue"]
+topic: fatigue
 image: "/images/blog/fatigue-podcast.webp"
 imageAlt: "Fatigue and Low Energy – Finding the Cause"
 imageWidth: 600

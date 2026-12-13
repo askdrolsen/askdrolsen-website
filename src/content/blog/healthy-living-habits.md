@@ -5,6 +5,7 @@ date: 2016-09-29
 updated: 2017-01-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic", "Health Tips"]
+topic: general
 image: "/images/blog/healthy-living.webp"
 imageAlt: "Healthy Living"
 imageWidth: 800

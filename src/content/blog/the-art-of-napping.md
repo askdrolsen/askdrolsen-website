@@ -5,6 +5,7 @@ date: 2019-05-23
 updated: 2019-05-23
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: stress
 image: "/images/blog/sdwqlu.webp"
 imageAlt: "The Art of Napping"
 imageWidth: 900

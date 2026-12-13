@@ -5,6 +5,7 @@ date: 2020-04-06
 updated: 2020-03-04
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/sunblock.webp"
 imageAlt: "The Importance of Sunscreen"
 imageWidth: 900

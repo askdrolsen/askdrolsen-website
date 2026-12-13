@@ -5,6 +5,7 @@ date: 2024-02-05
 updated: 2023-10-05
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/build-collagen-naturally.webp"
 imageAlt: "Build Collagen Naturally"
 imageWidth: 900

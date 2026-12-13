@@ -5,6 +5,7 @@ date: 2022-02-07
 updated: 2021-08-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/yoga.webp"
 imageAlt: "Is Yoga Right For You?"
 imageWidth: 900

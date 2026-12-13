@@ -5,6 +5,7 @@ date: 2024-03-04
 updated: 2023-10-05
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/beware-of-the-long-term-effects-of-pain-reliever-use.webp"
 imageAlt: "Beware of Long-Term Effects of Pain Reliever Use"
 imageWidth: 900

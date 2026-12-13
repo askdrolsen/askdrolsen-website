@@ -5,6 +5,7 @@ date: 2023-07-10
 updated: 2023-01-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/body-language.webp"
 imageAlt: "Body Language"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2019-08-21
 updated: 2019-08-21
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: gut
 image: "/images/blog/m8bfna.webp"
 imageAlt: "Nutrition Labels"
 imageWidth: 900

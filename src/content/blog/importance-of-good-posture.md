@@ -5,6 +5,7 @@ date: 2022-11-07
 updated: 2022-07-18
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: back
 image: "/images/blog/importance-of-good-posture.webp"
 imageAlt: "Importance of Good Posture"
 imageWidth: 900

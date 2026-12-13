@@ -5,6 +5,7 @@ date: 2026-08-07
 updated: 2026-08-06
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips", "Nervous System"]
+topic: neuropathy
 image: "/images/blog/nerve-damage-treatment-in-lake-forest-ca.webp"
 imageAlt: "Graphic showing damaged nerve pathways and new nerve regeneration and nerve healing"
 imageWidth: 900

@@ -5,6 +5,7 @@ date: 2022-04-04
 updated: 2021-08-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/mix-it-up.webp"
 imageAlt: "Mix It Up For Health!"
 imageWidth: 900

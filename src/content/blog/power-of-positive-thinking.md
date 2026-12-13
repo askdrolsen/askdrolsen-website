@@ -5,6 +5,7 @@ date: 2024-09-09
 updated: 2024-05-16
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: stress
 image: "/images/blog/power-of-positive-thinking.webp"
 imageAlt: "Power Of Positive Thinking"
 imageWidth: 900

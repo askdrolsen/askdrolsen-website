@@ -5,6 +5,7 @@ date: 2018-11-06
 updated: 2018-11-05
 author: "Dr. Greg Olsen, D.C."
 categories: ["Anxiety", "Stress"]
+topic: stress
 image: "/images/blog/anxiety-google-images.webp"
 imageAlt: "Stressed Out? Stress Response Evaluations Can Help!"
 imageWidth: 722

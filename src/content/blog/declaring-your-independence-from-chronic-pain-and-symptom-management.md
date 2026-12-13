@@ -5,6 +5,7 @@ date: 2026-06-29
 updated: 2026-06-29
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: pain
 image: "/images/blog/dr-greg-olsen-chronic-pain-blog.webp"
 imageAlt: "Senior man running and smiling in a backyard with a little boy and girl"
 imageWidth: 900

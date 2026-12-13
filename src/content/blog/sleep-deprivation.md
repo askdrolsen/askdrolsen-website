@@ -5,6 +5,7 @@ date: 2020-01-18
 updated: 2020-01-18
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: stress
 image: "/images/blog/bdmmvj.webp"
 imageAlt: "Sleep Deprivation"
 imageWidth: 900

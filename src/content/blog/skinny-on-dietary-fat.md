@@ -5,6 +5,7 @@ date: 2019-12-19
 updated: 2019-12-19
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: gut
 image: "/images/blog/rqb0q0.webp"
 imageAlt: "Skinny on Dietary Fat"
 imageWidth: 900

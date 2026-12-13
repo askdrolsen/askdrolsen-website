@@ -5,6 +5,7 @@ date: 2025-02-03
 updated: 2025-03-13
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: back
 image: "/images/blog/maintain-a-strong-core.webp"
 imageAlt: "Maintain A Strong Core"
 imageWidth: 900

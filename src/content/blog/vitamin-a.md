@@ -5,6 +5,7 @@ date: 2023-06-05
 updated: 2023-01-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/vitamin-a.webp"
 imageAlt: "Vitamin A"
 imageWidth: 900

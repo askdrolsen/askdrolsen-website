@@ -5,6 +5,7 @@ date: 2021-02-08
 updated: 2020-06-24
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/blood-type.webp"
 imageAlt: "Blood Type & Your Health"
 imageWidth: 900

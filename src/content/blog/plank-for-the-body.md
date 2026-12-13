@@ -5,6 +5,7 @@ date: 2024-01-08
 updated: 2023-10-05
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: back
 image: "/images/blog/plank-for-the-body.webp"
 imageAlt: "Plank For The Body"
 imageWidth: 900

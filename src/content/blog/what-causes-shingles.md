@@ -5,6 +5,7 @@ date: 2021-05-03
 updated: 2021-01-04
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: general
 image: "/images/blog/shingles.webp"
 imageAlt: "What Causes Shingles?"
 imageWidth: 900

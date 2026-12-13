@@ -5,6 +5,7 @@ date: 2020-10-05
 updated: 2020-04-20
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: brain
 image: "/images/blog/change-brain.webp"
 imageAlt: "Change Your Brain For The Better"
 imageWidth: 900

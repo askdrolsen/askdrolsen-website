@@ -5,6 +5,7 @@ date: 2020-08-03
 updated: 2020-03-30
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: brain
 image: "/images/blog/concentration.webp"
 imageAlt: "Simple Tips to Improve Your Concentration"
 imageWidth: 900

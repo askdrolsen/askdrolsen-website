@@ -5,6 +5,7 @@ date: 2022-10-03
 updated: 2022-06-15
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/bigstock-ways-to-reduce-exposure-to-edcs.webp"
 imageAlt: "Ways To Reduce Exposure to EDCs"
 imageWidth: 900

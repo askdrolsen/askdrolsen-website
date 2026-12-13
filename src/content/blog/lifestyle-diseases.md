@@ -5,6 +5,7 @@ date: 2025-01-06
 updated: 2025-03-28
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/lifestyle-diseases.webp"
 imageAlt: "Lifestyle Diseases"
 imageWidth: 900

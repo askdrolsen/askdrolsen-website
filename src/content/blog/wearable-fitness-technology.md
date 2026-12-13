@@ -5,6 +5,7 @@ date: 2019-06-22
 updated: 2019-06-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic"]
+topic: general
 image: "/images/blog/n5h2xg.webp"
 imageAlt: "Wearable Fitness Technology"
 imageWidth: 900

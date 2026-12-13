@@ -5,6 +5,7 @@ date: 2025-10-06
 updated: 2025-04-08
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
+topic: gut
 image: "/images/blog/microplastics.webp"
 imageAlt: "Microplastics can be found in the food we eat and drink."
 imageWidth: 900

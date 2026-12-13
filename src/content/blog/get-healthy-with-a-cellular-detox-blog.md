@@ -5,6 +5,7 @@ date: 2019-02-25
 updated: 2019-02-13
 author: "Dr. Greg Olsen, D.C."
 categories: ["Anxiety", "Functional Medicine", "Nutrition", "Fatigue", "Weight Loss", "Health Tips"]
+topic: gut
 image: "/images/blog/dental-smile.webp"
 imageAlt: "Get Healthy with a Cellular Detox"
 imageWidth: 722
