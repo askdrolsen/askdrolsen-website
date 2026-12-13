@@ -22,7 +22,7 @@ export const cognitiveDecline: Service = {
       'Memory loss and cognitive decline care in Lake Forest, CA with Dr. Greg Olsen, D.C.: find what is wearing on your brain, from blood sugar to inflammation, then a plan to protect it.',
   },
   hero: {
-    h1: 'Memory & Cognitive Decline Care in Lake Forest, CA',
+    h1: 'Cognitive Decline Expert in Lake Forest, CA',
     hook: 'Losing words, forgetting names or rereading the same page twice? Dr. Olsen finds what’s slowing your brain down, then builds a plan to help protect and sharpen it.',
     lede: 'A root-cause approach to memory loss and brain fog.',
     // Share image only (the hero shows Rita B.'s review).
