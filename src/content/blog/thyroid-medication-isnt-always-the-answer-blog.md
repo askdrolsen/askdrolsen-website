@@ -12,7 +12,7 @@ imageWidth: 722
 imageHeight: 422
 wpId: 8513
 ---
-<p>It is important for people who are on thyroid medication, especially when they have hypothyroid, to look for alternative treatments because many times it is really an issue of thyroid hormone metabolism and not a primary hypothyroid situation.</p>
+<p>It is important for people who are on thyroid medication, especially when they have <a href="/thyroid-transformation/">hypothyroid</a>, to look for alternative treatments because many times it is really an issue of thyroid hormone metabolism and not a primary hypothyroid situation.</p>
 
 <p>In the United States, there is estimated to be 27 million people with hypothyroid conditions, and only half of those are diagnosed. Of those, half of the diagnosed are considered to have Hashimoto&#8217;s or autoimmune hypothyroid. Taking thyroid hormone in a majority of those situations when the hypothyroid or Hashimoto&#8217;s has not been diagnosed is just a bad patch. The autoimmunity continues on. The destruction and the damage continues.</p>
 

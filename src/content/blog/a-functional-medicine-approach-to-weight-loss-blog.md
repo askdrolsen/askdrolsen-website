@@ -12,7 +12,7 @@ imageWidth: 722
 imageHeight: 422
 wpId: 8581
 ---
-<p>The first step in a typical functional medicine weight loss program would be getting started with a consultation. We have the patient fill out some detailed paperwork to get an understanding of where the body is at and how it is performing. So we begin with traditional questions, but then follow up with more detailed questions or questionnaires, including one that we use called a metabolic assessment form. That metabolic assessment form assesses the different areas of your body and how they are working.</p>
+<p>The first step in a typical <a href="/functional-medicine/">functional medicine</a> weight loss program would be getting started with a consultation. We have the patient fill out some detailed paperwork to get an understanding of where the body is at and how it is performing. So we begin with traditional questions, but then follow up with more detailed questions or questionnaires, including one that we use called a metabolic assessment form. That metabolic assessment form assesses the different areas of your body and how they are working.</p>
 
 <p>One of my preferences is also to look at brain health and nutrition. We do that through a questionnaire called the brain health and nutrition assessment form. That is essential because if your brain is not functioning properly it is going to be hard to get anything else going properly.</p>
 

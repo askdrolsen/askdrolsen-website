@@ -22,6 +22,6 @@ wpId: 8644
 
 <p><strong>Eat Right</strong>.&nbsp; What you eat directly affects the function of your brain.&nbsp; The brain uses about 20% of the body’s caloric intake, so give it what it needs for optimal performance.&nbsp; Omega-3 fatty acids aid in building and repairing brain cells –&nbsp; incorporate oily fish and nuts into your diet. Antioxidants affect the brain by lowering cellular stress and inflammation – some antioxidant-rich foods include artichokes, berries and dark chocolate.</p>
 
-<p><strong>Stay Mentally Active</strong>.&nbsp; Treat your brain like a muscle and give it regular workouts! Be a life-long learner. Stay curious about the world around you. Do crossword and sudoku puzzles. Learn a new skill or take up a new hobby. Read more books. Activating the neural pathways in the brain strengthens them and creates new connections. Mental stimulation improves brain function and reduces the risk of cognitive decline so challenge your brain every day!</p>
+<p><strong>Stay Mentally Active</strong>.&nbsp; Treat your brain like a muscle and give it regular workouts! Be a life-long learner. Stay curious about the world around you. Do crossword and sudoku puzzles. Learn a new skill or take up a new hobby. Read more books. Activating the neural pathways in the brain strengthens them and creates new connections. Mental stimulation improves brain function and reduces the risk of <a href="/cognitive-decline/">cognitive decline</a> so challenge your brain every day!</p>
 
 </p>

@@ -13,7 +13,7 @@ imageHeight: 400
 wpId: 6286
 ---
 <p><img src="http://askdrolsen.wpengine.com/wp-content/uploads/2017/01/Joint-Pain.jpg" alt="Joint Pain" width="800" height="400" /><br />
-The number of people experiencing some sort of chronic pain every day of their lives is alarming. In fact, many Americans have resigned themselves to pain because they simply feel it’s a normal condition. According to a recent survey by the American Osteopathic Association (AOA), close to one in two Americans say pain is part of life, while another 41% believe pain is a standard part of the aging process. Check out some more statistics on how pain affects so many people today:</p>
+The number of people experiencing some sort of <a href="/chronic-pain/">chronic pain</a> every day of their lives is alarming. In fact, many Americans have resigned themselves to pain because they simply feel it’s a normal condition. According to a recent survey by the American Osteopathic Association (AOA), close to one in two Americans say pain is part of life, while another 41% believe pain is a standard part of the aging process. Check out some more statistics on how pain affects so many people today:</p>
 
 <ul>
 <li>Experts estimate that over 80% of the population experience back pain in their lives.</li>

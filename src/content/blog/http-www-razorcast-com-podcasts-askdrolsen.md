@@ -14,7 +14,7 @@ wpId: 8579
 ---
 <div class="video"><iframe width="600" height="400" src="https://player.vimeo.com/video/313857497?title=0&amp;byline=0&amp;portrait=0&amp;color=ffffff&amp;autoplay=0&amp;dnt=0&amp;muted=0&amp;texttrack=" frameborder="0" allow="autoplay; fullscreen" allowfullscreen title="Video: Weight Loss and Functional Medicine" loading="lazy"></iframe></div>
 
-<p>Functional medicine looks for the underlying issues that might be preventing someone from losing weight. After a thorough examination of diet and lifestyle, a weight loss plan is designed to help improve overall wellness and body function.</p>
+<p><a href="/functional-medicine/">Functional medicine</a> looks for the underlying issues that might be preventing someone from losing weight. After a thorough examination of diet and lifestyle, a weight loss plan is designed to help improve overall wellness and body function.</p>
 
 <p><strong>Could you begin by explaining what functional medicine is, and how it is different than traditional medicine?</strong></p>
 

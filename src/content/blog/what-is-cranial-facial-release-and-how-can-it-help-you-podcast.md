@@ -14,7 +14,7 @@ wpId: 8553
 ---
 <div class="video"><iframe width="600" height="400" src="https://player.vimeo.com/video/300564275?title=0&amp;byline=0&amp;portrait=0&amp;color=ffffff&amp;autoplay=0&amp;dnt=0&amp;muted=0&amp;texttrack=" frameborder="0" allow="autoplay; fullscreen" allowfullscreen title="Video: What is Cranial Facial Release and How Can it Help You?" loading="lazy"></iframe></div>
 
-<p>Cranial facial release is a technique that uses a balloon inserted into the nose to adjust the cranial bone with the goal of restoring and improving brain function.</p>
+<p><a href="/cranial-facial-release/">Cranial facial release</a> is a technique that uses a balloon inserted into the nose to adjust the cranial bone with the goal of restoring and improving brain function.</p>
 
 <p><strong>What is cranial facial release, and how does it work? </strong></p>
 

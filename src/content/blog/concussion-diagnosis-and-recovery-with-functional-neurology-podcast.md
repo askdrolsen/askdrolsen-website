@@ -14,7 +14,7 @@ wpId: 8525
 ---
 <div class="video"><iframe width="600" height="400" src="https://player.vimeo.com/video/273375114?title=0&amp;byline=0&amp;portrait=0&amp;color=ffffff&amp;autoplay=0&amp;dnt=0&amp;muted=0&amp;texttrack=" frameborder="0" allow="autoplay; fullscreen" allowfullscreen title="Video: Concussion: Diagnosis and Recovery with Functional Neurology" loading="lazy"></iframe></div>
 
-<p>Functional neurology can be used to diagnose and treat concussions. Neurological and cranial nerve exams find areas of the brain that are not functioning properly and treatments are used to stimulate those areas to help them recover. Treatment methods may include using transcranial low-level laser therapy, pulsed electromagnetic field therapy, and diet and nutrition to decrease the neural inflammation.</p>
+<p><a href="/functional-neurology/">Functional neurology</a> can be used to diagnose and treat <a href="/concussion-care/">concussions</a>. Neurological and cranial nerve exams find areas of the brain that are not functioning properly and treatments are used to stimulate those areas to help them recover. Treatment methods may include using transcranial low-level laser therapy, pulsed electromagnetic field therapy, and diet and nutrition to decrease the neural inflammation.</p>
 
 <p><strong>I think most people have a general understanding of what a concussion is, but can you please explain what is really happening to the brain when someone gets a concussion?</strong></p>
 

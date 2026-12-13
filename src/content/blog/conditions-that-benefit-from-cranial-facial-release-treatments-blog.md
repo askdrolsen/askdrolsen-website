@@ -12,7 +12,7 @@ imageWidth: 722
 imageHeight: 422
 wpId: 8558
 ---
-<p>It is very important for people to know what treatments are meant to accomplish. For the people who receive cranial facial release treatments in my clinic, most are related to neurological findings such as sensory integration issues, ADD or ADHD, brain dysfunction issues, thyroid disorders or chronic stress. Also, when people have breathing obstructions or sleep apnea type obstructions, cranial facial release treatments can be very effective for those conditions.</p>
+<p>It is very important for people to know what treatments are meant to accomplish. For the people who receive <a href="/cranial-facial-release/">cranial facial release</a> treatments in my clinic, most are related to neurological findings such as sensory integration issues, ADD or ADHD, brain dysfunction issues, thyroid disorders or chronic stress. Also, when people have breathing obstructions or sleep apnea type obstructions, cranial facial release treatments can be very effective for those conditions.</p>
 
 <p>When we evaluate somebody for a cranial facial release treatment, it is very important to find out which is the most concerning problem for a person. Sometimes an issue seems unrelated, but through a careful evaluation, I am able many times to see if the problem is associated with something locally.</p>
 

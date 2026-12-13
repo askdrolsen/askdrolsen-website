@@ -285,7 +285,7 @@ wpId: 9146
 
 <h3><strong>8. Support Your Nervous System</strong></h3>
 
-<p>Chronic pain puts your nervous system in a state of hypervigilance. You need to calm it down:</p>
+<p><a href="/chronic-pain/">Chronic pain</a> puts your nervous system in a state of hypervigilance. You need to calm it down:</p>
 
 <ul>
 <li aria-level="1"><strong>Stress management</strong>: Meditation, breathing exercises, yoga</li>

@@ -18,7 +18,7 @@ wpId: 9057
 
 <p>However, many individuals walk out of those appointments feeling deeply unsettled. They might have a strong family history of heart issues, live with high everyday stress, or struggle with a lack of physical stamina, yet they are told everything is fine simply because their routine numbers look acceptable on a page. This reactive approach creates a dangerous gap in care. Standard cholesterol numbers give a partial, indirect estimate of your risk, but they cannot tell you what is physically happening inside your blood vessels.</p>
 
-<p>At <a href="/">OC Integrative Health</a>, we look at the whole picture. Your cardiovascular health is dynamic, and true prevention requires looking beneath the surface to evaluate the actual structure of your blood vessels and the cellular environment of your blood. By combining advanced carotid ultrasound testing with functional heart labs, we can uncover the true state of your cardiovascular system long before symptoms ever appear.</p>
+<p>At <a href="/">OC Integrative Health</a>, we look at the whole picture. Your cardiovascular health is dynamic, and true prevention requires looking beneath the surface to evaluate the actual structure of your blood vessels and the cellular environment of your blood. By combining advanced <a href="/carotid-ultrasound/">carotid ultrasound</a> testing with functional heart labs, we can uncover the true state of your cardiovascular system long before symptoms ever appear.</p>
 
 <h2><strong>The Carotid Intima-Media Thickness (CIMT) Scan: A Direct Window Into Your Arteries</strong></h2>
 

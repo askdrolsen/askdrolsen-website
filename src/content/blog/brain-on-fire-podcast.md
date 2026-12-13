@@ -14,7 +14,7 @@ wpId: 8516
 ---
 <div class="video"><iframe width="600" height="400" src="https://player.vimeo.com/video/268422635?title=0&amp;byline=0&amp;portrait=0&amp;color=ffffff&amp;autoplay=0&amp;dnt=0&amp;muted=0&amp;texttrack=" frameborder="0" allow="autoplay; fullscreen" allowfullscreen title="Video: Brain on Fire" loading="lazy"></iframe></div>
 
-<p>Brain-based therapy or BBT is a process of diagnosing how the brain is working and which areas of the body are being affected by it. There are many conditions that can be helped such as sciatica, vertigo and fatigue, simply by tracing the causes back to basic brain functions.</p>
+<p><a href="/brain-based-therapy/">Brain-based therapy</a> or BBT is a process of diagnosing how the brain is working and which areas of the body are being affected by it. There are many conditions that can be helped such as sciatica, <a href="/vertigo-dizziness/">vertigo</a> and fatigue, simply by tracing the causes back to basic brain functions.</p>
 
 <p><strong>Can you start with a quick refresher on what the different parts of the brain are, and the functions they control?</strong></p>
 

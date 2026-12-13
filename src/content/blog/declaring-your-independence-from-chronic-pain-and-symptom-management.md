@@ -26,7 +26,7 @@ wpId: 9044
 
 <p>To achieve true physical freedom, we must completely step away from the traditional medical mindset that views the body as a collection of separate, disconnected parts. Your body is an interconnected ecosystem. A chronic issue in your head or your energy levels is rarely an isolated problem; it is the ultimate result of a deeper breakdown inside your system.</p>
 
-<p>This is why our clinic relies on three foundational core disciplines: Integrative Health, Functional Neurology, and <a href="/functional-nutrition/">Functional Nutrition</a>. By combining these parent pillars, we don&#8217;t look at you as a diagnosis to be managed. We look at the absolute root cause of your struggle.</p>
+<p>This is why our clinic relies on three foundational core disciplines: Integrative Health, <a href="/functional-neurology/">Functional Neurology</a>, and <a href="/functional-nutrition/">Functional Nutrition</a>. By combining these parent pillars, we don&#8217;t look at you as a diagnosis to be managed. We look at the absolute root cause of your struggle.</p>
 
 <ul>
 <li><strong>Integrative Health</strong> allows us to assess your entire biological landscape, looking closely at hormonal rhythms, cellular inflammation, and environmental stressors that standard testing completely bypasses.</li>
@@ -46,7 +46,7 @@ wpId: 9044
 
 <p>For those dealing with unshakeable exhaustion, the barrier is often found down at the cellular level, where the body&#8217;s natural energy engines have shut down due to chronic inflammation. Through the application of <a href="/pemf/">Pulsed Electromagnetic Field Therapy</a>, we can deliver safe, low-frequency magnetic waves that act like a wireless charger for your cells, stimulating cellular repair and restoring natural vitality without the use of toxic, artificial stimulants.</p>
 
-<p>Finally, for the individual whose life is overshadowed by constant stress or brain fog, the barrier is often an overloaded, hyper-vigilant central nervous system. By integrating advanced neuro-training and relaxation tools like Neurofeedback and <a href="/braintap-therapy/">BrainTap Therapy</a>, we gently guide stressed brain wave patterns back into a state of calm, organized balance.</p>
+<p>Finally, for the individual whose life is overshadowed by constant stress or brain fog, the barrier is often an overloaded, hyper-vigilant central nervous system. By integrating advanced neuro-training and relaxation tools like <a href="/neurofeedback-biofeedback/">Neurofeedback</a> and <a href="/braintap-therapy/">BrainTap Therapy</a>, we gently guide stressed brain wave patterns back into a state of calm, organized balance.</p>
 
 <p><strong>Take Control of Your Health Today</strong></p>
 

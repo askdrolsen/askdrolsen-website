@@ -14,7 +14,7 @@ wpId: 8573
 ---
 <div class="video"><iframe width="600" height="400" src="https://player.vimeo.com/video/311298827?title=0&amp;byline=0&amp;portrait=0&amp;color=ffffff&amp;autoplay=0&amp;dnt=0&amp;muted=0&amp;texttrack=" frameborder="0" allow="autoplay; fullscreen" allowfullscreen title="Video: Hashimoto’s – The Cause of 90% of Low Thyroid" loading="lazy"></iframe></div>
 
-<p>Hashimoto&#8217;s is an autoimmune disease; the body is attacking the thyroid which causes low thyroid symptoms such as fatigue and weight gain. The most common cause of the autoimmunity is gluten and other foods and additives that our gut does not process properly.</p>
+<p>Hashimoto&#8217;s is an autoimmune disease; the body is attacking the thyroid which causes <a href="/thyroid-transformation/">low thyroid</a> symptoms such as fatigue and weight gain. The most common cause of the autoimmunity is gluten and other foods and additives that our gut does not process properly.</p>
 
 <p><strong>What is Hashimoto&#8217;s disease?</strong></p>
 
@@ -22,7 +22,7 @@ wpId: 8573
 
 <p>Hashimoto&#8217;s has been found through research and laboratory evaluation to be the cause of roughly 90% of people who are experiencing low thyroid. Some people have heard of it, but most people don&#8217;t know the association with this. They often times just get found to have low thyroid, and then get told, &#8220;You have hypothyroid,&#8221;. They are not looking at the cause, just give some thyroid hormone and say, &#8220;Here, start taking these.&#8221; Rather than saying, &#8220;Okay, well, here&#8217;s the problem. You&#8217;ve got some low thyroid,&#8221; and asking, &#8220;What&#8217;s the root cause of that? Is there a reason why this is happening?&#8221;</p>
 
-<p>So, from a functional medicine standpoint when we begin looking at that, we begin, rather than doing a laboratory evaluation just looking at TSH or thyroid stimulating hormone, we look at the thyroid antibodies and say, &#8220;Hey, there&#8217;s an immune system problem here. We need to address the immune system problem.&#8221; Hashimoto&#8217;s then is an autoimmune problem needing to be addressed that way.</p>
+<p>So, from a <a href="/functional-medicine/">functional medicine</a> standpoint when we begin looking at that, we begin, rather than doing a laboratory evaluation just looking at TSH or thyroid stimulating hormone, we look at the thyroid antibodies and say, &#8220;Hey, there&#8217;s an immune system problem here. We need to address the immune system problem.&#8221; Hashimoto&#8217;s then is an autoimmune problem needing to be addressed that way.</p>
 
 <p><strong>What symptoms do people experience if they have Hashimoto&#8217;s and what methods are used to diagnose it?</strong></p>
 

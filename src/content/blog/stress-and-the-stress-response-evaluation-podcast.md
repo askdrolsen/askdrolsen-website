@@ -14,7 +14,7 @@ wpId: 8542
 ---
 <div class="video"><iframe width="600" height="400" src="https://player.vimeo.com/video/297978584?title=0&amp;byline=0&amp;portrait=0&amp;color=ffffff&amp;autoplay=0&amp;dnt=0&amp;muted=0&amp;texttrack=" frameborder="0" allow="autoplay; fullscreen" allowfullscreen title="Video: Stress and the Stress Response Evaluation" loading="lazy"></iframe></div>
 
-<p>Stress harms our health if we do not manage it correctly. A Stress Response Evaluation measures the way our bodies react to stress. Treatment plans can then be designed, including neurofeedback therapy, to retrain the brain and body to respond normally to stressors.</p>
+<p>Stress harms our health if we do not manage it correctly. A <a href="/stress-response-evaluation/">Stress Response Evaluation</a> measures the way our bodies react to stress. Treatment plans can then be designed, including <a href="/neurofeedback-biofeedback/">neurofeedback</a> therapy, to retrain the brain and body to respond normally to stressors.</p>
 
 <p><strong>Please describe how different types of stress affect our bodies and our health. </strong></p>
 

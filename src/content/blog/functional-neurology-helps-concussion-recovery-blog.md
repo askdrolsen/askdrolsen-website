@@ -12,7 +12,7 @@ imageWidth: 722
 imageHeight: 422
 wpId: 8529
 ---
-<p>Functional neurology is essential in helping people recover from a concussion because, first and foremost, it is one of the best evaluations to determine exactly what has happened brain-wise and what areas have been affected.</p>
+<p><a href="/functional-neurology/">Functional neurology</a> is essential in helping people recover from a <a href="/concussion-care/">concussion</a> because, first and foremost, it is one of the best evaluations to determine exactly what has happened brain-wise and what areas have been affected.</p>
 
 <p>Functional neurology offers some of the best, innovative and effective solutions including:</p>
 

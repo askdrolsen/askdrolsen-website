@@ -14,7 +14,7 @@ wpId: 8567
 ---
 <div class="video"><iframe width="600" height="400" src="https://player.vimeo.com/video/306894039?title=0&amp;byline=0&amp;portrait=0&amp;color=ffffff&amp;autoplay=0&amp;dnt=0&amp;muted=0&amp;texttrack=" frameborder="0" allow="autoplay; fullscreen" allowfullscreen title="Video: Leaky Gut – Finding the Cause" loading="lazy"></iframe></div>
 
-<p>Leaky gut syndrome results from the irritation and inflammation of the lining of the intestines. Tests can be done to determine the causes which are commonly diet related.</p>
+<p><a href="/functional-medicine/">Leaky gut</a> syndrome results from the irritation and inflammation of the lining of the intestines. Tests can be done to determine the causes which are commonly diet related.</p>
 
 <p><strong>How do you define what leaky gut syndrome is?</strong></p>
 

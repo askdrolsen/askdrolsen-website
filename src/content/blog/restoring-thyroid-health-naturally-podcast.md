@@ -22,7 +22,7 @@ wpId: 8503
 
 <p><strong>What are some signs and symptoms that someone might have a problem with their thyroid?</strong></p>
 
-<p><strong>Dr. Greg Olsen:</strong> There are a number of things that can happen with the thyroid. First thing we can talk about is what is called hypothyroid, and that is a low-functioning thyroid. Common signs with that are fatigue, weight gain, morning headaches that wear off during the course of the day, depression, constipation, very sensitive to cold, cold hands, cold feet, even cold nose or ears. You can also get muscle cramps at rest, itchy and dry skin, and very commonly the outer third of the eyebrow goes away.</p>
+<p><strong>Dr. Greg Olsen:</strong> There are a number of things that can happen with the thyroid. First thing we can talk about is what is called <a href="/thyroid-transformation/">hypothyroid</a>, and that is a low-functioning thyroid. Common signs with that are fatigue, weight gain, morning headaches that wear off during the course of the day, depression, constipation, very sensitive to cold, cold hands, cold feet, even cold nose or ears. You can also get muscle cramps at rest, itchy and dry skin, and very commonly the outer third of the eyebrow goes away.</p>
 
 <p><strong>What are the steps involved in diagnosing a thyroid disorder and what are the names of the different disorders?</strong></p>
 

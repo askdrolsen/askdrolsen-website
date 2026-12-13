@@ -12,7 +12,7 @@ imageWidth: 722
 imageHeight: 422
 wpId: 8570
 ---
-<p>When we look at leaky gut syndrome, there are some really key foods to look at that you want to make sure to avoid because of their high association with leaky gut syndrome.</p>
+<p>When we look at <a href="/functional-medicine/">leaky gut</a> syndrome, there are some really key foods to look at that you want to make sure to avoid because of their high association with leaky gut syndrome.</p>
 
 <p>One of the main ones to consider is gluten. Gluten and its protein component gliadin, or also the mini gliadins that are associated with it, really comes into play. They by themselves can be a factor.</p>
 

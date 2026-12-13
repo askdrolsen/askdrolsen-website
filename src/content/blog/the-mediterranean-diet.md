@@ -23,6 +23,6 @@ wpId: 256
 ● Lowering inflammation<br />
 ● Helping arteries stay flexible to avoid plaque build-up</p>
 
-<p>The Mediterranean diet has also been shown to reduce the risk for certain cancers, depression, cognitive decline and bone fractures.</p>
+<p>The Mediterranean diet has also been shown to reduce the risk for certain cancers, depression, <a href="/cognitive-decline/">cognitive decline</a> and bone fractures.</p>
 
 <p>Fish instead of red meat. Brown rice instead of a white bread. A handful of nuts instead of chips. Olive oil instead of butter. Add to that, lots of vegetables and fruit. Simple food trade-offs like these can put the healthy power of the Mediterranean diet on your plate.</p>

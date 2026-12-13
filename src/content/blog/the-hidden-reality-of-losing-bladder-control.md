@@ -24,7 +24,7 @@ wpId: 9154
 
 <p>Eventually, the burden becomes too heavy, and you gather the courage to share these deeply personal struggles with a doctor. You hope for a lifeline. Instead, the response is often devastatingly dismissive.</p>
 
-<p>Patients are often told that losing bladder control or experiencing that uncomfortable pelvic heaviness is just a &#8220;normal&#8221; part of getting older. If you are a mother, you might hear that it’s just an expected consequence of childbirth. The message most patients take away is: <em>This is your new normal. Learn to accept it.</em></p>
+<p>Patients are often told that losing <a href="/pelvic-floor-therapy/">bladder control</a> or experiencing that uncomfortable pelvic heaviness is just a &#8220;normal&#8221; part of getting older. If you are a mother, you might hear that it’s just an expected consequence of childbirth. The message most patients take away is: <em>This is your new normal. Learn to accept it.</em></p>
 
 <p>But at <a href="/">OC Integrative Health</a>, we disagree.</p>
 
