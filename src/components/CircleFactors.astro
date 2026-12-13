@@ -14,8 +14,9 @@ interface Props {
   intro?: string;
   areas: Area[];
   bg?: 'bg-white' | 'bg-alt' | 'bg-sky';
+  toolsLabel?: string; // label before each area's links (default "How we treat it:"; Our Approach uses "Often part of:")
 }
-const { eyebrow, title, intro, areas, bg = 'bg-white' } = Astro.props;
+const { eyebrow, title, intro, areas, bg = 'bg-white', toolsLabel = 'How we treat it:' } = Astro.props;
 ---
 <section class:list={['section', bg]}>
   <div class="wrap two-col circle">
@@ -46,7 +47,7 @@ const { eyebrow, title, intro, areas, bg = 'bg-white' } = Astro.props;
             <button type="button" class="parts-more" aria-expanded="false" data-more={`See all ${a.parts.length}: ${a.parts.map((p) => p.title.replace(/ \(.*\)/, '')).join(' · ')}`} data-less="Show less">See all {a.parts.length}: {a.parts.map((p) => p.title.replace(/ \(.*\)/, '')).join(' · ')}</button>
             </div>
           )}
-          {a.tools && <p class="tools"><span>How we treat it:</span> {a.tools.map((t, k) => <>{k > 0 && ' · '}{t.href ? <a href={t.href}>{t.label}</a> : t.label}</>)}</p>}
+          {a.tools && <p class="tools"><span>{toolsLabel}</span> {a.tools.map((t, k) => <>{k > 0 && ' · '}{t.href ? <a href={t.href}>{t.label}</a> : t.label}</>)}</p>}
         </li>
       ))}
     </ol>

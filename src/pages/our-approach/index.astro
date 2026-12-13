@@ -1,4 +1,6 @@
 ---
+// Our Approach: the OCIH method. Rebuilt Dec 13 around the Circle of Health (owner: make it the
+// centrepiece here rather than a separate page). The Our Approach claude.ai artifact itself is untouched.
 import RatingBadge from '../../components/RatingBadge.astro';
 import Base from '../../layouts/Base.astro';
 import { site } from '../../data/site';
@@ -8,37 +10,55 @@ import OfferBand from '../../components/OfferBand.astro';
 import Reviews from '../../components/Reviews.astro';
 import ContactSection from '../../components/ContactSection.astro';
 import Faq from '../../components/Faq.astro';
+import CircleFactors from '../../components/CircleFactors.astro';
 
+// The six areas, one line each; the links are the Conditions pages where each area matters most.
+const circle = {
+  eyebrow: 'The Circle of Health',
+  title: 'Six areas, checked together',
+  intro: 'The Circle of Health is how Dr. Olsen looks at every patient: six areas that constantly affect one another. **Problems that won’t go away usually involve more than one**, so he checks all six and treats the ones keeping you stuck.',
+  areas: [
+    { title: 'Nervous system', body: 'Your brain and nerves run everything else, from balance and pain to digestion and sleep.', tools: [{ label: 'Vertigo & dizziness', href: '/vertigo-dizziness/' }, { label: 'Concussion', href: '/concussion-care/' }, { label: 'Neuropathy', href: '/peripheral-neuropathy/' }] },
+    { title: 'Hormonal signaling', body: 'Thyroid, blood sugar and stress hormones set your energy, weight and how well you heal.', tools: [{ label: 'Thyroid', href: '/thyroid-transformation/' }, { label: 'Memory loss', href: '/cognitive-decline/' }] },
+    { title: 'Immune and inflammation', body: 'Ongoing inflammation and autoimmunity keep tissue sore and slow repair.', tools: [{ label: 'Chronic pain', href: '/chronic-pain/' }, { label: 'Hashimoto’s', href: '/thyroid-transformation/' }] },
+    { title: 'Gut health and toxic load', body: 'Your gut absorbs nutrients and guards against toxins like mold, and when it struggles, the whole body feels it.', tools: [{ label: 'Neuropathy', href: '/peripheral-neuropathy/' }, { label: 'Memory loss', href: '/cognitive-decline/' }] },
+    { title: 'Structural patterns', body: 'Spine, joints, muscles and feet: when one is out of balance, it pulls on everything else.', tools: [{ label: 'Chronic pain', href: '/chronic-pain/' }, { label: 'Pelvic floor', href: '/pelvic-floor-therapy/' }] },
+    { title: 'Emotions', body: 'Stress and past trauma keep the nervous system on alert and turn symptoms up.', tools: [{ label: 'Chronic pain', href: '/chronic-pain/' }, { label: 'Memory loss', href: '/cognitive-decline/' }] },
+  ],
+};
 const disciplines = [
-  { n: '01', title: 'Functional medicine', sees: 'Why the body is out of balance', body: 'Hormones, inflammation, gut health, nutrient status and toxic load — the biochemistry behind how you feel.' },
-  { n: '02', title: 'Functional neurology', sees: 'How the brain and body communicate', body: 'Balance, coordination, autonomic regulation and recovery — often the missing piece in dizziness, concussion and chronic pain.' },
-  { n: '03', title: 'Chiropractic care', sees: 'How structure affects function', body: 'Spinal and joint mechanics, posture and compensations that load the nervous system.' },
+  { n: '01', title: 'Functional medicine', sees: 'Why the body is out of balance', body: 'Hormones, inflammation, gut health, nutrient status and toxic load: the biochemistry behind how you feel.', href: '/functional-medicine/' },
+  { n: '02', title: 'Functional neurology', sees: 'How the brain and body communicate', body: 'Balance, coordination, the automatic nervous system and recovery, often the missing piece in dizziness, concussion and chronic pain.', href: '/functional-neurology/' },
+  { n: '03', title: 'Chiropractic care', sees: 'How structure affects function', body: 'Spinal and joint mechanics, posture and the compensations that load the nervous system.', href: '/chiropractor/' },
   { n: '04', title: 'Applied kinesiology', sees: 'How the body responds in real time', body: 'Muscle testing that helps connect structural, chemical and neurological findings into one picture.' },
 ];
 const values = [
-  { title: 'Nothing gets lost between referrals', body: 'One doctor holds your full history, so findings from one system inform the next — no starting over.' },
-  { title: 'Connections get seen', body: 'Pain tied to inflammation, fatigue tied to hormones, dizziness tied to the nervous system — patterns that sit between specialties.' },
-  { title: 'Care is sequenced, not stacked', body: 'Treatments are layered in the order your body can absorb, instead of several plans running at once.' },
-  { title: 'One person responsible for the whole', body: 'You have one doctor accountable for how everything fits together — and for whether it’s working.' },
+  { title: 'Nothing gets lost between referrals', body: 'One doctor holds your full history, so findings in one area inform the next.' },
+  { title: 'Connections get seen', body: 'Pain tied to inflammation, fatigue tied to hormones, dizziness tied to the nervous system: patterns that sit between specialties.' },
+  { title: 'One person responsible for the whole', body: 'One doctor is accountable for how everything fits together, and for whether it’s working.' },
 ];
 const steps = [
-  { title: 'Listen', body: 'A thorough history — what you feel, what you have tried, and what has been ruled out. Nothing gets dismissed.' },
-  { title: 'Evaluate across specialties', body: 'A structured exam that draws on all four disciplines, focused on the systems relevant to your case, with functional lab testing only where it will change the plan.' },
-  { title: 'Sequence your care', body: 'Chiropractic, functional medicine and functional neurology, layered in the order your body can absorb — and adjusted as you improve.' },
+  { title: 'Listen', body: 'A thorough history: what you feel, what you’ve tried and what has been ruled out. Nothing gets dismissed.' },
+  { title: 'Evaluate all six areas', body: 'A comprehensive exam across the Circle of Health, with additional testing only where it will change the plan.' },
+  { title: 'Sequence your care', body: 'Treatments layered in the order your body can absorb, and adjusted as you improve.' },
 ];
+// Reviews about being seen as a whole person (verbatim; ellipses only).
 const reviews = [
   { quote: 'Dr. Olsen is the only doctor that I have seen that has understood things about the body that other physicians don’t have a clue about.', name: 'Doug C.', source: 'Google review' },
-  { quote: 'With the proper knowledge from various tests, Dr. Olsen is treating my whole body, and it is healing itself. I feel the inflammation in my body is gone.', name: 'JJ', initials: 'JJ', source: 'Google review' },
+  { quote: 'I initially saw Dr. Olsen for a minor back injury and found he was so much more than a chiropractor who does an adjustment and you’re on your way. He treats the whole body to find what is causing the pain and uses various treatments to do so.', name: 'Terri B.', source: 'Google review' },
+  { quote: 'Dr. Olsen’s approach made much more sense for my situation. He checked my whole body (not just my gallbladder as the other docs had).', name: 'Ambika S.', source: 'Google review' },
+  { quote: 'Dr. Olsen has been able to find things that were brushed off or not considered by other doctors that had helped to improve my health.', name: 'Dejah B.', source: 'Google review' },
+  { quote: 'With the proper knowledge from various tests, Dr. Olsen is treating my whole body, and it is healing itself.', name: 'JJ', initials: 'JJ', source: 'Google review' },
+  { quote: 'Extremely thorough, gets to the root of the problem very quickly, and is extremely effective in his treatment.', name: 'Christy D.', source: 'Google review' },
 ];
 const faqs = [
-  { q: 'What is integrative care?', a: 'Integrative care evaluates and treats the body as one connected system rather than one symptom or specialty at a time. At OC Integrative Health, it means Dr. Greg Olsen, D.C. draws on functional medicine, functional neurology, chiropractic care and applied kinesiology — based on what your case requires, not a standard protocol.' },
-  { q: 'Why does it matter that one doctor has multiple specialties?', a: 'Because chronic conditions usually involve the interaction between systems. When separate specialists each examine one system, the connections between them can fall through the gaps. A doctor trained across several disciplines can evaluate those connections directly, and coordinate one plan instead of several.' },
-  { q: 'How is this different from seeing several specialists?', a: 'Seeing several specialists means several histories, several sets of tests, and no one responsible for how the findings fit together. Here, one doctor holds your full history, evaluates the systems involved, and sequences care so each part supports the others.' },
-  { q: 'Does integrative care replace my medical doctor?', a: 'No. Integrative care works alongside conventional medicine. Many patients continue seeing their medical doctors, and we’re glad to coordinate when it helps your care.' },
-  { q: 'What conditions does integrative care help with?', html: 'Complex, multi-system cases — <a href="/chronic-pain/">chronic pain</a>, <a href="/peripheral-neuropathy/">peripheral neuropathy</a>, vertigo and dizziness, <a href="/concussion-care/">post-concussion symptoms</a>, <a href="/cognitive-decline/">cognitive decline</a>, <a href="/thyroid-transformation/">thyroid dysfunction</a>, autoimmune conditions and chronic fatigue — especially when standard testing hasn’t found an answer.', a: 'Complex, multi-system cases — chronic pain, peripheral neuropathy, vertigo and dizziness, post-concussion symptoms, cognitive decline, thyroid dysfunction, autoimmune conditions and chronic fatigue — especially when standard testing hasn’t found an answer.' },
-  { q: 'Why not just treat the symptom I came in for?', a: 'Symptoms are typically the last thing to appear when the body is under stress, and the first to go when conditions improve even slightly. Treating only the symptom can bring short-lived relief without addressing what sustains the problem.' },
-  { q: 'What is the OCIH Approach and the Circle of Health?', a: 'The OCIH Approach is the clinical method Dr. Olsen has refined over 30+ years. It begins with the Circle of Health — an evaluation of six interacting systems: the nervous system, hormonal signaling, immune and inflammation, gut health and toxic load, structural patterns, and emotions and stress.' },
-  { q: 'What training does Dr. Olsen have?', html: 'Dr. Olsen graduated from the Los Angeles College of Chiropractic in 1994 and pursued postgraduate training in functional medicine, <a href="/functional-neurology/">functional neurology</a>, applied kinesiology and neuro-endocrine assessment, and holds certifications including Amen Clinics brain health. He has practiced in Lake Forest, CA ever since. <a href="/dr-greg-olsen/">Meet Dr. Olsen</a>.', a: 'Dr. Olsen graduated from the Los Angeles College of Chiropractic in 1994 and pursued postgraduate training in functional medicine, functional neurology, applied kinesiology and neuro-endocrine assessment. He has practiced in Lake Forest, CA ever since.' },
+  { q: 'What is the Circle of Health?', a: 'The Circle of Health is the method Dr. Olsen has refined over 30+ years. It looks at six areas that affect one another: the nervous system, hormonal signaling, immune and inflammation, gut health and toxic load, structural patterns, and emotions. Problems that won’t go away usually involve more than one, so he evaluates all six.' },
+  { q: 'What is integrative care?', a: 'Integrative care evaluates and treats the body as one connected system rather than one symptom or specialty at a time. At OC Integrative Health, Dr. Greg Olsen, D.C. draws on functional medicine, functional neurology, chiropractic care and applied kinesiology, based on what your case needs rather than a standard protocol.' },
+  { q: 'How is this different from seeing several specialists?', a: 'Seeing several specialists means several histories, several sets of tests, and no one responsible for how the findings fit together. Here, one doctor holds your full history, evaluates all six areas, and sequences care so each part supports the others.' },
+  { q: 'Does integrative care replace my medical doctor?', a: 'No. Integrative care works alongside conventional medicine. Many patients keep seeing their medical doctors, and we’re glad to coordinate when it helps your care.' },
+  { q: 'What conditions does integrative care help with?', html: 'Complex, long-standing problems, especially when standard testing hasn’t found an answer: <a href="/chronic-pain/">chronic pain</a>, <a href="/vertigo-dizziness/">vertigo and dizziness</a>, <a href="/concussion-care/">concussion</a>, <a href="/peripheral-neuropathy/">peripheral neuropathy</a>, <a href="/thyroid-transformation/">thyroid problems</a>, <a href="/cognitive-decline/">memory loss</a>, <a href="/pelvic-floor-therapy/">bladder leaks</a>, autoimmune conditions and chronic fatigue.', a: 'Complex, long-standing problems, especially when standard testing hasn’t found an answer: chronic pain, vertigo and dizziness, concussion, peripheral neuropathy, thyroid problems, memory loss, bladder leaks, autoimmune conditions and chronic fatigue.' },
+  { q: 'Why not just treat the symptom I came in for?', a: 'Symptoms are often the last thing to appear when the body is under stress, and the first to fade when things improve even slightly. Treating only the symptom can bring short-lived relief without addressing what keeps the problem going.' },
+  { q: 'What training does Dr. Olsen have?', html: 'Dr. Olsen graduated cum laude from the Los Angeles College of Chiropractic in 1994, with postgraduate training in functional medicine, <a href="/functional-neurology/">functional neurology</a>, applied kinesiology and neuro-endocrine assessment, and certifications including Amen Clinics brain health. <a href="/dr-greg-olsen/">Meet Dr. Olsen</a>.', a: 'Dr. Olsen graduated cum laude from the Los Angeles College of Chiropractic in 1994, with postgraduate training in functional medicine, functional neurology, applied kinesiology and neuro-endocrine assessment, and certifications including Amen Clinics brain health.' },
 ];
 
 const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approach', '/our-approach/']])];
@@ -69,7 +89,7 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
       </div>
       <figure class="portrait">
         <img src="/images/dr-greg-olsen-portrait-office.webp" alt="Dr. Greg Olsen, D.C., integrative health practitioner in Lake Forest, CA" width="960" height="1108" fetchpriority="high" />
-        <figcaption><strong>Dr. Greg Olsen, D.C.</strong> — functional medicine, functional neurology, chiropractic and applied kinesiology</figcaption>
+        <figcaption><strong>Dr. Greg Olsen, D.C.</strong> · functional medicine, functional neurology, chiropractic and applied kinesiology</figcaption>
       </figure>
     </div>
   </section>
@@ -86,12 +106,12 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
   </section>
 
   <!-- Fragmented care + comparison graphic -->
-  <section class="section bg-white">
+  <section class="section bg-alt">
     <div class="wrap two-col center">
       <div>
         <p class="eyebrow">The problem with fragmented care</p>
         <h2 class="h2">When each specialist sees one piece, the full picture gets missed.</h2>
-        <p class="body-2">Many of our patients have already seen several doctors. Each examined the one system they were trained to see — the spine, the thyroid, the gut, the brain — and each found nothing clearly wrong.</p>
+        <p class="body-2">Many of our patients have already seen several doctors. Each examined the one system they were trained to see, whether the spine, the thyroid, the gut or the brain, and each found nothing clearly wrong.</p>
         <p class="body-2">The problem was real. But chronic conditions usually live <strong>in the interaction between systems</strong>, and care that’s divided by specialty isn’t built to see that.</p>
       </div>
       <div class="paths">
@@ -102,10 +122,10 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
             <ol>
               <li><span class="disc" aria-hidden="true">1</span><span>One specialist, one system</span></li>
               <li><span class="disc" aria-hidden="true">2</span><span>Tests come back normal</span></li>
-              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><span>Referred on — start over</span></li>
+              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><span>Referred on, start over</span></li>
             </ol>
           </div>
-          <p class="path-note">Back to step one with a new specialist — again and again.</p>
+          <p class="path-note">Back to step one with a new specialist, again and again.</p>
         </div>
         <div class="path path--one">
           <div class="path-title"><span class="dot" aria-hidden="true"></span>With one integrative doctor</div>
@@ -113,15 +133,17 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
             <span class="track-line" aria-hidden="true"></span>
             <ol>
               <li><span class="disc" aria-hidden="true">1</span><span>One complete history</span></li>
-              <li><span class="disc" aria-hidden="true">2</span><span>Systems evaluated together</span></li>
+              <li><span class="disc" aria-hidden="true">2</span><span>All six areas evaluated together</span></li>
               <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>One coordinated plan</span></li>
             </ol>
           </div>
-          <p class="path-note">Each step builds on the last — nothing starts over.</p>
+          <p class="path-note">Each step builds on the last, so nothing starts over.</p>
         </div>
       </div>
     </div>
   </section>
+
+  <CircleFactors {...circle} toolsLabel="Often part of:" />
 
   <!-- Four specialties -->
   <section class="section bg-slate" id="specialties">
@@ -129,14 +151,14 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
       <div class="intro-dark">
         <p class="eyebrow">Four specialties, one doctor</p>
         <h2 class="h2 h2--lg">What is integrative care?</h2>
-        <p class="on-dark-p">Integrative care evaluates and treats the body as one connected system, drawing on more than one discipline to find what’s actually driving a condition. Most practitioners are trained in one of these specialties. Dr. Olsen has spent 30+ years training in <strong>all four</strong> — and each one sees something the others can miss.</p>
+        <p class="on-dark-p">Integrative care treats the body as one connected system. To evaluate all six areas, Dr. Olsen draws on four specialties, each of which sees something the others can miss. Most practitioners train in one. He has spent 30+ years training in <strong>all four</strong>.</p>
       </div>
       <ol class="disc-grid">
         {disciplines.map((d) => (
           <li>
             <span class="d-n">{d.n}</span>
             <div>
-              <h3>{d.title}</h3>
+              <h3>{d.href ? <a href={d.href}>{d.title}</a> : d.title}</h3>
               <p class="d-sees">{d.sees}</p>
               <p class="d-body">{d.body}</p>
             </div>
@@ -152,8 +174,8 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
       <div class="sticky-intro">
         <p class="eyebrow">Why it matters</p>
         <h2 class="h2">The value of one doctor who sees the whole picture.</h2>
-        <p class="body-2">Seeing four separate specialists isn’t the same as one doctor trained in all four. The difference is in the connections — and in who’s responsible for putting them together.</p>
-        <p class="body-2">It’s also the difference between a quick fix and lasting change. When care is aimed at <strong>what’s driving your symptoms</strong>, not just the symptoms themselves, you’re not left cycling through relief that wears off.</p>
+        <p class="body-2">Seeing four separate specialists isn’t the same as one doctor trained in all four. The difference is in the connections, and in <strong>who’s responsible for putting them together</strong>.</p>
+        <p class="helps"><a class="link-caps" href="/dr-greg-olsen/">Meet Dr. Olsen →</a></p>
       </div>
       <div class="values">
         {values.map((v) => (
@@ -162,20 +184,19 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
             <p>{v.body}</p>
           </div>
         ))}
-        <p class="helps">We commonly help with <a href="/chronic-pain/">chronic pain</a>, <a href="/peripheral-neuropathy/">peripheral neuropathy</a>, <a href="/concussion-care/">post-concussion symptoms</a>, <a href="/cognitive-decline/">cognitive decline</a>, <a href="/thyroid-transformation/">thyroid dysfunction</a>, vertigo, autoimmune conditions and chronic fatigue. <a href="/functional-medicine/">Learn more about integrative health</a>.</p>
       </div>
     </div>
   </section>
 
   <Steps eyebrow="How care works" title="What integrative care looks like here." steps={steps} />
 
+  <Reviews reviews={reviews} title="When someone finally looks at the whole picture." bg="bg-sky" />
+
   <OfferBand quote={{ quote: 'I initially went to him for scoliosis and Dr. Olsen didn’t just look at my spine, but he went to the source of my pain.', name: 'Catherine C.', source: 'Google review' }} />
 
-  <Reviews reviews={reviews} />
+  <Faq title="Questions about our approach" items={faqs} />
 
   <ContactSection />
-
-  <Faq title="Questions about integrative care" items={faqs} />
 </Base>
 
 <style>
@@ -200,12 +221,12 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
   .stats div { display: flex; flex-direction: column; gap: 2px; }
   .stats dt { font-weight: 600; color: var(--ink-strong); }
   .stats dd { margin: 0; }
-  .portrait { margin: 0; justify-self: end; max-width: 300px; width: 100%; display: flex; flex-direction: column; gap: 14px; }
+  .portrait { margin: 0; justify-self: end; max-width: 340px; width: 100%; display: flex; flex-direction: column; gap: 14px; }
   .portrait img { border-radius: var(--radius-photo); width: 100%; }
   .portrait figcaption { font-size: 14px; line-height: 1.5; color: var(--ink-3); }
   .portrait strong { color: var(--ink-strong); font-weight: 600; }
   @media (min-width: 952px) {
-    .hero-grid { grid-template-columns: minmax(0, 1fr) 300px; gap: clamp(56px, 7vw, 120px); }
+    .hero-grid { grid-template-columns: minmax(0, 1fr) 340px; gap: clamp(56px, 7vw, 120px); }
     .hero-text { max-width: 720px; }
   }
   @media (max-width: 951px) { .portrait { justify-self: center; } }
@@ -266,6 +287,7 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
   }
   .disc-grid li { background: var(--slate-700); padding: 28px 28px 30px; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 8px; }
   .d-n { font-family: var(--font-serif); color: var(--cyan-300); font-size: 20px; line-height: 1.3; }
+  .disc-grid h3 a { color: inherit; text-decoration-color: var(--cyan-300); text-underline-offset: 4px; }
   .disc-grid h3 { font-family: var(--font-serif); font-weight: 500; font-size: 23px; line-height: 1.3; margin-bottom: 6px; }
   .d-sees { margin-bottom: 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan-300); font-weight: 700; line-height: 1.5; }
   .d-body { font-size: 16px; line-height: 1.6; color: var(--on-dark-2); }
