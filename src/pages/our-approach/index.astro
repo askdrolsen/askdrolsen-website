@@ -213,9 +213,13 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
   .h2--lg { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.18; margin-bottom: 18px; }
   .on-dark-p { color: var(--on-dark); font-size: clamp(17px, 1.4vw, 19px); }
   .on-dark-p strong { color: #fff; }
+  .disc-grid {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
     gap: 2px; margin: 0; padding: 0; list-style: none; background: var(--on-dark-divider);
   }
+  .disc-grid li { background: var(--slate-700); padding: 28px 28px 30px; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 8px; }
+  .disc-grid h3 a { color: inherit; text-decoration-color: var(--cyan-300); text-underline-offset: 4px; }
+  .disc-grid h3 { font-family: var(--font-serif); font-weight: 500; font-size: 23px; line-height: 1.3; margin-bottom: 6px; }
   .d-n { font-family: var(--font-serif); color: var(--cyan-300); font-size: 20px; line-height: 1.3; }
   .d-sees { margin-bottom: 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan-300); font-weight: 700; line-height: 1.5; }
   .d-body { font-size: 16px; line-height: 1.6; color: var(--on-dark-2); }
@@ -231,5 +235,6 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
   /* Phones */
   @media (max-width: 600px) {
     .hero-btns .btn { width: 100%; }
+    .disc-grid li { padding: 24px 20px; grid-template-columns: 40px minmax(0, 1fr); }
   }
 </style>
