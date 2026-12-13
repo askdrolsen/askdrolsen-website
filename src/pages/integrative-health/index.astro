@@ -1,0 +1,290 @@
+---
+// Integrative Health: the hub of the Integrative Care menu (Dec 13). What integrative care is, the four
+// specialties one doctor brings together (each linked to its page), and why one doctor beats several
+// specialists. Split from Our Approach, which is now the Circle of Health method. Served at the current
+// site's /integrative-health/ address (the old redirect to Functional Medicine is removed).
+import RatingBadge from '../../components/RatingBadge.astro';
+import Base from '../../layouts/Base.astro';
+import { site } from '../../data/site';
+import { faqSchema, breadcrumbSchema } from '../../data/schema';
+import OfferBand from '../../components/OfferBand.astro';
+import Reviews from '../../components/Reviews.astro';
+import ContactSection from '../../components/ContactSection.astro';
+import Faq from '../../components/Faq.astro';
+
+const disciplines = [
+  { n: '01', title: 'Functional medicine', sees: 'Why the body is out of balance', body: 'Hormones, inflammation, gut health, nutrient status and toxic load: the biochemistry behind how you feel.', href: '/functional-medicine/' },
+  { n: '02', title: 'Functional neurology', sees: 'How the brain and body communicate', body: 'Balance, coordination, the automatic nervous system and recovery, often the missing piece in dizziness, concussion and chronic pain.', href: '/functional-neurology/' },
+  { n: '03', title: 'Chiropractic care', sees: 'How structure affects function', body: 'Spinal and joint mechanics, posture and the compensations that load the nervous system.', href: '/chiropractor/' },
+  { n: '04', title: 'Applied kinesiology', sees: 'How the body responds in real time', body: 'Muscle testing that helps connect structural, chemical and neurological findings into one picture.' },
+];
+const values = [
+  { title: 'Nothing gets lost between referrals', body: 'One doctor holds your full history, so findings in one system inform the next.' },
+  { title: 'Connections get seen', body: 'Pain tied to inflammation, fatigue tied to hormones, dizziness tied to the nervous system: patterns that sit between specialties.' },
+  { title: 'One person responsible for the whole', body: 'One doctor is accountable for how everything fits together, and for whether it’s working.' },
+];
+// Reviews about one doctor doing more than one specialty (verbatim; ellipses only).
+const reviews = [
+  { quote: 'I had no idea that a chiropractor could have so much extended education, skill and loving concern as Dr. Olsen does. Not only has he helped me tremendously with my spinal problems, but also with my diet, nutrition, food sensitivities, and neurological problems that resulted from having Covid-19.', name: 'Jenean H.', source: 'Google review' },
+  { quote: 'Dr. Olsen is the Best!!! I have been to many Chiropractors in my life and he is so much more than just a Chiropractor.', name: 'Lisa P.', source: 'Google review' },
+  { quote: 'Dr.Olsen is a true healer. He is knowledgeable in so many different fields and he customizes each visit to you as a patient.', name: 'Sona K.', source: 'Google review' },
+  { quote: 'Dr. Olsen is the only doctor that I have seen that has understood things about the body that other physicians don’t have a clue about.', name: 'Doug C.', source: 'Google review' },
+  { quote: 'I initially saw Dr. Olsen for a minor back injury and found he was so much more than a chiropractor who does an adjustment and you’re on your way. He treats the whole body to find what is causing the pain and uses various treatments to do so.', name: 'Terri B.', source: 'Google review' },
+  { quote: 'Dr. Olsen is great. I have been to a few chiropractors and muscle therapy as well. I feel like he is the best of both worlds. Extremely thorough, gets to the root of the problem very quickly, and is extremely effective in his treatment.', name: 'Christy D.', source: 'Google review' },
+];
+const faqs = [
+  { q: 'What is integrative health?', a: 'Integrative health evaluates and treats the body as one connected system rather than one symptom or specialty at a time. At OC Integrative Health, Dr. Greg Olsen, D.C. brings together functional medicine, functional neurology, chiropractic care and applied kinesiology, based on what your case needs rather than a standard protocol.' },
+  { q: 'How is integrative health different from functional medicine?', html: '<a href="/functional-medicine/">Functional medicine</a> is one part of it: it looks at the biochemistry behind your symptoms, such as hormones, inflammation, gut health and nutrients. Integrative health brings that together with <a href="/functional-neurology/">functional neurology</a>, <a href="/chiropractor/">chiropractic care</a> and applied kinesiology, so your nervous system and structure are part of the picture too.', a: 'Functional medicine is one part of it: it looks at the biochemistry behind your symptoms, such as hormones, inflammation, gut health and nutrients. Integrative health brings that together with functional neurology, chiropractic care and applied kinesiology, so your nervous system and structure are part of the picture too.' },
+  { q: 'Why does it matter that one doctor has several specialties?', a: 'Because problems that won’t go away usually involve the interaction between systems. When separate specialists each examine one system, the connections between them can fall through the gaps. A doctor trained across several disciplines can evaluate those connections directly, and coordinate one plan instead of several.' },
+  { q: 'How is this different from seeing several specialists?', a: 'Seeing several specialists means several histories, several sets of tests, and no one responsible for how the findings fit together. Here, one doctor holds your full history, evaluates the systems involved, and sequences care so each part supports the others.' },
+  { q: 'Does integrative health replace my medical doctor?', a: 'No. It works alongside conventional medicine. Many patients keep seeing their medical doctors, and we’re glad to coordinate when it helps your care.' },
+  {
+    q: 'How do I get started?',
+    a: 'Your first visit is the $99 New Patient Consultation & Exam, a comprehensive consultation and exam with Dr. Olsen himself. Call or text the office, or book online.',
+  },
+];
+
+const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['Integrative Health', '/integrative-health/']])];
+---
+<Base
+  title="Integrative Health in Lake Forest, CA | OC Integrative Health"
+  description="Integrative health in Lake Forest, CA: Dr. Greg Olsen, D.C. brings functional medicine, functional neurology, chiropractic and applied kinesiology together in one plan."
+  pageType="MedicalWebPage"
+  graph={graph}
+>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap wrap--wide hero-grid">
+      <div class="hero-text">
+        <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Integrative Care · Integrative Health</nav>
+        <h1 class="h1">Integrative Health in Lake Forest, CA</h1>
+        <p class="lede">One doctor who brings together <strong>functional medicine, functional neurology, chiropractic care and applied kinesiology</strong>, so the connections between your symptoms get seen, and treated, in one plan.</p>
+        <div class="hero-btns">
+          <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+        <RatingBadge />
+        <dl class="stats">
+          <div><dt>Since 1994</dt><dd>Lake Forest, CA</dd></div>
+          <div><dt>4 specialties</dt><dd>One doctor</dd></div>
+          <div><dt>1 care plan</dt><dd>Fully coordinated</dd></div>
+        </dl>
+      </div>
+      <figure class="portrait portrait--wide">
+        <img src="/images/dr-olsen-patient-consultation.webp" alt="Dr. Greg Olsen, D.C. talking with a patient during a visit at OC Integrative Health in Lake Forest, CA" width="1200" height="675" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- Fragmented care + comparison graphic -->
+  <section class="section bg-alt">
+    <div class="wrap two-col center">
+      <div>
+        <p class="eyebrow">The problem with fragmented care</p>
+        <h2 class="h2">When each specialist sees one piece, the full picture gets missed.</h2>
+        <p class="body-2">Many of our patients have already seen several doctors. Each examined the one system they were trained to see, whether the spine, the thyroid, the gut or the brain, and each found nothing clearly wrong.</p>
+        <p class="body-2">The problem was real. But chronic conditions usually live <strong>in the interaction between systems</strong>, and care that’s divided by specialty isn’t built to see that.</p>
+      </div>
+      <div class="paths">
+        <div class="path path--usual">
+          <div class="path-title"><span class="dot" aria-hidden="true"></span>The usual path</div>
+          <div class="path-track">
+            <span class="track-line" aria-hidden="true"></span>
+            <ol>
+              <li><span class="disc" aria-hidden="true">1</span><span>One specialist, one system</span></li>
+              <li><span class="disc" aria-hidden="true">2</span><span>Tests come back normal</span></li>
+              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><span>Referred on, start over</span></li>
+            </ol>
+          </div>
+          <p class="path-note">Back to step one with a new specialist, again and again.</p>
+        </div>
+        <div class="path path--one">
+          <div class="path-title"><span class="dot" aria-hidden="true"></span>With one integrative doctor</div>
+          <div class="path-track">
+            <span class="track-line" aria-hidden="true"></span>
+            <ol>
+              <li><span class="disc" aria-hidden="true">1</span><span>One complete history</span></li>
+              <li><span class="disc" aria-hidden="true">2</span><span>Systems evaluated together</span></li>
+              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>One coordinated plan</span></li>
+            </ol>
+          </div>
+          <p class="path-note">Each step builds on the last, so nothing starts over.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Four specialties -->
+  <section class="section bg-slate" id="specialties">
+    <div class="wrap">
+      <div class="intro-dark">
+        <p class="eyebrow">Four specialties, one doctor</p>
+        <h2 class="h2 h2--lg">What is integrative care?</h2>
+        <p class="on-dark-p">Integrative care treats the body as one connected system, drawing on more than one discipline to find what’s actually driving a problem. Most practitioners train in one of these specialties. Dr. Olsen has spent 30+ years training in <strong>all four</strong>, and each one sees something the others can miss.</p>
+      </div>
+      <ol class="disc-grid">
+        {disciplines.map((d) => (
+          <li>
+            <span class="d-n">{d.n}</span>
+            <div>
+              <h3>{d.href ? <a href={d.href}>{d.title}</a> : d.title}</h3>
+              <p class="d-sees">{d.sees}</p>
+              <p class="d-body">{d.body}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- Why it matters -->
+  <section class="section bg-white">
+    <div class="wrap two-col start">
+      <div class="sticky-intro">
+        <p class="eyebrow">Why it matters</p>
+        <h2 class="h2">The value of one doctor who sees the whole picture.</h2>
+        <p class="body-2">Seeing four separate specialists isn’t the same as one doctor trained in all four. The difference is in the connections, and in <strong>who’s responsible for putting them together</strong>.</p>
+        <p class="helps"><a class="link-caps" href="/our-approach/">See how he puts it together →</a></p>
+      </div>
+      <div class="values">
+        {values.map((v) => (
+          <div class="value">
+            <h3>{v.title}</h3>
+            <p>{v.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Reviews reviews={reviews} title="More than one specialty, one doctor." bg="bg-sky" />
+
+  <OfferBand quote={{ quote: 'I initially went to him for scoliosis and Dr. Olsen didn’t just look at my spine, but he went to the source of my pain.', name: 'Catherine C.', source: 'Google review' }} />
+
+  <Faq title="Questions about integrative health" items={faqs} />
+
+  <ContactSection />
+</Base>
+
+<style>
+  /* Hero */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: 56px;
+    align-items: center;
+    padding-block: clamp(40px, 6vw, 72px) clamp(48px, 6vw, 80px);
+  }
+  .hero-text { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .hero .lede { max-width: 540px; }
+  .hero .lede strong { color: var(--ink-strong); font-weight: 600; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  .stats {
+    display: flex; flex-wrap: wrap; gap: 16px 28px; margin: 18px 0 0; padding-top: 22px;
+    border-top: 1px solid var(--rule-warm); font-size: 15px; color: var(--ink-3);
+  }
+  .stats div { display: flex; flex-direction: column; gap: 2px; }
+  .stats dt { font-weight: 600; color: var(--ink-strong); }
+  .stats dd { margin: 0; }
+  .portrait--wide { max-width: 520px !important; }
+  .portrait--wide img { aspect-ratio: 16 / 10; object-fit: cover; }
+  .portrait { margin: 0; justify-self: end; max-width: 340px; width: 100%; display: flex; flex-direction: column; gap: 14px; }
+  .portrait img { border-radius: var(--radius-photo); width: 100%; }
+  .portrait figcaption { font-size: 14px; line-height: 1.5; color: var(--ink-3); }
+  .portrait strong { color: var(--ink-strong); font-weight: 600; }
+  @media (min-width: 952px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: clamp(56px, 7vw, 120px); }
+    .hero-text { max-width: 720px; }
+  }
+  @media (max-width: 951px) { .portrait { justify-self: center; } }
+  @media (max-width: 480px) {
+    .stats { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 12px; font-size: 14.5px; }
+  }
+
+  /* Quote */
+  .quote-band { padding-block: var(--space-section-quote); }
+  .quote-wrap { max-width: calc(980px + 2 * var(--space-gutter)); text-align: center; }
+  .quote-wrap .eyebrow { margin-bottom: 26px; }
+  .quote-band blockquote { margin: 0; }
+  .quote {
+    margin-bottom: 26px; font-family: var(--font-serif); font-style: italic; font-weight: 400;
+    font-size: clamp(28px, 3.8vw, 46px); line-height: 1.3; color: var(--navy-900); text-wrap: balance;
+  }
+  .quote-band footer { font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted); font-weight: 700; }
+
+  /* Comparison graphic */
+  .two-col.center { align-items: center; }
+  .two-col.start { align-items: start; }
+  .paths { display: grid; gap: 16px; }
+  .path { border-radius: var(--radius-card); padding: 24px 20px 20px; }
+  .path--usual { background: var(--surface); border: 1px solid var(--line); }
+  .path--one { background: var(--sky-50); border: 1px solid var(--sky-300); }
+  .path-title {
+    display: flex; align-items: center; gap: 10px; margin-bottom: 22px;
+    font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 900; line-height: 1.4;
+  }
+  .path--usual .path-title { color: var(--ink-muted); }
+  .path--one .path-title { color: var(--teal-700); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .path--usual .dot { background: var(--ink-muted); }
+  .path--one .dot { background: var(--teal-700); }
+  .path-track { position: relative; }
+  .track-line { position: absolute; top: 19px; left: 16.67%; right: 16.67%; }
+  .path--usual .track-line { border-top: 2px dashed var(--line-strong); }
+  .path--one .track-line { border-top: 2px solid var(--teal-700); }
+  .path ol { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+  .path li { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; padding: 0 6px; font-size: 14.5px; line-height: 1.4; color: var(--ink-2); }
+  .path li.last { color: var(--navy-900); font-weight: 700; }
+  .disc { width: 40px; height: 40px; box-sizing: border-box; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; }
+  .path--usual .disc { background: var(--surface); border: 2px solid var(--line-strong); color: var(--ink-muted); }
+  .path--usual .last .disc { background: var(--surface-alt); }
+  .path--one .disc { background: var(--teal-700); color: #fff; }
+  .path-note { margin-top: 20px; padding-top: 14px; font-size: 14px; line-height: 1.45; font-weight: 700; }
+  .path--usual .path-note { border-top: 1px solid var(--line-soft); color: var(--ink-muted); }
+  .path--one .path-note { border-top: 1px solid var(--sky-200); color: var(--teal-700); }
+
+  /* Specialties */
+  .intro-dark { max-width: var(--prose-max); margin-bottom: clamp(36px, 5vw, 56px); }
+  .h2--lg { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.18; margin-bottom: 18px; }
+  .on-dark-p { color: var(--on-dark); font-size: clamp(17px, 1.4vw, 19px); }
+  .on-dark-p strong { color: #fff; }
+  .disc-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: 2px; margin: 0; padding: 0; list-style: none; background: var(--on-dark-divider);
+  }
+  .disc-grid li { background: var(--slate-700); padding: 28px 28px 30px; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 8px; }
+  .d-n { font-family: var(--font-serif); color: var(--cyan-300); font-size: 20px; line-height: 1.3; }
+  .disc-grid h3 a { color: inherit; text-decoration-color: var(--cyan-300); text-underline-offset: 4px; }
+  .disc-grid h3 { font-family: var(--font-serif); font-weight: 500; font-size: 23px; line-height: 1.3; margin-bottom: 6px; }
+  .d-sees { margin-bottom: 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan-300); font-weight: 700; line-height: 1.5; }
+  .d-body { font-size: 16px; line-height: 1.6; color: var(--on-dark-2); }
+
+  /* Why it matters */
+  @media (min-width: 880px) { .sticky-intro { position: sticky; top: 112px; } }
+  .values { border-top: 1px solid var(--line); }
+  .value { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .value h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--navy-900); margin-bottom: 6px; }
+  .value p { color: var(--ink-3); font-size: 16.5px; }
+  .helps { margin-top: 22px; color: var(--ink-2); font-size: 16.5px; }
+
+  /* Phones */
+  @media (max-width: 600px) {
+    .hero-btns .btn { width: 100%; }
+    .disc-grid li { padding: 24px 20px; grid-template-columns: 40px minmax(0, 1fr); }
+    .path { padding: 20px 14px 18px; }
+    .path li { padding: 0 4px; font-size: 14px; }
+    /* Phones: the two paths side by side as short lists (owner: the stacked track graphics felt heavy) */
+    .paths { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .path { padding: 16px 12px 14px; }
+    .path-title { align-items: flex-start; margin-bottom: 14px; font-size: 11.5px; letter-spacing: 0.12em; }
+    .path-title .dot { margin-top: 4px; width: 8px; height: 8px; }
+    .track-line { display: none; }
+    .path ol { grid-template-columns: 1fr; gap: 12px; }
+    .path li { flex-direction: row; align-items: flex-start; gap: 8px; padding: 0; text-align: left; font-size: 14px; line-height: 1.35; }
+    .disc { width: 24px; height: 24px; flex: none; font-size: 12px; border-width: 1.5px !important; }
+    .disc svg { width: 12px; height: 12px; }
+    .path-note { display: none; }
+  }
+</style>

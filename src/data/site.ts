@@ -122,6 +122,7 @@ export const nav: NavGroup[] = [
   {
     label: 'Integrative Care',
     links: [
+      { label: 'Integrative Health', href: '/integrative-health/' },
       { label: 'Functional Neurology', href: '/functional-neurology/' },
       { label: 'Functional Nutrition', href: '/functional-nutrition/' },
       { label: 'Functional Medicine', href: '/functional-medicine/' },

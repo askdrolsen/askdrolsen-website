@@ -22,7 +22,7 @@ Pulled from the current site's sitemaps on 2026-12-02. Used to keep URLs and pla
 | `/functional-neurology/` | same URL |
 | `/functional-nutrition/` | same URL |
 | `/insurance/` | same URL (Insurance and Payment) |
-| `/integrative-health/` | redirect `/functional-medicine/` (in `public/_redirects`) |
+| `/integrative-health/` | kept: the new Integrative Health hub page lives here (Dec 13; it redirected to `/functional-medicine/` before) |
 | `/laser-therapy/` | same URL |
 | `/massage-therapy/` | no longer a page → redirect `/chiropractor/` (in `public/_redirects`) |
 | `/neurofeedback-biofeedback/` | same URL (Biofeedback / Neurofeedback) |
