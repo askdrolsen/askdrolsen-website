@@ -26,12 +26,6 @@ const circle = {
     { title: 'Emotions', body: 'Stress and past trauma keep the nervous system on alert and turn symptoms up.', tools: [{ label: 'Chronic pain', href: '/chronic-pain/' }, { label: 'Memory loss', href: '/cognitive-decline/' }] },
   ],
 };
-const values = [
-  { title: 'Answers, not more referrals', body: 'You find out why you still don’t feel well, often after years of hearing your tests are normal.' },
-  { title: 'Care aimed at the cause', body: 'Every piece that keeps the problem going gets treated, so you’re not cycling through relief that wears off.' },
-  { title: 'One doctor, one plan', body: 'No more repeating your story or juggling specialists. Dr. Olsen holds your full history and how it all fits together.' },
-  { title: 'You can see the progress', body: 'Dr. Olsen re-tests as you go, so you know what’s improving and what comes next.' },
-]
 const steps = [
   { title: 'Listen', body: 'A thorough history: what you feel, what you’ve tried and what has been ruled out. Nothing gets dismissed.' },
   { title: 'Evaluate all six areas', body: 'A comprehensive exam across the Circle of Health, with additional testing only where it will change the plan.' },
@@ -99,24 +93,14 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
 
   <CircleFactors {...circle} toolsLabel="Often part of:" />
 
-  <!-- What this means for you -->
+  <!-- What this means for you (a short band; the four generic benefit points were removed, owner Dec 13) -->
   <section class="section bg-alt">
-    <div class="wrap two-col start">
-      <div class="sticky-intro">
-        <p class="eyebrow">What this means for you</p>
-        <h2 class="h2">Answers, and a plan that fits together.</h2>
-        <p class="body-2">Because Dr. Olsen considers all six areas, you get <strong>a clear picture of what’s going on</strong>, and care that doesn’t stop at the symptom.</p>
-        <p class="body-2">To evaluate all six areas, Dr. Olsen draws on four specialties: functional medicine, functional neurology, chiropractic care and applied kinesiology.</p>
-        <p class="helps"><a class="link-caps" href="/integrative-health/">About integrative health →</a> <a class="link-caps" href="/dr-greg-olsen/">Meet Dr. Olsen →</a></p>
-      </div>
-      <div class="values">
-        {values.map((v) => (
-          <div class="value">
-            <h3>{v.title}</h3>
-            <p>{v.body}</p>
-          </div>
-        ))}
-      </div>
+    <div class="wrap means">
+      <p class="eyebrow">What this means for you</p>
+      <h2 class="h2">Answers, and a plan that fits together.</h2>
+      <p class="body-2">Because Dr. Olsen considers all six areas, you get <strong>a clear picture of what’s going on</strong>, and care that doesn’t stop at the symptom.</p>
+      <p class="body-2">To evaluate all six areas, Dr. Olsen draws on four specialties: functional medicine, functional neurology, chiropractic care and applied kinesiology.</p>
+      <p class="helps"><a class="link-caps" href="/integrative-health/">About integrative health →</a> <a class="link-caps" href="/dr-greg-olsen/">Meet Dr. Olsen →</a></p>
     </div>
   </section>
 
@@ -199,6 +183,8 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
   .value { padding: 20px 0; border-bottom: 1px solid var(--line); }
   .value h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--navy-900); margin-bottom: 6px; }
   .value p { color: var(--ink-3); font-size: 16.5px; }
+  .means > * { max-width: var(--prose-max); }
+  .means .body-2 + .body-2 { margin-top: var(--space-gap-sm); }
   .helps { margin-top: 22px; color: var(--ink-2); font-size: 16.5px; display: flex; flex-wrap: wrap; gap: 10px 24px; }
 
   /* Phones */
