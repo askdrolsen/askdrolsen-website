@@ -284,5 +284,16 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
     .disc-grid li { padding: 24px 20px; grid-template-columns: 40px minmax(0, 1fr); }
     .path { padding: 20px 14px 18px; }
     .path li { padding: 0 4px; font-size: 14px; }
+    /* Phones: the two paths side by side as short lists (owner: the stacked track graphics felt heavy) */
+    .paths { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .path { padding: 16px 12px 14px; }
+    .path-title { align-items: flex-start; margin-bottom: 14px; font-size: 11.5px; letter-spacing: 0.12em; }
+    .path-title .dot { margin-top: 4px; width: 8px; height: 8px; }
+    .track-line { display: none; }
+    .path ol { grid-template-columns: 1fr; gap: 12px; }
+    .path li { flex-direction: row; align-items: flex-start; gap: 8px; padding: 0; text-align: left; font-size: 14px; line-height: 1.35; }
+    .disc { width: 24px; height: 24px; flex: none; font-size: 12px; border-width: 1.5px !important; }
+    .disc svg { width: 12px; height: 12px; }
+    .path-note { display: none; }
   }
 </style>
