@@ -26,7 +26,6 @@ const values = [
 ]
 // Reviews about one doctor doing more than one specialty (verbatim; ellipses only).
 const reviews = [
-  { quote: 'I had no idea that a chiropractor could have so much extended education, skill and loving concern as Dr. Olsen does. Not only has he helped me tremendously with my spinal problems, but also with my diet, nutrition, food sensitivities, and neurological problems that resulted from having Covid-19.', name: 'Jenean H.', source: 'Google review' },
   { quote: 'Dr. Olsen is the Best!!! I have been to many Chiropractors in my life and he is so much more than just a Chiropractor.', name: 'Lisa P.', source: 'Google review' },
   { quote: 'Dr.Olsen is a true healer. He is knowledgeable in so many different fields and he customizes each visit to you as a patient.', name: 'Sona K.', source: 'Google review' },
   { quote: 'Dr. Olsen is the only doctor that I have seen that has understood things about the body that other physicians don’t have a clue about.', name: 'Doug C.', source: 'Google review' },
@@ -51,10 +50,11 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['
   title="Integrative Health in Lake Forest, CA | OC Integrative Health"
   description="Integrative health in Lake Forest, CA: Dr. Greg Olsen, D.C. brings functional medicine, functional neurology, chiropractic and applied kinesiology together in one plan."
   pageType="MedicalWebPage"
+  ogImage="/images/dr-olsen-patient-consultation.webp"
   graph={graph}
 >
   <!-- Hero -->
-  <section class="hero">
+  <section class="hero bg-sky">
     <div class="wrap wrap--wide hero-grid">
       <div class="hero-text">
         <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Integrative Care · Integrative Health</nav>
@@ -71,8 +71,11 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['
           <div><dt>1 care plan</dt><dd>Fully coordinated</dd></div>
         </dl>
       </div>
-      <figure class="portrait portrait--wide">
-        <img src="/images/dr-olsen-patient-consultation.webp" alt="Dr. Greg Olsen, D.C. talking with a patient during a visit at OC Integrative Health in Lake Forest, CA" width="1200" height="675" fetchpriority="high" />
+      <figure class="hero-quote">
+        <p class="hq-label">A patient’s story</p>
+        <div class="hq-stars" role="img" aria-label="Rated 5 out of 5 stars"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg></div>
+        <blockquote>“I had no idea that a chiropractor could have so much extended education, skill and loving concern as Dr. Olsen does. Not only has he helped me tremendously with my spinal problems, but also with my diet, nutrition, food sensitivities, and neurological problems that resulted from having Covid-19.”</blockquote>
+        <figcaption><strong>Jenean H.</strong> · Google review<span class="hq-vary">Individual results vary.</span></figcaption>
       </figure>
     </div>
   </section>
@@ -190,14 +193,20 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['
   .stats div { display: flex; flex-direction: column; gap: 2px; }
   .stats dt { font-weight: 600; color: var(--ink-strong); }
   .stats dd { margin: 0; }
-  .portrait--wide { max-width: 520px !important; }
-  .portrait--wide img { aspect-ratio: 16 / 10; object-fit: cover; }
+  .hero-quote { margin: 0; justify-self: end; align-self: center; width: 100%; max-width: 440px; background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); padding: clamp(24px, 3vw, 34px); border-top: 4px solid var(--blue-600); }
+  .hq-label { font-size: 12.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal-700); margin-bottom: 10px; }
+  .hq-stars { display: flex; gap: 3px; color: var(--star); margin-bottom: 14px; }
+  .hero-quote blockquote { margin: 0; font-family: var(--font-serif); font-size: clamp(18px, 1.6vw, 20.5px); line-height: 1.5; color: var(--navy-900); }
+  .hero-quote figcaption { margin-top: 18px; font-size: 14.5px; color: var(--ink-3); }
+  .hero-quote figcaption strong { color: var(--navy-900); }
+  .hq-vary { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-muted); }
+  @media (max-width: 951px) { .hero-quote { justify-self: stretch; max-width: 560px; } }
   .portrait { margin: 0; justify-self: end; max-width: 340px; width: 100%; display: flex; flex-direction: column; gap: 14px; }
   .portrait img { border-radius: var(--radius-photo); width: 100%; }
   .portrait figcaption { font-size: 14px; line-height: 1.5; color: var(--ink-3); }
   .portrait strong { color: var(--ink-strong); font-weight: 600; }
   @media (min-width: 952px) {
-    .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: clamp(56px, 7vw, 120px); }
+    .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: clamp(56px, 7vw, 120px); }
     .hero-text { max-width: 720px; }
   }
   @media (max-width: 951px) { .portrait { justify-self: center; } }
