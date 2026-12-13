@@ -83,9 +83,9 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['
         <p class="eyebrow">The problem with fragmented care</p>
         <h2 class="h2">When each specialist sees one piece, the full picture gets missed.</h2>
         <p class="body-2">Many of our patients have already seen several doctors. Each examined the one system they were trained to see, whether the spine, the thyroid, the gut or the brain, and each found nothing clearly wrong.</p>
-        <p class="body-2">The problem was real. But chronic conditions usually live <strong>in the interaction between systems</strong>, and care that’s divided by specialty isn’t built to see that.</p>
+        <p class="body-2 desk-only">The problem was real. But chronic conditions usually live <strong>in the interaction between systems</strong>, and care that’s divided by specialty isn’t built to see that.</p>
       </div>
-      <div class="paths">
+      <div class="paths desk-only">
         <div class="path path--usual">
           <div class="path-title"><span class="dot" aria-hidden="true"></span>The usual path</div>
           <div class="path-track">
@@ -272,6 +272,8 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['
   /* Phones */
   @media (max-width: 600px) {
     .hero-btns .btn { width: 100%; }
+    /* phones: the second paragraph and the paths graphic are hidden (owner: too long on mobile) */
+    .desk-only { display: none !important; }
     /* phones: compact rows, title and what it looks at; the longer line stays on desktop (owner: too long) */
     .disc-grid li { padding: 16px 16px; grid-template-columns: 34px minmax(0, 1fr); gap: 4px; }
     .disc-grid h3 { font-size: 20px; margin-bottom: 2px; }
