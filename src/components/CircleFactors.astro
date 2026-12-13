@@ -14,9 +14,10 @@ interface Props {
   intro?: string;
   areas: Area[];
   bg?: 'bg-white' | 'bg-alt' | 'bg-sky';
+  noImage?: boolean; // the page shows the circle graphic elsewhere (Our Approach)
   toolsLabel?: string; // label before each area's links (default "How we treat it:"; Our Approach uses "Often part of:")
 }
-const { eyebrow, title, intro, areas, bg = 'bg-white', toolsLabel = 'How we treat it:' } = Astro.props;
+const { eyebrow, title, intro, areas, bg = 'bg-white', toolsLabel = 'How we treat it:', noImage = false } = Astro.props;
 ---
 <section class:list={['section', bg]}>
   <div class="wrap two-col circle">
@@ -24,8 +25,8 @@ const { eyebrow, title, intro, areas, bg = 'bg-white', toolsLabel = 'How we trea
       <p class="eyebrow">{eyebrow}</p>
       <h2 class="h2">{title}</h2>
       {intro && <p class="body-2" set:html={rich(intro)} />}
-      <img class="circle-img" src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy"
-        alt="The Circle of Health: the nervous system, hormonal signaling, immune and inflammation, emotions, structural patterns, and gut health and toxic load, all connected" />
+      {!noImage && <img class="circle-img" src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy"
+        alt="The Circle of Health: the nervous system, hormonal signaling, immune and inflammation, emotions, structural patterns, and gut health and toxic load, all connected" />}
     </div>
     <div class="areas-wrap" data-areas>
     <ol class="areas">

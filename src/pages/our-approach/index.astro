@@ -106,8 +106,8 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
     </div>
   </section>
 
-  <!-- Fragmented care + comparison graphic -->
-  <section class="section bg-alt">
+  <!-- Why problems keep coming back, with the Circle of Health beside it -->
+  <section class="section bg-white">
     <div class="wrap two-col center">
       <div>
         <p class="eyebrow">Why problems keep coming back</p>
@@ -115,39 +115,17 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
         <p class="body-2">If you’ve tried treatment after treatment and the problem keeps coming back, it usually isn’t you. Something is still driving it: inflammation, a stressed nervous system, a hormone or gut problem, an old injury.</p>
         <p class="body-2">Relief that wears off is a sign the cause hasn’t been found yet. <strong>Find what’s keeping it going, and your body finally has a chance to heal.</strong></p>
       </div>
-      <div class="paths">
-        <div class="path path--usual">
-          <div class="path-title"><span class="dot" aria-hidden="true"></span>Treating the symptom</div>
-          <div class="path-track">
-            <span class="track-line" aria-hidden="true"></span>
-            <ol>
-              <li><span class="disc" aria-hidden="true">1</span><span>Treat where it hurts</span></li>
-              <li><span class="disc" aria-hidden="true">2</span><span>Feel better for a while</span></li>
-              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><span>It comes back</span></li>
-            </ol>
-          </div>
-          <p class="path-note">Then the search starts all over again.</p>
-        </div>
-        <div class="path path--one">
-          <div class="path-title"><span class="dot" aria-hidden="true"></span>With the Circle of Health</div>
-          <div class="path-track">
-            <span class="track-line" aria-hidden="true"></span>
-            <ol>
-              <li><span class="disc" aria-hidden="true">1</span><span>Check all six areas</span></li>
-              <li><span class="disc" aria-hidden="true">2</span><span>Find what’s keeping it going</span></li>
-              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Treat every piece in one plan</span></li>
-            </ol>
-          </div>
-          <p class="path-note">Care aimed at the cause, not just the symptom.</p>
-        </div>
-      </div>
+      <figure class="struggle-circle">
+        <img src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy" alt="The Circle of Health: the nervous system, hormonal signaling, immune and inflammation, emotions, structural patterns, and gut health and toxic load, all connected" />
+        <figcaption>The Circle of Health: six areas that affect one another</figcaption>
+      </figure>
     </div>
   </section>
 
-  <CircleFactors {...circle} toolsLabel="Often part of:" />
+  <CircleFactors {...circle} toolsLabel="Often part of:" noImage bg="bg-alt" />
 
   <!-- What this means for you -->
-  <section class="section bg-alt">
+  <section class="section bg-white">
     <div class="wrap two-col start">
       <div class="sticky-intro">
         <p class="eyebrow">What this means for you</p>
@@ -246,7 +224,13 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
   }
   .quote-band footer { font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted); font-weight: 700; }
 
-  /* Comparison graphic */
+  /* Circle graphic beside the problem */
+  .struggle-circle { margin: 0; justify-self: center; width: 100%; max-width: 420px; text-align: center; }
+  .struggle-circle img { width: 100%; height: auto; }
+  .struggle-circle figcaption { margin-top: 8px; font-size: 14px; color: var(--ink-muted); }
+  @media (max-width: 879px) { .struggle-circle { max-width: 300px; } }
+
+  /* Comparison graphic (not used since Dec 13) */
   .two-col.center { align-items: center; }
   .two-col.start { align-items: start; }
   .paths { display: grid; gap: 16px; }
