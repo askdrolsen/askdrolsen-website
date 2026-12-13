@@ -272,7 +272,12 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Integrative Care', null], ['
   /* Phones */
   @media (max-width: 600px) {
     .hero-btns .btn { width: 100%; }
-    .disc-grid li { padding: 24px 20px; grid-template-columns: 40px minmax(0, 1fr); }
+    /* phones: compact rows, title and what it looks at; the longer line stays on desktop (owner: too long) */
+    .disc-grid li { padding: 16px 16px; grid-template-columns: 34px minmax(0, 1fr); gap: 4px; }
+    .disc-grid h3 { font-size: 20px; margin-bottom: 2px; }
+    .d-sees { margin-bottom: 0; }
+    .d-body { display: none; }
+    .intro-dark { margin-bottom: 24px; }
     .path { padding: 20px 14px 18px; }
     .path li { padding: 0 4px; font-size: 14px; }
     /* Phones: the two paths side by side as short lists (owner: the stacked track graphics felt heavy) */
