@@ -15,7 +15,7 @@ import CircleFactors from '../../components/CircleFactors.astro';
 // The six areas, one line each; the links are the Conditions pages where each area matters most.
 const circle = {
   eyebrow: 'The Circle of Health',
-  title: 'Six areas, checked together',
+  title: 'Most care treats the symptom. We look for what keeps it going.',
   intro: 'The Circle of Health is how Dr. Olsen looks at every patient: six areas that constantly affect one another. **Problems that won’t go away usually involve more than one**, so he checks all six and treats the ones keeping you stuck.',
   areas: [
     { title: 'Nervous system', body: 'Your brain and nerves run everything else, from balance and pain to digestion and sleep.', tools: [{ label: 'Vertigo & dizziness', href: '/vertigo-dizziness/' }, { label: 'Concussion', href: '/concussion-care/' }, { label: 'Neuropathy', href: '/peripheral-neuropathy/' }] },
@@ -106,26 +106,10 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
     </div>
   </section>
 
-  <!-- Why problems keep coming back, with the Circle of Health beside it -->
-  <section class="section bg-white">
-    <div class="wrap two-col center">
-      <div>
-        <p class="eyebrow">Why problems keep coming back</p>
-        <h2 class="h2">Most care treats the symptom. We look for what keeps it going.</h2>
-        <p class="body-2">If you’ve tried treatment after treatment and the problem keeps coming back, it usually isn’t you. Something is still driving it: inflammation, a stressed nervous system, a hormone or gut problem, an old injury.</p>
-        <p class="body-2">Relief that wears off is a sign the cause hasn’t been found yet. <strong>Find what’s keeping it going, and your body finally has a chance to heal.</strong></p>
-      </div>
-      <figure class="struggle-circle">
-        <img src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy" alt="The Circle of Health: the nervous system, hormonal signaling, immune and inflammation, emotions, structural patterns, and gut health and toxic load, all connected" />
-        <figcaption>The Circle of Health: six areas that affect one another</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <CircleFactors {...circle} toolsLabel="Often part of:" noImage bg="bg-alt" />
+  <CircleFactors {...circle} toolsLabel="Often part of:" />
 
   <!-- What this means for you -->
-  <section class="section bg-white">
+  <section class="section bg-alt">
     <div class="wrap two-col start">
       <div class="sticky-intro">
         <p class="eyebrow">What this means for you</p>
@@ -223,43 +207,6 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
     font-size: clamp(28px, 3.8vw, 46px); line-height: 1.3; color: var(--navy-900); text-wrap: balance;
   }
   .quote-band footer { font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted); font-weight: 700; }
-
-  /* Circle graphic beside the problem */
-  .struggle-circle { margin: 0; justify-self: center; width: 100%; max-width: 420px; text-align: center; }
-  .struggle-circle img { width: 100%; height: auto; }
-  .struggle-circle figcaption { margin-top: 8px; font-size: 14px; color: var(--ink-muted); }
-  @media (max-width: 879px) { .struggle-circle { max-width: 300px; } }
-
-  /* Comparison graphic (not used since Dec 13) */
-  .two-col.center { align-items: center; }
-  .two-col.start { align-items: start; }
-  .paths { display: grid; gap: 16px; }
-  .path { border-radius: var(--radius-card); padding: 24px 20px 20px; }
-  .path--usual { background: var(--surface); border: 1px solid var(--line); }
-  .path--one { background: var(--sky-50); border: 1px solid var(--sky-300); }
-  .path-title {
-    display: flex; align-items: center; gap: 10px; margin-bottom: 22px;
-    font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 900; line-height: 1.4;
-  }
-  .path--usual .path-title { color: var(--ink-muted); }
-  .path--one .path-title { color: var(--teal-700); }
-  .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
-  .path--usual .dot { background: var(--ink-muted); }
-  .path--one .dot { background: var(--teal-700); }
-  .path-track { position: relative; }
-  .track-line { position: absolute; top: 19px; left: 16.67%; right: 16.67%; }
-  .path--usual .track-line { border-top: 2px dashed var(--line-strong); }
-  .path--one .track-line { border-top: 2px solid var(--teal-700); }
-  .path ol { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
-  .path li { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; padding: 0 6px; font-size: 14.5px; line-height: 1.4; color: var(--ink-2); }
-  .path li.last { color: var(--navy-900); font-weight: 700; }
-  .disc { width: 40px; height: 40px; box-sizing: border-box; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; }
-  .path--usual .disc { background: var(--surface); border: 2px solid var(--line-strong); color: var(--ink-muted); }
-  .path--usual .last .disc { background: var(--surface-alt); }
-  .path--one .disc { background: var(--teal-700); color: #fff; }
-  .path-note { margin-top: 20px; padding-top: 14px; font-size: 14px; line-height: 1.45; font-weight: 700; }
-  .path--usual .path-note { border-top: 1px solid var(--line-soft); color: var(--ink-muted); }
-  .path--one .path-note { border-top: 1px solid var(--sky-200); color: var(--teal-700); }
 
   /* Specialties */
   .intro-dark { max-width: var(--prose-max); margin-bottom: clamp(36px, 5vw, 56px); }
