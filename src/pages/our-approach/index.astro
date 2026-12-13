@@ -33,10 +33,11 @@ const disciplines = [
   { n: '04', title: 'Applied kinesiology', sees: 'How the body responds in real time', body: 'Muscle testing that helps connect structural, chemical and neurological findings into one picture.' },
 ];
 const values = [
-  { title: 'Nothing gets lost between referrals', body: 'One doctor holds your full history, so findings in one area inform the next.' },
-  { title: 'Connections get seen', body: 'Pain tied to inflammation, fatigue tied to hormones, dizziness tied to the nervous system: patterns that sit between specialties.' },
-  { title: 'One person responsible for the whole', body: 'One doctor is accountable for how everything fits together, and for whether it’s working.' },
-];
+  { title: 'Answers, not more referrals', body: 'You find out why you still don’t feel well, often after years of hearing your tests are normal.' },
+  { title: 'Care aimed at the cause', body: 'Every piece that keeps the problem going gets treated, so you’re not cycling through relief that wears off.' },
+  { title: 'One doctor, one plan', body: 'No more repeating your story or juggling specialists. Dr. Olsen holds your full history and how it all fits together.' },
+  { title: 'You can see the progress', body: 'Dr. Olsen re-tests as you go, so you know what’s improving and what comes next.' },
+]
 const steps = [
   { title: 'Listen', body: 'A thorough history: what you feel, what you’ve tried and what has been ruled out. Nothing gets dismissed.' },
   { title: 'Evaluate all six areas', body: 'A comprehensive exam across the Circle of Health, with additional testing only where it will change the plan.' },
@@ -109,35 +110,35 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
   <section class="section bg-alt">
     <div class="wrap two-col center">
       <div>
-        <p class="eyebrow">The problem with fragmented care</p>
-        <h2 class="h2">When each specialist sees one piece, the full picture gets missed.</h2>
-        <p class="body-2">Many of our patients have already seen several doctors. Each examined the one system they were trained to see, whether the spine, the thyroid, the gut or the brain, and each found nothing clearly wrong.</p>
-        <p class="body-2">The problem was real. But chronic conditions usually live <strong>in the interaction between systems</strong>, and care that’s divided by specialty isn’t built to see that.</p>
+        <p class="eyebrow">Why problems keep coming back</p>
+        <h2 class="h2">Most care treats the symptom. We look for what keeps it going.</h2>
+        <p class="body-2">If you’ve tried treatment after treatment and the problem keeps coming back, it usually isn’t you. Something is still driving it: inflammation, a stressed nervous system, a hormone or gut problem, an old injury.</p>
+        <p class="body-2">Relief that wears off is a sign the cause hasn’t been found yet. <strong>Find what’s keeping it going, and your body finally has a chance to heal.</strong></p>
       </div>
       <div class="paths">
         <div class="path path--usual">
-          <div class="path-title"><span class="dot" aria-hidden="true"></span>The usual path</div>
+          <div class="path-title"><span class="dot" aria-hidden="true"></span>Treating the symptom</div>
           <div class="path-track">
             <span class="track-line" aria-hidden="true"></span>
             <ol>
-              <li><span class="disc" aria-hidden="true">1</span><span>One specialist, one system</span></li>
-              <li><span class="disc" aria-hidden="true">2</span><span>Tests come back normal</span></li>
-              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><span>Referred on, start over</span></li>
+              <li><span class="disc" aria-hidden="true">1</span><span>Treat where it hurts</span></li>
+              <li><span class="disc" aria-hidden="true">2</span><span>Feel better for a while</span></li>
+              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><span>It comes back</span></li>
             </ol>
           </div>
-          <p class="path-note">Back to step one with a new specialist, again and again.</p>
+          <p class="path-note">Then the search starts all over again.</p>
         </div>
         <div class="path path--one">
-          <div class="path-title"><span class="dot" aria-hidden="true"></span>With one integrative doctor</div>
+          <div class="path-title"><span class="dot" aria-hidden="true"></span>With the Circle of Health</div>
           <div class="path-track">
             <span class="track-line" aria-hidden="true"></span>
             <ol>
-              <li><span class="disc" aria-hidden="true">1</span><span>One complete history</span></li>
-              <li><span class="disc" aria-hidden="true">2</span><span>All six areas evaluated together</span></li>
-              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>One coordinated plan</span></li>
+              <li><span class="disc" aria-hidden="true">1</span><span>Check all six areas</span></li>
+              <li><span class="disc" aria-hidden="true">2</span><span>Find what’s keeping it going</span></li>
+              <li class="last"><span class="disc" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Treat every piece in one plan</span></li>
             </ol>
           </div>
-          <p class="path-note">Each step builds on the last, so nothing starts over.</p>
+          <p class="path-note">Care aimed at the cause, not just the symptom.</p>
         </div>
       </div>
     </div>
@@ -172,9 +173,9 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
   <section class="section bg-white">
     <div class="wrap two-col start">
       <div class="sticky-intro">
-        <p class="eyebrow">Why it matters</p>
-        <h2 class="h2">The value of one doctor who sees the whole picture.</h2>
-        <p class="body-2">Seeing four separate specialists isn’t the same as one doctor trained in all four. The difference is in the connections, and in <strong>who’s responsible for putting them together</strong>.</p>
+        <p class="eyebrow">What this means for you</p>
+        <h2 class="h2">Answers, and a plan that fits together.</h2>
+        <p class="body-2">Looking at all six areas takes more time up front. What you get back is <strong>a clear picture of what’s going on</strong>, and care that doesn’t stop at the symptom.</p>
         <p class="helps"><a class="link-caps" href="/dr-greg-olsen/">Meet Dr. Olsen →</a></p>
       </div>
       <div class="values">
