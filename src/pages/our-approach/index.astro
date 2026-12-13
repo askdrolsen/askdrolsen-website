@@ -146,6 +146,26 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
 
   <CircleFactors {...circle} toolsLabel="Often part of:" />
 
+  <!-- What this means for you -->
+  <section class="section bg-alt">
+    <div class="wrap two-col start">
+      <div class="sticky-intro">
+        <p class="eyebrow">What this means for you</p>
+        <h2 class="h2">Answers, and a plan that fits together.</h2>
+        <p class="body-2">Looking at all six areas takes more time up front. What you get back is <strong>a clear picture of what’s going on</strong>, and care that doesn’t stop at the symptom.</p>
+        <p class="helps"><a class="link-caps" href="/dr-greg-olsen/">Meet Dr. Olsen →</a></p>
+      </div>
+      <div class="values">
+        {values.map((v) => (
+          <div class="value">
+            <h3>{v.title}</h3>
+            <p>{v.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- Four specialties -->
   <section class="section bg-slate" id="specialties">
     <div class="wrap">
@@ -166,26 +186,6 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
           </li>
         ))}
       </ol>
-    </div>
-  </section>
-
-  <!-- Why it matters -->
-  <section class="section bg-white">
-    <div class="wrap two-col start">
-      <div class="sticky-intro">
-        <p class="eyebrow">What this means for you</p>
-        <h2 class="h2">Answers, and a plan that fits together.</h2>
-        <p class="body-2">Looking at all six areas takes more time up front. What you get back is <strong>a clear picture of what’s going on</strong>, and care that doesn’t stop at the symptom.</p>
-        <p class="helps"><a class="link-caps" href="/dr-greg-olsen/">Meet Dr. Olsen →</a></p>
-      </div>
-      <div class="values">
-        {values.map((v) => (
-          <div class="value">
-            <h3>{v.title}</h3>
-            <p>{v.body}</p>
-          </div>
-        ))}
-      </div>
     </div>
   </section>
 
