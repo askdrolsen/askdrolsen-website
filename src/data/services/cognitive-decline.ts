@@ -47,7 +47,8 @@ export const cognitiveDecline: Service = {
   },
   signs: {
     title: 'When your memory starts slipping',
-    intro: 'Memory changes are easy to laugh off, until they aren’t. **They can leave you anxious, embarrassed and afraid of what’s coming.** You may have been told it’s just age, or to wait and see. Does any of this sound familiar?',
+    // Owner (Dec 13): the current site's wording, lightly edited.
+    intro: 'We understand the frustration and overwhelming feeling that comes with brain fog, forgetfulness and slower thinking. **If you’re tired of feeling like you’re losing yourself because your brain seems to be slipping away**, and like you’re not being heard by your doctor, we can help. Does any of this sound familiar?',
     items: [
       'A word is on the tip of your tongue, and it won’t come',
       'You reread the same page because nothing sticks',
