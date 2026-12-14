@@ -36,6 +36,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-14 · Review carousels: clearer on desktop.** Owner: on desktop the carousel wasn't obviously a carousel. Now, wherever there are more than three reviews, the fourth card peeks in at the right edge and dots show below (the reviews in view are lit), in addition to the arrows. Phones unchanged (one card, swipe, dots). Shared component, so every page with a review carousel gets it.
+
 **2026-12-11 · Reviews carousel; Chiropractic gets six reviews.** Owner: add the reviews about how he compares with other chiropractors in a carousel and rename the section. Reviews with more than three entries become a carousel (arrows on desktop, swipe and dots on phones). Chiropractic's section is titled "Patients who'd tried other chiropractors first." with J D., Cathy J., Jaime S. (Yelp), Jenean H., Kalay K. and Terri R.; Joshua T. stays in the $99 band and Riley H. in the hero.
 
 **2026-12-11 · Portrait photos in "What it is" are not cropped on phones.** Owner: the Functional Nutrition photo was too cropped on mobile. Portrait photos (Functional Nutrition, Spinal Traction) now keep their full shape on phones; landscape photos still crop to 4:3.

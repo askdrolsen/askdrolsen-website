@@ -83,7 +83,8 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
   @media (min-width: 701px) {
     .reviews.many { display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 6px 4px 28px; margin: -6px -4px -16px; }
     .reviews.many::-webkit-scrollbar { display: none; }
-    .reviews.many .review { flex: 0 0 calc((100% - 56px) / 3); scroll-snap-align: start; }
+    .reviews.many .review { flex: 0 0 calc((100% - 84px) / 3.25); scroll-snap-align: start; } /* the next card peeks in */
+    .reviews.many + .dots { display: flex; justify-content: center; gap: 8px; margin-top: 18px; }
   }
   .reviews-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 18px; font-size: 13.5px; color: var(--ink-muted); }
   @media (max-width: 600px) {
@@ -93,6 +94,8 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
 
   /* Phones: one review at a time, swipe sideways (the next card peeks in). */
   .dots { display: none; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--sky-300); transition: background 0.2s, transform 0.2s; }
+  .dot.on { background: var(--teal-700); transform: scale(1.15); }
   @media (max-width: 700px) {
     .reviews:not(.single) {
       display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
@@ -104,8 +107,6 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
     .reviews:not(.single) .review { flex: 0 0 86%; scroll-snap-align: start; }
     .reviews:focus-visible { outline-offset: -3px; }
     .dots { display: flex; justify-content: center; gap: 8px; margin-top: 6px; }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--sky-300); transition: background 0.2s, transform 0.2s; }
-    .dot.on { background: var(--teal-700); transform: scale(1.15); }
   }
 </style>
 
@@ -125,18 +126,19 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
     window.addEventListener('resize', update);
     update();
   });
-  // Light up the dot for the review currently in view (phones only).
+  // Light up the dots for the reviews in view (one on phones, about three on desktop).
   document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((track) => {
     const dots = track.parentElement?.querySelectorAll('.dot');
     if (!dots?.length) return;
+    const cards = Array.from(track.children);
+    const seen = new Set<number>();
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
-        if (e.isIntersecting) {
-          const i = Array.from(track.children).indexOf(e.target);
-          dots.forEach((d, j) => d.classList.toggle('on', j === i));
-        }
+        const i = cards.indexOf(e.target);
+        if (e.isIntersecting) seen.add(i); else seen.delete(i);
       });
+      dots.forEach((d, j) => d.classList.toggle('on', seen.has(j)));
     }, { root: track, threshold: 0.6 });
-    Array.from(track.children).forEach((c) => io.observe(c));
+    cards.forEach((c) => io.observe(c));
   });
 </script>
