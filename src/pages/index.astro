@@ -81,9 +81,9 @@ const condLines: Record<string, string> = {
   <section class="section bg-alt">
     <div class="wrap doctor">
       <figure class="doctor-fig">
-        <img src="/images/dr-olsen-and-team-front-door.webp" width="989" height="633" loading="lazy"
-             alt="Dr. Greg Olsen, D.C. with two members of his team outside the OC Integrative Health office" />
-        <figcaption>{site.doctor} and the team, at the office in Lake Forest.</figcaption>
+        <img src="/images/dr-greg-olsen-portrait-office.webp" width="960" height="1108" loading="lazy"
+             alt="Dr. Greg Olsen, D.C. in his office in Lake Forest, CA" />
+        <figcaption>{site.doctor}, in his office in Lake Forest.</figcaption>
       </figure>
       <div>
         <p class="eyebrow">Your doctor</p>
@@ -150,8 +150,8 @@ const condLines: Record<string, string> = {
   }
 
   /* Your doctor */
-  .doctor { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
-  .doctor-fig { margin: 0; }
+  .doctor { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .doctor-fig { margin: 0; justify-self: center; max-width: 380px; width: 100%; }
   .doctor-fig img { width: 100%; height: auto; border-radius: var(--radius-photo); }
   .doctor-fig figcaption { margin-top: 10px; font-size: 14.5px; color: var(--ink-muted); }
   .doctor .body-2 { max-width: 34em; }
@@ -165,7 +165,7 @@ const condLines: Record<string, string> = {
   .reasons strong { color: var(--navy-900); }
   .doctor-link { color: var(--blue-700); font-weight: 700; text-decoration: underline; text-decoration-color: var(--sky-300); text-underline-offset: 3px; }
   .doctor-link:hover { text-decoration-color: currentColor; }
-  @media (max-width: 860px) { .doctor { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 860px) { .doctor { grid-template-columns: minmax(0, 1fr); } .doctor-fig { max-width: 280px; } }
 
   /* Circle of Health */
   .circle { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
