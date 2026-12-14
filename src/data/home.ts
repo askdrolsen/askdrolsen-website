@@ -26,11 +26,12 @@ export const homeSteps = [
   { title: 'Start feeling better', body: 'Treatment begins, and Dr. Olsen adjusts it as you improve.' },
 ];
 
+// Owner, Dec 14: about healing, not the "one doctor instead of many specialists" idea (patients have no context for it).
 export const homeReasons = [
-  { title: 'Nothing gets lost between referrals.', body: 'One doctor holds your full history, so you never start over.' },
-  { title: 'Connections get seen.', body: 'Pain tied to inflammation, fatigue tied to hormones, dizziness tied to the nervous system.' },
-  { title: 'One person responsible for the whole.', body: 'Including whether it’s working.' },
-];
+  { title: 'You’re heard.', body: 'A thorough history and exam. Nothing gets dismissed.' },
+  { title: 'He looks for the cause.', body: 'Pain tied to inflammation, fatigue tied to hormones, dizziness tied to the nervous system.' },
+  { title: 'Care that helps you heal.', body: 'Planned around you, and adjusted as you improve.' },
+]
 
 export const homeOfferQuote: Review = {
   quote: 'Dr. Olsen really listens to you and figures out how to treat your specific problem.',
