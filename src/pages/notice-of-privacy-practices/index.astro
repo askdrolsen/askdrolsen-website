@@ -1,0 +1,63 @@
+---
+// Notice of Privacy Practices: the practice's HIPAA notice (the PDF on Patient Forms, a Find-A-Code form v2.1),
+// word for word from src/data/notice-of-privacy-practices.json (checked against the PDF, Dec 14 2026). Only the
+// section headings are set in sentence case. The contact box above the notice is added: the notice refers to
+// "the Practice's Privacy Officer" without saying how to reach them. Owner: no named person; use
+// info@ocintegrativehealth.org (covered by the practice's Google Workspace BAA) and the office phone.
+import LegalPage from '../../layouts/LegalPage.astro';
+import { site } from '../../data/site';
+import npp from '../../data/notice-of-privacy-practices.json';
+
+type Item = { kind: 'p' | 'li' | 'ol' | 'note'; text: string };
+const sections = (npp.sections as { h: string; items: Item[] }[]).map((s) => ({
+  h: s.h.charAt(0) + s.h.slice(1).toLowerCase().replace('phi', 'PHI'),
+  items: s.items,
+}));
+// Group consecutive list items so they render as one list.
+const groups = (items: Item[]) => {
+  const out: (Item | { kind: 'ul' | 'olist'; items: Item[] })[] = [];
+  for (const it of items) {
+    const k = it.kind === 'li' ? 'ul' : it.kind === 'ol' ? 'olist' : null;
+    const last = out[out.length - 1] as { kind: string; items?: Item[] } | undefined;
+    if (k && last && last.kind === k) last.items!.push(it);
+    else if (k) out.push({ kind: k, items: [it] });
+    else out.push(it);
+  }
+  return out;
+};
+// "Care – In order…" → bold the term before the dash.
+const term = (t: string) => {
+  const m = t.match(/^(.{2,60}?) (–|-) (.*)$/s);
+  return m ? { t: m[1], rest: `${m[2]} ${m[3]}` } : null;
+};
+---
+<LegalPage
+  title="Notice of Privacy Practices"
+  metaTitle="Notice of Privacy Practices | OC Integrative Health"
+  description="OC Integrative Health’s HIPAA Notice of Privacy Practices: how your health information may be used and disclosed, and your rights."
+  path="/notice-of-privacy-practices/"
+  lede="Please review this notice carefully. It describes how your medical information may be used and disclosed and how you may gain access to that information."
+>
+  <div class="box">
+    <p><strong>Questions or requests?</strong> Contact our Privacy Officer.</p>
+    <p>Email <a href="mailto:info@ocintegrativehealth.org">info@ocintegrativehealth.org</a> · Call <a href={site.phoneHref}>{site.phone}</a></p>
+    <p>{site.name}, {site.address.street}, {site.address.city}, {site.address.region} {site.address.zip}</p>
+    <p><a href="/forms/notice-of-privacy-practices.pdf" download>Download this notice (PDF)</a></p>
+  </div>
+  {sections.map((s) => (
+    <>
+      <h2>{s.h}</h2>
+      {groups(s.items).map((g) =>
+        g.kind === 'ul' ? (
+          <ul>{(g as { items: Item[] }).items.map((i) => { const x = term(i.text); return <li>{x ? <><strong>{x.t}</strong> {x.rest}</> : i.text}</li>; })}</ul>
+        ) : g.kind === 'olist' ? (
+          <ol>{(g as { items: Item[] }).items.map((i) => { const x = term(i.text); return <li>{x ? <><strong>{x.t}</strong> {x.rest}</> : i.text}</li>; })}</ol>
+        ) : (g as Item).kind === 'note' ? (
+          <p class="note">{(g as Item).text}</p>
+        ) : (
+          <p>{(g as Item).text}</p>
+        ),
+      )}
+    </>
+  ))}
+</LegalPage>

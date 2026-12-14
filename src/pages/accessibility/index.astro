@@ -1,0 +1,43 @@
+---
+// Accessibility statement (new; the current site has none). No overlay widget (owner asked about the
+// "accessibility hand" icon, Dec 14: overlays don't make a site accessible, can get in the way of screen readers,
+// and add a third-party script). States what the site does and how to get help. Known gaps listed honestly.
+import LegalPage from '../../layouts/LegalPage.astro';
+import { site } from '../../data/site';
+---
+<LegalPage
+  title="Accessibility"
+  metaTitle="Accessibility | OC Integrative Health"
+  description="OC Integrative Health wants everyone to be able to use this website. What we do, known limitations, and how to get help."
+  path="/accessibility/"
+  updated="Last reviewed December 14, 2026"
+  lede="We want everyone to be able to use this website, including people who use screen readers, keyboards, magnifiers or other assistive technology."
+>
+  <div class="box">
+    <p><strong>Having trouble with anything on this site?</strong> Call or text <a href={site.phoneHref}>{site.phone}</a> or email <a href="mailto:info@ocintegrativehealth.org">info@ocintegrativehealth.org</a>, and we’ll help you get the information or book your visit another way.</p>
+  </div>
+
+  <h2>Our goal</h2>
+  <p>We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA, the widely used standard for accessible websites.</p>
+
+  <h2>How we build the site</h2>
+  <ul>
+    <li>Real headings, landmarks and labels, so screen readers can find their way around each page.</li>
+    <li>Menus, carousels and forms designed to work with a keyboard, with a visible focus outline.</li>
+    <li>Strong color contrast for text and buttons, and text that can be enlarged.</li>
+    <li>Text descriptions for images; decorative images are hidden from screen readers.</li>
+    <li>Layouts that work on phones and tablets without sideways scrolling.</li>
+    <li>Little animation, and videos that only play when you press play.</li>
+  </ul>
+  <p>We don’t use an accessibility “overlay” widget. Building the site accessibly works better with the tools people already use.</p>
+
+  <h2>Known limitations</h2>
+  <ul>
+    <li>Some older videos don’t have captions or transcripts yet.</li>
+    <li>Our downloadable patient forms (PDFs) may be hard to use with a screen reader. Our team can send you forms another way or help you fill them out.</li>
+    <li>Online booking and some forms are provided by other companies, and we can’t fully control how accessible they are. You can always call or text us to book instead.</li>
+  </ul>
+
+  <h2>Feedback</h2>
+  <p>If something on this site doesn’t work for you, please let us know what page you were on and what happened. We’ll do our best to fix it and to get you what you need in the meantime.</p>
+</LegalPage>

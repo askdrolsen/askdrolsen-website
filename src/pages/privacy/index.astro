@@ -1,0 +1,68 @@
+---
+// Privacy Policy (same URL as the current site, /privacy/). Replaces the current site's generator template, which
+// described things the practice doesn't do (AdSense, AdRoll remarketing, orders, "no SSL"). Written Dec 14 2026 to
+// match what the new site actually does: no ads, no remarketing or social tracking, videos load only on play,
+// booking and the contact form through Adit (BAA), email covered by the practice's Google Workspace BAA,
+// cookie-free visit counts (Cloudflare Web Analytics, to be switched on with hosting). Follow-up texts and emails:
+// appointment-related, plus other messages only with consent (owner may use Adit or GoHighLevel).
+// DRAFT: needs review by whoever handles the practice's compliance before launch (see DECISIONS.md).
+import LegalPage from '../../layouts/LegalPage.astro';
+import { site } from '../../data/site';
+---
+<LegalPage
+  title="Privacy Policy"
+  metaTitle="Privacy Policy | OC Integrative Health"
+  description="How the OC Integrative Health website collects, uses and protects your information. No ads, no tracking across sites, and we never sell your information."
+  path="/privacy/"
+  updated="Last updated December 14, 2026"
+  lede="How this website collects, uses and protects your information."
+>
+  <div class="box">
+    <p><strong>The short version:</strong> this website shows no ads, doesn’t track you across other websites, and we never sell or rent your information. As a patient, your health information is also protected by HIPAA; see our <a href="/notice-of-privacy-practices/">Notice of Privacy Practices</a>.</p>
+  </div>
+
+  <h2>Information you give us</h2>
+  <p>When you book an appointment online, fill out a form on this site, call, text or email us, we receive the information you choose to share, such as your name, phone number, email address and what you’d like help with. Online booking and our website forms are provided by Adit, our scheduling and patient-communication service, which has agreed in writing to protect health information as HIPAA requires.</p>
+
+  <h2>Information collected automatically</h2>
+  <p>Like any website, our hosting provider receives basic technical information when you visit, such as your IP address and browser type, so it can deliver pages and protect the site from abuse.</p>
+  <p>We count visits with a cookie-free, privacy-friendly analytics tool. It shows us things like which pages are visited most, without identifying you or following you to other websites.</p>
+  <p>We don’t use advertising, remarketing or social media tracking on this site.</p>
+
+  <h2>Cookies</h2>
+  <p>This site doesn’t use cookies to track you. Some features provided by other companies may set cookies they need to work, for example our booking and form service.</p>
+  <p>Videos from YouTube and Vimeo don’t load until you press play. Once you do, that company’s privacy policy applies to the video.</p>
+
+  <h2>How we use your information</h2>
+  <ul>
+    <li>To respond to your questions and schedule your visits.</li>
+    <li>To provide and coordinate your care.</li>
+    <li>To send appointment reminders and messages about your care, such as forms to fill out before a visit.</li>
+    <li>With your permission, to send other emails or text messages about our services. You can stop these at any time.</li>
+  </ul>
+
+  <h2>Text messages and email</h2>
+  <p>If you give us your mobile number, we may text you about your appointments and care. We’ll only send other text messages if you agree to receive them, and agreeing is never a condition of receiving care. Message frequency varies, and message and data rates may apply. Reply <strong>STOP</strong> to stop text messages or <strong>HELP</strong> for help. You can unsubscribe from emails using the link in any email, or call us.</p>
+  <p>We don’t share mobile numbers or text-messaging consent with anyone for their own marketing.</p>
+
+  <h2>How we share information</h2>
+  <p>We share information only with companies that help us run the practice, such as our scheduling, forms, email and messaging services, and only as needed for them to do that work. Companies that handle health information for us sign an agreement to protect it. We may also share information when the law requires it. We never sell or rent your information.</p>
+
+  <h2>How we protect information</h2>
+  <p>This site uses a secure (HTTPS) connection. We use services that protect health information as HIPAA requires, and we limit access to the people who need it to care for you. No system is perfectly secure, so please don’t send sensitive health details by regular email or text unless we’ve asked you to.</p>
+
+  <h2>Your choices</h2>
+  <p>You can ask to see or correct the information you’ve given us through this site, or ask us to stop contacting you, by calling or emailing us. Some information must be kept as part of your medical record, as the law requires. Your rights for your health information are explained in our <a href="/notice-of-privacy-practices/">Notice of Privacy Practices</a>.</p>
+
+  <h2>Children</h2>
+  <p>This site isn’t directed to children under 13, and we don’t knowingly collect information from them online. Parents and guardians book and communicate on behalf of minor patients.</p>
+
+  <h2>Links to other websites</h2>
+  <p>This site links to other websites, such as Google, Yelp and YouTube. Their own privacy policies apply when you visit them.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>We may update this policy. The date at the top shows when it last changed.</p>
+
+  <h2>Contact us</h2>
+  <p>Questions about this policy or your information? Contact our Privacy Officer at <a href="mailto:info@ocintegrativehealth.org">info@ocintegrativehealth.org</a> or <a href={site.phoneHref}>{site.phone}</a>, or write to {site.name}, {site.address.street}, {site.address.city}, {site.address.region} {site.address.zip}.</p>
+</LegalPage>

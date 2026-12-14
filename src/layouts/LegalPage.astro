@@ -1,0 +1,46 @@
+---
+// Plain text pages linked from the footer (Privacy Policy, Notice of Privacy Practices, Accessibility):
+// short sky header, one readable column, no contact form or offer band.
+import Base from './Base.astro';
+import { breadcrumbSchema } from '../data/schema';
+
+interface Props { title: string; metaTitle: string; description: string; path: string; updated?: string; lede?: string }
+const { title, metaTitle, description, path, updated, lede } = Astro.props;
+const graph = [breadcrumbSchema([[title, path]])];
+---
+<Base title={metaTitle} description={description} graph={graph}>
+  <section class="hero bg-sky">
+    <div class="wrap legal-head">
+      <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · {title}</nav>
+      <h1 class="h1">{title}</h1>
+      {lede && <p class="lede">{lede}</p>}
+      {updated && <p class="updated">{updated}</p>}
+    </div>
+  </section>
+  <section class="section bg-white">
+    <div class="wrap">
+      <div class="legal"><slot /></div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .legal-head { display: flex; flex-direction: column; gap: 16px; padding-block: clamp(36px, 5vw, 60px); }
+  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .lede { max-width: 680px; }
+  .updated { font-size: 14.5px; color: var(--ink-3); }
+  .legal { max-width: var(--prose-max); margin: 0 auto; color: var(--ink-2); font-size: 17px; line-height: 1.7; }
+  .legal :global(h2) { font-family: var(--font-serif); font-weight: 500; font-size: clamp(22px, 2.2vw, 27px); line-height: 1.3; color: var(--navy-900); margin: 40px 0 12px; }
+  .legal :global(h2:first-child) { margin-top: 0; }
+  .legal :global(h3) { font-family: var(--font-serif); font-weight: 600; font-size: 19px; color: var(--navy-900); margin: 24px 0 8px; }
+  .legal :global(p + p), .legal :global(ul + p), .legal :global(ol + p), .legal :global(p + ul), .legal :global(p + ol) { margin-top: 12px; }
+  .legal :global(ul), .legal :global(ol) { padding-left: 1.3em; }
+  .legal :global(li + li) { margin-top: 10px; }
+  .legal :global(a) { color: var(--blue-700); font-weight: 600; overflow-wrap: anywhere; }
+  .legal :global(strong) { color: var(--ink-strong); }
+  .legal :global(.box) { margin: 0 0 32px; padding: 20px 22px; background: var(--sky-50); border-radius: var(--radius-card); border-left: 4px solid var(--teal-700); }
+  .legal :global(.box p + p) { margin-top: 6px; }
+  .legal :global(.caps) { font-weight: 700; color: var(--ink-strong); }
+  .legal :global(.note) { font-size: 15.5px; color: var(--ink-3); }
+</style>
