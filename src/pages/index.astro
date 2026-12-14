@@ -12,6 +12,16 @@ import { homeReviews, homeSteps, homeReasons, homeOfferQuote } from '../data/hom
 
 const tried = ['Another specialist.', 'Another round of tests.', '“Everything looks normal.”'];
 const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
+// One line under each condition (each page's lede).
+const condLines: Record<string, string> = {
+  '/cognitive-decline/': 'Memory loss and brain fog',
+  '/thyroid-transformation/': 'Low thyroid and Hashimoto’s',
+  '/peripheral-neuropathy/': 'Burning, tingling or numb feet',
+  '/chronic-pain/': 'Pain other care hasn’t fixed',
+  '/concussion-care/': 'Concussions slow to heal',
+  '/vertigo-dizziness/': 'Dizziness other care hasn’t explained',
+};
+const areas = ['Nervous system', 'Hormonal signaling', 'Immune and inflammation', 'Gut health and toxic load', 'Structural patterns', 'Emotions'];
 ---
 <Base
   title="OC Integrative Health | Dr. Greg Olsen, D.C. | Lake Forest, CA"
@@ -39,14 +49,34 @@ const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
 
   <Reviews reviews={homeReviews} bg="bg-sky" />
 
-  <Steps
-    steps={homeSteps}
-    eyebrow="How it works"
-    title="Your first visit is about answers"
-    intro="It starts with the $99 New Patient Consultation & Exam, a comprehensive evaluation. Any treatment is separate, and our team walks you through costs before you begin."
-    bg="bg-white"
-    cta
-  />
+  <!-- Conditions -->
+  <section class="section bg-slate on-dark">
+    <div class="wrap">
+      <p class="eyebrow">What brings people in</p>
+      <h2 class="h2">Conditions Dr. Olsen sees most often</h2>
+      <ul class="cond-links">
+        {conditions.map((c) => <li><a href={c.href}><span><span class="c-name">{c.label}</span>{condLines[c.href] && <span class="c-line">{condLines[c.href]}</span>}</span></a></li>)}
+      </ul>
+      <p class="cond-foot">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
+    </div>
+  </section>
+
+  <!-- Circle of Health: the method, briefly -->
+  <section class="section bg-white">
+    <div class="wrap circle">
+      <figure class="circle-fig">
+        <img src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy"
+             alt="The Circle of Health: six connected areas around the patient" />
+      </figure>
+      <div>
+        <p class="eyebrow">The Circle of Health</p>
+        <h2 class="h2">Most care treats the symptom. We look for what keeps it going.</h2>
+        <p class="body-2">Dr. Olsen looks at six areas that constantly affect one another. <strong>Problems that won’t go away usually involve more than one</strong>, so all six are kept in mind during your exam.</p>
+        <ul class="areas">{areas.map((a) => <li>{a}</li>)}</ul>
+        <a class="doctor-link" href="/our-approach/">How the Circle of Health works</a>
+      </div>
+    </div>
+  </section>
 
   <!-- Your doctor -->
   <section class="section bg-alt">
@@ -59,26 +89,23 @@ const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
       <div>
         <p class="eyebrow">Your doctor</p>
         <h2 class="h2">One doctor who connects the dots</h2>
-        <p class="body-2">{site.doctor} graduated from the Los Angeles College of Chiropractic in 1994 and trained further in functional medicine, functional neurology, applied kinesiology and neuro-endocrine assessment. He has practiced in Lake Forest ever since.</p>
+        <p class="body-2">{site.doctor} graduated cum laude from the Los Angeles College of Chiropractic in 1994 and has practiced in Lake Forest ever since. He brings together functional medicine, functional neurology, chiropractic care and applied kinesiology, with certifications including Amen Clinics’ Clinical Elite Brain Health Certification.</p>
         <ul class="reasons">
           {homeReasons.map((r) => <li><strong>{r.title}</strong> {r.body}</li>)}
         </ul>
-        <a class="doctor-link" href="/our-approach/">See how the Circle of Health guides his evaluation</a>
+        <p class="doc-links"><a class="doctor-link" href="/dr-greg-olsen/">Meet Dr. Olsen</a><a class="doctor-link" href="/integrative-health/">About integrative health</a></p>
       </div>
     </div>
   </section>
 
-  <!-- Conditions -->
-  <section class="section bg-slate on-dark">
-    <div class="wrap">
-      <p class="eyebrow">What brings people in</p>
-      <h2 class="h2">Conditions Dr. Olsen sees most often</h2>
-      <ul class="cond-links">
-        {conditions.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
-      </ul>
-      <p class="cond-foot">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
-    </div>
-  </section>
+  <Steps
+    steps={homeSteps}
+    eyebrow="How it works"
+    title="Your first visit is about answers"
+    intro="It starts with the $99 New Patient Special: two visits with Dr. Olsen. Any treatment is separate, and our team walks you through costs before you begin."
+    bg="bg-white"
+    cta
+  />
 
   <OfferBand quote={homeOfferQuote} />
   <ContactSection />
@@ -139,6 +166,17 @@ const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
   .doctor-link:hover { text-decoration-color: currentColor; }
   @media (max-width: 860px) { .doctor { grid-template-columns: minmax(0, 1fr); } }
 
+  /* Circle of Health */
+  .circle { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .circle-fig { margin: 0; justify-self: center; max-width: 420px; width: 100%; }
+  .circle-fig img { width: 100%; height: auto; }
+  .circle .body-2 { max-width: 34em; margin-top: 4px; }
+  .circle .body-2 strong { color: var(--ink-strong); font-weight: 600; }
+  .areas { list-style: none; margin: 20px 0 24px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; max-width: 34em; }
+  .areas li { padding: 7px 13px; border-radius: 999px; background: var(--sky-50); color: var(--navy-900); font-size: 15px; font-weight: 600; }
+  @media (max-width: 860px) { .circle { grid-template-columns: minmax(0, 1fr); } .circle-fig { max-width: 300px; } }
+  .doc-links { display: flex; flex-wrap: wrap; gap: 10px 28px; }
+
   /* Conditions */
   .cond-links { list-style: none; margin: clamp(24px, 3vw, 36px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 0 var(--space-columns); }
   .cond-links a {
@@ -148,6 +186,9 @@ const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
   }
   .cond-links a::after { content: ""; flex: none; width: 10px; height: 10px; border-top: 2px solid var(--cyan-300); border-right: 2px solid var(--cyan-300); transform: rotate(45deg); }
   .cond-links a:hover { color: var(--cyan-300); }
+  .cond-links a > span { display: flex; flex-direction: column; gap: 4px; }
+  .c-line { font-family: var(--font-body); font-size: 15.5px; line-height: 1.4; color: var(--on-dark-muted); }
+  .cond-links a:hover .c-line { color: var(--on-dark); }
   .cond-foot { margin-top: 28px; color: var(--on-dark); font-size: 16.5px; }
   .cond-foot a { color: var(--cyan-300); font-weight: 700; white-space: nowrap; text-decoration: none; }
 </style>

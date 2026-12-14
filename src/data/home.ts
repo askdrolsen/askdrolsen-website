@@ -19,10 +19,11 @@ export const homeReviews: Review[] = [
   },
 ];
 
+// Same steps as New Patient Experience (owner's wording, Dec 14).
 export const homeSteps = [
-  { title: 'Tell your whole story', body: 'A thorough history: what you feel, what you’ve tried, and what has been ruled out. Nothing gets dismissed.' },
-  { title: 'Get a full evaluation', body: 'An exam that draws on functional medicine, functional neurology, chiropractic and applied kinesiology, focused on the systems relevant to your case. Lab testing only where it will change the plan.' },
-  { title: 'Leave with one plan', body: 'Care layered in the order your body can absorb, and adjusted as you improve.' },
+  { title: 'Comprehensive consultation and exam', body: 'About 30 minutes with Dr. Olsen: a thorough history of your symptoms, what you’ve tried, and then a physical exam when appropriate.' },
+  { title: 'Your Report of Findings', body: 'At your second visit, also included, Dr. Olsen explains what he found and what he recommends, including any testing.' },
+  { title: 'Start feeling better', body: 'Treatment begins, and Dr. Olsen adjusts it as you improve.' },
 ];
 
 export const homeReasons = [
