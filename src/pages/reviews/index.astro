@@ -1,0 +1,128 @@
+---
+// Online Reviews (Patients' Talk; same URL as the current site). Every written review we hold, verbatim:
+// Google (src/data/reviews/google.json, Takeout export Dec 8 2026; star-only reviews have no text and are left
+// out of the list but count in the rating) plus the Yelp and Facebook reviews from the current site
+// (current-site.json; its Google entries duplicate google.json and are skipped). Reviews of every rating are
+// shown, newest Google reviews first, then Yelp, then Facebook (those have no dates).
+import Base from '../../layouts/Base.astro';
+import { site } from '../../data/site';
+import { breadcrumbSchema } from '../../data/schema';
+import RatingBadge from '../../components/RatingBadge.astro';
+import OfferBand from '../../components/OfferBand.astro';
+import ContactSection from '../../components/ContactSection.astro';
+import google from '../../data/reviews/google.json';
+import currentSite from '../../data/reviews/current-site.json';
+
+type R = { name: string; text: string; source: string; rating?: number; date?: string };
+const g: R[] = (google as R[]).filter((r) => (r.text ?? '').trim()).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+const others: R[] = (currentSite as R[]).filter((r) => r.source !== 'Google');
+const all: R[] = [...g, ...others.filter((r) => r.source === 'Yelp'), ...others.filter((r) => r.source === 'Facebook')];
+const counts = { Google: g.length, Yelp: others.filter((r) => r.source === 'Yelp').length, Facebook: others.filter((r) => r.source === 'Facebook').length };
+const PAGE = 18;
+const month = (d?: string) => (d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : '');
+const profiles = [
+  { label: 'Google', href: site.googleProfileUrl },
+  { label: 'Yelp', href: 'https://www.yelp.com/biz/greg-olsen-dc-lake-forest' },
+  { label: 'Facebook', href: 'https://www.facebook.com/askdrolsen/' },
+];
+const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Online Reviews', '/reviews/']])];
+---
+<Base
+  title="Patient Reviews | Dr. Greg Olsen, OC Integrative Health"
+  description={`Read ${all.length} reviews of Dr. Greg Olsen and OC Integrative Health in Lake Forest, CA from Google, Yelp and Facebook. Rated ${site.googleRating.value} on Google.`}
+  graph={graph}
+>
+  <section class="hero bg-sky">
+    <div class="wrap hero-inner">
+      <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Patients’ Talk · Online Reviews</nav>
+      <h1 class="h1">What patients say about Dr. Olsen</h1>
+      <p class="lede">Reviews from patients on Google, Yelp and Facebook, word for word.</p>
+      <RatingBadge />
+      <p class="profiles">Read or leave a review on {profiles.map((p, i) => (<>{i > 0 && (i === profiles.length - 1 ? ' or ' : ', ')}<a href={p.href}>{p.label}</a></>))}.</p>
+    </div>
+  </section>
+
+  <section class="section bg-white">
+    <div class="wrap">
+      <div class="filters" role="group" aria-label="Show reviews from">
+        <button type="button" class="filter on" data-src="all" aria-pressed="true">All <span>{all.length}</span></button>
+        {Object.entries(counts).map(([k, n]) => (<button type="button" class="filter" data-src={k} aria-pressed="false">{k} <span>{n}</span></button>))}
+      </div>
+      <ul class="rv-list" data-page={PAGE}>
+        {all.map((r, i) => (
+          <li class="rv" data-src={r.source} hidden={i >= PAGE}>
+            {r.rating && (
+              <div class="stars" role="img" aria-label={`Rated ${r.rating} out of 5 stars`}>
+                {[1, 2, 3, 4, 5].map((n) => (
+                  <svg class:list={{ off: n > (r.rating ?? 5) }} width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg>
+                ))}
+              </div>
+            )}
+            <blockquote>“{r.text.trim()}”</blockquote>
+            <p class="who"><strong>{r.name}</strong> · {r.source}{r.date && <> · {month(r.date)}</>}</p>
+          </li>
+        ))}
+      </ul>
+      <div class="more-row">
+        <button type="button" class="btn btn--outline more">Show more reviews</button>
+      </div>
+      <p class="note">Reviews are from real patients, shown as written. Individual results vary.</p>
+    </div>
+  </section>
+
+  <OfferBand />
+  <ContactSection />
+</Base>
+
+<style>
+  .hero-inner { display: flex; flex-direction: column; gap: 20px; padding-block: clamp(40px, 6vw, 72px); }
+  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .hero .lede { max-width: 640px; }
+  .profiles { color: var(--ink-3); font-size: 16.5px; }
+  .profiles a { color: var(--blue-700); font-weight: 600; }
+
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+  .filter { font: inherit; font-size: 15px; font-weight: 600; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink-2); cursor: pointer; }
+  .filter span { color: var(--ink-muted); font-weight: 500; margin-left: 4px; }
+  .filter.on { background: var(--navy-900); border-color: var(--navy-900); color: #fff; }
+  .filter.on span { color: var(--on-dark-muted); }
+
+  .rv-list { margin: 0; padding: 0; list-style: none; columns: 3 320px; column-gap: 24px; }
+  .rv { break-inside: avoid; margin: 0 0 24px; padding: 22px 22px 20px; background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); }
+  .rv[hidden] { display: none; }
+  .stars { display: flex; gap: 2px; color: var(--star); margin-bottom: 10px; }
+  .stars .off { color: var(--line); }
+  .rv blockquote { margin: 0; font-size: 16.5px; line-height: 1.6; color: var(--ink-2); white-space: pre-line; overflow-wrap: anywhere; }
+  .who { margin-top: 12px; font-size: 14px; color: var(--ink-3); }
+  .who strong { color: var(--ink-strong); }
+  .more-row { display: flex; justify-content: center; margin-top: 8px; }
+  .more[hidden] { display: none; }
+  .note { margin-top: 24px; text-align: center; font-size: 14px; color: var(--ink-muted); }
+</style>
+
+<script>
+  const list = document.querySelector<HTMLElement>('.rv-list');
+  const more = document.querySelector<HTMLButtonElement>('button.more');
+  const filters = [...document.querySelectorAll<HTMLButtonElement>('.filter')];
+  if (list && more) {
+    const page = Number(list.dataset.page) || 18;
+    const items = [...list.querySelectorAll<HTMLElement>('.rv')];
+    let src = 'all';
+    let shown = page;
+    const render = () => {
+      const match = items.filter((li) => src === 'all' || li.dataset.src === src);
+      items.forEach((li) => (li.hidden = true));
+      match.slice(0, shown).forEach((li) => (li.hidden = false));
+      more.hidden = shown >= match.length;
+    };
+    more.addEventListener('click', () => { shown += page; render(); });
+    filters.forEach((b) => b.addEventListener('click', () => {
+      src = b.dataset.src ?? 'all';
+      shown = page;
+      filters.forEach((f) => { f.classList.toggle('on', f === b); f.setAttribute('aria-pressed', String(f === b)); });
+      render();
+    }));
+    render();
+  }
+</script>

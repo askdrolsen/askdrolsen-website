@@ -128,3 +128,7 @@ Removed (AI-made, no longer used): `the-hidden-reality-of-losing-bladder-control
 | --- | --- | --- | --- |
 | `office-waiting-room-chairs.webp` | Google profile photo `media-CIHM0ogKEICAgIC827mkAw` | 1800 × 1200 | Not used (was the New Patient Experience hero until Dec 14; owner preferred a photo of Dr. Olsen with a patient) |
 | `office-entrance-suite-503.webp` | Google profile photo `media-CIABIhCLhs_nZmKuA9qkprZgdPAZ` (5712 × 4284) | 1200 × 900 | Schedule an Appointment "Visit us" and share image |
+
+## Video testimonial thumbnails (Dec 14 2026)
+
+YouTube thumbnails of the six testimonial videos on the current Video Testimonials page, cropped to 16:9 at 640 × 360: `public/images/testimonials/video-<YouTube id>.webp`. The three Vimeo testimonials have no saved thumbnail.

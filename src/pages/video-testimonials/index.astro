@@ -1,0 +1,100 @@
+---
+// Video Testimonials (Patients' Talk; same URL as the current site). The nine videos from the current page, in
+// its order, with its labels: six on YouTube, three on Vimeo (unlisted, so their links carry a hash). Nothing
+// loads from YouTube or Vimeo until the visitor presses play. YouTube thumbnails are saved in
+// public/images/testimonials/; the Vimeo ones show a plain panel (vimeo.com isn't reachable from the build).
+import Base from '../../layouts/Base.astro';
+import { breadcrumbSchema } from '../../data/schema';
+import OfferBand from '../../components/OfferBand.astro';
+import ContactSection from '../../components/ContactSection.astro';
+
+type V = { name: string; topic: string; yt?: string; vimeo?: string };
+const videos: V[] = [
+  { name: 'Marlene', topic: 'After 20 years with Dr. Olsen', yt: 'd5UNBBaeJbg' },
+  { name: 'Adriana', topic: 'Neck and shoulder pain', vimeo: '521524597?h=ea5af087fe' },
+  { name: 'Nick', topic: 'Knee pain', vimeo: '513086128?h=221285c2eb' },
+  { name: 'Steven', topic: 'Knee pain', vimeo: '513087089?h=30c857bd78' },
+  { name: 'Ken', topic: 'Nutritional counseling and chiropractic care', yt: 'RBjdw_v9ljU' },
+  { name: 'Willie', topic: 'Chronic pain and fibromyalgia', yt: 'w1lAK-gmP2Q' },
+  { name: 'Erica', topic: 'Women’s health and chiropractic care', yt: 'pebsLqRbAyc' },
+  { name: 'Heather', topic: 'Women’s health and chiropractic care', yt: 'MuWk40VGeWY' },
+  { name: 'Chrissie', topic: 'Neck pain', yt: 'hWPrDr1bOLU' },
+];
+const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Video Testimonials', '/video-testimonials/']])];
+---
+<Base
+  title="Video Testimonials | Dr. Greg Olsen, OC Integrative Health"
+  description="Patients of Dr. Greg Olsen in Lake Forest, CA share their experience on video: chronic pain, fibromyalgia, neck and knee pain, women’s health and more."
+  graph={graph}
+>
+  <section class="hero bg-sky">
+    <div class="wrap hero-inner">
+      <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Patients’ Talk · Video Testimonials</nav>
+      <h1 class="h1">Patients share their experience</h1>
+      <p class="lede">Current and past patients of Dr. Greg Olsen, in their own words.</p>
+    </div>
+  </section>
+
+  <section class="section bg-white">
+    <div class="wrap">
+      <ul class="vids">
+        {videos.map((v) => (
+          <li>
+            <div class:list={['frame', { 'has-thumb': v.yt }]} data-yt={v.yt} data-vimeo={v.vimeo} data-title={`${v.name}: ${v.topic}`}>
+              <button type="button" class="play" aria-label={`Play video: ${v.name}, ${v.topic}`}>
+                {v.yt && <img src={`/images/testimonials/video-${v.yt}.webp`} alt="" width="640" height="360" loading="lazy" />}
+                <span class="play-btn" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                {!v.yt && <span class="plabel" aria-hidden="true">{v.name}’s story</span>}
+              </button>
+              <noscript><a href={v.yt ? `https://www.youtube.com/watch?v=${v.yt}` : `https://vimeo.com/${v.vimeo?.replace('?h=', '/')}`}>Watch the video</a></noscript>
+            </div>
+            <h2>{v.name}</h2>
+            <p>{v.topic}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="note">Testimonials are from real patients. Individual results vary.</p>
+      <p class="more-links"><a class="link-caps" href="/reviews/">Read patient reviews →</a> <a class="link-caps" href="/written-testimonials/">Written testimonials →</a></p>
+    </div>
+  </section>
+
+  <OfferBand />
+  <ContactSection />
+</Base>
+
+<style>
+  .hero-inner { display: flex; flex-direction: column; gap: 20px; padding-block: clamp(40px, 6vw, 72px); }
+  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .hero .lede { max-width: 640px; }
+
+  .vids { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 36px 28px; }
+  .frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius-photo); overflow: hidden; background: var(--slate-800); }
+  .frame :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+  .play img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .play-btn { position: relative; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--cyan-500); color: var(--cyan-ink); padding-left: 4px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35); transition: transform 0.2s; }
+  .play { flex-direction: column; gap: 12px; }
+  .plabel { position: relative; font-family: var(--font-serif); font-size: 19px; color: #fff; }
+  .play:hover .play-btn, .play:focus-visible .play-btn { transform: scale(1.06); }
+  .vids h2 { margin-top: 14px; font-family: var(--font-serif); font-weight: 600; font-size: 21px; color: var(--navy-900); }
+  .vids p { color: var(--ink-3); font-size: 16px; }
+  .note { margin-top: 32px; font-size: 14px; color: var(--ink-muted); }
+  .more-links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 16px; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.frame').forEach((box) => {
+    box.querySelector('button.play')?.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = box.dataset.yt
+        ? `https://www.youtube-nocookie.com/embed/${box.dataset.yt}?rel=0&autoplay=1`
+        : `https://player.vimeo.com/video/${box.dataset.vimeo}&autoplay=1&dnt=1`;
+      f.title = box.dataset.title ?? 'Video';
+      f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      box.replaceChildren(f);
+    });
+  });
+</script>
