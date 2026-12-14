@@ -104,3 +104,19 @@ Also in that project: `cimt-report.png` (a sample VasoLabs report, both sides "n
 | `dr-greg-olsen-portrait-office.webp` | owner upload, Dec 12 2026: Dr. Olsen in a blue shirt in the office, full-size original of `dr-olsen-portrait.webp` | 960 × 1108 | Meet Dr. Greg Olsen hero, Our Approach hero, blog author box, Person structured data image |
 | `dr-olsen-treating-patient.webp` | current site photo: Dr. Olsen, smiling, treating a patient's neck on the table | 600 × 400 | replaced on Meet Dr. Greg Olsen by the sharper Google profile version below |
 | `dr-olsen-treating-patient-neck.webp` | Google profile photo (same scene as `dr-olsen-treating-patient.webp`, wider and sharper) | 929 × 527 | Meet Dr. Greg Olsen "His work" |
+
+## Blog featured images replaced (Dec 14 2026)
+
+Replaced AI-made images on recent posts. All 16:9 WebP in `public/images/blog/` unless noted.
+
+| File | Post | Source | Licence |
+| --- | --- | --- | --- |
+| `neuropathy-foot-wrap-dr-olsen.webp` (1200 × 675) | Burning Feet at 2 AM | Google profile photo `media-CIHM0ogKEICAgIC82-X9jwE` | Practice's own |
+| `neuropathy-foot-therapy-device.webp` (1200 × 675) | Told Your Nerve Damage Is Permanent? | Google profile photo `media-CIABIhADycKzkCXwvmgGwugABnCH` | Practice's own |
+| `dr-olsen-treating-patient-table.webp` (1200 × 675) | Uncovering the True Root Cause of Chronic Pain | Google profile photo `media-CIHM0ogKEICAgIC82-X9bw` | Practice's own |
+| `dr-olsen-patient-monitoring-session.webp` (884 × 497) | Why Your Brain Holds the Key to Healing | Google profile photo `media-CIABIhCjtGnFoE9OhBWZQbeGj4VJ` | Practice's own |
+| `carotid-arteries-diagram.webp` (1200 × 675) | Beyond Cholesterol (carotid ultrasound) | `cimt-carotid-arteries-diagram.webp`, widened to 16:9 on its own background | Practice's VasoLabs flyer |
+| `mediterranean-salad-shared-table.webp` (1200 × 675) | Healthy Eating Mediterranean Style | Unsplash, photo by Frames For Your Heart: https://unsplash.com/photos/a-bowl-of-watermelon-salad-with-a-wooden-spoon-czHTMU6T50s | Unsplash License (free commercial use, no credit required) |
+| `/images/pelvic-floor-gazelle-chair-field.webp` (existing) | The Hidden Reality of Losing Bladder Control | Bedrock Bioscience illustration already on the Pelvic Floor page | Used with permission (see above) |
+
+Removed (AI-made, no longer used): `the-hidden-reality-of-losing-bladder-control.webp`, `neuropathy-in-lake-forest-ca.webp`, `nerve-damage-treatment-in-lake-forest-ca.webp`, `chronic-pain-relief-blog.webp`, `brain-connection.webp`, `carotid-ultrasound-testing-dr-olsen.webp`.

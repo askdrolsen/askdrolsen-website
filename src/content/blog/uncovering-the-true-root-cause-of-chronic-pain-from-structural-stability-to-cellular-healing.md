@@ -6,10 +6,10 @@ updated: 2026-07-29
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chronic Pain", "Health Tips"]
 topic: pain
-image: "/images/blog/chronic-pain-relief-blog.webp"
-imageAlt: "Graphic of a man running pain-free showing all internal organs and spine"
-imageWidth: 900
-imageHeight: 400
+image: "/images/blog/dr-olsen-treating-patient-table.webp"
+imageAlt: "Dr. Greg Olsen treating a patient on the treatment table"
+imageWidth: 1200
+imageHeight: 675
 wpId: 9066
 ---
 <p>Living with <a href="/chronic-pain/">chronic pain</a> is a deeply exhausting reality. When you endure constant discomfort in your back, hips, or shoulders, it drains your physical energy, diminishes your mental focus, and severely alters how you interact with the world around you. For adults who are trying to maintain an active lifestyle, manage their careers, and support their families, this physical burden is routinely dismissed by traditional medicine as standard aging or general fatigue. You are often prescribed rest, given a prescription to dull the sensation, and sent right back into the demanding cycle of your daily life.</p>

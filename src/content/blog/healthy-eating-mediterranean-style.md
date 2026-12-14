@@ -6,10 +6,10 @@ updated: 2026-02-02
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips"]
 topic: gut
-image: "/images/blog/mediterranean-diet.webp"
-imageAlt: "A kitchen counter with various bowls of fruit, vegetables, nuts and olive oil as part of the Mediterranean Diet."
-imageWidth: 900
-imageHeight: 400
+image: "/images/blog/mediterranean-salad-shared-table.webp"
+imageAlt: "A watermelon and feta salad on a shared table with other dishes"
+imageWidth: 1200
+imageHeight: 675
 wpId: 352
 ---
 <p>The Mediterranean diet is a way of eating inspired by the traditional food patterns of countries bordering the Mediterranean Sea, such as Greece, Italy, and Spain. It is widely recognized for its health benefits and is often recommended by nutrition experts as one of the healthiest diets in the world. Rather than focusing on strict rules, the Mediterranean diet emphasizes balance, variety, and whole, natural foods.</p>

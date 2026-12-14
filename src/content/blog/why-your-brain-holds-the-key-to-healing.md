@@ -6,10 +6,10 @@ updated: 2026-07-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Functional Medicine", "Health Tips"]
 topic: nervous
-image: "/images/blog/brain-connection.webp"
-imageAlt: "Graphic of human head showing a brain and connection to organs"
-imageWidth: 900
-imageHeight: 400
+image: "/images/blog/dr-olsen-patient-monitoring-session.webp"
+imageAlt: "Dr. Greg Olsen at his desk with a patient connected to a monitoring device"
+imageWidth: 884
+imageHeight: 497
 wpId: 9062
 ---
 <p>You know your body better than anyone. When something is wrong, you feel it—the fog that settles over your mind, the persistent ache that refuses to fade, or the exhaustion that sleep simply cannot fix. Yet, when you try to share these experiences with a specialist, you are often sent on a journey through a fragmented system. You see one doctor for your digestive issues, another for your brain fog, and a third for your chronic joint pain.</p>

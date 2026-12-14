@@ -6,10 +6,10 @@ updated: 2026-08-06
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips", "Nervous System"]
 topic: neuropathy
-image: "/images/blog/nerve-damage-treatment-in-lake-forest-ca.webp"
-imageAlt: "Graphic showing damaged nerve pathways and new nerve regeneration and nerve healing"
-imageWidth: 900
-imageHeight: 400
+image: "/images/blog/neuropathy-foot-therapy-device.webp"
+imageAlt: "A patient's feet resting in a foot therapy device at OC Integrative Health"
+imageWidth: 1200
+imageHeight: 675
 wpId: 9072
 ---
 <p>The human nervous system is an astonishingly complex communication network. It relies on precise electrical impulses to interpret the physical world and regulate your movement. When this system functions optimally, you move through your day with ease, comfort, and physical stability. However, for adults living with chronic neuropathy, that vital communication network is in a state of severe distress. The persistent tingling, the sudden heaviness and numbness in your feet, and the severe, radiating pain are constant physical reminders of peripheral nerve damage.</p>

@@ -6,10 +6,10 @@ updated: 2026-08-31
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips", "Nervous System", "Chronic Pain"]
 topic: neuropathy
-image: "/images/blog/neuropathy-in-lake-forest-ca.webp"
-imageAlt: "Digital graphic of 2 feet with labels pointing to tingling, burning sensation and numbness indicating neuropathy."
-imageWidth: 900
-imageHeight: 400
+image: "/images/blog/neuropathy-foot-wrap-dr-olsen.webp"
+imageAlt: "Dr. Greg Olsen fitting a therapy wrap on a patient's foot and ankle"
+imageWidth: 1200
+imageHeight: 675
 wpId: 9146
 ---
 <p>If you&#8217;re waking up at 2 AM with burning feet, you&#8217;re not alone. And what your doctor might not have told you could change everything. Here at <a href="/">OC Integrative Health</a>, we see this story all too often.</p>

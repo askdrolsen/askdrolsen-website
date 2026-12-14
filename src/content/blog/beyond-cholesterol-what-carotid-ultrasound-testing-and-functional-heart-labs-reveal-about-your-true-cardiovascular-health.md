@@ -6,10 +6,10 @@ updated: 2026-07-15
 author: "Dr. Greg Olsen, D.C."
 categories: ["Chiropractic", "Functional Medicine", "Health Tips"]
 topic: heart
-image: "/images/blog/carotid-ultrasound-testing-dr-olsen.webp"
-imageAlt: "Graphic depicting Carotid Ultrasound Testing and Functional Heart Labs at OC Integrative Health in Lake Forest, CA"
-imageWidth: 900
-imageHeight: 400
+image: "/images/blog/carotid-arteries-diagram.webp"
+imageAlt: "Diagram of the carotid arteries in the neck"
+imageWidth: 1200
+imageHeight: 675
 wpId: 9057
 ---
 <h2><strong>Uncovering the Hidden Markers of Vascular Performance</strong></h2>

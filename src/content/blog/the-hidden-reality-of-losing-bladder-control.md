@@ -6,10 +6,10 @@ updated: 2026-09-22
 author: "Dr. Greg Olsen, D.C."
 categories: ["Health Tips", "Nervous System", "Pelvic Floor"]
 topic: pelvic
-image: "/images/blog/the-hidden-reality-of-losing-bladder-control.webp"
-imageAlt: "Elderly woman sitting in a chair and looking out the window at 3 children bouncing on a trampoline."
-imageWidth: 900
-imageHeight: 400
+image: "/images/pelvic-floor-gazelle-chair-field.webp"
+imageAlt: "Illustration of the Gazelle chair, with a glowing field rising from the seat to show where the stimulation works"
+imageWidth: 1366
+imageHeight: 768
 wpId: 9154
 ---
 <p>You are at a family gathering. Your favorite people surround you. Someone tells a hilarious joke, and the room erupts in laughter. But instead of joining in, your entire body tenses. You brace yourself. You cross your legs tightly. You feel an overwhelming wave of anxiety, silently praying that your body doesn&#8217;t betray you in front of the people you love.</p>
