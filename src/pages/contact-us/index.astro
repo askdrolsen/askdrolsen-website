@@ -1,0 +1,109 @@
+---
+// Schedule an Appointment (Contact menu; same URL as the current site, which lists the $99 consultation,
+// address, phone and hours, and links to online booking). Hours come from site.ts (Google Business Profile),
+// which differ from the current page (Mon–Fri 8:30–5:00); see DECISIONS.md.
+import Base from '../../layouts/Base.astro';
+import { site } from '../../data/site';
+import { breadcrumbSchema } from '../../data/schema';
+import RatingBadge from '../../components/RatingBadge.astro';
+import ContactSection from '../../components/ContactSection.astro';
+
+const next = [
+  { title: 'Book your visit', body: 'Online, or call or text us.' },
+  { title: 'Fill out your forms', body: 'We’ll send you your intake forms to fill out before your first visit.' },
+  { title: 'Meet Dr. Olsen', body: 'A comprehensive consultation and exam, then your Report of Findings.' },
+];
+const graph = [breadcrumbSchema([['Contact', null], ['Schedule an Appointment', '/contact-us/']])];
+---
+<Base
+  title="Schedule an Appointment | OC Integrative Health, Lake Forest, CA"
+  description="Book your $99 New Patient Consultation & Exam with Dr. Greg Olsen online, or call or text (949) 859-5192. 22691 Lambert St #503, Lake Forest, CA."
+  pageType="ContactPage"
+  graph={graph}
+  ogImage="/images/office-entrance-suite-503.webp"
+>
+  <!-- Hero -->
+  <section class="hero bg-sky">
+    <div class="wrap wrap--wide hero-grid">
+      <div class="hero-text">
+        <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Contact · Schedule an Appointment</nav>
+        <h1 class="h1">Schedule your appointment</h1>
+        <p class="lede">Start with the <strong>$99 New Patient Consultation &amp; Exam</strong>: a comprehensive consultation and exam with Dr. Greg Olsen, plus a second visit for your Report of Findings.</p>
+        <div class="hero-btns">
+          <a class="btn btn--primary" href={site.bookingUrl}>Book online</a>
+          <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+        <RatingBadge />
+      </div>
+      <ol class="next" aria-label="What happens next">
+        {next.map((n, i) => (<li><span class="n" aria-hidden="true">{i + 1}</span><div><h2>{n.title}</h2><p>{n.body}</p></div></li>))}
+        <li class="next-link"><a class="link-caps" href="/new-patient-experience/">What to expect at your first visit →</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Visit us -->
+  <section class="section bg-white">
+    <div class="wrap visit-grid">
+      <figure class="visit-photo">
+        <img src="/images/office-entrance-suite-503.webp" alt="The entrance to OC Integrative Health, suite 503, with the practice name on the window" width="1200" height="900" loading="lazy" />
+      </figure>
+      <div class="visit-text">
+        <p class="eyebrow">Visit us</p>
+        <h2 class="h2">In Lake Forest, CA</h2>
+        <address>
+          <strong>{site.name}</strong><br />
+          {site.address.street}<br />
+          {site.address.city}, {site.address.region} {site.address.zip}
+        </address>
+        <p class="helps"><a class="link-caps" href={site.mapUrl}>Get directions →</a></p>
+        <h3 class="hours-h">Office hours</h3>
+        <dl class="hours">
+          {site.hours.map((h) => (<div><dt>{h.days}</dt><dd>{h.time}</dd></div>))}
+        </dl>
+        <p class="call">Call or text <a href={site.phoneHref}>{site.phone}</a></p>
+      </div>
+    </div>
+  </section>
+
+  <ContactSection />
+</Base>
+
+<style>
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+    gap: 48px;
+    align-items: center;
+    padding-block: clamp(40px, 6vw, 72px) clamp(48px, 6vw, 80px);
+  }
+  .hero-text { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .hero .lede { max-width: 560px; }
+  .hero .lede strong { color: var(--ink-strong); font-weight: 600; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  .next { margin: 0; padding: clamp(22px, 3vw, 32px); list-style: none; background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); max-width: 440px; width: 100%; justify-self: center; }
+  .next li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 4px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .next .n { font-family: var(--font-serif); color: var(--teal-700); font-size: 22px; line-height: 1.2; }
+  .next h2 { font-family: var(--font-serif); font-weight: 600; font-size: 19px; line-height: 1.3; color: var(--navy-900); margin-bottom: 2px; }
+  .next p { color: var(--ink-3); font-size: 15.5px; line-height: 1.5; }
+  .next .next-link { display: block; border-bottom: 0; padding-bottom: 0; }
+  @media (min-width: 952px) { .hero-grid { grid-template-columns: minmax(0, 1fr) 400px; gap: clamp(48px, 6vw, 96px); } }
+
+  .visit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .visit-photo { margin: 0; }
+  .visit-photo img { width: 100%; border-radius: var(--radius-photo); }
+  .visit-text address { font-style: normal; font-size: 18px; line-height: 1.6; color: var(--ink-2); margin-top: 14px; }
+  .visit-text address strong { color: var(--ink-strong); }
+  .helps { margin-top: 14px; font-size: 16.5px; }
+  .hours-h { margin-top: 28px; font-family: var(--font-serif); font-weight: 600; font-size: 20px; color: var(--navy-900); }
+  .hours { margin: 8px 0 0; max-width: 340px; }
+  .hours div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 16.5px; }
+  .hours dt { color: var(--ink-2); }
+  .hours dd { margin: 0; color: var(--ink-strong); font-weight: 600; }
+  .call { margin-top: 22px; font-size: 17px; color: var(--ink-2); }
+  .call a { font-weight: 700; color: var(--blue-700); white-space: nowrap; }
+
+  @media (max-width: 600px) { .hero-btns .btn { width: 100%; } }
+</style>
