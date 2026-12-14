@@ -1,44 +1,45 @@
-/* Concept B "Clinical modern" as a whole-page theme (concept preview only, Dec 14 2026).
+/* Concept B "Clinical modern" in the brand colours (navy, blue, logo green) as a whole-page theme (concept preview only, Dec 14 2026).
    Imported only by the concept page (selectors use html:root rather than the
-   data-theme attribute, which the preview viewer may not keep): one bold sans (Schibsted Grotesk), white and deep teal,
-   heavy tight headlines, 12px buttons, rounded panels, teal bands. The live site is unchanged. */
+   data-theme attribute, which the preview viewer may not keep): one bold sans (Schibsted Grotesk), white with navy and blue, a touch of the logo green,
+   bold tight headlines, 12px buttons, rounded panels, navy bands. The live site is unchanged. */
 html:root {
-  --navy-900: #094c58;
-  --ink: #17262b;
-  --ink-strong: #17262b;
-  --ink-2: #3f5055;
-  --ink-3: #3f5055;
-  --ink-muted: #5a6a6f;
-  --fine: #6b7a80;
+  /* Exact brand colours from the current askdrolsen.com theme: navy #133055, blue #007498, green #009344, footer #071629 */
+  --navy-900: #133055;
+  --ink: #1b2a3a;
+  --ink-strong: #133055;
+  --ink-2: #44515f;
+  --ink-3: #44515f;
+  --ink-muted: #5b6774;
+  --fine: #6a7581;
 
-  --blue-700: #0b5d6b;
-  --blue-800: #094c58;
-  --blue-600: #0b5d6b;
-  --teal-600: #0b5d6b;
-  --teal-700: #0b5d6b;
-  --teal-800: #094c58;
+  --blue-700: #007498;
+  --blue-800: #133055;
+  --blue-600: #007498;
+  --teal-600: #007498;
+  --teal-700: #007498;
+  --teal-800: #133055;
   --cyan-500: #ffffff;
-  --cyan-400: #e7f4f1;
-  --cyan-300: #bfe3df;
-  --cyan-ink: #094c58;
+  --cyan-400: #e6f2f6;
+  --cyan-300: #8fd3b0;   /* light logo green, for checks and links on navy */
+  --cyan-ink: #133055;
 
-  --slate-700: #0b5d6b;
-  --slate-800: #094c58;
-  --on-dark: #e3f2ef;
-  --on-dark-2: #d2ebe6;
-  --on-dark-muted: #bfe3df;
-  --on-dark-divider: rgba(255, 255, 255, 0.22);
+  --slate-700: #133055;
+  --slate-800: #0f2849;
+  --on-dark: #dde6ef;
+  --on-dark-2: #ccd8e4;
+  --on-dark-muted: #b4c3d3;
+  --on-dark-divider: rgba(255, 255, 255, 0.18);
 
-  --surface-alt: #f4f8f8;
-  --sky-50: #e7f4f1;
-  --sky-100: #dcefeb;
-  --sky-200: #cbe6e0;
-  --sky-300: #b3dad2;
-  --line: #e3ebec;
-  --line-soft: #eef3f3;
-  --outline-warm: #b3c7c9;
-  --star: #d1960f;
-  --star-on-dark: #ffd166;
+  --surface-alt: #f5f8fa;
+  --sky-50: #eaf4f7;
+  --sky-100: #ddedf2;
+  --sky-200: #cce3eb;
+  --sky-300: #b3d6e2;
+  --line: #e1e7ec;
+  --line-soft: #eef2f5;
+  --outline-warm: #b9c7d2;
+  --star: #c27c00;
+  --star-on-dark: #f2b632;
 
   --font-display: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
   --font-serif: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
@@ -48,17 +49,17 @@ html:root {
   --radius-photo: 28px;
   --radius-card: 16px;
   --radius-review: 16px;
-  --shadow-focus: 0 0 0 3px rgba(11, 93, 107, 0.2);
+  --shadow-focus: 0 0 0 3px rgba(0, 116, 152, 0.2);
 }
-html:root :focus-visible { outline-color: #0b5d6b; }
-html:root a:hover { color: #094c58; }
+html:root :focus-visible { outline-color: #007498; }
+html:root a:hover { color: #133055; }
 html:root .bg-slate a:hover,
 html:root .bg-offer a:hover { color: #fff; }
 
-/* Heavy, tight headlines */
-html:root .h1 { font-weight: 800; letter-spacing: -0.035em; line-height: 1; color: #094c58; }
-html:root .h2 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
-html:root h3 { font-weight: 800; letter-spacing: -0.015em; }
+/* Bold, tight headlines (700: one step lighter than concept B's 800) */
+html:root .h1 { font-weight: 700; letter-spacing: -0.03em; line-height: 1; color: #133055; }
+html:root .h2 { font-weight: 700; letter-spacing: -0.025em; line-height: 1.05; }
+html:root h3 { font-weight: 700; letter-spacing: -0.015em; }
 html:root .bg-slate .h2,
 html:root .bg-offer .h2 { color: #fff; }
 
@@ -67,8 +68,8 @@ html:root .eyebrow { text-transform: none; letter-spacing: 0; font-size: 15px; f
 
 /* Buttons */
 html:root .btn { font-weight: 700; }
-html:root .btn--outline { background: #e7f4f1; border-color: transparent; color: #094c58; }
-html:root .btn--outline:hover { background: #dcefeb; color: #094c58; }
+html:root .btn--outline { background: #eaf4f7; border-color: transparent; color: #133055; }
+html:root .btn--outline:hover { background: #ddedf2; color: #133055; }
 html:root .btn--cta { text-transform: none; letter-spacing: 0; font-weight: 800; font-size: 17px; }
 
 /* Header: plain white with a hairline */
@@ -87,16 +88,16 @@ html:root .form.form label,
 html:root .site-footer .col.col h3 { text-transform: none; letter-spacing: 0; }
 html:root .form.form label { font-size: 14.5px; color: var(--ink-2); }
 
-/* Steps: bold teal numbers over a teal rule (concept B) */
-html:root .numeral { font-weight: 800; font-size: 16px; color: #0b5d6b; border-top: 3px solid #0b5d6b; padding-top: 16px; }
-html:root .steps h3 { font-weight: 800; }
+/* Steps: bold blue numbers over a logo-green rule */
+html:root .numeral { font-weight: 800; font-size: 16px; color: #007498; border-top: 3px solid #009344; padding-top: 16px; }
+html:root .steps h3 { font-weight: 700; }
 
 /* Dark bands: heavy titles, plain (not italic) quotes */
 html:root .offer-title,
-html:root .cta-title { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
+html:root .cta-title { font-weight: 700; letter-spacing: -0.025em; line-height: 1.08; }
 html:root .offer-quote.offer-quote blockquote { font-style: normal; font-weight: 500; }
 html:root .offer-call.offer-call a { font-weight: 700; color: #fff; }
 
-/* The form's button sits on white: teal, not white */
-html:root .form.form .btn--cta { background: #0b5d6b; color: #fff; }
-html:root .form.form .btn--cta:hover { background: #094c58; color: #fff; }
+/* The form's button sits on white: blue, not white */
+html:root .form.form .btn--cta { background: #007498; color: #fff; }
+html:root .form.form .btn--cta:hover { background: #133055; color: #fff; }
