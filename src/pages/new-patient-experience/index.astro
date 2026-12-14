@@ -1,0 +1,147 @@
+---
+// New Patient Experience (About menu). New page, no version on the current site. Facts from the owner, Dec 14:
+// first visit is a comprehensive consultation and exam (about 30 minutes); intake forms are filled out first;
+// a second visit, the Report of Findings, is included in the $99 New Patient Special; self-pay practice with
+// superbills, most FSA/HSA accepted, financing and credit options; the team works with each patient on
+// affordability and the right level of care.
+import RatingBadge from '../../components/RatingBadge.astro';
+import Base from '../../layouts/Base.astro';
+import { site } from '../../data/site';
+import { faqSchema, breadcrumbSchema } from '../../data/schema';
+import Steps from '../../components/Steps.astro';
+import OfferBand from '../../components/OfferBand.astro';
+import Reviews from '../../components/Reviews.astro';
+import ContactSection from '../../components/ContactSection.astro';
+import Faq from '../../components/Faq.astro';
+
+const steps = [
+  { title: 'Book and fill out your forms', body: `Schedule online, or call or text us. You’ll fill out your intake forms before your visit, so your time with Dr. Olsen goes to you, not paperwork.` },
+  { title: 'Comprehensive consultation and exam', body: 'About 30 minutes with Dr. Olsen. He listens to what you’re feeling, what you’ve tried and what has been ruled out, then examines you. He may recommend additional testing when it will answer a question.' },
+  { title: 'Your Report of Findings', body: 'At your second visit, also included, Dr. Olsen explains what he found, how it fits together and what he recommends, and answers your questions.' },
+  { title: 'Care that fits you', body: 'If you decide to go ahead, we work with you to find the level of care that meets your needs and your budget.' },
+];
+
+// Verbatim (ellipses only). About being listened to and having things explained.
+const reviews = [
+  { quote: 'From the moment I walked in, I felt like I was in good hands. Dr. Olson has been incredible—he really took the time to listen, understand what was going on, and create a plan that actually worked for me.', name: 'Jordan M.', source: 'Google review' },
+  { quote: 'He listens carefully to a description of your symptoms and then comes up with a very comprehensive treatment plan. He explains in detail what each part of the treatment plan will do to provide relief. He takes time to answer all your questions.', name: 'Lisa D.', source: 'Google review' },
+  { quote: 'I can honestly say Dr. Olsen was the first doctor who took his time hearing my concerns… Dr. Olsen takes his time explaining things and creates a plan of action with every visit.', name: 'Maria B.', source: 'Yelp review' },
+  { quote: 'Dr. Olsen was very thorough in his evaluation and took the time to find out what the root of the problem was. He’s the first doctor to give me an answer to what has been causing me pain!!', name: 'Ashley H.', source: 'Google review' },
+  { quote: 'Love the staff so professional and most of all very friendly , and made my experience seamless from start to finish.', name: 'Karina E.', source: 'Google review' },
+];
+
+const faqs = [
+  { q: 'How long is the first visit?', a: 'About 30 minutes. That’s your comprehensive consultation and exam with Dr. Olsen.' },
+  { q: 'What’s included in the $99 New Patient Special?', a: 'Two visits: your comprehensive consultation and exam, and a second visit for your Report of Findings, where Dr. Olsen explains what he found and what he recommends. Additional testing and treatment are separate, and we go over costs with you before you begin.' },
+  { q: 'What do I need to do before my first visit?', html: 'Fill out your <a href="/patient-forms/">intake forms</a> before your visit. That way your time with Dr. Olsen goes to your questions, not paperwork.', a: 'Fill out your intake forms before your visit. That way your time with Dr. Olsen goes to your questions, not paperwork.' },
+  { q: 'Will I need more tests?', a: 'Not always. Dr. Olsen starts with a comprehensive consultation and exam, and may recommend additional testing when it will answer a question about your case.' },
+  { q: 'Do you take insurance?', html: 'We’re a self-pay practice. We can provide superbills you can submit to your insurance, we accept most FSA and HSA cards, and we offer financing and credit options. We work with you to make sure care is affordable. See <a href="/insurance/">insurance and payment</a>.', a: 'We’re a self-pay practice. We can provide superbills you can submit to your insurance, we accept most FSA and HSA cards, and we offer financing and credit options. We work with you to make sure care is affordable.' },
+];
+
+const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['New Patient Experience', '/new-patient-experience/']])];
+---
+<Base
+  title="New Patient Experience: Your First Visit | OC Integrative Health"
+  description="What to expect at OC Integrative Health in Lake Forest, CA: a $99 comprehensive consultation and exam with Dr. Greg Olsen, then a Report of Findings visit, included."
+  graph={graph}
+  ogImage="/images/office-waiting-room-chairs.webp"
+>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap wrap--wide hero-grid">
+      <div class="hero-text">
+        <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · About · New Patient Experience</nav>
+        <h1 class="h1">What to expect at your first visit</h1>
+        <p class="lede">Your $99 New Patient Special includes two visits with Dr. Greg Olsen: a <strong>comprehensive consultation and exam</strong>, then a <strong>Report of Findings</strong>, where he walks you through what he found.</p>
+        <div class="hero-btns">
+          <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+        <RatingBadge />
+        <dl class="stats">
+          <div><dt>$99</dt><dd>New Patient Special</dd></div>
+          <div><dt>2 visits</dt><dd>Exam and Report of Findings</dd></div>
+          <div><dt>About 30 min</dt><dd>First visit</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-photo">
+        <img src="/images/office-waiting-room-chairs.webp" alt="The waiting room at OC Integrative Health, with leather chairs, plants and a mountain lake painting" width="1800" height="1200" fetchpriority="high" />
+        <figcaption>Our office in Lake Forest, CA</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <Steps eyebrow="Step by step" title="From booking to your Report of Findings." steps={steps} />
+
+  <!-- Paying for care -->
+  <section class="section bg-white">
+    <div class="wrap pay-grid">
+      <div class="pay-text">
+        <p class="eyebrow">Paying for care</p>
+        <h2 class="h2">Care that fits your needs and your budget.</h2>
+        <p class="body-2">We’re a self-pay practice, and <strong>we work with you to make sure care is affordable and accessible</strong>, and to find the level of care that meets your needs.</p>
+        <p class="helps"><a class="link-caps" href="/insurance/">Insurance and payment →</a></p>
+      </div>
+      <ul class="pay-list">
+        <li><h3>Superbills</h3><p>We can provide superbills you can submit to your insurance.</p></li>
+        <li><h3>FSA and HSA</h3><p>We accept most FSA and HSA cards.</p></li>
+        <li><h3>Financing</h3><p>Financing and credit options are available.</p></li>
+        <li><h3>No surprises</h3><p>Testing and treatment are separate from the $99, and we go over costs with you before you begin.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <Reviews reviews={reviews} title="Patients on being heard." bg="bg-sky" />
+
+  <OfferBand quote={{ quote: 'Dr Olsen is very knowledgeable and is able to explain information in terms that are easy to understand.', name: 'Jean S.', source: 'Google review' }} />
+
+  <Faq title="Questions about your first visit" items={faqs} />
+
+  <ContactSection />
+</Base>
+
+<style>
+  /* Hero (same pattern as Our Approach, with a landscape office photo) */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: 56px;
+    align-items: center;
+    padding-block: clamp(40px, 6vw, 72px) clamp(48px, 6vw, 80px);
+  }
+  .hero-text { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .hero .lede { max-width: 560px; }
+  .hero .lede strong { color: var(--ink-strong); font-weight: 600; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  .stats {
+    display: flex; flex-wrap: wrap; gap: 16px 28px; margin: 18px 0 0; padding-top: 22px;
+    border-top: 1px solid var(--rule-warm); font-size: 15px; color: var(--ink-3);
+  }
+  .stats div { display: flex; flex-direction: column; gap: 2px; }
+  .stats dt { font-weight: 600; color: var(--ink-strong); }
+  .stats dd { margin: 0; }
+  .hero-photo { margin: 0; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .hero-photo img { border-radius: var(--radius-photo); width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+  .hero-photo figcaption { font-size: 14px; color: var(--ink-3); }
+  @media (min-width: 952px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: clamp(48px, 6vw, 96px); }
+  }
+  @media (max-width: 480px) {
+    .stats { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 12px; font-size: 14.5px; }
+  }
+
+  /* Paying for care */
+  .pay-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: clamp(32px, 5vw, 72px); align-items: start; }
+  .pay-text .body-2 strong { color: var(--ink-strong); font-weight: 600; }
+  .pay-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  .pay-list li { padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .pay-list h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--navy-900); margin-bottom: 4px; }
+  .pay-list p { color: var(--ink-3); font-size: 16.5px; }
+  .helps { margin-top: 22px; font-size: 16.5px; }
+
+  @media (max-width: 600px) {
+    .hero-btns .btn { width: 100%; }
+  }
+</style>

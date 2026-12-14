@@ -121,3 +121,9 @@ Replaced AI-made images on recent posts. All 16:9 WebP in `public/images/blog/` 
 | `/images/pelvic-floor-gazelle-chair-field.webp` (existing) | The Hidden Reality of Losing Bladder Control | Bedrock Bioscience illustration already on the Pelvic Floor page | Used with permission (see above) |
 
 Removed (AI-made, no longer used): `the-hidden-reality-of-losing-bladder-control.webp`, `neuropathy-in-lake-forest-ca.webp`, `nerve-damage-treatment-in-lake-forest-ca.webp`, `chronic-pain-relief-blog.webp`, `brain-connection.webp`, `carotid-ultrasound-testing-dr-olsen.webp`; and `anxiety-google-images.webp` (source unknown, possibly copied from Google Images).
+
+## New Patient Experience (Dec 14 2026)
+
+| File | Source | Size | Used on |
+| --- | --- | --- | --- |
+| `office-waiting-room-chairs.webp` | Google profile photo `media-CIHM0ogKEICAgIC827mkAw` | 1800 × 1200 | New Patient Experience hero and share image |
