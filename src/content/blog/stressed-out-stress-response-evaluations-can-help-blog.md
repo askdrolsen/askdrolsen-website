@@ -6,10 +6,10 @@ updated: 2018-11-05
 author: "Dr. Greg Olsen, D.C."
 categories: ["Anxiety", "Stress"]
 topic: stress
-image: "/images/blog/anxiety-google-images.webp"
-imageAlt: "Stressed Out? Stress Response Evaluations Can Help!"
-imageWidth: 722
-imageHeight: 422
+image: "/images/blog/stressed-woman-kitchen-table.webp"
+imageAlt: "A woman at her kitchen table with her hand on her forehead, looking stressed"
+imageWidth: 1200
+imageHeight: 675
 wpId: 8545
 ---
 <p>Stress affects our health. It affects everything from the muscles down to the very cellular functions in our body. It can disrupt our hormone functions, cellular nutrition, neurotransmitter function, how our brain works, how our nutrition works, including digestion. The impact is very broad as far as how stress can affect our bodies and our health.</p>
