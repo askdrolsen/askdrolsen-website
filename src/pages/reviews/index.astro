@@ -5,7 +5,9 @@
 // (current-site.json; its Google entries duplicate google.json and are skipped). Reviews of every rating are
 // shown newest Google reviews first, then Yelp, then Facebook (those have no dates). Owner, Dec 14: leave out the
 // negative reviews (the 1-star and the critical 4-star; see DECISIONS.md) and drop the source filters; each
-// review keeps a small source label.
+// review keeps a small source label. Owner, Dec 14: a search box with quick topic buttons; matching words are
+// highlighted, related words count ("dizzy" finds vertigo), and when fewer than five reviews match, the pinned
+// reviews follow under "More from our patients", with a link to the matching condition or service page.
 import Base from '../../layouts/Base.astro';
 import { site } from '../../data/site';
 import { breadcrumbSchema } from '../../data/schema';
@@ -25,6 +27,7 @@ const pinned: [string, string][] = [['Maria B.', 'Yelp'], ['Doug C.', 'Google'],
 const top = pinned.map(([n, s]) => listed.find((r) => r.name === n && r.source === s)).filter((r): r is R => !!r);
 const all: R[] = [...top, ...listed.filter((r) => !top.includes(r))];
 const PAGE = 18;
+const topics = ['Back & neck pain', 'Gut & digestion', 'Anxiety & stress', 'Fatigue', 'Headaches', 'Thyroid'];
 const month = (d?: string) => (d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : '');
 const profiles = [
   { label: 'Google', href: site.googleProfileUrl },
@@ -50,9 +53,22 @@ const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Online Reviews', 
 
   <section class="section bg-white">
     <div class="wrap">
-      <ul class="rv-list" data-page={PAGE}>
+      <div class="search" role="search">
+        <label class="search-label" for="rv-q">Search reviews</label>
+        <div class="search-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="rv-q" type="search" placeholder="A condition or treatment, like back pain or vertigo" autocomplete="off" />
+          <button type="button" class="clear" aria-label="Clear search" hidden>×</button>
+        </div>
+        <div class="chips" role="group" aria-label="Popular topics">
+          {topics.map((t) => <button type="button" class="chip" data-q={t} aria-pressed="false">{t}</button>)}
+        </div>
+        <p class="sr-only" aria-live="polite" data-status></p>
+      </div>
+      <p class="cond" hidden><a class="link-caps" href="#"></a></p>
+      <ul class="rv-list main" data-page={PAGE}>
         {all.map((r, i) => (
-          <li class="rv" data-src={r.source} hidden={i >= PAGE}>
+          <li class="rv" data-src={r.source} data-pin={i < top.length ? i : undefined} hidden={i >= PAGE}>
             {r.rating && (
               <div class="stars" role="img" aria-label={`Rated ${r.rating} out of 5 stars`}>
                 {[1, 2, 3, 4, 5].map((n) => (
@@ -65,6 +81,24 @@ const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Online Reviews', 
           </li>
         ))}
       </ul>
+      <div class="fallback" hidden>
+        <h2 class="fb-h" data-more="More from our patients" data-none="From our patients">More from our patients</h2>
+        <ul class="rv-list fb-list">
+          {top.map((r, i) => (
+            <li class="rv" data-pin={i}>
+              {r.rating && (
+                <div class="stars" role="img" aria-label={`Rated ${r.rating} out of 5 stars`}>
+                  {[1, 2, 3, 4, 5].map((n) => (
+                    <svg class:list={{ off: n > (r.rating ?? 5) }} width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25-6.58L2.5 9.36l6.6-.8z"/></svg>
+                  ))}
+                </div>
+              )}
+              <blockquote>“{r.text.trim()}”</blockquote>
+              <p class="who"><strong>{r.name}</strong> · {r.source}{r.date && <> · {month(r.date)}</>}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
       <div class="more-row">
         <button type="button" class="btn btn--outline more">Show more reviews</button>
       </div>
@@ -84,6 +118,23 @@ const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Online Reviews', 
   .profiles { color: var(--ink-3); font-size: 16.5px; }
   .profiles a { color: var(--blue-700); font-weight: 600; }
 
+  .search { margin-bottom: 32px; }
+  .search-label { display: block; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--teal-700); margin-bottom: 10px; }
+  .search-box { position: relative; max-width: 620px; display: flex; align-items: center; }
+  .search-box svg { position: absolute; left: 16px; color: var(--ink-muted); pointer-events: none; }
+  .search-box input { width: 100%; font: inherit; font-size: 17px; padding: 14px 44px 14px 48px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink-strong); }
+  .search-box input:focus { outline: 2px solid var(--blue-700); outline-offset: 2px; }
+  .search-box input::-webkit-search-cancel-button { display: none; }
+  .clear { position: absolute; right: 10px; width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--sky-100); color: var(--ink-2); font-size: 20px; line-height: 1; cursor: pointer; }
+  .clear[hidden] { display: none; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip { font: inherit; font-size: 15px; font-weight: 600; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink-2); cursor: pointer; }
+  .chip[aria-pressed='true'] { background: var(--navy-900); border-color: var(--navy-900); color: #fff; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .cond { margin: -12px 0 24px; font-size: 16.5px; }
+  .cond[hidden], .fallback[hidden] { display: none; }
+  .fb-h { font-family: var(--font-serif); font-weight: 500; font-size: clamp(24px, 2.4vw, 30px); color: var(--navy-900); margin: 16px 0 20px; }
+  .rv :global(mark) { background: #fff1b8; color: inherit; padding: 0 1px; border-radius: 2px; }
   .rv-list { margin: 0; padding: 0; list-style: none; columns: 3 320px; column-gap: 24px; }
   .rv { break-inside: avoid; margin: 0 0 24px; padding: 22px 22px 20px; background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); }
   .rv[hidden] { display: none; }
@@ -98,16 +149,106 @@ const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Online Reviews', 
 </style>
 
 <script>
-  const list = document.querySelector<HTMLElement>('.rv-list');
+  // Related words: typing any word in a group searches the whole group ("dizzy" finds vertigo reviews).
+  const groups: Record<string, string[]> = {
+    back: ['back pain', 'lower back', 'low back', 'upper back', 'my back', 'spine', 'spinal', 'sciatica', 'disc'],
+    neck: ['neck', 'shoulder'],
+    gut: ['gut', 'digest', 'stomach', 'bloat', 'ibs', 'bowel', 'constipat', 'diarrhea', 'food sensitiv', 'intoleran', 'leaky'],
+    anxiety: ['anxiety', 'anxious', 'stress', 'panic', 'overwhelm'],
+    fatigue: ['fatigue', 'tired', 'energy', 'exhaust'],
+    headache: ['headache', 'migraine'],
+    thyroid: ['thyroid', 'hashimoto'],
+    vertigo: ['vertigo', 'dizz', 'balance'],
+    neuropathy: ['neuropath', 'numb', 'tingl', 'nerve pain', 'nerve damage'],
+    memory: ['memory', 'brain', 'cognit', 'forget', 'focus'],
+    knee: ['knee', 'hip'],
+  };
+  const topicWords: Record<string, string[]> = {
+    'back & neck pain': [...groups.back, ...groups.neck], 'gut & digestion': groups.gut, 'anxiety & stress': groups.anxiety,
+    fatigue: groups.fatigue, headaches: groups.headache, thyroid: groups.thyroid,
+  };
+  // Where to send people for a topic (shown above the results).
+  const pages: [RegExp, string, string][] = [
+    [/concuss/, '/concussion-care/', 'concussion care'], [/vertigo|dizz|balance/, '/vertigo-dizziness/', 'vertigo and dizziness'],
+    [/neuropath|numb|tingl/, '/peripheral-neuropathy/', 'peripheral neuropathy'], [/thyroid|hashimoto/, '/thyroid-transformation/', 'thyroid care'],
+    [/memory|brain|cognit|dementia|alzheimer|forget/, '/cognitive-decline/', 'memory and cognitive decline'],
+    [/bladder|pelvic|incontinen|leak/, '/pelvic-floor-therapy/', 'pelvic floor therapy'], [/gut|digest|stomach|bloat|ibs|bowel/, '/functional-medicine/', 'functional medicine'],
+    [/anxiety|stress|panic/, '/stress-response-evaluation/', 'the Stress Response Evaluation'], [/laser/, '/laser-therapy/', 'laser therapy'],
+    [/shock ?wave/, '/shockwave-therapy/', 'shockwave therapy'], [/pemf/, '/pemf/', 'PEMF therapy'], [/neurofeedback|biofeedback/, '/neurofeedback-biofeedback/', 'neurofeedback'],
+    [/braintap/, '/braintap-therapy/', 'BrainTap'], [/traction|decompress|disc/, '/spinal-traction-therapy/', 'spinal traction'],
+    [/sinus|breath|cranial|cfr|tmj|jaw/, '/cranial-facial-release/', 'Cranial Facial Release'], [/carotid|heart|cholesterol/, '/carotid-ultrasound/', 'carotid ultrasound'],
+    [/chiropract|adjust/, '/chiropractor/', 'chiropractic care'], [/pain|back|neck|shoulder|sciatica|fibro|headache|migraine|knee|hip/, '/chronic-pain/', 'chronic pain'],
+  ];
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c] as string);
+  const rx = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+  const list = document.querySelector<HTMLElement>('.rv-list.main');
   const more = document.querySelector<HTMLButtonElement>('button.more');
-  if (list && more) {
+  const input = document.querySelector<HTMLInputElement>('#rv-q');
+  const clear = document.querySelector<HTMLButtonElement>('button.clear');
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip')];
+  const status = document.querySelector<HTMLElement>('[data-status]');
+  const cond = document.querySelector<HTMLElement>('.cond');
+  const fallback = document.querySelector<HTMLElement>('.fallback');
+  if (list && more && input && clear && status && cond && fallback) {
     const page = Number(list.dataset.page) || 18;
     const items = [...list.querySelectorAll<HTMLElement>('.rv')];
+    const fbItems = [...fallback.querySelectorAll<HTMLElement>('.rv')];
+    const fbH = fallback.querySelector<HTMLElement>('.fb-h')!;
+    const quote = (li: HTMLElement) => li.querySelector('blockquote')!;
+    items.forEach((li) => (quote(li).dataset.text = quote(li).textContent ?? ''));
     let shown = page;
-    const render = () => {
-      items.forEach((li, i) => (li.hidden = i >= shown));
-      more.hidden = shown >= items.length;
+
+    const termsFor = (q: string): string[] => {
+      const key = q.toLowerCase().trim();
+      if (topicWords[key]) return topicWords[key];
+      const words = key.split(/\s+/).filter((w) => w.length > 1);
+      const out = new Set<string>([key]);
+      for (const g of Object.values(groups)) if (g.some((t) => words.some((w) => t.startsWith(w) || w.startsWith(t)))) g.forEach((t) => out.add(t));
+      return [...out].filter((t) => t.length > 1);
     };
+
+    const render = () => {
+      const q = input.value.trim();
+      clear.hidden = !q;
+      chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.q?.toLowerCase() === q.toLowerCase())));
+      if (!q) {
+        items.forEach((li, i) => { li.hidden = i >= shown; const b = quote(li); b.textContent = b.dataset.text ?? ''; });
+        more.hidden = shown >= items.length;
+        cond.hidden = true; fallback.hidden = true; status.textContent = '';
+        return;
+      }
+      const re = new RegExp(termsFor(q).sort((a, b) => b.length - a.length).map(rx).join('|'), 'gi');
+      let n = 0;
+      const shownPins = new Set<string>();
+      items.forEach((li) => {
+        const b = quote(li); const text = b.dataset.text ?? '';
+        re.lastIndex = 0;
+        const hit = re.test(text);
+        li.hidden = !hit;
+        if (hit) { n++; if (li.dataset.pin) shownPins.add(li.dataset.pin); re.lastIndex = 0; b.innerHTML = esc(text).replace(re, (m) => `<mark>${m}</mark>`); }
+        else b.textContent = text;
+      });
+      more.hidden = true;
+      const pg = pages.find(([r]) => r.test(q.toLowerCase()));
+      cond.hidden = !pg;
+      if (pg) { const a = cond.querySelector('a')!; a.href = pg[1]; a.textContent = `Learn about ${pg[2]} →`; }
+      const few = n < 5;
+      fallback.hidden = !few;
+      if (few) {
+        fbH.textContent = n ? fbH.dataset.more ?? '' : fbH.dataset.none ?? '';
+        fbItems.forEach((li) => (li.hidden = shownPins.has(li.dataset.pin ?? '')));
+      }
+      status.textContent = n ? `${n} matching review${n === 1 ? '' : 's'}` : 'Showing reviews from our patients';
+    };
+
+    let t: number | undefined;
+    input.addEventListener('input', () => { clearTimeout(t); t = window.setTimeout(render, 120); });
+    clear.addEventListener('click', () => { input.value = ''; shown = page; render(); input.focus(); });
+    chips.forEach((c) => c.addEventListener('click', () => {
+      input.value = c.getAttribute('aria-pressed') === 'true' ? '' : c.dataset.q ?? '';
+      shown = page; render();
+    }));
     more.addEventListener('click', () => { shown += page; render(); });
     render();
   }
