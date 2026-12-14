@@ -1,7 +1,7 @@
 ---
 // Insurance and Payment (Contact menu, same URL as the current site). Facts from the owner, Dec 14:
 // self-pay practice; superbills for out-of-network reimbursement (current site's wording); most FSA/HSA
-// accepted; financing through CareCredit and Cherry; card, cash and check; packages and care plans offered;
+// accepted; financing through CareCredit; card, cash and check; packages and care plans offered;
 // the team works with each patient so care is affordable and accessible, at the level of care that meets
 // their needs. Medicare: owner suggested quoting Medicare's definition of maintenance care; held until the
 // practice's Medicare status is confirmed (see DECISIONS.md open questions).
@@ -16,7 +16,7 @@ const ways = [
   { title: 'Self-pay', body: 'You pay us directly, and we go over costs with you before you begin.' },
   { title: 'Superbills', body: 'We can provide superbills for reimbursement through your insurance provider’s out-of-network benefits.' },
   { title: 'FSA and HSA', body: 'We accept most FSA and HSA cards.' },
-  { title: 'Financing', body: 'Financing and credit options through CareCredit and Cherry.' },
+  { title: 'Financing', body: 'Financing and credit options through CareCredit.' },
   { title: 'Card, cash or check', body: 'Pay the way that works for you.' },
   { title: 'Packages and care plans', body: 'We offer packages and care plans, and we’ll go over the options with you.' },
 ];
@@ -25,7 +25,7 @@ const faqs = [
   { q: 'Do you take insurance?', a: 'We’re a self-pay practice. We can provide superbills for reimbursement through your insurance provider’s out-of-network benefits, and we accept most FSA and HSA cards.' },
   { q: 'What is a superbill?', a: 'A superbill is a detailed receipt with the information your insurance company asks for. You submit it to them yourself for possible reimbursement under your out-of-network benefits. How much is reimbursed depends on your plan.' },
   { q: 'Can I use my FSA or HSA?', a: 'Yes. We accept most FSA and HSA cards.' },
-  { q: 'Do you offer financing?', a: 'Yes. We offer financing and credit options through CareCredit and Cherry.' },
+  { q: 'Do you offer financing?', a: 'Yes. We offer financing and credit options through CareCredit.' },
   { q: 'What payment methods do you accept?', a: 'Card, cash and check.' },
   { q: 'Do you offer packages or care plans?', a: 'Yes. We offer packages and care plans, and we’ll go over the options with you so you can choose the level of care that fits your needs.' },
   { q: 'What does the $99 New Patient Special include?', html: 'Two visits: a comprehensive consultation and exam with Dr. Olsen, and a second visit for your Report of Findings. Testing and treatment are separate, and we go over costs with you before you begin. See <a href="/new-patient-experience/">what to expect at your first visit</a>.', a: 'Two visits: a comprehensive consultation and exam with Dr. Olsen, and a second visit for your Report of Findings. Testing and treatment are separate, and we go over costs with you before you begin.' },
@@ -35,7 +35,7 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Contact', null], ['Insurance
 ---
 <Base
   title="Insurance and Payment | OC Integrative Health"
-  description="OC Integrative Health in Lake Forest, CA is a self-pay practice: superbills for out-of-network benefits, most FSA and HSA cards, and financing through CareCredit and Cherry."
+  description="OC Integrative Health in Lake Forest, CA is a self-pay practice: superbills for out-of-network benefits, most FSA and HSA cards, and financing through CareCredit."
   graph={graph}
 >
   <!-- Hero -->
@@ -56,7 +56,7 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Contact', null], ['Insurance
           <li><span class="f-t">$99</span> New Patient Special, two visits</li>
           <li><span class="f-t">Superbills</span> for out-of-network benefits</li>
           <li><span class="f-t">FSA and HSA</span> most cards accepted</li>
-          <li><span class="f-t">CareCredit and Cherry</span> financing</li>
+          <li><span class="f-t">CareCredit</span> financing</li>
         </ul>
       </aside>
     </div>
@@ -73,8 +73,19 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Contact', null], ['Insurance
     </div>
   </section>
 
-  <!-- Working with you -->
+  <!-- Why self-pay (owner, Dec 14: show what Medicare won't cover, and that self-pay is what lets us care for you this way) -->
   <section class="section bg-alt">
+    <div class="wrap means">
+      <p class="eyebrow">Why we’re self-pay</p>
+      <h2 class="h2">Care planned around you, not around what insurance covers.</h2>
+      <p class="body-2">Insurance decides what it will pay for. Medicare, for example, doesn’t cover what it calls maintenance therapy:</p>
+      <blockquote class="mquote">“A treatment plan that seeks to prevent disease, promote health, and prolong and enhance the quality of life; or therapy that is performed to maintain or prevent deterioration of a chronic condition.”<footer>Medicare’s definition of maintenance therapy</footer></blockquote>
+      <p class="body-2">That’s much of what we do. Being self-pay lets Dr. Olsen <strong>plan your care around what you need</strong>, from a thorough exam to care that helps you stay well, rather than around what a plan will reimburse.</p>
+    </div>
+  </section>
+
+  <!-- Working with you -->
+  <section class="section bg-white">
     <div class="wrap means">
       <p class="eyebrow">Working with you</p>
       <h2 class="h2">The right level of care, at a cost you can plan for.</h2>
@@ -121,6 +132,9 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['Contact', null], ['Insurance
   .means > * { max-width: var(--prose-max); }
   .means .body-2 strong { color: var(--ink-strong); font-weight: 600; }
   .helps { margin-top: 22px; font-size: 16.5px; }
+  .means .body-2 + .body-2, .mquote + .body-2 { margin-top: var(--space-gap-sm); }
+  .mquote { margin: 18px 0; padding-left: 18px; border-left: 3px solid var(--teal-700); font-family: var(--font-serif); font-style: italic; font-size: clamp(18px, 1.6vw, 20px); line-height: 1.55; color: var(--navy-900); }
+  .mquote footer { margin-top: 8px; font-family: inherit; font-style: normal; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; color: var(--ink-muted); }
 
   @media (max-width: 600px) { .hero-btns .btn { width: 100%; } }
 </style>
