@@ -68,7 +68,7 @@ const condLines: Record<string, string> = {
         <img src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy"
              alt="The Circle of Health: six connected areas around the patient" />
       </figure>
-      <div>
+      <div class="circle-text">
         <p class="eyebrow">The Circle of Health</p>
         <h2 class="h2">Most care treats the symptom. We look for what keeps it going.</h2>
         <p class="body-2">Dr. Olsen treats you as a whole person and focuses on getting you real results. <strong>Problems that won’t go away usually involve more than one part of the body</strong>, so he looks at how they connect, not just where it hurts.</p>
@@ -172,7 +172,14 @@ const condLines: Record<string, string> = {
   .circle .body-2 { max-width: 34em; margin-top: 4px; }
   .circle .body-2 strong { color: var(--ink-strong); font-weight: 600; }
   .circle .body-2 + .doctor-link { display: inline-block; margin-top: 22px; }
-  @media (max-width: 860px) { .circle { grid-template-columns: minmax(0, 1fr); } .circle-fig { max-width: 300px; order: 2; } }
+  /* Phones: heading, then the diagram, then the text and link */
+  @media (max-width: 860px) {
+    .circle { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .circle-text { display: contents; }
+    .circle .eyebrow, .circle .h2 { order: 1; }
+    .circle-fig { order: 2; max-width: 300px; margin: 8px 0 24px; }
+    .circle .body-2, .circle .doctor-link { order: 3; justify-self: start; }
+  }
   .doc-links { display: flex; flex-wrap: wrap; gap: 10px 28px; }
 
   /* Conditions */
