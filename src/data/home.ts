@@ -17,6 +17,22 @@ export const homeReviews: Review[] = [
     name: 'Anastasia N.',
     source: 'Google review',
   },
+  // Owner, Dec 14: add a few of the strongest reviews (verbatim; ellipses only).
+  {
+    quote: 'Dr. Olsen is the only doctor that I have seen that has understood things about the body that other physicians don’t have a clue about… He is knowledgeable, personable and he gets results.',
+    name: 'Doug C.',
+    source: 'Google review',
+  },
+  {
+    quote: 'I have seen over 10 doctors for my balance disorder, vestibular migraine and deregulated nervous system (anxiety & panic attacks) and I can honestly say Dr. Olsen was the first doctor who took his time hearing my concerns.',
+    name: 'Maria B.',
+    source: 'Yelp review',
+  },
+  {
+    quote: 'Dr. Olsen was very thorough in his evaluation and took the time to find out what the root of the problem was. He’s the first doctor to give me an answer to what has been causing me pain!!',
+    name: 'Ashley H.',
+    source: 'Google review',
+  },
 ];
 
 // Same steps as New Patient Experience (owner's wording, Dec 14).
