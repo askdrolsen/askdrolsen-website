@@ -3,7 +3,9 @@
 // Google (src/data/reviews/google.json, Takeout export Dec 8 2026; star-only reviews have no text and are left
 // out of the list but count in the rating) plus the Yelp and Facebook reviews from the current site
 // (current-site.json; its Google entries duplicate google.json and are skipped). Reviews of every rating are
-// shown, newest Google reviews first, then Yelp, then Facebook (those have no dates).
+// shown newest Google reviews first, then Yelp, then Facebook (those have no dates). Owner, Dec 14: leave out the
+// negative reviews (the 1-star and the critical 4-star; see DECISIONS.md) and drop the source filters; each
+// review keeps a small source label.
 import Base from '../../layouts/Base.astro';
 import { site } from '../../data/site';
 import { breadcrumbSchema } from '../../data/schema';
@@ -14,10 +16,10 @@ import google from '../../data/reviews/google.json';
 import currentSite from '../../data/reviews/current-site.json';
 
 type R = { name: string; text: string; source: string; rating?: number; date?: string };
-const g: R[] = (google as R[]).filter((r) => (r.text ?? '').trim()).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+const hidden = new Set(['Maureen E.', 'Natalie S.']); // owner: negative reviews left out
+const g: R[] = (google as R[]).filter((r) => (r.text ?? '').trim() && !hidden.has(r.name)).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
 const others: R[] = (currentSite as R[]).filter((r) => r.source !== 'Google');
 const all: R[] = [...g, ...others.filter((r) => r.source === 'Yelp'), ...others.filter((r) => r.source === 'Facebook')];
-const counts = { Google: g.length, Yelp: others.filter((r) => r.source === 'Yelp').length, Facebook: others.filter((r) => r.source === 'Facebook').length };
 const PAGE = 18;
 const month = (d?: string) => (d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : '');
 const profiles = [
@@ -29,7 +31,7 @@ const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Online Reviews', 
 ---
 <Base
   title="Patient Reviews | Dr. Greg Olsen, OC Integrative Health"
-  description={`Read ${all.length} reviews of Dr. Greg Olsen and OC Integrative Health in Lake Forest, CA from Google, Yelp and Facebook. Rated ${site.googleRating.value} on Google.`}
+  description={`Read reviews of Dr. Greg Olsen and OC Integrative Health in Lake Forest, CA from Google, Yelp and Facebook. Rated ${site.googleRating.value} on Google.`}
   graph={graph}
 >
   <section class="hero bg-sky">
@@ -44,10 +46,6 @@ const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Online Reviews', 
 
   <section class="section bg-white">
     <div class="wrap">
-      <div class="filters" role="group" aria-label="Show reviews from">
-        <button type="button" class="filter on" data-src="all" aria-pressed="true">All <span>{all.length}</span></button>
-        {Object.entries(counts).map(([k, n]) => (<button type="button" class="filter" data-src={k} aria-pressed="false">{k} <span>{n}</span></button>))}
-      </div>
       <ul class="rv-list" data-page={PAGE}>
         {all.map((r, i) => (
           <li class="rv" data-src={r.source} hidden={i >= PAGE}>
@@ -82,12 +80,6 @@ const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Online Reviews', 
   .profiles { color: var(--ink-3); font-size: 16.5px; }
   .profiles a { color: var(--blue-700); font-weight: 600; }
 
-  .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
-  .filter { font: inherit; font-size: 15px; font-weight: 600; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink-2); cursor: pointer; }
-  .filter span { color: var(--ink-muted); font-weight: 500; margin-left: 4px; }
-  .filter.on { background: var(--navy-900); border-color: var(--navy-900); color: #fff; }
-  .filter.on span { color: var(--on-dark-muted); }
-
   .rv-list { margin: 0; padding: 0; list-style: none; columns: 3 320px; column-gap: 24px; }
   .rv { break-inside: avoid; margin: 0 0 24px; padding: 22px 22px 20px; background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); }
   .rv[hidden] { display: none; }
@@ -104,25 +96,15 @@ const graph = [breadcrumbSchema([["Patients’ Talk", null], ['Online Reviews', 
 <script>
   const list = document.querySelector<HTMLElement>('.rv-list');
   const more = document.querySelector<HTMLButtonElement>('button.more');
-  const filters = [...document.querySelectorAll<HTMLButtonElement>('.filter')];
   if (list && more) {
     const page = Number(list.dataset.page) || 18;
     const items = [...list.querySelectorAll<HTMLElement>('.rv')];
-    let src = 'all';
     let shown = page;
     const render = () => {
-      const match = items.filter((li) => src === 'all' || li.dataset.src === src);
-      items.forEach((li) => (li.hidden = true));
-      match.slice(0, shown).forEach((li) => (li.hidden = false));
-      more.hidden = shown >= match.length;
+      items.forEach((li, i) => (li.hidden = i >= shown));
+      more.hidden = shown >= items.length;
     };
     more.addEventListener('click', () => { shown += page; render(); });
-    filters.forEach((b) => b.addEventListener('click', () => {
-      src = b.dataset.src ?? 'all';
-      shown = page;
-      filters.forEach((f) => { f.classList.toggle('on', f === b); f.setAttribute('aria-pressed', String(f === b)); });
-      render();
-    }));
     render();
   }
 </script>

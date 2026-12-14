@@ -131,4 +131,4 @@ Removed (AI-made, no longer used): `the-hidden-reality-of-losing-bladder-control
 
 ## Video testimonial thumbnails (Dec 14 2026)
 
-YouTube thumbnails of the six testimonial videos on the current Video Testimonials page, cropped to 16:9 at 640 × 360: `public/images/testimonials/video-<YouTube id>.webp`. The three Vimeo testimonials have no saved thumbnail.
+YouTube thumbnails of the six testimonial videos on the current Video Testimonials page, cropped to 16:9 at 640 × 360: `public/images/testimonials/video-<YouTube id>.webp` (640 × 360 from YouTube's sddefault, Marlene's 1280 × 720). The three Vimeo testimonials: `video-vimeo-<id>.webp` (1280 × 720, from Vimeo's oEmbed thumbnail; Adriana's video is square, cropped to 16:9).
