@@ -19,7 +19,11 @@ type R = { name: string; text: string; source: string; rating?: number; date?: s
 const hidden = new Set(['Maureen E.', 'Natalie S.']); // owner: negative reviews left out
 const g: R[] = (google as R[]).filter((r) => (r.text ?? '').trim() && !hidden.has(r.name)).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
 const others: R[] = (currentSite as R[]).filter((r) => r.source !== 'Google');
-const all: R[] = [...g, ...others.filter((r) => r.source === 'Yelp'), ...others.filter((r) => r.source === 'Facebook')];
+const listed: R[] = [...g, ...others.filter((r) => r.source === 'Yelp'), ...others.filter((r) => r.source === 'Facebook')];
+// Owner, Dec 14: the strongest reviews first (specific, a problem others missed, a range of conditions), then the rest.
+const pinned: [string, string][] = [['Maria B.', 'Yelp'], ['Doug C.', 'Google'], ['Lauren B.', 'Yelp'], ['Ashley H.', 'Google'], ['Ray C.', 'Google'], ['Jordan M.', 'Google'], ['Jenean H.', 'Google'], ['Christy D.', 'Google'], ['Jason A.', 'Google']];
+const top = pinned.map(([n, s]) => listed.find((r) => r.name === n && r.source === s)).filter((r): r is R => !!r);
+const all: R[] = [...top, ...listed.filter((r) => !top.includes(r))];
 const PAGE = 18;
 const month = (d?: string) => (d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : '');
 const profiles = [
