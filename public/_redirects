@@ -16,3 +16,7 @@
 /tag/*                /blog/      301
 /author/*             /blog/      301
 /us_testimonial_category/*  /reviews/  301
+
+# Patient forms (old WordPress uploads)
+/wp-content/uploads/2020/12/New-Patient-Packet-12.17.20.pdf        /forms/new-patient-packet.pdf            301
+/wp-content/uploads/2020/12/HIPAA_Notice_of_Privacy_Practices.pdf  /forms/notice-of-privacy-practices.pdf   301

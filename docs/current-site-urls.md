@@ -181,3 +181,7 @@ New sitemap pages with no current URL (new addresses): `/new-patient-experience/
 ## Other WordPress archives
 
 Category (34), tag (153), testimonial-category (2) and author (2) archive pages redirect to `/blog/` (testimonial categories to `/reviews/`) in `public/_redirects`.
+
+## Files
+
+The two PDFs on the current Patient Forms page (`/wp-content/uploads/2020/12/New-Patient-Packet-12.17.20.pdf`, `/wp-content/uploads/2020/12/HIPAA_Notice_of_Privacy_Practices.pdf`) are copied to `public/forms/` and redirected there (Dec 14 2026).
