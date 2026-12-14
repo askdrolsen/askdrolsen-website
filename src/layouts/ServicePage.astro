@@ -20,8 +20,8 @@ const DEFAULT_REVIEWED = '2026-12-12';
 import { faqSchema, breadcrumbSchema } from '../data/schema';
 import type { Service } from '../data/services/types';
 
-interface Props { service: Service }
-const { service: s } = Astro.props;
+interface Props { service: Service; /** Concept preview only (noindex): see Base `theme`. */ theme?: 'clinical' }
+const { service: s, theme } = Astro.props;
 const url = `https://www.askdrolsen.com/${s.slug}/`;
 // Section order (standard for every service page): reviews, then the reader's reason to care, then
 // "is it for me", then "how easy it is" right before the $99 band. Default `lead: 'benefits'`:
@@ -66,7 +66,7 @@ const graph = [
   faqSchema(s.faqs.items),
 ];
 ---
-<Base title={s.meta.title} description={s.meta.description} pageType="MedicalWebPage" graph={graph} webPage={{ reviewedBy: { '@id': ids.doctor }, lastReviewed: reviewed }}>
+<Base title={s.meta.title} description={s.meta.description} pageType="MedicalWebPage" graph={graph} webPage={{ reviewedBy: { '@id': ids.doctor }, lastReviewed: reviewed }} theme={theme} noindex={!!theme}>
   <!-- Hero -->
   <section class="hero bg-sky">
     <div class="wrap wrap--wide hero-grid">

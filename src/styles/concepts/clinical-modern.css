@@ -1,0 +1,101 @@
+/* Concept B "Clinical modern" as a whole-page theme (concept preview only, Dec 14 2026).
+   Applied by <html data-theme="clinical">: one bold sans (Schibsted Grotesk), white and deep teal,
+   heavy tight headlines, 12px buttons, rounded panels, teal bands. The live site is unchanged. */
+html[data-theme='clinical'] {
+  --navy-900: #094c58;
+  --ink: #17262b;
+  --ink-strong: #17262b;
+  --ink-2: #3f5055;
+  --ink-3: #3f5055;
+  --ink-muted: #5a6a6f;
+  --fine: #6b7a80;
+
+  --blue-700: #0b5d6b;
+  --blue-800: #094c58;
+  --blue-600: #0b5d6b;
+  --teal-600: #0b5d6b;
+  --teal-700: #0b5d6b;
+  --teal-800: #094c58;
+  --cyan-500: #ffffff;
+  --cyan-400: #e7f4f1;
+  --cyan-300: #bfe3df;
+  --cyan-ink: #094c58;
+
+  --slate-700: #0b5d6b;
+  --slate-800: #094c58;
+  --on-dark: #e3f2ef;
+  --on-dark-2: #d2ebe6;
+  --on-dark-muted: #bfe3df;
+  --on-dark-divider: rgba(255, 255, 255, 0.22);
+
+  --surface-alt: #f4f8f8;
+  --sky-50: #e7f4f1;
+  --sky-100: #dcefeb;
+  --sky-200: #cbe6e0;
+  --sky-300: #b3dad2;
+  --line: #e3ebec;
+  --line-soft: #eef3f3;
+  --outline-warm: #b3c7c9;
+  --star: #d1960f;
+  --star-on-dark: #ffd166;
+
+  --font-display: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --font-sans: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+
+  --radius-btn: 12px;
+  --radius-photo: 28px;
+  --radius-card: 16px;
+  --radius-review: 16px;
+  --shadow-focus: 0 0 0 3px rgba(11, 93, 107, 0.2);
+}
+html[data-theme='clinical'] :focus-visible { outline-color: #0b5d6b; }
+html[data-theme='clinical'] a:hover { color: #094c58; }
+html[data-theme='clinical'] .bg-slate a:hover,
+html[data-theme='clinical'] .bg-offer a:hover { color: #fff; }
+
+/* Heavy, tight headlines */
+html[data-theme='clinical'] .h1 { font-weight: 800; letter-spacing: -0.035em; line-height: 1; color: #094c58; }
+html[data-theme='clinical'] .h2 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
+html[data-theme='clinical'] h3 { font-weight: 800; letter-spacing: -0.015em; }
+html[data-theme='clinical'] .bg-slate .h2,
+html[data-theme='clinical'] .bg-offer .h2 { color: #fff; }
+
+/* Labels: sentence case, no wide tracking */
+html[data-theme='clinical'] .eyebrow { text-transform: none; letter-spacing: 0; font-size: 15px; font-weight: 700; }
+
+/* Buttons */
+html[data-theme='clinical'] .btn { font-weight: 700; }
+html[data-theme='clinical'] .btn--outline { background: #e7f4f1; border-color: transparent; color: #094c58; }
+html[data-theme='clinical'] .btn--outline:hover { background: #dcefeb; color: #094c58; }
+html[data-theme='clinical'] .btn--cta { text-transform: none; letter-spacing: 0; font-weight: 800; font-size: 17px; }
+
+/* Header: plain white with a hairline */
+html[data-theme='clinical'] .site-header { background: #fff; border-bottom: 1px solid var(--line); }
+
+/* Service hero: white, photo as a rounded panel */
+html[data-theme='clinical'] .hero.bg-sky { background: #fff; }
+html[data-theme='clinical'] .hero-img img { border-radius: 28px; }
+
+/* No all-caps labels anywhere (doubled classes outrank the components' scoped selectors) */
+html[data-theme='clinical'] .crumbs,
+html[data-theme='clinical'] .hq-label,
+html[data-theme='clinical'] .r-more,
+html[data-theme='clinical'] .link-caps,
+html[data-theme='clinical'] .form.form label,
+html[data-theme='clinical'] .site-footer .col.col h3 { text-transform: none; letter-spacing: 0; }
+html[data-theme='clinical'] .form.form label { font-size: 14.5px; color: var(--ink-2); }
+
+/* Steps: bold teal numbers over a teal rule (concept B) */
+html[data-theme='clinical'] .numeral { font-weight: 800; font-size: 16px; color: #0b5d6b; border-top: 3px solid #0b5d6b; padding-top: 16px; }
+html[data-theme='clinical'] .steps h3 { font-weight: 800; }
+
+/* Dark bands: heavy titles, plain (not italic) quotes */
+html[data-theme='clinical'] .offer-title,
+html[data-theme='clinical'] .cta-title { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
+html[data-theme='clinical'] .offer-quote.offer-quote blockquote { font-style: normal; font-weight: 500; }
+html[data-theme='clinical'] .offer-call.offer-call a { font-weight: 700; color: #fff; }
+
+/* The form's button sits on white: teal, not white */
+html[data-theme='clinical'] .form.form .btn--cta { background: #0b5d6b; color: #fff; }
+html[data-theme='clinical'] .form.form .btn--cta:hover { background: #094c58; color: #fff; }
