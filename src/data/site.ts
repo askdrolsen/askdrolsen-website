@@ -13,16 +13,14 @@ export const site = {
     zip: '92630',
   },
   mapUrl: 'https://maps.google.com/?q=22691+Lambert+St+%23503+Lake+Forest+CA+92630',
-  // Hours from the Google Business Profile (Takeout export, Dec 8 2026). Keep `hours` (footer) and `hoursSchema`
-  // (read by Google) in sync.
+  // Office hours, confirmed by the owner Dec 14 2026 (the Google Business Profile still shows older hours and
+  // needs updating). Keep `hours` (footer, contact page) and `hoursSchema` (read by Google) in sync.
   hours: [
-    { days: 'Mon, Wed, Fri', time: '8:30–5:30' },
-    { days: 'Tue, Thu', time: '8:30–4:00' },
+    { days: 'Mon–Fri', time: '8:30–5:00' },
     { days: 'Sat–Sun', time: 'Closed' },
   ],
   hoursSchema: [
-    { days: ['Monday', 'Wednesday', 'Friday'], opens: '08:30', closes: '17:30' },
-    { days: ['Tuesday', 'Thursday'], opens: '08:30', closes: '16:00' },
+    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:30', closes: '17:00' },
   ],
   // Profiles that should be linked to the practice in search results
   // (Google Business Profile, Facebook, Instagram, YouTube...). Add the real URLs.
