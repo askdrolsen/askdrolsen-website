@@ -1,0 +1,126 @@
+---
+// Insurance and Payment (Contact menu, same URL as the current site). Facts from the owner, Dec 14:
+// self-pay practice; superbills for out-of-network reimbursement (current site's wording); most FSA/HSA
+// accepted; financing through CareCredit and Cherry; card, cash and check; packages and care plans offered;
+// the team works with each patient so care is affordable and accessible, at the level of care that meets
+// their needs. Medicare: owner suggested quoting Medicare's definition of maintenance care; held until the
+// practice's Medicare status is confirmed (see DECISIONS.md open questions).
+import Base from '../../layouts/Base.astro';
+import { site } from '../../data/site';
+import { faqSchema, breadcrumbSchema } from '../../data/schema';
+import OfferBand from '../../components/OfferBand.astro';
+import ContactSection from '../../components/ContactSection.astro';
+import Faq from '../../components/Faq.astro';
+
+const ways = [
+  { title: 'Self-pay', body: 'You pay us directly, and we go over costs with you before you begin.' },
+  { title: 'Superbills', body: 'We can provide superbills for reimbursement through your insurance provider’s out-of-network benefits.' },
+  { title: 'FSA and HSA', body: 'We accept most FSA and HSA cards.' },
+  { title: 'Financing', body: 'Financing and credit options through CareCredit and Cherry.' },
+  { title: 'Card, cash or check', body: 'Pay the way that works for you.' },
+  { title: 'Packages and care plans', body: 'We offer packages and care plans, and we’ll go over the options with you.' },
+];
+
+const faqs = [
+  { q: 'Do you take insurance?', a: 'We’re a self-pay practice. We can provide superbills for reimbursement through your insurance provider’s out-of-network benefits, and we accept most FSA and HSA cards.' },
+  { q: 'What is a superbill?', a: 'A superbill is a detailed receipt with the information your insurance company asks for. You submit it to them yourself for possible reimbursement under your out-of-network benefits. How much is reimbursed depends on your plan.' },
+  { q: 'Can I use my FSA or HSA?', a: 'Yes. We accept most FSA and HSA cards.' },
+  { q: 'Do you offer financing?', a: 'Yes. We offer financing and credit options through CareCredit and Cherry.' },
+  { q: 'What payment methods do you accept?', a: 'Card, cash and check.' },
+  { q: 'Do you offer packages or care plans?', a: 'Yes. We offer packages and care plans, and we’ll go over the options with you so you can choose the level of care that fits your needs.' },
+  { q: 'What does the $99 New Patient Special include?', html: 'Two visits: a comprehensive consultation and exam with Dr. Olsen, and a second visit for your Report of Findings. Testing and treatment are separate, and we go over costs with you before you begin. See <a href="/new-patient-experience/">what to expect at your first visit</a>.', a: 'Two visits: a comprehensive consultation and exam with Dr. Olsen, and a second visit for your Report of Findings. Testing and treatment are separate, and we go over costs with you before you begin.' },
+];
+
+const graph = [faqSchema(faqs), breadcrumbSchema([['Contact', null], ['Insurance and Payment', '/insurance/']])];
+---
+<Base
+  title="Insurance and Payment | OC Integrative Health"
+  description="OC Integrative Health in Lake Forest, CA is a self-pay practice: superbills for out-of-network benefits, most FSA and HSA cards, and financing through CareCredit and Cherry."
+  graph={graph}
+>
+  <!-- Hero -->
+  <section class="hero bg-sky">
+    <div class="wrap wrap--wide hero-grid">
+      <div class="hero-text">
+        <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Contact · Insurance and Payment</nav>
+        <h1 class="h1">Insurance and payment</h1>
+        <p class="lede">We’re a self-pay practice, and <strong>we work with you to make sure care is affordable and accessible</strong>, at the level of care that meets your needs.</p>
+        <div class="hero-btns">
+          <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+      </div>
+      <aside class="facts" aria-label="Ways to pay">
+        <p class="eyebrow">At a glance</p>
+        <ul>
+          <li><span class="f-t">$99</span> New Patient Special, two visits</li>
+          <li><span class="f-t">Superbills</span> for out-of-network benefits</li>
+          <li><span class="f-t">FSA and HSA</span> most cards accepted</li>
+          <li><span class="f-t">CareCredit and Cherry</span> financing</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Ways to pay -->
+  <section class="section bg-white">
+    <div class="wrap">
+      <p class="eyebrow">Ways to pay</p>
+      <h2 class="h2 ways-h">Options that make care possible.</h2>
+      <ul class="ways">
+        {ways.map((w) => (<li><h3>{w.title}</h3><p>{w.body}</p></li>))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Working with you -->
+  <section class="section bg-alt">
+    <div class="wrap means">
+      <p class="eyebrow">Working with you</p>
+      <h2 class="h2">The right level of care, at a cost you can plan for.</h2>
+      <p class="body-2">At your Report of Findings, Dr. Olsen explains what he recommends. From there, we work with you to <strong>find the level of care that meets your needs</strong> and the payment options that fit your budget.</p>
+      <p class="helps"><a class="link-caps" href="/new-patient-experience/">What to expect at your first visit →</a></p>
+    </div>
+  </section>
+
+  <OfferBand />
+
+  <Faq title="Questions about insurance and payment" items={faqs} />
+
+  <ContactSection />
+</Base>
+
+<style>
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+    gap: 48px;
+    align-items: center;
+    padding-block: clamp(40px, 6vw, 72px) clamp(48px, 6vw, 80px);
+  }
+  .hero-text { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+  .crumbs { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--blue-700); }
+  .crumbs a { color: var(--blue-700); text-decoration: none; }
+  .hero .lede { max-width: 560px; }
+  .hero .lede strong { color: var(--ink-strong); font-weight: 600; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  .facts { background: #fff; border-radius: var(--radius-card); box-shadow: var(--shadow-review); padding: clamp(22px, 3vw, 32px); max-width: 440px; width: 100%; justify-self: center; }
+  .facts .eyebrow { margin-bottom: 12px; }
+  .facts ul { margin: 0; padding: 0; list-style: none; }
+  .facts li { padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--ink-3); font-size: 16px; line-height: 1.45; }
+  .facts li:last-child { border-bottom: 0; padding-bottom: 0; }
+  .f-t { display: block; font-family: var(--font-serif); font-weight: 600; font-size: 19px; color: var(--navy-900); }
+  @media (min-width: 952px) { .hero-grid { grid-template-columns: minmax(0, 1fr) 400px; gap: clamp(48px, 6vw, 96px); } }
+
+  .ways-h { margin-bottom: clamp(24px, 3vw, 36px); }
+  .ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 40px; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  .ways li { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .ways h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; line-height: 1.35; color: var(--navy-900); margin-bottom: 4px; }
+  .ways p { color: var(--ink-3); font-size: 16.5px; }
+
+  .means > * { max-width: var(--prose-max); }
+  .means .body-2 strong { color: var(--ink-strong); font-weight: 600; }
+  .helps { margin-top: 22px; font-size: 16.5px; }
+
+  @media (max-width: 600px) { .hero-btns .btn { width: 100%; } }
+</style>
