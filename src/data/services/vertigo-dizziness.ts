@@ -92,7 +92,7 @@ export const vertigoDizziness: Service = {
   circle: {
     eyebrow: 'What keeps dizziness going',
     title: 'We look at your whole body, not just your inner ear',
-    intro: 'Dizziness rarely has one cause. Dr. Olsen looks at you as a whole person, **so every piece that keeps you off balance gets treated.**',
+    intro: 'Dizziness rarely has one cause. Dr. Olsen looks at everything that could be feeding it, **so every piece that keeps you off balance gets treated.**',
     areas: [
       {
         title: 'Nervous system',

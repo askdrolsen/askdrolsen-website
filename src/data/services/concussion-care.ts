@@ -92,7 +92,7 @@ export const concussionCare: Service = {
   circle: {
     eyebrow: 'What keeps symptoms going',
     title: 'We look at your whole body, not just your brain scan',
-    intro: 'A concussion affects more than one system. Dr. Olsen looks at you as a whole person, **so every piece that keeps your symptoms going gets treated.**',
+    intro: 'A concussion affects more than one system. Dr. Olsen looks at everything that could be feeding it, **so every piece that keeps your symptoms going gets treated.**',
     areas: [
       {
         title: 'Nervous system',

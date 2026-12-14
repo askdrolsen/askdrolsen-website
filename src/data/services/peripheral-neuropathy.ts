@@ -94,7 +94,7 @@ export const peripheralNeuropathy: Service = {
   circle: {
     eyebrow: 'What keeps neuropathy going',
     title: 'We look at your whole body, not just your feet',
-    intro: 'Neuropathy rarely has one cause. Dr. Olsen looks at you as a whole person, **so every piece that keeps your nerves misfiring gets treated.**',
+    intro: 'Neuropathy rarely has one cause. Dr. Olsen looks at everything that could be feeding it, **so every piece that keeps your nerves misfiring gets treated.**',
     areas: [
       { title: 'Nervous system', body: 'Damaged nerves send false signals, but with targeted stimulation they can build new connections.', tools: [{ label: 'Functional neurology', href: '/functional-neurology/' }, { label: 'PEMF', href: '/pemf/' }, { label: 'Laser', href: '/laser-therapy/' }] },
       { title: 'Hormonal signaling', body: 'High or swinging blood sugar, even without diabetes, and thyroid problems are common causes of nerve damage.', tools: [{ label: 'Functional medicine', href: '/functional-medicine/' }, { label: 'Lab testing', href: '/root-cause-lab-testing/' }] },

@@ -77,7 +77,7 @@ export const chronicPain: Service = {
   circle: {
     eyebrow: 'What keeps pain going',
     title: 'We look at your whole body, not just the spot that hurts',
-    intro: 'Pain rarely has one cause. Dr. Olsen looks at you as a whole person, **so every piece that keeps your pain going gets treated.**',
+    intro: 'Pain rarely has one cause. Dr. Olsen looks at everything that could be feeding it, **so every piece that keeps your pain going gets treated.**',
     areas: [
       {
         title: 'Structural patterns',

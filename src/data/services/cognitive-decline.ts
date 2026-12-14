@@ -95,7 +95,7 @@ export const cognitiveDecline: Service = {
   circle: {
     eyebrow: 'What wears on your brain',
     title: 'We look at your whole body, not just your memory',
-    intro: 'Memory loss rarely has one cause. Dr. Olsen looks at you as a whole person, **so every piece that’s slowing your brain gets treated.**',
+    intro: 'Memory loss rarely has one cause. Dr. Olsen looks at everything that could be feeding it, **so every piece that’s slowing your brain gets treated.**',
     areas: [
       { title: 'Nervous system', body: 'Memory, focus and finding words rely on brain areas working together, and an exam shows which ones are lagging.', tools: [{ label: 'Functional neurology', href: '/functional-neurology/' }, { label: 'Brain-based therapy', href: '/brain-based-therapy/' }, { label: 'Neurofeedback', href: '/neurofeedback-biofeedback/' }, { label: 'Transcranial laser', href: '/laser-therapy/' }] },
       { title: 'Hormonal signaling', body: 'High or swinging blood sugar, low thyroid and hormone changes can all dull memory and focus.', tools: [{ label: 'Lab testing', href: '/root-cause-lab-testing/' }, { label: 'Functional medicine', href: '/functional-medicine/' }] },
