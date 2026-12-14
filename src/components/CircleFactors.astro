@@ -52,7 +52,7 @@ const { eyebrow, title, intro, areas, bg = 'bg-white', toolsLabel = 'How we trea
         </li>
       ))}
     </ol>
-    {areas.length > 2 && <button type="button" class="areas-more" aria-expanded="false">Show all {areas.length} areas</button>}
+    {areas.length > 2 && <button type="button" class="areas-more" aria-expanded="false">Show more</button>}
     </div>
   </div>
 </section>
@@ -73,7 +73,7 @@ const { eyebrow, title, intro, areas, bg = 'bg-white', toolsLabel = 'How we trea
     btn?.addEventListener('click', () => {
       const open = wrap.classList.toggle('open');
       btn.setAttribute('aria-expanded', String(open));
-      btn.textContent = open ? 'Show fewer' : `Show all ${wrap.querySelectorAll('.area').length} areas`;
+      btn.textContent = open ? 'Show less' : 'Show more';
     });
   });
 </script>

@@ -60,7 +60,7 @@ export const chronicPain: Service = {
     title: 'Find out why it won’t go away',
     paragraphs: [
       'Pain is your body’s alarm. When it keeps going off for months, the answer is rarely in the spot that hurts. **Dr. Olsen looks at your whole body as one connected system**, because the source is often somewhere else: unstable feet pulling your hips and back out of line, deep core muscles like the psoas not doing their job, or a nervous system that keeps the alarm on.',
-      'With 30+ years in practice and extensive postgraduate training, **he is used to the pain other care couldn’t fix.** He checks six areas, below, and treats every one that is keeping your pain going, in one plan.',
+      'With 30+ years in practice and extensive postgraduate training, **he is used to the pain other care couldn’t fix.** He looks at your whole body, and treats everything that is keeping your pain going, in one plan.',
     ],
     image: {
       src: '/images/shockwave-knee-dr-olsen.webp',
@@ -76,8 +76,8 @@ export const chronicPain: Service = {
   // current page).
   circle: {
     eyebrow: 'What keeps pain going',
-    title: 'Six areas we check, not just the spot that hurts',
-    intro: 'Pain rarely has one cause. Dr. Olsen is an expert in all six areas of the Circle of Health, **so every piece that keeps your pain going gets treated.**',
+    title: 'We look at your whole body, not just the spot that hurts',
+    intro: 'Pain rarely has one cause. Dr. Olsen looks at you as a whole person, **so every piece that keeps your pain going gets treated.**',
     areas: [
       {
         title: 'Structural patterns',

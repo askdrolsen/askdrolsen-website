@@ -91,8 +91,8 @@ export const concussionCare: Service = {
   // What keeps concussion symptoms going, by the Circle of Health; nervous system first.
   circle: {
     eyebrow: 'What keeps symptoms going',
-    title: 'Six areas we check, not just your brain scan',
-    intro: 'A concussion affects more than one system. Dr. Olsen is an expert in all six areas of the Circle of Health, **so every piece that keeps your symptoms going gets treated.**',
+    title: 'We look at your whole body, not just your brain scan',
+    intro: 'A concussion affects more than one system. Dr. Olsen looks at you as a whole person, **so every piece that keeps your symptoms going gets treated.**',
     areas: [
       {
         title: 'Nervous system',

@@ -94,8 +94,8 @@ export const thyroidTransformation: Service = {
   // What keeps low thyroid going, by the Circle of Health; hormonal signaling first, one row each.
   circle: {
     eyebrow: 'What keeps low thyroid going',
-    title: 'Six areas we check, not just your TSH',
-    intro: 'Thyroid symptoms rarely have one cause. Dr. Olsen is an expert in all six areas of the Circle of Health, **so every piece that keeps your thyroid struggling gets treated.**',
+    title: 'We look at your whole body, not just your TSH',
+    intro: 'Thyroid symptoms rarely have one cause. Dr. Olsen looks at you as a whole person, **so every piece that keeps your thyroid struggling gets treated.**',
     areas: [
       { title: 'Hormonal signaling', body: 'Stress, blood sugar swings or low iron can turn thyroid hormone into an inactive form (reverse T3), even when TSH looks normal.', tools: [{ label: 'Lab testing', href: '/root-cause-lab-testing/' }, { label: 'Functional medicine', href: '/functional-medicine/' }] },
       { title: 'Immune and inflammation', body: 'In Hashimoto’s, the immune system attacks the thyroid, often set off by food triggers, low vitamin D or a hidden infection.', tools: [{ label: 'Lab testing', href: '/root-cause-lab-testing/' }, { label: 'Functional medicine', href: '/functional-medicine/' }] },

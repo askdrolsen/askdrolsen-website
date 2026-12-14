@@ -25,7 +25,7 @@ const p: Record<string, CarePage> = {
   cfr: { label: 'Cranial Facial Release', href: '/cranial-facial-release/', line: 'Non-surgical help to breathe more freely and ease head pressure.' },
   pelvic: { label: 'Pelvic Floor Therapy', href: '/pelvic-floor-therapy/', line: 'Non-surgical Gazelle Chair treatment for bladder leaks.' },
   carotid: { label: 'Carotid Ultrasound', href: '/carotid-ultrasound/', line: 'See inside your arteries before symptoms start.' },
-  approach: { label: 'Our Approach', href: '/our-approach/', line: 'The Circle of Health: six areas Dr. Olsen considers at every exam.' },
+  approach: { label: 'Our Approach', href: '/our-approach/', line: 'The Circle of Health: how Dr. Olsen looks at your whole body.' },
   integrative: { label: 'Integrative Health', href: '/integrative-health/', line: 'One doctor, four specialties, one plan built around you.' },
 };
 

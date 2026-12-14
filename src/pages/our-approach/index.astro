@@ -12,11 +12,11 @@ import ContactSection from '../../components/ContactSection.astro';
 import Faq from '../../components/Faq.astro';
 import CircleFactors from '../../components/CircleFactors.astro';
 
-// The six areas, one line each; the links are the Conditions pages where each area matters most.
+// The areas of the Circle of Health, one line each (owner, Dec 14: no counting "six"; lead with the whole person); the links are the Conditions pages where each area matters most.
 const circle = {
   eyebrow: 'The Circle of Health',
   title: 'Most care treats the symptom. We look for what keeps it going.',
-  intro: 'The Circle of Health is how Dr. Olsen looks at every patient: six areas that constantly affect one another. **Problems that won’t go away usually involve more than one**, and so all six are kept in mind during your exam.',
+  intro: 'The Circle of Health is how Dr. Olsen looks at your whole body: the areas below constantly affect one another. **Problems that won’t go away usually involve more than one**, so he looks at how they connect.',
   areas: [
     { title: 'Nervous system', body: 'Your brain and nerves run everything else, from balance and pain to digestion and sleep.', tools: [{ label: 'Vertigo & dizziness', href: '/vertigo-dizziness/' }, { label: 'Concussion', href: '/concussion-care/' }, { label: 'Neuropathy', href: '/peripheral-neuropathy/' }] },
     { title: 'Hormonal signaling', body: 'Thyroid, blood sugar and stress hormones set your energy, weight and how well you heal.', tools: [{ label: 'Thyroid', href: '/thyroid-transformation/' }, { label: 'Memory loss', href: '/cognitive-decline/' }] },
@@ -28,7 +28,7 @@ const circle = {
 };
 const steps = [
   { title: 'Listen', body: 'A thorough history: what you feel, what you’ve tried and what has been ruled out. Nothing gets dismissed.' },
-  { title: 'Evaluate all six areas', body: 'A comprehensive exam across the Circle of Health, with additional testing only where it will change the plan.' },
+  { title: 'Look at the whole picture', body: 'A comprehensive exam across the Circle of Health, with additional testing only where it will change the plan.' },
   { title: 'Sequence your care', body: 'Treatments layered in the order your body can absorb, and adjusted as you improve.' },
 ];
 // Reviews about being seen as a whole person (verbatim; ellipses only).
@@ -41,7 +41,7 @@ const reviews = [
   { quote: 'Extremely thorough, gets to the root of the problem very quickly, and is extremely effective in his treatment.', name: 'Christy D.', source: 'Google review' },
 ];
 const faqs = [
-  { q: 'What is the Circle of Health?', a: 'The Circle of Health is the method Dr. Olsen has refined over 30+ years. It looks at six areas that affect one another: the nervous system, hormonal signaling, immune and inflammation, gut health and toxic load, structural patterns, and emotions. Problems that won’t go away usually involve more than one, so he evaluates all six.' },
+  { q: 'What is the Circle of Health?', a: 'The Circle of Health is the method Dr. Olsen has refined over 30+ years. It looks at your whole body: the nervous system, hormonal signaling, immune and inflammation, gut health and toxic load, structural patterns, and emotions, and how they affect one another. Problems that won’t go away usually involve more than one, so he looks at how they connect.' },
   { q: 'What conditions do you help with?', html: 'Complex, long-standing problems, especially when standard testing hasn’t found an answer: <a href="/chronic-pain/">chronic pain</a>, <a href="/vertigo-dizziness/">vertigo and dizziness</a>, <a href="/concussion-care/">concussion</a>, <a href="/peripheral-neuropathy/">peripheral neuropathy</a>, <a href="/thyroid-transformation/">thyroid problems</a>, <a href="/cognitive-decline/">memory loss</a>, <a href="/pelvic-floor-therapy/">bladder leaks</a>, autoimmune conditions and chronic fatigue.', a: 'Complex, long-standing problems, especially when standard testing hasn’t found an answer: chronic pain, vertigo and dizziness, concussion, peripheral neuropathy, thyroid problems, memory loss, bladder leaks, autoimmune conditions and chronic fatigue.' },
   { q: 'Why not just treat the symptom I came in for?', a: 'Symptoms are often the last thing to appear when the body is under stress, and the first to fade when things improve even slightly. Treating only the symptom can bring short-lived relief without addressing what keeps the problem going.' },
   { q: 'What training does Dr. Olsen have?', html: 'Dr. Olsen graduated cum laude from the Los Angeles College of Chiropractic in 1994, with postgraduate training in functional medicine, <a href="/functional-neurology/">functional neurology</a>, applied kinesiology and neuro-endocrine assessment, and certifications including Amen Clinics brain health. <a href="/dr-greg-olsen/">Meet Dr. Olsen</a>.', a: 'Dr. Olsen graduated cum laude from the Los Angeles College of Chiropractic in 1994, with postgraduate training in functional medicine, functional neurology, applied kinesiology and neuro-endocrine assessment, and certifications including Amen Clinics brain health.' },
@@ -51,7 +51,7 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
 ---
 <Base
   title="Our Approach: The Circle of Health | OC Integrative Health"
-  description="Dr. Greg Olsen’s Circle of Health in Lake Forest, CA: six connected areas checked at every exam, so care aims at what keeps a problem going, not just the symptom."
+  description="Dr. Greg Olsen’s Circle of Health in Lake Forest, CA: he looks at your whole body and how it connects, so care aims at what keeps a problem going, not just the symptom."
   pageType="AboutPage"
   graph={graph}
 >
@@ -61,7 +61,7 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
       <div class="hero-text">
         <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · Our Approach</nav>
         <h1 class="h1">30+ years of integrative expertise and life-changing care</h1>
-        <p class="lede">Most problems that won’t go away involve more than one system. Dr. Greg Olsen’s <strong>Circle of Health</strong> looks at all six areas, so your care aims at what’s keeping you stuck, not just the symptom.</p>
+        <p class="lede">Most problems that won’t go away involve more than one system. Dr. Greg Olsen’s <strong>Circle of Health</strong> looks at your whole body, so your care aims at what’s keeping you stuck, not just the symptom.</p>
         <div class="hero-btns">
           <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
           <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
@@ -69,7 +69,6 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
         <RatingBadge />
         <dl class="stats">
           <div><dt>Since 1994</dt><dd>Lake Forest, CA</dd></div>
-          <div><dt>6 areas</dt><dd>Checked at every exam</dd></div>
           <div><dt>1 care plan</dt><dd>Fully coordinated</dd></div>
         </dl>
       </div>
@@ -98,8 +97,8 @@ const graph = [faqSchema(faqs), breadcrumbSchema([['About', null], ['Our Approac
     <div class="wrap means">
       <p class="eyebrow">What this means for you</p>
       <h2 class="h2">Answers, and a plan that fits together.</h2>
-      <p class="body-2">Because Dr. Olsen considers all six areas, you get <strong>a clear picture of what’s going on</strong>, and care that doesn’t stop at the symptom.</p>
-      <p class="body-2">To evaluate all six areas, Dr. Olsen draws on four specialties: functional medicine, functional neurology, chiropractic care and applied kinesiology.</p>
+      <p class="body-2">Because Dr. Olsen looks at you as a whole person, you get <strong>a clear picture of what’s going on</strong>, and care that doesn’t stop at the symptom.</p>
+      <p class="body-2">To see the whole picture, Dr. Olsen draws on four specialties: functional medicine, functional neurology, chiropractic care and applied kinesiology.</p>
       <p class="helps"><a class="link-caps" href="/integrative-health/">About integrative health →</a> <a class="link-caps" href="/dr-greg-olsen/">Meet Dr. Olsen →</a></p>
     </div>
   </section>

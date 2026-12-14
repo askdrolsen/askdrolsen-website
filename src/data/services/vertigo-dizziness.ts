@@ -91,8 +91,8 @@ export const vertigoDizziness: Service = {
   // What keeps dizziness going, by the Circle of Health; nervous system first.
   circle: {
     eyebrow: 'What keeps dizziness going',
-    title: 'Six areas we check, not just your inner ear',
-    intro: 'Dizziness rarely has one cause. Dr. Olsen is an expert in all six areas of the Circle of Health, **so every piece that keeps you off balance gets treated.**',
+    title: 'We look at your whole body, not just your inner ear',
+    intro: 'Dizziness rarely has one cause. Dr. Olsen looks at you as a whole person, **so every piece that keeps you off balance gets treated.**',
     areas: [
       {
         title: 'Nervous system',
