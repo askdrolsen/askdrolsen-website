@@ -75,8 +75,7 @@ html:root .btn--cta { text-transform: none; letter-spacing: 0; font-weight: 800;
 /* Header: plain white with a hairline */
 html:root .site-header { background: #fff; border-bottom: 1px solid var(--line); }
 
-/* Service hero: white, photo as a rounded panel */
-html:root .hero.bg-sky { background: #fff; }
+/* Service hero: pale blue (so it doesn't run into the white "What it is" section), photo as a rounded panel */
 html:root .hero-img img { border-radius: 28px; }
 
 /* No all-caps labels anywhere (doubled classes outrank the components' scoped selectors) */
@@ -101,3 +100,10 @@ html:root .offer-call.offer-call a { font-weight: 700; color: #fff; }
 /* The form's button sits on white: blue, not white */
 html:root .form.form .btn--cta { background: #007498; color: #fff; }
 html:root .form.form .btn--cta:hover { background: #133055; color: #fff; }
+
+/* Footer: phone in white, bottom strip in the exact footer navy */
+html:root .site-footer .cta-phone { color: #fff; font-weight: 700; }
+html:root .site-footer .cols-band { background: #071629; }
+/* On the pale-blue hero the soft second button is white */
+html:root .hero.bg-sky .btn--outline { background: #fff; }
+html:root .hero.bg-sky .btn--outline:hover { background: #f3f8fa; }
