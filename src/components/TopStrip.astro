@@ -1,10 +1,10 @@
 ---
-// Thin navy strip above the header (clinical modern concept only, Dec 16 2026): location, hours,
-// Google rating and phone. Scrolls away; the white header below stays pinned. Hidden on phones.
+// Thin navy strip above the header (clinical modern concept only, Dec 16 2026): location and hours on
+// the left, the $99 new-patient offer (booking link) on the right. The phone and rating are left to the
+// header and hero so the first screen doesn't repeat them. Scrolls away; the white header below stays pinned. Hidden on phones.
 // Facts come from site.ts.
 import { site } from '../data/site';
 const weekday = site.hours[0];
-const r = site.googleRating;
 ---
 <div class="top-strip">
   <div class="wrap wrap--wide ts-row">
@@ -14,8 +14,7 @@ const r = site.googleRating;
       <span>{weekday.days} {weekday.time}</span>
     </p>
     <p class="ts-right">
-      <a href={site.googleProfileUrl} rel="noopener" class="ts-rating"><span class="ts-stars" aria-hidden="true">★★★★★</span> {r.value} · {r.count} Google reviews</a>
-      <a href={site.phoneHref} class="ts-phone">Call or text {site.phone}</a>
+      <a href={site.bookingUrl} class="ts-offer">Now accepting new patients <span aria-hidden="true">·</span> $99 consultation &amp; exam <span aria-hidden="true">→</span></a>
     </p>
   </div>
 </div>
