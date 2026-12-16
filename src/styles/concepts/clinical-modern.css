@@ -136,4 +136,4 @@ html:root .site-header .nav-top.nav-top[aria-expanded='true'] { color: #007498; 
 html:root .site-header .phone-text.phone-text { color: #133055; font-weight: 800; }
 
 /* The navy accent line sits above the hero's quick facts (owner preferred it there to under the header) */
-html:root .hero .facts.facts { border-top: 3px solid #133055; }
+html:root .hero .facts.facts { border-top: 1.5px solid #133055; }
