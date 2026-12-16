@@ -119,7 +119,7 @@ html:root .hero.bg-sky .btn--outline:hover { background: #f3f8fa; }
 @media (max-width: 900px) { .top-strip { display: none; } }
 
 /* Logo green in the service hero (after the owner's v7/v9/v10 Home designs): a green dot before the
-   "Dr. Greg Olsen, D.C. · Since 1994" line under the Google rating, and green checkmarks on the quick facts. The place part of
+   "Dr. Greg Olsen, D.C." line under the Google rating, and green checkmarks on the quick facts. The place part of
    the headline is blue. Green is not used for text or buttons. */
 html:root .kicker { display: flex; align-items: center; gap: 12px; margin: -12px 0 0; font-weight: 700; font-size: 16px; color: #133055; }
 html:root .kicker-dot { flex: none; width: 14px; height: 14px; border-radius: 50%; background: #009344; box-shadow: 0 0 0 4px rgba(0, 147, 68, 0.15); }
