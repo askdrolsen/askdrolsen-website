@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Header from '../components/Header.astro';
+import TopStrip from '../components/TopStrip.astro';
 import Footer from '../components/Footer.astro';
 import CallBar from '../components/CallBar.astro';
 import { site, siteSchema, ids } from '../data/site';
@@ -78,6 +79,7 @@ const schema = {
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  {theme === 'clinical' && <TopStrip />}
   <Header />
   <main id="main">
     <slot />
