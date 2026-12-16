@@ -36,6 +36,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-16 · Clinical modern concept: logo green in the service hero.** Owner wanted some green in the hero. Added as graphics only: a short green bar (44×4px, #009344) above the headline, and green checkmarks on the four quick facts (desktop row and the phone list). Green is not used for text (too little contrast on the pale blue) or buttons (blue stays the booking colour).
+
 **2026-12-16 · Clinical modern concept: thin navy strip above the header.** Owner wants more dark color to make the page bolder; a fully navy header was weighed and not chosen (the full-colour logo reads best on white, the pinned bar would get heavy on phones, and the blue Schedule button would lose contrast). Instead the concept has a 40px navy (#133055) strip above the white header: city and weekday hours on the left (map link), the Google rating and "Call or text" phone on the right (Dec 16, same day: swapped for "Now accepting new patients · $99 consultation & exam →", linked to booking, because the phone and rating already show in the header and hero), all from site.ts. It scrolls away while the white header stays pinned, and is hidden below 900px. Component `TopStrip.astro`, rendered by Base only for `theme="clinical"`.
 
 **2026-12-15 · Clinical modern concept: pale-blue hero, footer tweaks.** Owner: the white hero ran straight into the white "What it is" section. The concept's service hero is pale blue again (as on the live template), with the soft "Call or text" button white on it. Footer: the big phone number is white, and the bottom strip uses the exact footer navy #071629.
