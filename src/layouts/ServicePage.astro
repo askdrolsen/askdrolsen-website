@@ -74,7 +74,6 @@ const graph = [
     <div class="wrap wrap--wide hero-grid">
       <div class="hero-text">
         <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · {s.section ?? 'Services'} · {s.name}</nav>
-        {theme === 'clinical' && <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>{site.doctor} · Since {site.since}</p>}
         <h1 class="h1">{h1Split ? <>{h1Split[1]}{' '}<span class="h1-place">{h1Split[2]}</span></> : s.hero.h1}</h1>
         <p class="hook">{s.hero.hook}</p>
         <div class="hero-btns">
@@ -82,6 +81,7 @@ const graph = [
           <a class="btn btn--outline" href={site.phoneHref}>Call or text {site.phone}</a>
         </div>
         <RatingBadge />
+        {theme === 'clinical' && <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>{site.doctor} · Since {site.since}</p>}
         <ul class="facts-line" aria-label="Quick facts">
           {s.hero.facts.map((f) => <li><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>{f.value}</li>)}
         </ul>

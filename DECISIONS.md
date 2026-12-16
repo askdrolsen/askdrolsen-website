@@ -36,6 +36,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-16 · Clinical modern concept: Dr. Olsen line under the rating.** Owner: the green-dot line "Dr. Greg Olsen, D.C. · Since 1994" moves from above the headline to just under the Google rating, so the headline comes right after the breadcrumb and the trust details sit together under the buttons. Owner kept "Since 1994" there although the quick facts also say it.
+
 **2026-12-16 · Clinical modern concept: calmer top.** Owner: too busy. Removed the navy line under the header and the green dot in the navy strip, and the quick facts are back to plain green checkmarks (no solid circles). Kept: the green-dot line above the headline, the two-colour headline, the bolder navy menu text, and the green dots on section labels.
 
 **2026-12-16 · Clinical modern concept: green and a bolder top, after the owner's Home designs.** Owner: more green ("even a green dot"), as in the hero of their v7/v9/v10 Home designs, and the top was too pale (only light blue, white and grey). Following those designs: a line above the headline with a green dot ("Dr. Greg Olsen, D.C. · Since 1994"; v7/v9/v10 all lead with a green dot and "since 1994"), replacing the short green bar; the quick facts get solid green circles with white checks (v9/v10); the place half of the H1 ("in Lake Forest, CA") is blue on its own line (v9); every section label starts with a green dot, and a live green dot sits before the offer in the navy strip. Header (v7): navy nav text at 600, phone at 800, and a solid 3px navy line under the header. `site.since` ('1994') added to site.ts.
