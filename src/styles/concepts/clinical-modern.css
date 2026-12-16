@@ -119,27 +119,26 @@ html:root .hero.bg-sky .btn--outline:hover { background: #f3f8fa; }
 @media (max-width: 900px) { .top-strip { display: none; } }
 
 /* Logo green in the service hero (after the owner's v7/v9/v10 Home designs): a green dot before a short
-   line above the headline, and solid green circles with white checks on the quick facts. The place part of
+   line above the headline, and green checkmarks on the quick facts. The place part of
    the headline is blue. Green is not used for text or buttons. */
 html:root .kicker { display: flex; align-items: center; gap: 12px; margin: 4px 0 -4px; font-weight: 700; font-size: 16px; color: #133055; }
 html:root .kicker-dot { flex: none; width: 14px; height: 14px; border-radius: 50%; background: #009344; box-shadow: 0 0 0 4px rgba(0, 147, 68, 0.15); }
 html:root .h1-place { color: #007498; display: block; }
 html:root .hero .facts.facts dt { display: flex; align-items: center; gap: 8px; }
 html:root .hero .facts.facts dt::before {
-  content: ''; flex: none; width: 24px; height: 24px; border-radius: 50%;
-  background: #009344 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.5 12.5l3.6 3.6L17.5 8.5'/%3E%3C/svg%3E") center / 16px no-repeat;
+  content: ''; flex: none; width: 18px; height: 18px; background: #009344;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
 }
-html:root .hero .facts-line.facts-line svg { color: #fff; background: #009344; border-radius: 50%; padding: 3px; width: 20px; height: 20px; }
+html:root .hero .facts-line.facts-line svg { color: #009344; }
 
-/* Green dots: before every section label, and a "live" dot before the new-patient offer in the top strip */
+/* Green dots before every section label */
 html:root .eyebrow::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #009344; margin-right: 9px; vertical-align: 0.08em; }
 html:root .bg-slate .eyebrow::before,
 html:root .bg-offer .eyebrow::before,
 html:root .on-dark .eyebrow::before { background: #3cc47c; }
-html:root .top-strip .ts-offer::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #3cc47c; box-shadow: 0 0 0 3px rgba(60, 196, 124, 0.25); margin-right: 10px; vertical-align: 0.08em; }
 
-/* Bolder header (after the owner's v7): navy nav text at 600, phone at 800, a solid navy line underneath */
-html:root .site-header { border-bottom: 3px solid #133055; }
+/* Bolder header (after the owner's v7): navy nav text at 600, phone at 800 */
 html:root .site-header .nav-top.nav-top { font-weight: 600; color: #133055; white-space: nowrap; padding: 0 8px; }
 html:root .site-header .nav-top.nav-top:hover,
 html:root .site-header .nav-top.nav-top[aria-expanded='true'] { color: #007498; }
