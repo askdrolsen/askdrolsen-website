@@ -1,0 +1,196 @@
+---
+// $99 New Patient landing page for ads (Dec 16 2026; noindex, not in the sitemap, not linked from the site).
+// Clinical modern design. One job: book the $99 New Patient Consultation & Exam (online, by phone, or by
+// requesting a call back through the Adit web form). Slim header and footer (Base `landing`), no menus.
+// Copy and facts come from Home and New Patient Experience (owner-approved wording).
+import '../../../styles/concepts/clinical-modern.css';
+import Base from '../../../layouts/Base.astro';
+import RatingBadge from '../../../components/RatingBadge.astro';
+import Reviews from '../../../components/Reviews.astro';
+import Steps from '../../../components/Steps.astro';
+import Faq from '../../../components/Faq.astro';
+import AditForm from '../../../components/AditForm.astro';
+import { site, nav } from '../../../data/site';
+import { homeReviews, homeSteps, homeReasons } from '../../../data/home';
+
+const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
+const condLines: Record<string, string> = {
+  '/cognitive-decline/': 'Memory loss and brain fog',
+  '/thyroid-transformation/': 'Low thyroid and Hashimoto’s',
+  '/peripheral-neuropathy/': 'Burning, tingling or numb feet',
+  '/chronic-pain/': 'Pain other care hasn’t fixed',
+  '/concussion-care/': 'Concussions slow to heal',
+  '/vertigo-dizziness/': 'Dizziness other care hasn’t explained',
+};
+
+const faqs = [
+  { q: 'What’s included in the $99 New Patient Special?', a: 'Two visits: your comprehensive consultation and exam, and a second visit for your Report of Findings, where Dr. Olsen explains what he found and what he recommends. Additional testing and treatment are separate, and we go over costs with you before you begin.' },
+  { q: 'How long is the first visit?', a: 'About 30 minutes. That’s your comprehensive consultation and exam with Dr. Olsen.' },
+  { q: 'When does treatment start?', a: 'After your Report of Findings. Once Dr. Olsen has gone over what he found and what he recommends, you schedule your treatment visits. If you come in with acute pain, treatment may start at your first visit.' },
+  { q: 'Do you take insurance?', a: 'We’re a self-pay practice. We can provide superbills you can submit to your insurance, we accept most FSA and HSA cards, and we offer financing and credit options. We work with you to make sure care is affordable.' },
+];
+---
+<Base title="$99 New Patient Consultation & Exam | OC Integrative Health, Lake Forest" description="Start with a $99 New Patient Consultation & Exam with Dr. Greg Olsen, D.C. in Lake Forest, CA: a comprehensive exam and a Report of Findings visit, included." theme="clinical" landing noindex>
+
+  <!-- Hero: the promise on the left, the offer on the right -->
+  <section class="lp-hero">
+    <div class="wrap wrap--wide lp-hero-grid">
+      <div class="lp-hero-text">
+        <h1 class="h1">Still not feeling better? <span class="lp-place">Let’s find out why.</span></h1>
+        <p class="lp-lede">You deserve a doctor who treats you as a whole person and gets results. {site.doctor} has been changing lives in Lake Forest, CA since 1994.</p>
+        <div class="lp-btns">
+          <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="btn btn--outline lp-white" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+        <div class="lp-proof">
+          <RatingBadge />
+          <p class="lp-doc"><span class="lp-dot" aria-hidden="true"></span>{site.doctor}</p>
+        </div>
+      </div>
+
+      <aside class="offer-card" aria-labelledby="offer-title">
+        <img src="/images/library/dr-olsen-consultation-desk.webp" alt="Dr. Greg Olsen talking with a patient at his desk" width="600" height="400" fetchpriority="high" />
+        <div class="offer-body">
+          <p class="offer-kicker">New Patient Special</p>
+          <h2 id="offer-title" class="offer-price">$99 <span>for two visits</span></h2>
+          <ul class="offer-list">
+            <li><strong>Comprehensive consultation and exam.</strong> About 30 minutes with Dr. Olsen.</li>
+            <li><strong>Your Report of Findings.</strong> What he found and what he recommends.</li>
+          </ul>
+          <p class="offer-note">Testing and treatment are separate, and we go over costs with you before you begin.</p>
+          <a class="btn btn--primary offer-btn" href={site.bookingUrl}>Book online</a>
+          <a class="offer-call" href="#call-back">Or request a call back</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <Reviews reviews={homeReviews} title="Patients who finally got answers" />
+
+  <!-- Who Dr. Olsen helps -->
+  <section class="section bg-slate">
+    <div class="wrap">
+      <p class="eyebrow">Who he helps</p>
+      <h2 class="h2">Problems other care hasn’t solved</h2>
+      <ul class="lp-conds">
+        {conditions.map((c) => <li><span class="c-name">{c.label}</span><span class="c-line">{condLines[c.href]}</span></li>)}
+      </ul>
+      <p class="lp-cond-foot">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
+    </div>
+  </section>
+
+  <Steps eyebrow="How it works" title="What your $99 includes" steps={homeSteps} bg="bg-alt" />
+
+  <!-- Your doctor -->
+  <section class="section bg-white">
+    <div class="wrap lp-doctor">
+      <img class="lp-doc-img" src="/images/dr-greg-olsen-portrait-office.webp" width="960" height="1108" loading="lazy" alt="Dr. Greg Olsen, D.C. in his office in Lake Forest, CA" />
+      <div>
+        <p class="eyebrow">Your doctor</p>
+        <h2 class="h2">{site.doctor}</h2>
+        <p class="body-2">Dr. Olsen doesn’t stop at “normal.” He finds out why you’re still not well and treats the cause. Because he looks at how your symptoms connect, he sees what specialists working alone can miss.</p>
+        <p class="body-2">He graduated cum laude from the Los Angeles College of Chiropractic in 1994, has practiced in Lake Forest ever since, and holds certifications including Amen Clinics’ Clinical Elite Brain Health Certification.</p>
+        <ul class="lp-reasons">
+          {homeReasons.map((r) => <li><strong>{r.title}</strong> {r.body}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Request a call back (Adit web form) -->
+  <section class="section bg-sky" id="call-back">
+    <div class="wrap two-col lp-form-row">
+      <div>
+        <p class="eyebrow">Request a call back</p>
+        <h2 class="h2">Prefer we call you?</h2>
+        <p class="body-2">Leave your name and number and our team will call you to set up your $99 New Patient Consultation &amp; Exam.</p>
+        <p class="body-2">Or book online now, or call or text <a class="lp-strong" href={site.phoneHref}>{site.phone}</a>.</p>
+        <p class="lp-small">Please don’t include medical details in the form; we’ll talk about your health on the phone. Not for medical emergencies: call 911.</p>
+      </div>
+      <div class="lp-form-card">
+        <AditForm />
+      </div>
+    </div>
+  </section>
+
+  <Faq title="Questions about your first visit" items={faqs} />
+
+  <!-- Last nudge -->
+  <section class="section lp-final">
+    <div class="wrap lp-final-row">
+      <h2 class="h2">Ready to find out what’s going on?</h2>
+      <div class="lp-btns">
+        <a class="btn lp-btn-white" href={site.bookingUrl}>Schedule your $99 exam</a>
+        <a class="btn lp-btn-ghost" href={site.phoneHref}>Call or text {site.phone}</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .lp-hero { background: #eaf4f7; padding-block: clamp(36px, 5vw, 80px); }
+  .lp-hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .lp-hero-text { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+  .lp-hero .h1 { font-size: clamp(40px, 5vw, 66px); }
+  .lp-place { display: block; color: #007498; }
+  .lp-lede { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #1b2a3a; max-width: 32em; }
+  .lp-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .lp-btns .lp-white { background: #fff; }
+  .lp-btns .lp-white:hover { background: #f3f8fa; }
+  .lp-proof { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 24px; }
+  .lp-doc { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; color: #133055; }
+  .lp-dot { flex: none; width: 12px; height: 12px; border-radius: 50%; background: #009344; box-shadow: 0 0 0 4px rgba(0, 147, 68, 0.15); }
+
+  .offer-card { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 18px 44px rgba(10, 30, 60, 0.14); max-width: 480px; justify-self: end; width: 100%; }
+  .offer-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .offer-body { padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 14px; }
+  .offer-kicker { font-weight: 700; color: #007498; font-size: 15px; }
+  .offer-kicker::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #009344; margin-right: 9px; vertical-align: 0.08em; }
+  .offer-price { font-weight: 800; font-size: clamp(44px, 4.4vw, 56px); line-height: 1; letter-spacing: -0.03em; color: #133055; }
+  .offer-price span { font-size: 20px; font-weight: 700; letter-spacing: 0; color: #44515f; }
+  .offer-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .offer-list li { position: relative; padding-left: 28px; color: #44515f; line-height: 1.5; }
+  .offer-list li strong { color: #133055; }
+  .offer-list li::before {
+    content: ''; position: absolute; left: 0; top: 4px; width: 18px; height: 18px; background: #009344;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+  .offer-note { font-size: 14.5px; color: #5b6774; }
+  .offer-btn { width: 100%; }
+  .offer-call { align-self: center; font-weight: 700; color: #007498; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+  .offer-call:hover { text-decoration: underline; }
+
+  .lp-conds { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 40px; }
+  .lp-conds li { display: flex; flex-direction: column; gap: 2px; padding: 16px 0; border-bottom: 1px solid var(--on-dark-divider); }
+  .c-name { font-weight: 700; font-size: 19px; color: #fff; }
+  .c-line { color: var(--on-dark); font-size: 15.5px; }
+  .lp-cond-foot { margin-top: 26px; color: var(--on-dark); }
+  .lp-cond-foot a { color: #8fd3b0; font-weight: 700; text-decoration: none; white-space: nowrap; }
+
+  .lp-doctor { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+  .lp-doc-img { width: 100%; max-width: 380px; border-radius: 28px; }
+  .lp-reasons { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 10px; color: #44515f; }
+  .lp-reasons strong { color: #133055; }
+
+  .lp-form-row { align-items: start; }
+  .lp-form-card { background: #fff; border-radius: 20px; padding: clamp(22px, 3vw, 34px); }
+  .lp-strong { font-weight: 800; text-decoration: none; white-space: nowrap; }
+  .lp-small { margin-top: 18px; font-size: 14.5px; color: #5b6774; }
+
+  .lp-final { background: #133055; color: #fff; }
+  .lp-final-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; }
+  .lp-final .h2 { color: #fff; margin: 0; }
+  .lp-btn-white { background: #fff; color: #133055; min-height: 52px; }
+  .lp-btn-white:hover { background: #eaf4f7; color: #133055; }
+  .lp-btn-ghost { color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.55); min-height: 52px; }
+  .lp-btn-ghost:hover { color: #fff; border-color: #fff; }
+
+  @media (max-width: 900px) {
+    .lp-hero-grid { grid-template-columns: minmax(0, 1fr); }
+    .offer-card { justify-self: stretch; max-width: none; }
+    .lp-btns .btn { width: 100%; }
+    .lp-doctor { grid-template-columns: minmax(0, 1fr); }
+    .lp-doc-img { max-width: 300px; }
+  }
+</style>

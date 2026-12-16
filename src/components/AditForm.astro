@@ -1,0 +1,38 @@
+---
+// The practice's Adit web form ("request a call back"), styled to match the site.
+// Adit only shows the form on the website address saved in the form's settings in Adit (it shows
+// "Invalid Host URL" anywhere else). Real patient details only once Adit confirms in writing that the BAA
+// covers web form submissions (DECISIONS.md, "Contact form backend"); until then, test entries only.
+// Fields (set in Adit): First Name*, Last Name, Email*, Phone* (exactly 10 digits), Comments.
+const FORM_ID = '10845fe0-f5a4-4e47-8e8f-57bbabf6731a';
+---
+<div class="adit-form">
+  <aditAppForm id={`aditAppWebForm_${FORM_ID}`}></aditAppForm>
+  <script is:inline src="/vendor/jquery-3.7.1.min.js"></script>
+  <!-- The embed calls two jQuery add-ons it doesn't load (heapbox, jQuery UI datepicker), used only for
+       scheduling fields this form doesn't show, so do-nothing stand-ins keep its script from stopping. -->
+  <script is:inline>jQuery.fn.heapbox = jQuery.fn.heapbox || function () { return this; }; jQuery.fn.datepicker = jQuery.fn.datepicker || function () { return this; };</script>
+  <script is:inline type="text/javascript" defer src={`https://webform.adit.com/webform/embed/${FORM_ID}`} data-role="form"></script>
+  <noscript><p>Please call or text <a href="tel:9498595192">(949) 859-5192</a>.</p></noscript>
+</div>
+
+<style is:global>
+  /* Adit's own CSS uses floats and fixed thirds; these rules (scoped to .adit-form) make a clean grid. */
+  .adit-form { display: flow-root; }
+  .adit-form aditappform { display: block; min-height: 120px; }
+  .adit-form .aawformblock { padding: 0; }
+  .adit-form .aawfieldgroup { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 18px; }
+  .adit-form .aawfieldcol { float: none !important; width: auto !important; padding: 0 !important; margin: 0 !important; }
+  .adit-form .aawfieldtextarea, .adit-form .aawform-btn { grid-column: 1 / -1; }
+  .adit-form .aawfieldcol label { display: block; margin: 0 0 7px; font-family: var(--font-sans); font-size: 14.5px; color: var(--ink-2); font-weight: 700; line-height: 1.4; }
+  .adit-form input[type="text"], .adit-form input[type="email"], .adit-form input[type="tel"], .adit-form textarea {
+    font: 400 16px/1.5 var(--font-sans) !important; padding: 13px 15px !important; border: 1px solid var(--field-border) !important;
+    background: var(--field-bg) !important; color: var(--ink) !important; border-radius: 10px !important; width: 100% !important; height: auto !important; box-shadow: none !important;
+  }
+  .adit-form textarea { min-height: 110px !important; resize: vertical; }
+  .adit-form input:focus, .adit-form textarea:focus { outline: none; border-color: var(--blue-700) !important; box-shadow: var(--shadow-focus) !important; }
+  .adit-form ::placeholder { color: var(--ink-muted); opacity: 0.8; font-family: var(--font-sans); }
+  .adit-form .aawform-btn { float: none !important; margin: 4px 0 0 !important; padding: 0 !important; }
+  .adit-form .aawform-btn button { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; padding: 12px 24px; border: 0; border-radius: var(--radius-btn); background: var(--blue-700); color: #fff; font: 700 16px/1.2 var(--font-sans); cursor: pointer; }
+  .adit-form .aawform-btn button:hover { background: var(--blue-800); }
+</style>

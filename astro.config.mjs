@@ -10,7 +10,7 @@ export default defineConfig({
   build: { format: 'directory' },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404') && !page.includes('/form-test') && !page.includes('/concepts/'),
+      filter: (page) => !page.includes('/404') && !page.includes('/form-test') && !page.includes('/concepts/') && !page.includes('/lp/') && !page.includes('/thank-you'),
     }),
   ],
 });

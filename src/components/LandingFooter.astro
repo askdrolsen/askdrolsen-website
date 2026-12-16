@@ -1,0 +1,27 @@
+---
+// Slim footer for ad landing pages (Base `landing`): practice, address, hours, phone and the legal links.
+import { site } from '../data/site';
+const year = new Date().getFullYear();
+---
+<footer class="lp-footer">
+  <div class="wrap wrap--wide lp-foot">
+    <img src="/images/ocih-logo-reversed.png" alt="OC Integrative Health" width="448" height="144" class="lp-flogo" loading="lazy" />
+    <p>{site.doctor}<br />{site.address.street}, {site.address.city}, {site.address.region} {site.address.zip}</p>
+    <p>{site.hours.map((h) => <>{`${h.days} ${h.time}`}<br /></>)}</p>
+    <p><a href={site.phoneHref}>{site.phone}</a> · call or text</p>
+  </div>
+  <div class="wrap wrap--wide lp-legal">
+    <p>© {year} {site.name}. Individual results vary.</p>
+    <p><a href="/privacy/">Privacy Policy</a> <a href="/notice-of-privacy-practices/">Notice of Privacy Practices</a> <a href="/accessibility/">Accessibility</a></p>
+  </div>
+</footer>
+
+<style>
+  .lp-footer { background: #071629; color: var(--on-dark); font-size: 15px; line-height: 1.6; padding: 40px 0 24px; }
+  .lp-foot { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px 48px; }
+  .lp-flogo { width: 150px; height: auto; }
+  .lp-footer a { color: #fff; }
+  .lp-legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--on-dark-divider); font-size: 13.5px; }
+  .lp-legal p:last-child { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  @media (max-width: 1099px) { .lp-footer { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); } } /* room for the call bar */
+</style>

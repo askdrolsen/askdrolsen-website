@@ -1,0 +1,31 @@
+---
+// Generic thank-you page (Dec 16 2026; noindex, not in the sitemap). For Adit to send people to after they
+// book or send the web form, and for a Google Ads conversion if the ads manager uses the fallback plan
+// (DECISIONS.md, "Google Ads conversion tracking"). Says nothing about the person or their condition.
+import '../../styles/concepts/clinical-modern.css';
+import Base from '../../layouts/Base.astro';
+import { site } from '../../data/site';
+---
+<Base title="Thank you | OC Integrative Health" description="Thank you for contacting OC Integrative Health in Lake Forest, CA." theme="clinical" landing noindex>
+  <section class="ty">
+    <div class="wrap ty-box">
+      <p class="ty-kicker"><span class="ty-dot" aria-hidden="true"></span>Thank you</p>
+      <h1 class="h1">We’ve got it. <span class="ty-place">We’ll be in touch soon.</span></h1>
+      <p class="ty-lede">Our team will reach out to confirm your visit. If you booked online, we’ll send you your intake forms to fill out before your first visit.</p>
+      <p class="ty-lede">Questions in the meantime? Call or text <a href={site.phoneHref}>{site.phone}</a>.</p>
+      <p class="ty-small">{site.address.street}, {site.address.city}, {site.address.region} {site.address.zip} · {site.hours[0].days} {site.hours[0].time}</p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .ty { background: #eaf4f7; padding-block: clamp(56px, 9vw, 120px); }
+  .ty-box { max-width: 760px; display: flex; flex-direction: column; gap: 20px; }
+  .ty-kicker { display: flex; align-items: center; gap: 10px; font-weight: 700; color: #133055; }
+  .ty-dot { width: 12px; height: 12px; border-radius: 50%; background: #009344; box-shadow: 0 0 0 4px rgba(0, 147, 68, 0.15); }
+  .ty .h1 { font-size: clamp(38px, 5vw, 60px); }
+  .ty-place { display: block; color: #007498; }
+  .ty-lede { font-size: clamp(18px, 1.6vw, 20px); line-height: 1.55; color: #1b2a3a; }
+  .ty-lede a { font-weight: 800; text-decoration: none; white-space: nowrap; }
+  .ty-small { font-size: 15px; color: #5b6774; }
+</style>
