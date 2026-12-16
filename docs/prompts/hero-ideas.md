@@ -25,7 +25,7 @@ know: is this for me, who will treat me, can I trust them, and what's the first 
 **The look (clinical modern, brand colours)**
 - Schibsted Grotesk; bold, tight headlines (700).
 - Navy #133055, blue #007498 (buttons and links), logo green #009344 as an accent only (dots,
-  checks, rules; never text or buttons), pale blue #eaf4f7, white.
+  checks, rules; never text or buttons), pale blue #e2f1f8, white.
 - 12px button corners, 28px photo corners (or none, if the idea calls for edge-to-edge).
 
 **What "unique" means here**

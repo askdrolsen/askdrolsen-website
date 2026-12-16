@@ -31,10 +31,10 @@ html:root {
   --on-dark-divider: rgba(255, 255, 255, 0.18);
 
   --surface-alt: #f5f8fa;
-  --sky-50: #eaf4f7;
-  --sky-100: #ddedf2;
-  --sky-200: #cce3eb;
-  --sky-300: #b3d6e2;
+  --sky-50: #e2f1f8;
+  --sky-100: #d6ebf4;
+  --sky-200: #c7e3ef;
+  --sky-300: #a9d4e6;
   --line: #e1e7ec;
   --line-soft: #eef2f5;
   --outline-warm: #b9c7d2;
@@ -68,7 +68,7 @@ html:root .eyebrow { text-transform: none; letter-spacing: 0; font-size: 15px; f
 
 /* Buttons */
 html:root .btn { font-weight: 700; }
-html:root .btn--outline { background: #eaf4f7; border-color: transparent; color: #133055; }
+html:root .btn--outline { background: #e2f1f8; border-color: transparent; color: #133055; }
 html:root .btn--outline:hover { background: #ddedf2; color: #133055; }
 html:root .btn--cta { text-transform: none; letter-spacing: 0; font-weight: 800; font-size: 17px; }
 
