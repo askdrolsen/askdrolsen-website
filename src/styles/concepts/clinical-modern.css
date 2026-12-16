@@ -137,3 +137,10 @@ html:root .site-header .phone-text.phone-text { color: #133055; font-weight: 800
 
 /* The navy accent line sits above the hero's quick facts (owner preferred it there to under the header) */
 html:root .hero .facts.facts { border-top: 1.5px solid #133055; }
+
+/* Adit web form (AditForm.astro) in the clinical modern style: sentence-case labels, rounded fields, blue submit */
+html:root .adit-form .aawfieldcol label { font-size: 14.5px; letter-spacing: 0; text-transform: none; color: var(--ink-2); }
+html:root .adit-form input[type="text"], html:root .adit-form input[type="email"], html:root .adit-form input[type="tel"], html:root .adit-form textarea { border-radius: 10px !important; }
+html:root .adit-form .aawform-btn button { background: #007498; color: #fff; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; min-height: 52px; }
+html:root .adit-form .aawform-btn button:hover { background: #133055; }
+html:root .form-card { --radius-form: 20px; }

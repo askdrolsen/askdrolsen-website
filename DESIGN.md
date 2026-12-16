@@ -27,7 +27,7 @@ The rules for the new askdrolsen.com: OC Integrative Health, Dr. Greg Olsen's in
 - **Honesty lines are on-brand.** "Dr. Olsen will tell you honestly if…" and "we will tell you straight" are part of the voice.
 - **Case.** Headings, buttons and body text in sentence case. Eyebrows, form labels, "sees" lines and the cyan CTA buttons are uppercase **via CSS**; write them in sentence case in the markup.
 - **Page titles (SEO):** `<Service> in Lake Forest, CA | OC Integrative Health`. Meta descriptions: one or two sentences naming the service, "Lake Forest, CA" and Dr. Greg Olsen, D.C.
-- **Forms and privacy.** Always show "Not for medical emergencies — call 911. Your information stays private." The "What's been going on?" field may only go live on a HIPAA-compliant form service (signed BAA, no ad or analytics tracking on that page). See `DECISIONS.md`.
+- **Forms and privacy.** Always show "Not for medical emergencies — call 911. Your information stays private." The call-back form is the practice's Adit web form (`AditForm.astro`, embed without Adit's Google Maps script) with a consent line for calls and texts about scheduling. Until Adit confirms in writing that its BAA covers web form submissions, there is no symptoms field and the section asks people to keep medical details for the phone call. No ad or analytics tracking on pages with the form. See `DECISIONS.md`.
 - **Practice facts** live in `src/data/site.ts` (phone, address, booking link, hours, menu). Never hard-code them in pages.
 
 ## 2. Color
@@ -117,7 +117,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 | FAQ | `Faq.astro` | Native `<details>`, all closed to start, Lora question, light cyan plus that turns into ×. Each item has plain text `a` (used for Google's FAQ markup) and optional `html` with links. |
 | Post card | `PostCard.astro` | White card, 16:9 image, uppercase `--teal-700` category, Lora title, three-line description, date. Used on `/blog/` and for related articles. |
 | Article text | `.prose` (global.css) | 18px Lato at 1.75 (17px on phones), Lora h2/h3, teal list markers, rounded images, 16:9 responsive `.video` embeds. |
-| Contact | `ContactSection.astro` | `bg-sky`, text left, square white form right: Name, Phone, Email, "What's been going on?", cyan submit, emergency/privacy line. Not connected yet. |
+| Contact | `ContactSection.astro` | `bg-sky`, text left (with a note to keep medical details for the call), square white card right holding the Adit web form (`AditForm.astro`: First name, Last name, Email, Phone, Comments; labels and fields in the site's form style, cyan submit), consent line, emergency/privacy line. Adit shows the form only on the website address saved in Adit. |
 
 **Page templates**
 - **Our Approach** (`src/pages/our-approach/index.astro`): the home of the Circle of Health (the method). Hero, quote band, "Most care treats the symptom" with the circle graphic and the six areas (`CircleFactors` with `toolsLabel="Often part of:"`, each area linking to its Conditions pages), what this means for you, what your care looks like, reviews carousel, $99 band, FAQ, contact.
