@@ -4,6 +4,7 @@
 // "Invalid Host URL" anywhere else). Real patient details only once Adit confirms in writing that the BAA
 // covers web form submissions (DECISIONS.md, "Contact form backend"); until then, test entries only.
 // Fields (set in Adit): First Name*, Last Name, Email*, Phone* (exactly 10 digits), Comments.
+import { site } from '../data/site';
 const FORM_ID = '10845fe0-f5a4-4e47-8e8f-57bbabf6731a';
 ---
 <div class="adit-form">
@@ -14,6 +15,9 @@ const FORM_ID = '10845fe0-f5a4-4e47-8e8f-57bbabf6731a';
   <script is:inline>jQuery.fn.heapbox = jQuery.fn.heapbox || function () { return this; }; jQuery.fn.datepicker = jQuery.fn.datepicker || function () { return this; };</script>
   <script is:inline type="text/javascript" defer src={`https://webform.adit.com/webform/embed/${FORM_ID}`} data-role="form"></script>
   <noscript><p>Please call or text <a href="tel:9498595192">(949) 859-5192</a>.</p></noscript>
+  <!-- Consent for calls and texts about scheduling (TCPA / carrier rules). Marketing texts would need a
+       separate, unchecked opt-in box (DECISIONS.md, "Legal pages"). -->
+  <p class="adit-consent">By sending this form, you agree that {site.name} may call or text you about scheduling at the number you give us. Message and data rates may apply. Reply STOP to opt out.</p>
 </div>
 
 <style is:global>
@@ -35,4 +39,5 @@ const FORM_ID = '10845fe0-f5a4-4e47-8e8f-57bbabf6731a';
   .adit-form .aawform-btn { float: none !important; margin: 4px 0 0 !important; padding: 0 !important; }
   .adit-form .aawform-btn button { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; padding: 12px 24px; border: 0; border-radius: var(--radius-btn); background: var(--blue-700); color: #fff; font: 700 16px/1.2 var(--font-sans); cursor: pointer; }
   .adit-form .aawform-btn button:hover { background: var(--blue-800); }
+  .adit-form .adit-consent { margin: 14px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-muted); }
 </style>
