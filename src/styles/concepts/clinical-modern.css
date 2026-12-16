@@ -129,9 +129,11 @@ html:root .bg-slate .eyebrow::before,
 html:root .bg-offer .eyebrow::before,
 html:root .on-dark .eyebrow::before { background: #3cc47c; }
 
-/* Bolder header (after the owner's v7): navy nav text at 600, phone at 800, a solid navy line underneath */
-html:root .site-header { border-bottom: 3px solid #133055; }
+/* Bolder header (after the owner's v7): navy nav text at 600, phone at 800 */
 html:root .site-header .nav-top.nav-top { font-weight: 600; color: #133055; white-space: nowrap; padding: 0 8px; }
 html:root .site-header .nav-top.nav-top:hover,
 html:root .site-header .nav-top.nav-top[aria-expanded='true'] { color: #007498; }
 html:root .site-header .phone-text.phone-text { color: #133055; font-weight: 800; }
+
+/* The navy accent line sits above the hero's quick facts (owner preferred it there to under the header) */
+html:root .hero .facts.facts { border-top: 3px solid #133055; }

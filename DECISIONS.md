@@ -36,6 +36,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-16 · Clinical modern concept: navy line above the quick facts.** Owner wasn't sure about the navy line under the header; it moves to the divider above the hero's quick facts (3px navy instead of the thin pale line). The header is back to its thin grey line. On phones the quick facts are a compact list without that divider.
+
 **2026-12-16 · Clinical modern concept: no top strip; navy line under the header instead.** Owner: still a little busy. The thin navy strip is removed (its offer, hours and city are already on the hero button and in the footer) and `TopStrip.astro` deleted; the solid 3px navy line under the white header comes back as the dark accent at the top. Replaces the top-strip entry below.
 
 **2026-12-16 · Clinical modern concept: Dr. Olsen line under the rating.** Owner: the green-dot line "Dr. Greg Olsen, D.C. · Since 1994" moves from above the headline to just under the Google rating, so the headline comes right after the breadcrumb and the trust details sit together under the buttons. Then (same day) the owner trimmed it to just "Dr. Greg Olsen, D.C.", so "Since 1994" shows only in the quick facts.
