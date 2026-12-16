@@ -10,6 +10,7 @@ import Reviews from '../../../components/Reviews.astro';
 import Steps from '../../../components/Steps.astro';
 import Faq from '../../../components/Faq.astro';
 import AditForm from '../../../components/AditForm.astro';
+import TextUs from '../../../components/TextUs.astro';
 import { site, nav } from '../../../data/site';
 import { homeReviews, homeSteps, homeReasons } from '../../../data/home';
 
@@ -105,6 +106,7 @@ const faqs = [
         <h2 class="h2">Prefer we call you?</h2>
         <p class="body-2">Leave your name and number and our team will call you to set up your $99 New Patient Consultation &amp; Exam.</p>
         <p class="body-2">Or book online now, or call or text <a class="lp-strong" href={site.phoneHref}>{site.phone}</a>.</p>
+        <div class="lp-text"><TextUs offer /></div>
         <p class="lp-small">Please don’t include medical details in the form; we’ll talk about your health on the phone. Not for medical emergencies: call 911.</p>
       </div>
       <div class="lp-form-card">
@@ -176,6 +178,8 @@ const faqs = [
   .lp-form-row { align-items: start; }
   .lp-form-card { background: #fff; border-radius: 20px; padding: clamp(22px, 3vw, 34px); }
   .lp-strong { font-weight: 800; text-decoration: none; white-space: nowrap; }
+  .lp-text { margin-top: 20px; }
+  @media (min-width: 1100px) { .lp-text { display: none; } }
   .lp-small { margin-top: 18px; font-size: 14.5px; color: #5b6774; }
 
   .lp-final { background: #133055; color: #fff; }

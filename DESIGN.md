@@ -27,6 +27,7 @@ The rules for the new askdrolsen.com: OC Integrative Health, Dr. Greg Olsen's in
 - **Honesty lines are on-brand.** "Dr. Olsen will tell you honestly if…" and "we will tell you straight" are part of the voice.
 - **Case.** Headings, buttons and body text in sentence case. Eyebrows, form labels, "sees" lines and the cyan CTA buttons are uppercase **via CSS**; write them in sentence case in the markup.
 - **Page titles (SEO):** `<Service> in Lake Forest, CA | OC Integrative Health`. Meta descriptions: one or two sentences naming the service, "Lake Forest, CA" and Dr. Greg Olsen, D.C.
+- **Text us (phones and tablets only).** `TextUs.astro` (an outline button) sits under "Prefer to talk?" in the contact section and on the ad landing page; hidden from 1100px, where texting from a browser isn't reliable. Nothing passes through the website: the visitor's own text lands in Adit's inbox.
 - **Forms and privacy.** Always show "Not for medical emergencies — call 911. Your information stays private." The call-back form is the practice's Adit web form (`AditForm.astro`, embed without Adit's Google Maps script) with a consent line for calls and texts about scheduling. Until Adit confirms in writing that its BAA covers web form submissions, there is no symptoms field and the section asks people to keep medical details for the phone call. No ad or analytics tracking on pages with the form. See `DECISIONS.md`.
 - **Practice facts** live in `src/data/site.ts` (phone, address, booking link, hours, menu). Never hard-code them in pages.
 
@@ -176,7 +177,7 @@ Most visitors, and most ad clicks, are on phones. Design for a 390px screen firs
 
 - **Test widths:** 360, 390, 430, 768, 1280 and 1440px. No sideways scrolling at any width.
 - **Header below 1100px:** logo (38px tall), tap-to-call icon, menu button. The menu opens a full-screen panel with each section as an expandable group plus "Book online" and "Call or text" buttons. Between 1100 and 1239px the desktop header hides the phone number.
-- **Sticky call bar below 1100px:** fixed to the bottom, white with `--shadow-callbar`, "Call or text" (outline) and "Book online" (blue), 50px tall, respects the iPhone safe area, hidden while the menu is open. The footer leaves room for it.
+- **Sticky call bar below 1100px:** fixed to the bottom, white with `--shadow-callbar`, "Call" and "Text" (outline) and "Book online" (blue), 50px tall, "Text" opens the visitor's messaging app addressed to the office with a starter message (`site.smsHref`), respects the iPhone safe area, hidden while the menu is open. The footer leaves room for it.
 - **Tap targets:** at least 44 × 44px (`--tap-min`).
 - **Type on phones:** h1 40px, h2 28px, body 17px, form inputs 16px (prevents iPhone zoom), nothing under 13px.
 - **Layout on phones:** one column; hero buttons full width; service quick facts in a 2 × 2 grid; the comparison graphic keeps three steps in a row down to 360px.

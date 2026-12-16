@@ -6,6 +6,11 @@ export const site = {
   since: '1994', // in practice in Lake Forest since
   phone: '(949) 859-5192',
   phoneHref: 'tel:9498595192',
+  // "Text us" (phones and tablets only): opens the visitor's own messaging app addressed to the office's
+  // text-enabled number, with a starter message. Their text lands in Adit's text inbox as a two-way
+  // conversation, and nothing passes through the website.
+  smsHref: `sms:+19498595192?&body=${encodeURIComponent('Hi, I’d like to schedule an appointment.')}`,
+  smsOfferHref: `sms:+19498595192?&body=${encodeURIComponent('Hi, I’d like to schedule my $99 New Patient exam.')}`,
   bookingUrl: 'https://booking.adit.com/cc622bee-0c84-4144-b08d-8ff955b2ab2d',
   address: {
     street: '22691 Lambert St #503',

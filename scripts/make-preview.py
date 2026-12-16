@@ -4,7 +4,10 @@
 The preview host serves files from a sub-path and does not serve folder
 index pages, so root-relative links like href="/our-approach/" are rewritten
 to relative file links like href="../our-approach/index.html". Links to pages
-that are not built yet point at the site's 404 page.
+that are not built yet point at the site's 404 page. Every page also gets a small
+"All preview pages" link back to the preview's list of pages (preview only; the
+real site never has it), so pages without a menu, like the ad landing page, are
+not a dead end.
 
 Usage:  npm run build && python3 scripts/make-preview.py OUT_DIR
 Writes OUT_DIR/site/... (the rewritten site).
@@ -53,6 +56,11 @@ for rel in existing:
             return f'{m.group(1)}{m.group(2)}{prefix}{target(raw)}{frag}{m.group(2)}'
 
         s = ATTR.sub(fix, s)
+        back = (f'<a class="pv-back" href="{prefix}../index.html">&larr; All preview pages</a>'
+                '<style>.pv-back{position:fixed;left:12px;bottom:12px;z-index:200;padding:8px 14px;border-radius:999px;'
+                'background:rgba(19,48,85,.92);color:#fff!important;font:600 13px/1.2 system-ui,sans-serif;text-decoration:none;'
+                'box-shadow:0 4px 14px rgba(0,0,0,.2)}@media(max-width:1099px){.pv-back{bottom:84px}}</style>')
+        s = s.replace('</body>', back + '</body>', 1)
         s = CSSURL.sub(lambda m: f'url({m.group(1)}{prefix}{m.group(2)}{m.group(1)})', s)
         open(p, 'w', encoding='utf-8').write(s)
     elif rel.endswith('.css'):
