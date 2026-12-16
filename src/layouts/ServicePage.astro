@@ -69,7 +69,8 @@ const graph = [
 ];
 ---
 <Base title={s.meta.title} description={s.meta.description} pageType="MedicalWebPage" graph={graph} webPage={{ reviewedBy: { '@id': ids.doctor }, lastReviewed: reviewed }} theme={theme} noindex={!!theme}>
-  <!-- Hero -->
+  <!-- Hero (a concept page can pass its own in the "hero" slot) -->
+  {Astro.slots.has('hero') ? <slot name="hero" /> : (
   <section class="hero bg-sky">
     <div class="wrap wrap--wide hero-grid">
       <div class="hero-text">
@@ -109,6 +110,7 @@ const graph = [
       </dl>
     </div>
   </section>
+  )}
 
   {s.signs && !s.signsAfterAbout && <SignsChecklist {...s.signs} />}
 

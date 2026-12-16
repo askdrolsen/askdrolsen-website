@@ -1,0 +1,115 @@
+---
+// Hero idea B, "Where does it hurt?" (concept, Dec 16 2026; noindex, unlinked). From docs/prompts/hero-ideas.md.
+// The Shockwave page in the clinical modern style, with a hero that starts from the reader's pain: tap
+// where it hurts and the page jumps to that condition in "Conditions we treat with shockwave" and
+// highlights it. The quick facts move onto one tag on the photo. The rest of the page is the normal template.
+import '../../../styles/concepts/clinical-modern.css';
+import ServicePage from '../../../layouts/ServicePage.astro';
+import RatingBadge from '../../../components/RatingBadge.astro';
+import { shockwave as s } from '../../../data/services/shockwave-therapy';
+import { site } from '../../../data/site';
+const [h1Main, h1Place] = s.hero.h1.split(/\s(?=in Lake Forest)/);
+// Body areas, each pointing at a condition already on this page (s.conditions.items).
+const areas = [
+  { label: 'Heel & foot', item: 'Plantar fasciitis & heel pain' },
+  { label: 'Achilles', item: 'Achilles tendinopathy' },
+  { label: 'Knee', item: 'Knee pain & jumper’s knee' },
+  { label: 'Hip', item: 'Hip & gluteal tendon pain' },
+  { label: 'Low back', item: 'Chronic low back pain' },
+  { label: 'Shoulder', item: 'Rotator cuff & shoulder pain' },
+  { label: 'Elbow', item: 'Tennis & golfer’s elbow' },
+].filter((a) => s.conditions.items?.includes(a.item));
+---
+<ServicePage service={s} theme="clinical">
+  <section slot="hero" class="hB">
+    <div class="wrap wrap--wide hB-grid">
+      <div class="hB-text">
+        <nav aria-label="Breadcrumb" class="hB-crumbs"><a href="/">Home</a> · {s.section ?? 'Services'} · {s.name}</nav>
+        <h1 class="h1">{h1Main} <span class="hB-place">{h1Place}</span></h1>
+        <p class="hB-hook">{s.hero.hook}</p>
+        <div class="hB-where" role="group" aria-labelledby="hB-where-label">
+          <p id="hB-where-label" class="hB-where-label">Where does it hurt?</p>
+          <div class="hB-chips">
+            {areas.map((a) => <button type="button" class="hB-chip" data-item={a.item}>{a.label}</button>)}
+          </div>
+        </div>
+        <div class="hB-btns">
+          <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="btn btn--outline hB-call" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+        <div class="hB-proof">
+          <RatingBadge />
+          <p class="hB-doc"><span class="hB-dot" aria-hidden="true"></span>{site.doctor}</p>
+        </div>
+      </div>
+      <figure class="hB-photo">
+        <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} fetchpriority="high" />
+        <figcaption class="hB-tag">
+          <span class="hB-dot" aria-hidden="true"></span>
+          <span>{s.hero.facts[1].value} sessions · {s.hero.facts[2].value} · {s.hero.facts[0].value}</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</ServicePage>
+
+<script>
+  // Tap an area: open the conditions list if needed, scroll to the matching condition and highlight it.
+  document.querySelectorAll<HTMLButtonElement>('.hB-chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const item = chip.dataset.item;
+      const li = [...document.querySelectorAll<HTMLLIElement>('.cond-grid li')].find((l) => l.textContent?.trim() === item);
+      if (!li) return;
+      const box = li.closest('[data-collapse]');
+      const more = box?.querySelector<HTMLButtonElement>('.read-more');
+      if (li.classList.contains('more') && more && more.getAttribute('aria-expanded') === 'false') more.click();
+      document.querySelectorAll('.cond-grid li.hB-hit').forEach((l) => l.classList.remove('hB-hit'));
+      li.classList.add('hB-hit');
+      li.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  });
+</script>
+
+<style>
+  .hB { background: #eaf4f7; padding-block: clamp(40px, 6vw, 88px); }
+  .hB-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .hB-text { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+  .hB-crumbs { font-size: 13px; font-weight: 600; color: #007498; }
+  .hB-crumbs a { color: #007498; text-decoration: none; }
+  .hB .h1 { font-size: clamp(40px, 5vw, 64px); }
+  .hB-place { display: block; color: #007498; }
+  .hB-hook { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.5; color: #1b2a3a; max-width: 32em; }
+
+  .hB-where { padding: 18px 20px; background: #fff; border-radius: 16px; }
+  .hB-where-label { margin: 0 0 12px; font-weight: 700; font-size: 17px; color: #133055; }
+  .hB-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hB-chip {
+    min-height: 44px; padding: 0 16px; border-radius: 999px; cursor: pointer;
+    font: 600 15px/1 var(--font-sans); color: #133055; background: #eaf4f7; border: 1.5px solid transparent;
+  }
+  .hB-chip:hover { border-color: #007498; color: #007498; }
+
+  .hB-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hB-call { background: #fff; }
+  .hB-proof { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 24px; }
+  .hB-doc { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; color: #133055; }
+  .hB-dot { flex: none; width: 12px; height: 12px; border-radius: 50%; background: #009344; box-shadow: 0 0 0 4px rgba(0, 147, 68, 0.15); }
+
+  .hB-photo { position: relative; margin: 0; }
+  .hB-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px; }
+  .hB-tag {
+    position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; align-items: center; gap: 10px;
+    padding: 12px 16px; background: #fff; border-radius: 14px; box-shadow: 0 10px 28px rgba(10, 30, 60, 0.18);
+    font-weight: 700; font-size: 15px; line-height: 1.35; color: #133055;
+  }
+
+  /* The condition a reader picked, in the navy conditions list */
+  :global(.cond-grid li.hB-hit) { outline: 2px solid #3cc47c; outline-offset: 6px; border-radius: 6px; }
+
+  @media (max-width: 900px) {
+    .hB-grid { grid-template-columns: minmax(0, 1fr); }
+    .hB-btns .btn { width: 100%; }
+    .hB-where { padding: 16px; }
+    .hB-photo { max-width: 420px; }
+  }
+</style>

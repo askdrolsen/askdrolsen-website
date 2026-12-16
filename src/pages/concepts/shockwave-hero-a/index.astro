@@ -1,0 +1,91 @@
+---
+// Hero idea A, "Navy stage" (concept, Dec 16 2026; noindex, unlinked). From docs/prompts/hero-ideas.md.
+// The Shockwave page in the clinical modern style, with a dark hero: white headline on navy, the photo
+// running edge to edge on the right, and the quick facts on a white card that overlaps the next section.
+// The rest of the page is the normal template.
+import '../../../styles/concepts/clinical-modern.css';
+import ServicePage from '../../../layouts/ServicePage.astro';
+import RatingBadge from '../../../components/RatingBadge.astro';
+import { shockwave as s } from '../../../data/services/shockwave-therapy';
+import { site } from '../../../data/site';
+const [h1Main, h1Place] = s.hero.h1.split(/\s(?=in Lake Forest)/);
+---
+<ServicePage service={s} theme="clinical">
+  <section slot="hero" class="hA">
+    <figure class="hA-photo">
+      <img src={s.hero.image.src} alt={s.hero.image.alt} width={s.hero.image.width} height={s.hero.image.height} fetchpriority="high" />
+    </figure>
+    <div class="wrap wrap--wide hA-grid">
+      <div class="hA-text">
+        <nav aria-label="Breadcrumb" class="hA-crumbs"><a href="/">Home</a> · {s.section ?? 'Services'} · {s.name}</nav>
+        <h1 class="h1">{h1Main} <span class="hA-place">{h1Place}</span></h1>
+        <p class="hA-hook">{s.hero.hook}</p>
+        <div class="hA-btns">
+          <a class="btn hA-primary" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="btn hA-secondary" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+        <div class="hA-proof">
+          <RatingBadge onDark />
+          <p class="hA-doc"><span class="hA-dot" aria-hidden="true"></span>{site.doctor}</p>
+        </div>
+      </div>
+    </div>
+    <div class="wrap wrap--wide">
+      <dl class="hA-facts">
+        {s.hero.facts.map((f) => (
+          <div><dt>{f.value}</dt><dd>{f.label}</dd></div>
+        ))}
+      </dl>
+    </div>
+  </section>
+</ServicePage>
+
+<style>
+  .hA { position: relative; background: #133055; color: #fff; padding-top: clamp(40px, 6vw, 88px); }
+  .hA-photo { position: absolute; top: 0; right: 0; bottom: 0; width: 44%; margin: 0; }
+  .hA-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .hA-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #133055 0%, rgba(19, 48, 85, 0) 28%); }
+  .hA-grid { position: relative; }
+  .hA-text { max-width: 640px; display: flex; flex-direction: column; gap: 22px; padding-bottom: clamp(48px, 6vw, 88px); }
+  .hA-crumbs { font-size: 13px; font-weight: 600; color: #b4c3d3; }
+  .hA-crumbs a { color: #b4c3d3; text-decoration: none; }
+  .hA-crumbs a:hover { color: #fff; }
+  .hA .h1 { color: #fff; font-size: clamp(40px, 4.6vw, 64px); }
+  .hA-place { display: block; color: #8fd0e6; }
+  .hA-hook { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.5; color: #dde6ef; max-width: 30em; }
+  .hA-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hA-primary { background: #fff; color: #133055; min-height: 52px; }
+  .hA-primary:hover { background: #eaf4f7; color: #133055; }
+  .hA-secondary { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.55); min-height: 52px; }
+  .hA-secondary:hover { border-color: #fff; color: #fff; }
+  .hA-proof { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 24px; }
+  .hA-doc { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; }
+  .hA-dot { width: 12px; height: 12px; border-radius: 50%; background: #3cc47c; box-shadow: 0 0 0 4px rgba(60, 196, 124, 0.2); }
+
+  /* Quick facts on a white card that overlaps the next section */
+  .hA-facts {
+    position: relative; z-index: 2; margin: 0 0 -56px; padding: 26px 30px;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 28px;
+    background: #fff; color: #133055; border-radius: 16px; box-shadow: 0 18px 40px rgba(10, 30, 60, 0.18);
+  }
+  .hA-facts dt { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 20px; line-height: 1.25; }
+  .hA-facts dt::before {
+    content: ''; flex: none; width: 18px; height: 18px; background: #009344;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+  .hA-facts dd { margin: 4px 0 0 26px; font-size: 14.5px; line-height: 1.45; color: #44515f; }
+  :global(.hA + section) { padding-top: calc(var(--space-section) + 56px); }
+
+  @media (max-width: 900px) {
+    .hA { padding-top: 0; }
+    .hA-photo { position: relative; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+    .hA-photo img { object-position: 50% 8%; }
+    .hA-photo::after { background: linear-gradient(0deg, #133055 0%, rgba(19, 48, 85, 0) 35%); }
+    .hA-text { max-width: none; padding-top: 8px; padding-bottom: 40px; }
+    .hA-btns .btn { width: 100%; }
+    .hA-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 20px; gap: 16px; }
+    .hA-facts dt { font-size: 17px; }
+    .hA-facts dd { font-size: 13.5px; margin-left: 26px; }
+  }
+</style>
