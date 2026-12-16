@@ -44,7 +44,7 @@ All values are CSS variables in `src/styles/tokens.css`. Use the variable, never
 | Meta text, labels, "usual path" gray | `--ink-muted` | |
 | Primary button | `--blue-700` (hover `--blue-800`) | "Schedule your $99 exam" (hero), "Book online". |
 | Links | `--blue-600` | |
-| Eyebrows, header Schedule button, active nav | `--teal-600` (hover `--teal-800`) | ⚠ contrast flag, below. |
+| Eyebrows, header Schedule button, active nav | `--teal-600` (hover `--teal-800`) | |
 | "One integrative doctor" accents, initials | `--teal-700` | |
 | Accent CTA on dark bands, step numerals, FAQ plus, focus | `--cyan-500` (hover `--cyan-400`) with `--cyan-ink` text | Never as text on white. |
 | Labels, numbers, links on dark | `--cyan-300` | |
@@ -186,7 +186,7 @@ Most visitors, and most ad clicks, are on phones. Design for a 390px screen firs
 
 ## 9. Accessibility
 
-- Text contrast at least 4.5:1 (3:1 at 24px+). Three inherited pairs fall short and are kept by choice, flagged here: `--teal-600` eyebrow text and white on the `--teal-600` header button (4.39:1), `--fine` (4.44:1, avoid for new text; use `--ink-muted`), and `--cyan-500` step numerals on `--surface-alt` (2.4:1, decorative numbers with text titles). Fixes if needed: `--teal-700`, `--ink-muted`, `--blue-600`.
+- Text contrast at least 4.5:1 (3:1 at 24px+). `--sky-50` is #e2f1f8 (Dec 16, owner: the old #eef6f9 read as gray), so `--blue-600` links (#006f9e) and `--teal-600` eyebrows (#00778c) were darkened to stay above 4.5:1 on it (also fixes the old `--teal-600` flag); checked with axe on the main pages. Two inherited pairs still fall short and are kept by choice: `--fine` (4.44:1 on white, avoid for new text; use `--ink-muted`), and `--cyan-500` step numerals on `--surface-alt` (2.4:1, decorative numbers with text titles). Diagrams tinted to the section colour must be re-tinted if `--sky-50` changes (`cimt-carotid-hero-sky.webp`, `lab-testing-hero.svg`).
 - Real `<a href>`, `<button>`, `<label>` and `<details>`. Icon-only buttons get `aria-label`; decorative SVGs `aria-hidden="true"`; star rows `role="img"` with "Rated 5 out of 5 stars".
 - Visible focus ring (`:focus-visible`, 3px `--cyan-500`); a "Skip to content" link; the menu closes on Escape.
 - One h1 per page; headings in order.

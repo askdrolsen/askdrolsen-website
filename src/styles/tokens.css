@@ -14,8 +14,8 @@
   /* Blues */
   --blue-700: #0a6d9c;
   --blue-800: #084f72;
-  --blue-600: #0077a8;
-  --teal-600: #00849c;
+  --blue-600: #006f9e;
+  --teal-600: #00778c;
   --teal-700: #00768b;
   --teal-800: #006a7d;
   --cyan-500: #00adef;
@@ -37,10 +37,10 @@
   /* Grounds and lines */
   --surface: #ffffff;
   --surface-alt: #f5f8fa;
-  --sky-50: #eef6f9;
-  --sky-100: #e3f2f7;
-  --sky-200: #d3e8ef;
-  --sky-300: #bfdde7;
+  --sky-50: #e2f1f8;
+  --sky-100: #d6ebf4;
+  --sky-200: #c7e3ef;
+  --sky-300: #a9d4e6;
   --line: #e0e7eb;
   --line-soft: #edf1f3;
   --line-strong: #b9c6cc;
