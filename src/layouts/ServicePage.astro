@@ -22,6 +22,8 @@ import type { Service } from '../data/services/types';
 
 interface Props { service: Service; /** Concept preview only (noindex): see Base `theme`. */ theme?: 'clinical' }
 const { service: s, theme } = Astro.props;
+// Clinical modern concept: the place part of the H1 ("in Lake Forest, CA") gets the second colour.
+const h1Split = theme === 'clinical' ? s.hero.h1.match(/^(.*?)\s(in Lake Forest.*)$/) : null;
 const url = `https://www.askdrolsen.com/${s.slug}/`;
 // Section order (standard for every service page): reviews, then the reader's reason to care, then
 // "is it for me", then "how easy it is" right before the $99 band. Default `lead: 'benefits'`:
@@ -72,7 +74,8 @@ const graph = [
     <div class="wrap wrap--wide hero-grid">
       <div class="hero-text">
         <nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a> · {s.section ?? 'Services'} · {s.name}</nav>
-        <h1 class="h1">{s.hero.h1}</h1>
+        {theme === 'clinical' && <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>{site.doctor} · Since {site.since}</p>}
+        <h1 class="h1">{h1Split ? <>{h1Split[1]}{' '}<span class="h1-place">{h1Split[2]}</span></> : s.hero.h1}</h1>
         <p class="hook">{s.hero.hook}</p>
         <div class="hero-btns">
           <a class="btn btn--primary" href={site.bookingUrl}>Schedule your $99 exam</a>
