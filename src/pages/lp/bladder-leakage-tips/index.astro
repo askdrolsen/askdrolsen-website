@@ -1,6 +1,6 @@
 ---
 // "5 ways to reduce bladder leakage": an article-style ad landing page (Dec 17 2026; noindex, not in the sitemap,
-// not linked from the site). For problem-aware searchers who want to understand or try things first; the sales page
+// not linked from the site). Tip 5 is the Gazelle chair (owner, Dec 17). For problem-aware searchers who want to understand or try things first; the sales page
 // for people ready to book is /lp/pelvic-floor/. Helpful tips first, then the Gazelle chair as the next step.
 // Facts: the three studies were checked on PubMed (abstracts, Dec 17); the how-to steps are standard bladder-control
 // advice (NIDDK). Dr. Olsen must review the article before ads point at it (DECISIONS.md). No outcome promises.
@@ -67,19 +67,25 @@ const sources = [
         </li>
 
         <li>
-          <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">4</span>Watch what you drink, but keep drinking</h2>
-          <p>Caffeine, alcohol and fizzy drinks can irritate the bladder for some people. Try cutting back on one at a time and see what changes.</p>
-          <p>Don’t cut back on water to avoid leaks. Too little fluid makes urine more concentrated, which can irritate the bladder too. Spread your drinks through the day instead.</p>
+          <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">4</span>Ease the load on your bladder</h2>
+          <p>What you drink, and anything that pushes down on your bladder, can make leaks more likely.</p>
+          <ul class="ar-how">
+            <li><strong>Watch the irritants.</strong> Caffeine, alcohol and fizzy drinks bother some people’s bladders. Cut back on one at a time and see what changes.</li>
+            <li><strong>Keep drinking water.</strong> Too little fluid makes urine more concentrated, which can irritate the bladder too. Spread your drinks through the day.</li>
+            <li><strong>Avoid constipation and straining.</strong> Fiber, fluids and daily movement help.</li>
+            <li><strong>Extra weight counts.</strong> In a large trial, women with overweight who lost about 8% of their weight over six months had 47% fewer leaks a week, compared with 28% fewer in the group that got education only.<sup><a href="#sources">3</a></sup></li>
+          </ul>
         </li>
 
         <li>
-          <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">5</span>Take pressure off your pelvic floor</h2>
-          <p>Anything that pushes down on your bladder adds to the strain.</p>
+          <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">5</span>Let a chair do the exercises: the Gazelle</h2>
+          <p>Kegels take daily effort, and it’s hard to tell whether you’re working the right muscles. The Gazelle chair does the work for you. You sit fully clothed for about 22 minutes while magnetic pulses through the seat make those muscles contract thousands of times.</p>
           <ul class="ar-how">
-            <li><strong>Avoid constipation and straining.</strong> Fiber, fluids and daily movement help.</li>
-            <li><strong>Extra weight counts.</strong> In a large trial, women with overweight who lost about 8% of their weight over six months had 47% fewer leaks a week, compared with 28% fewer in the group that got education only.<sup><a href="#sources">3</a></sup></li>
-            <li><strong>A long-lasting cough adds strain too.</strong> If you smoke, that’s one more reason to stop.</li>
+            <li><strong>Nothing internal,</strong> no surgery and no recovery time. Back to your day right after.</li>
+            <li><strong>For women and men,</strong> and it can be used alongside Kegels.</li>
+            <li><strong>Close to home.</strong> We’re the only Gazelle provider in Orange County, in Lake Forest.</li>
           </ul>
+          <p class="ar-more"><a href="/lp/pelvic-floor/">See how the Gazelle chair works →</a></p>
         </li>
       </ol>
 
@@ -94,11 +100,10 @@ const sources = [
   <section class="section bg-sky" id="next-step">
     <div class="wrap ar-next">
       <div>
-        <p class="eyebrow">If these aren’t enough</p>
-        <h2 class="h2">The Gazelle chair works the muscles for you</h2>
-        <p class="body-2">These steps take daily effort, and the pelvic floor is hard to exercise on your own. With the Gazelle chair, you sit fully clothed for about 22 minutes while magnetic pulses make those muscles contract thousands of times. Nothing internal, no surgery, no recovery time, and it can be used alongside Kegels.</p>
-        <p class="body-2">We’re the only Gazelle provider in Orange County. Your first visit is a one-on-one consultation and exam with {site.doctor}, who will tell you honestly whether the chair is right for you.</p>
-        <p class="ar-more"><a href="/lp/pelvic-floor/">See how the Gazelle chair works →</a></p>
+        <p class="eyebrow">Your next step</p>
+        <h2 class="h2">Start with an honest answer</h2>
+        <p class="body-2">Your first visit is a one-on-one consultation and exam with {site.doctor}. He’ll go over your health history, examine you, and tell you honestly whether the Gazelle chair is right for you.</p>
+        <p class="body-2">Rather not call? Text the word “Gazelle” to {site.phone}. No explaining needed; our front office team answers your texts.</p>
       </div>
       <div class="ar-card">
         <p class="ar-price">$99</p>
@@ -107,7 +112,6 @@ const sources = [
         <a class="btn btn--primary ar-btn" href={site.phoneHref}>Call {site.phone}</a>
         <a class="btn btn--outline ar-btn" href={site.bookingUrl}>Book online</a>
         <div class="ar-mobile"><TextUs href={site.smsGazelleHref} label="Text “Gazelle”" /></div>
-        <p class="ar-card-s ar-mobile">No explaining needed. Our front office team answers your texts.</p>
         <div class="ar-rating"><RatingBadge /></div>
       </div>
     </div>

@@ -83,7 +83,7 @@ These are cheaper or smaller than the four above, and each already has a page on
 
 ## Answers so far (owner, Dec 17)
 
-- **Campaign:** one Smart campaign, so every ad goes to one landing page. Pages for separate conditions need one Smart campaign each (each with its own budget, keyword themes and landing page), or a switch to a standard Search campaign.
+- **Campaign (update, Dec 17):** the owner plans standard Search campaigns for the landing pages, so each topic can have its own ad group, keywords, negative keywords and landing page. The current ads run as one Smart campaign, where every ad goes to one landing page. Pages for separate conditions need one Smart campaign each (each with its own budget, keyword themes and landing page), or a switch to a standard Search campaign.
 - **Full search terms report with conversions:** not available from a Smart campaign.
 - **Spanish:** nobody at the office speaks Spanish, so block Spanish terms (quiropráctico, cerca de mi).
 - **Functional neurology:** most searches with "functional neurological" are about functional neurological disorder (FND), a separate medical diagnosis, not Dr. Olsen's functional neurology. Block "disorder" and "fnd" if functional neurology is advertised.
