@@ -255,7 +255,7 @@ const faqs = [
   .pf-soft a { font-weight: 700; }
   .pf-proof { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; }
   .pf-trust { font-weight: 700; font-size: 15px; color: #133055; }
-  .pf-hero-fig { margin: 0; justify-self: end; width: 100%; max-width: 400px; }
+  .pf-hero-fig { margin: 0; justify-self: end; align-self: start; margin-top: clamp(0px, 3vw, 40px); width: 100%; max-width: 400px; }
   .pf-hero-fig img { width: 100%; height: auto; border-radius: 24px; box-shadow: 0 18px 44px rgba(10, 30, 60, 0.14); }
 
   .pf-mobile { display: block; }
@@ -324,7 +324,7 @@ const faqs = [
   @media (max-width: 900px) {
     .pf-hero-grid, .pf-two, .pf-doctor, .pf-options, .pf-familiar { grid-template-columns: minmax(0, 1fr); }
     .pf-life { order: 2; max-width: 340px; }
-    .pf-hero-fig { justify-self: center; max-width: 300px; }
+    .pf-hero-fig { justify-self: center; margin-top: 0; max-width: 300px; }
     .pf-btns .btn { width: 100%; }
     .pf-doc-img { max-width: 280px; }
     .pf-offer { padding: 14px 16px; gap: 14px; }

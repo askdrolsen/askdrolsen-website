@@ -31,6 +31,7 @@ const sources = [
         <h1 class="ar-h1">5 ways to reduce bladder leakage</h1>
         <p class="ar-dek">Leaks are common in women and men, and there’s a lot you can do about them. Start with these five steps at home, and know when it’s time for more help.</p>
         <p class="ar-by">From OC Integrative Health in Lake Forest · About a 5-minute read</p>
+        <a class="ar-jump" href="#gazelle"><span class="ar-jump-t">Already tried Kegels?</span> Skip to #5: a chair that does the exercises for you, fully clothed, in about 22 minutes →</a>
       </div>
     </header>
 
@@ -77,7 +78,7 @@ const sources = [
           </ul>
         </li>
 
-        <li>
+        <li id="gazelle">
           <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">5</span>Let a chair do the exercises: the Gazelle</h2>
           <p>Kegels take daily effort, and it’s hard to tell whether you’re working the right muscles. The Gazelle chair does the work for you. You sit fully clothed for about 22 minutes while magnetic pulses through the seat make those muscles contract thousands of times.</p>
           <ul class="ar-how">
@@ -159,6 +160,10 @@ const sources = [
   .ar-photo { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: center 38%; border-radius: 22px; }
   .ar-lead { margin-top: 28px; font-size: 19px; line-height: 1.65; color: #1b2a3a; }
 
+  .ar-jump { display: block; margin-top: 20px; padding: 14px 18px; border-radius: 16px; background: #fff; border: 1px solid #c7e3ef; color: #133055; text-decoration: none; line-height: 1.5; font-size: 16.5px; }
+  .ar-jump:hover { background: #f3f8fa; }
+  .ar-jump-t { font-weight: 700; color: #007498; }
+  #gazelle { scroll-margin-top: 90px; }
   .ar-tips { list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 40px; }
   .ar-tips p { margin-top: 12px; font-size: 17.5px; line-height: 1.65; color: #2a3846; }
   .ar-h2 { display: flex; align-items: center; gap: 14px; font-size: clamp(23px, 2.4vw, 28px); line-height: 1.2; font-weight: 700; color: #133055; letter-spacing: -0.01em; }
