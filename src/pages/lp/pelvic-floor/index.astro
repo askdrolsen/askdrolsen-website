@@ -7,6 +7,8 @@
 // Left out on purpose: outcome promises; "getting up at night" (nocturia, not leakage; check the clearance first);
 // a fixed plan length (owner: plans vary); "private room" (owner: sessions are not in a private room, so never mention it); Dr. Olsen's first-person note (draft is in
 // DECISIONS.md for him to approve); a sample staff reply to the text (staff wording not confirmed).
+// Photo beside "Sound familiar?": the owner's AI-generated image of a couple walking (Dec 17). Models, not patients:
+// never present them as patients. A new image, not a recreation of a stock photo (an earlier try copied one; not used).
 import '../../../styles/concepts/clinical-modern.css';
 import Base from '../../../layouts/Base.astro';
 import RatingBadge from '../../../components/RatingBadge.astro';
@@ -94,16 +96,17 @@ const faqs = [
 
   <!-- Sound familiar? -->
   <section class="section bg-white">
-    <div class="wrap pf-two">
+    <div class="wrap pf-two pf-familiar">
+      <img class="pf-life" src="/images/couple-walking-park-autumn.webp" alt="A man and a woman in their sixties walking hand in hand on a park path in autumn" width="720" height="960" loading="lazy" />
       <div>
         <p class="eyebrow">Sound familiar?</p>
         <h2 class="h2">You don’t have to keep working around it</h2>
         <p class="body-2">Bladder leaks happen to women and men: after a baby, with age, after surgery, or for no clear reason at all. Many people wait years before bringing them up. Whenever you’re ready is fine.</p>
+        <ul class="pf-checks">
+          {familiar.map((f) => <li>{f}</li>)}
+        </ul>
         <p class="pf-quiet">Common doesn’t mean you have to keep quiet about it.</p>
       </div>
-      <ul class="pf-checks">
-        {familiar.map((f) => <li>{f}</li>)}
-      </ul>
     </div>
   </section>
 
@@ -260,6 +263,9 @@ const faqs = [
   @media (min-width: 1100px) { .pf-mobile { display: none; } .pf-desktop { display: block; } }
 
   .pf-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+  .pf-familiar { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+  .pf-life { width: 100%; max-width: 460px; height: auto; border-radius: 24px; justify-self: center; }
+  .pf-familiar .pf-checks { margin-top: 22px; }
   .pf-quiet { margin-top: 18px; font-weight: 700; color: #133055; font-size: 18px; }
   .pf-checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
   .pf-checks li { position: relative; padding: 16px 0 16px 36px; border-bottom: 1px solid #dfe8ee; color: #1b2a3a; font-size: 17px; line-height: 1.45; }
@@ -316,7 +322,8 @@ const faqs = [
   .pf-legal { margin-top: 36px; font-size: 13.5px; line-height: 1.5; color: #b9cbd8; }
 
   @media (max-width: 900px) {
-    .pf-hero-grid, .pf-two, .pf-doctor, .pf-options { grid-template-columns: minmax(0, 1fr); }
+    .pf-hero-grid, .pf-two, .pf-doctor, .pf-options, .pf-familiar { grid-template-columns: minmax(0, 1fr); }
+    .pf-life { order: 2; max-width: 340px; }
     .pf-hero-fig { justify-self: center; max-width: 300px; }
     .pf-btns .btn { width: 100%; }
     .pf-doc-img { max-width: 280px; }

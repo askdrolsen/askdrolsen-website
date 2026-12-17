@@ -1,0 +1,198 @@
+---
+// "5 ways to reduce bladder leakage": an article-style ad landing page (Dec 17 2026; noindex, not in the sitemap,
+// not linked from the site). For problem-aware searchers who want to understand or try things first; the sales page
+// for people ready to book is /lp/pelvic-floor/. Helpful tips first, then the Gazelle chair as the next step.
+// Facts: the three studies were checked on PubMed (abstracts, Dec 17); the how-to steps are standard bladder-control
+// advice (NIDDK). Dr. Olsen must review the article before ads point at it (DECISIONS.md). No outcome promises.
+// Photo: the owner's AI-generated image of a couple walking (models, not patients).
+import '../../../styles/concepts/clinical-modern.css';
+import Base from '../../../layouts/Base.astro';
+import RatingBadge from '../../../components/RatingBadge.astro';
+import Reviews from '../../../components/Reviews.astro';
+import AditForm from '../../../components/AditForm.astro';
+import TextUs from '../../../components/TextUs.astro';
+import { site } from '../../../data/site';
+import { pelvicFloorTherapy as pf } from '../../../data/services/pelvic-floor-therapy';
+
+const sources = [
+  { label: 'Bump RC, et al. Assessment of Kegel pelvic muscle exercise performance after brief verbal instruction. American Journal of Obstetrics and Gynecology, 1991.', href: 'https://pubmed.ncbi.nlm.nih.gov/1872333/' },
+  { label: 'Miller JM, et al. A pelvic muscle precontraction can reduce cough-related urine loss in selected women with mild SUI. Journal of the American Geriatrics Society, 1998.', href: 'https://pubmed.ncbi.nlm.nih.gov/9670874/' },
+  { label: 'Subak LL, et al. Weight loss to treat urinary incontinence in overweight and obese women. New England Journal of Medicine, 2009.', href: 'https://pubmed.ncbi.nlm.nih.gov/19179316/' },
+  { label: 'National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Treatment for bladder control problems.', href: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment' },
+];
+---
+<Base title="5 Ways to Reduce Bladder Leakage | OC Integrative Health, Lake Forest" description="Five practical steps for bladder leakage, from doing Kegels the right way to bladder training, and when it's time for more help. From OC Integrative Health in Lake Forest, CA." theme="clinical" landing noindex>
+
+  <article>
+    <!-- Header -->
+    <header class="ar-head">
+      <div class="wrap ar-narrow">
+        <p class="ar-kicker"><span class="ar-dot" aria-hidden="true"></span>Bladder health · {site.address.city}, CA</p>
+        <h1 class="ar-h1">5 ways to reduce bladder leakage</h1>
+        <p class="ar-dek">Leaks are common in women and men, and there’s a lot you can do about them. Start with these five steps at home, and know when it’s time for more help.</p>
+        <p class="ar-by">From OC Integrative Health in Lake Forest · About a 5-minute read</p>
+      </div>
+    </header>
+
+    <div class="wrap ar-narrow ar-body">
+      <img class="ar-photo" src="/images/couple-walking-park-autumn.webp" alt="A man and a woman in their sixties walking hand in hand on a park path in autumn" width="720" height="960" fetchpriority="high" />
+
+      <p class="ar-lead">If you’ve started crossing your legs before a sneeze, or checking where the restroom is before you sit down, you’re far from alone. Bladder leaks happen after a baby, with age, after surgery, or for no clear reason at all. They’re common, and they’re worth doing something about.</p>
+
+      <ol class="ar-tips">
+        <li>
+          <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">1</span>Do Kegels the right way</h2>
+          <p>Kegels strengthen the pelvic floor, the muscles that support your bladder. The hard part is doing them correctly. In one study, only about half of women given brief verbal instructions did a Kegel the right way, and 1 in 4 did it in a way that could make leaks worse.<sup><a href="#sources">1</a></sup></p>
+          <ul class="ar-how">
+            <li><strong>Find the muscles.</strong> They’re the ones you’d squeeze to hold in gas. Don’t practice by stopping your urine midstream.</li>
+            <li><strong>Squeeze and lift for 3 seconds, then relax for 3 seconds.</strong> Do 10 in a row, three times a day.</li>
+            <li><strong>Keep breathing.</strong> Your belly, thighs and buttocks should stay relaxed.</li>
+          </ul>
+          <p>Not sure you’re using the right muscles? That’s a good question to ask a professional.</p>
+        </li>
+
+        <li>
+          <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">2</span>Squeeze before you sneeze</h2>
+          <p>Timing matters as much as strength. Tighten your pelvic floor just before and during a cough, sneeze, laugh or lift. In a small study of older women with mild leaks, learning this timing reduced how much they leaked during a cough within a week.<sup><a href="#sources">2</a></sup></p>
+        </li>
+
+        <li>
+          <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">3</span>Retrain your bladder</h2>
+          <p>For sudden, strong urges, a simple routine can help your bladder hold more and rush you less.</p>
+          <ul class="ar-how">
+            <li><strong>Keep a diary for a few days:</strong> when you go, how much you drink, and when you leak.</li>
+            <li><strong>Go on a schedule,</strong> then slowly stretch the time between trips.</li>
+            <li><strong>When an urge hits,</strong> stop, stand still or sit, squeeze your pelvic floor a few times and breathe until it passes. Then walk calmly.</li>
+          </ul>
+        </li>
+
+        <li>
+          <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">4</span>Watch what you drink, but keep drinking</h2>
+          <p>Caffeine, alcohol and fizzy drinks can irritate the bladder for some people. Try cutting back on one at a time and see what changes.</p>
+          <p>Don’t cut back on water to avoid leaks. Too little fluid makes urine more concentrated, which can irritate the bladder too. Spread your drinks through the day instead.</p>
+        </li>
+
+        <li>
+          <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">5</span>Take pressure off your pelvic floor</h2>
+          <p>Anything that pushes down on your bladder adds to the strain.</p>
+          <ul class="ar-how">
+            <li><strong>Avoid constipation and straining.</strong> Fiber, fluids and daily movement help.</li>
+            <li><strong>Extra weight counts.</strong> In a large trial, women with overweight who lost about 8% of their weight over six months had 47% fewer leaks a week, compared with 28% fewer in the group that got education only.<sup><a href="#sources">3</a></sup></li>
+            <li><strong>A long-lasting cough adds strain too.</strong> If you smoke, that’s one more reason to stop.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <aside class="ar-warn" aria-label="When to see a doctor">
+        <h2 class="ar-warn-h">See your doctor promptly if…</h2>
+        <p>leaks start suddenly, or come with pain or burning, blood in your urine, a fever, or trouble emptying your bladder. These can be signs of a problem that needs medical care.</p>
+      </aside>
+    </div>
+  </article>
+
+  <!-- The next step -->
+  <section class="section bg-sky" id="next-step">
+    <div class="wrap ar-next">
+      <div>
+        <p class="eyebrow">If these aren’t enough</p>
+        <h2 class="h2">The Gazelle chair works the muscles for you</h2>
+        <p class="body-2">These steps take daily effort, and the pelvic floor is hard to exercise on your own. With the Gazelle chair, you sit fully clothed for about 22 minutes while magnetic pulses make those muscles contract thousands of times. Nothing internal, no surgery, no recovery time, and it can be used alongside Kegels.</p>
+        <p class="body-2">We’re the only Gazelle provider in Orange County. Your first visit is a one-on-one consultation and exam with {site.doctor}, who will tell you honestly whether the chair is right for you.</p>
+        <p class="ar-more"><a href="/lp/pelvic-floor/">See how the Gazelle chair works →</a></p>
+      </div>
+      <div class="ar-card">
+        <p class="ar-price">$99</p>
+        <p class="ar-card-t">New Patient Consultation &amp; Exam</p>
+        <p class="ar-card-s">Chair sessions are separate and self-pay. We go over the full cost before you begin.</p>
+        <a class="btn btn--primary ar-btn" href={site.phoneHref}>Call {site.phone}</a>
+        <a class="btn btn--outline ar-btn" href={site.bookingUrl}>Book online</a>
+        <div class="ar-mobile"><TextUs href={site.smsGazelleHref} label="Text “Gazelle”" /></div>
+        <p class="ar-card-s ar-mobile">No explaining needed. Our front office team answers your texts.</p>
+        <div class="ar-rating"><RatingBadge /></div>
+      </div>
+    </div>
+  </section>
+
+  <Reviews reviews={pf.reviews} title={pf.reviewsTitle} />
+
+  <!-- Request a call back (Adit web form) -->
+  <section class="section bg-sky" id="call-back">
+    <div class="wrap two-col ar-form-row">
+      <div>
+        <p class="eyebrow">Questions first?</p>
+        <h2 class="h2">Have us call you</h2>
+        <p class="body-2">Leave your name and number and we’ll call you about the Gazelle chair and your $99 New Patient Consultation &amp; Exam.</p>
+        <p class="ar-small">Please don’t include health details in the form. Not for medical emergencies: call 911.</p>
+      </div>
+      <div class="ar-form-card">
+        <AditForm />
+      </div>
+    </div>
+  </section>
+
+  <!-- Sources -->
+  <section class="section bg-white" id="sources">
+    <div class="wrap ar-narrow">
+      <h2 class="ar-src-h">Sources</h2>
+      <ol class="ar-src">
+        {sources.map((s) => <li><a href={s.href} rel="noopener">{s.label}</a></li>)}
+      </ol>
+      <p class="ar-legal">This article is general information, not medical advice. Talk with a health professional about your own situation. Individual results vary. Gazelle™ is a trademark of Bedrock Bioscience. Photo: models, not patients.</p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .ar-narrow { max-width: 760px; }
+  .ar-head { background: #e2f1f8; padding-block: clamp(32px, 5vw, 64px); }
+  .ar-kicker { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; color: #133055; }
+  .ar-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #009344; box-shadow: 0 0 0 4px rgba(0, 147, 68, 0.15); }
+  .ar-h1 { margin-top: 14px; font-weight: 700; font-size: clamp(34px, 4.6vw, 54px); line-height: 1.06; letter-spacing: -0.025em; color: #133055; }
+  .ar-dek { margin-top: 16px; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #1b2a3a; }
+  .ar-by { margin-top: 16px; font-size: 15px; color: #44515f; }
+
+  .ar-body { padding-block: clamp(28px, 4vw, 48px) clamp(40px, 5vw, 72px); }
+  .ar-photo { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: center 38%; border-radius: 22px; }
+  .ar-lead { margin-top: 28px; font-size: 19px; line-height: 1.65; color: #1b2a3a; }
+
+  .ar-tips { list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 40px; }
+  .ar-tips p { margin-top: 12px; font-size: 17.5px; line-height: 1.65; color: #2a3846; }
+  .ar-h2 { display: flex; align-items: center; gap: 14px; font-size: clamp(23px, 2.4vw, 28px); line-height: 1.2; font-weight: 700; color: #133055; letter-spacing: -0.01em; }
+  .ar-num { flex: none; width: 40px; height: 40px; border-radius: 50%; background: #007498; color: #fff; font-size: 19px; font-weight: 800; display: grid; place-items: center; }
+  .ar-how { margin: 14px 0 0; padding: 0 0 0 4px; list-style: none; display: grid; gap: 10px; }
+  .ar-how li { position: relative; padding-left: 26px; font-size: 17.5px; line-height: 1.6; color: #2a3846; }
+  .ar-how li::before { content: ''; position: absolute; left: 4px; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: #009344; }
+  .ar-how strong { color: #133055; }
+  .ar-tips sup a { text-decoration: none; font-weight: 700; padding: 0 2px; }
+
+  .ar-warn { margin-top: 44px; background: #fff7e8; border: 1px solid #f1dfb8; border-radius: 18px; padding: 22px 24px; }
+  .ar-warn-h { font-size: 19px; font-weight: 700; color: #5c3d00; }
+  .ar-warn p { margin-top: 6px; color: #4a3b1c; line-height: 1.6; }
+
+  .ar-next { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+  .ar-more { margin-top: 18px; }
+  .ar-more a { font-weight: 700; text-decoration: none; }
+  .ar-more a:hover { text-decoration: underline; }
+  .ar-card { background: #fff; border-radius: 20px; padding: 26px 26px 22px; box-shadow: 0 18px 44px rgba(10, 30, 60, 0.12); display: flex; flex-direction: column; gap: 10px; }
+  .ar-price { font-weight: 800; font-size: 48px; line-height: 1; letter-spacing: -0.03em; color: #007498; }
+  .ar-card-t { font-weight: 700; font-size: 18px; color: #133055; }
+  .ar-card-s { font-size: 15px; line-height: 1.5; color: #44515f; }
+  .ar-btn { width: 100%; }
+  .ar-rating { margin-top: 6px; }
+  .ar-mobile { display: block; }
+  .ar-mobile :global(.text-us) { width: 100%; }
+  @media (min-width: 1100px) { .ar-mobile { display: none; } }
+
+  .ar-form-row { align-items: start; }
+  .ar-form-card { background: #fff; border-radius: 20px; padding: clamp(22px, 3vw, 34px); }
+  .ar-small { margin-top: 18px; font-size: 14.5px; color: #5b6774; }
+
+  .ar-src-h { font-size: 20px; font-weight: 700; color: #133055; }
+  .ar-src { margin: 12px 0 0; padding-left: 22px; display: grid; gap: 8px; font-size: 15px; line-height: 1.5; color: #44515f; }
+  .ar-src a { color: #44515f; }
+  .ar-legal { margin-top: 22px; font-size: 14px; line-height: 1.5; color: #5b6774; }
+
+  @media (max-width: 900px) {
+    .ar-next { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
