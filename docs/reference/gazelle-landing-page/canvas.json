@@ -1,0 +1,364 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "AfterHours.dc.html": {
+      "h": 844,
+      "title": "Phone · after hours, weekends & holidays",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "ConceptClock.dc.html": {
+      "h": 1640,
+      "page": "v4",
+      "title": "B · Your 22 minutes",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "ConceptPulse.dc.html": {
+      "h": 1640,
+      "page": "v4",
+      "title": "A · Pulse",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "ConceptTalk.dc.html": {
+      "h": 1640,
+      "page": "v4",
+      "title": "C · The easy conversation",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    },
+    "Desktop.dc.html": {
+      "expand": "fill",
+      "h": 3760,
+      "title": "Desktop",
+      "w": 1280,
+      "x": 1410,
+      "y": 0
+    },
+    "Headlines.dc.html": {
+      "h": 900,
+      "title": "Headline by ad group",
+      "w": 600,
+      "x": 2770,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "h": 844,
+      "title": "Phone · during office hours (first screen)",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "PhoneFull.dc.html": {
+      "h": 4760,
+      "title": "Phone · full page (scroll)",
+      "w": 470,
+      "x": 940,
+      "y": 0
+    },
+    "V2Desktop.dc.html": {
+      "expand": "fill",
+      "h": 5400,
+      "page": "v2",
+      "title": "v2 · Desktop",
+      "w": 1280,
+      "x": 470,
+      "y": 0
+    },
+    "V2Phone.dc.html": {
+      "h": 7700,
+      "page": "v2",
+      "title": "v2 · Phone · full page",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "V3Desktop.dc.html": {
+      "expand": "fill",
+      "h": 5900,
+      "page": "v3",
+      "title": "v3 · Desktop",
+      "w": 1280,
+      "x": 470,
+      "y": 0
+    },
+    "V3Phone.dc.html": {
+      "h": 8000,
+      "page": "v3",
+      "title": "v3 · Phone · full page",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "V5Desktop.dc.html": {
+      "expand": "fill",
+      "h": 6400,
+      "page": "v5",
+      "title": "v5 · Desktop",
+      "w": 1280,
+      "x": 470,
+      "y": 0
+    },
+    "V5Phone.dc.html": {
+      "h": 8000,
+      "page": "v5",
+      "title": "v5 · Phone · full page",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "V6Desktop.dc.html": {
+      "expand": "fill",
+      "h": 6300,
+      "page": "v6",
+      "title": "v6 · Desktop",
+      "w": 1280,
+      "x": 470,
+      "y": 0
+    },
+    "V6Phone.dc.html": {
+      "h": 8000,
+      "page": "v6",
+      "title": "v6 · Phone · full page",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-07T01:40:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/GERP3yhQhSVusGSbVFwbHZ",
+      "copiedAt": "2026-11-07T02:17:00Z",
+      "namespace": "ocih",
+      "title": "OC Integrative Health",
+      "version": "1794017449-6a7f"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "title",
+    "confirm",
+    "v2title",
+    "v2changes",
+    "v2confirm",
+    "v3title",
+    "v3changes",
+    "v4title",
+    "v4a",
+    "v4b",
+    "v4c",
+    "v5title",
+    "v5how",
+    "v5confirm",
+    "v6title",
+    "v6changes",
+    "v6build"
+  ],
+  "notes": {
+    "confirm": {
+      "fill": "orange",
+      "size": 24,
+      "text": "Before launch, confirm with Dr. Olsen and the front desk:\n• Holiday closures (on these days the page shows the after-hours version): Thanksgiving Thu Nov 26, Christmas Eve Thu Dec 24, Christmas Fri Dec 25, New Year's Day Fri Jan 1. Add or remove any.\n• What the $99 pelvic floor visit includes.\n• Sessions in a private room; intensity adjusted to comfort.\n• Who shouldn't use it (implanted devices, pregnancy) per the Gazelle manual.\n• Photos: your own chair in your room; Dr. Olsen portrait; real logo file on the live page.\nNo FDA wording anywhere, per your call.",
+      "w": 860,
+      "x": 0,
+      "y": 964
+    },
+    "title": {
+      "kind": "title1",
+      "maxW": 3370,
+      "text": "Gazelle landing page · askdrolsen.com/gazelle",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "v2changes": {
+      "fill": "teal",
+      "page": "v2",
+      "size": 24,
+      "text": "What changed from Version 1 (all from Bedrock's provider pack):\n• Longer \"sound familiar?\" list: pads, skipped exercise, restroom-scouting, \"key in the door\" urges, nighttime trips.\n• New \"How it works\" section: magnetic pulses through clothing, ~4 in. deep, thousands of contractions a session.\n• Session details: about 22 min (two 10-min rounds + 2-min rest), tingling + tapping sound, nothing internal.\n• New \"Typical plan\": 3 a week for 8 weeks (24 sessions), maintenance every 3–6 months.\n• New \"How it compares\": pads, Kegels, medication, surgery, Gazelle.\n• FAQ grows to 10, with the pack's full safety list (pregnancy, implanted devices, copper IUD, non-titanium metal implants, Afib, active pelvic cancer).\n• Photo slots name the exact pack image to use.\n\nLeft out on purpose: result promises (\"stop worrying about leaks\", \"many feel stronger by halfway\"), the photo with \"Remarkably Effective\" printed on it, FDA wording, women-only wording.",
+      "w": 720,
+      "x": 1830,
+      "y": 0
+    },
+    "v2confirm": {
+      "fill": "orange",
+      "page": "v2",
+      "size": 24,
+      "text": "Confirm with Dr. Olsen for v2:\n• Is his plan the standard 3 sessions a week for 8 weeks, plus maintenance?\n• The full safety list matches the Gazelle manual he received.\n• OK to use Bedrock's model photos (they're licensed to providers), or wait for photos of your own chair.",
+      "w": 720,
+      "x": 1830,
+      "y": 1060
+    },
+    "v2title": {
+      "kind": "title1",
+      "maxW": 1750,
+      "page": "v2",
+      "text": "Version 2 · with the Gazelle provider pack",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "v3changes": {
+      "fill": "teal",
+      "page": "v3",
+      "size": 24,
+      "text": "Same words as Version 2. New look from the OC Integrative Health design system, built from the logo only (not the old website):\n• Outfit headlines, Figtree body text.\n• Logo teal for buttons, deep teal-blue for headings and the offer band, pale seafoam grounds, the logo's green as small accents.\n• Pill-shaped buttons and soft round cards, echoing the circular emblem.\n• Green check circles, seafoam step numbers, a soft seafoam circle behind the hero photo.\n• The real logo: transparent version in the header, white-lettering version in the dark footer.\n\nThe Version 1 and 2 pages are unchanged.",
+      "w": 720,
+      "x": 1830,
+      "y": 0
+    },
+    "v3title": {
+      "kind": "title1",
+      "maxW": 1750,
+      "page": "v3",
+      "text": "Version 3 · Version 2 content in the refreshed OCIH look",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "v4a": {
+      "fill": "teal",
+      "page": "v4",
+      "text": "A · Pulse\nThe chair's magnetic field becomes the brand image: rings radiating from a round photo, echoing the circular emblem. Dark, calm, a little high-tech. Signature section: a diagram of the field reaching up to 4 inches through clothing.\nBest at: looking unlike every other clinic.",
+      "w": 390,
+      "x": 0,
+      "y": 1760
+    },
+    "v4b": {
+      "fill": "teal",
+      "page": "v4",
+      "text": "B · Your 22 minutes\nEditorial and light. The hero is a clock: 2:00 sit down fully clothed, 2:22 done, 2:30 back to your day. Signature section: the 8-week plan as 24 dots you can count.\nBest at: answering \"how much of my life does this take?\" at a glance.",
+      "w": 390,
+      "x": 470,
+      "y": 1760
+    },
+    "v4c": {
+      "fill": "teal",
+      "page": "v4",
+      "text": "C · The easy conversation\nWarm and personal. Leads with the real barrier: it's awkward to bring up. Texting is offered as a first step, and the page shows what happens when you reach out. Signature section: a short note in Dr. Olsen's own words (he writes it).\nBest at: getting hesitant people to make first contact.",
+      "w": 390,
+      "x": 940,
+      "y": 1760
+    },
+    "v4title": {
+      "kind": "title1",
+      "maxW": 1330,
+      "page": "v4",
+      "text": "Version 4 · Three directions (pick one to build out)",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "v5confirm": {
+      "fill": "orange",
+      "page": "v5",
+      "size": 24,
+      "text": "Needed before launch:\n• Dr. Olsen writes his 2–3 sentence note (placeholder on the page).\n• Someone watches texts to (949) 859-5192 during office hours, and after-hours texts get a reply next business day.\n• Confirm the 3-a-week, 8-week plan and the safety list.\n• Photos: the chair (or Bedrock's \"lady standing\") and Dr. Olsen's portrait.",
+      "w": 720,
+      "x": 1830,
+      "y": 1100
+    },
+    "v5how": {
+      "fill": "teal",
+      "page": "v5",
+      "size": 24,
+      "text": "Direction C, built out. Every heading leads with what it means for the person; the feature sits underneath as the proof.\n• Hero: \"It's common. It's awkward to bring up. We make it easy.\" Then the benefit, then the chair.\n• \"What you get\": stay dressed · fits a lunch break · no pills or surgery · nothing to remember.\n• \"Know exactly what you're signing up for\": the 24-dot plan from direction B.\n• \"An honest answer for $99\" instead of \"New Patient Consultation & Exam\".\n• Text first, then book, then call, with the call button showing open/closed.\n\nBenefits, not promises: nothing says leaks will stop or life will change. That keeps the ads approvable and matches the house rule.",
+      "w": 720,
+      "x": 1830,
+      "y": 0
+    },
+    "v5title": {
+      "kind": "title1",
+      "maxW": 1750,
+      "page": "v5",
+      "text": "Version 5 · The easy conversation, benefit-led",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "v6build": {
+      "fill": "orange",
+      "page": "v6",
+      "size": 24,
+      "text": "For the build: the H1 under the big line (\"Bladder leakage treatment in Lake Forest…\") swaps to match each ad group via ?v= in the ad's link, as in Version 1. Keep the search words in it even though \"Bladder leakage\" also opens the big line. Details in the project's Build & QA Checklist.",
+      "w": 720,
+      "x": 1830,
+      "y": 1100
+    },
+    "v6changes": {
+      "fill": "teal",
+      "page": "v6",
+      "size": 24,
+      "text": "Same as Version 5 except the first screen:\n• Keeps the two headlines: \"It's common. It's awkward to bring up. We make it easy.\" and \"Bladder leakage treatment in Lake Forest that strengthens the muscles behind bladder control…\"\n• Then the $99 New Patient Consultation & Exam card, a big Call button and Book online.\n• \"Rather not call? Send us a text\" as a quiet line under the buttons.\n• Open now status and trust chips (5.0 · 129 reviews / 30+ years / self-pay).\n• Dr. Olsen's photo row moved out of the top; he appears in his note further down.\n\nFurther down the page, texting still comes first, for readers who scrolled past the Call button.",
+      "w": 720,
+      "x": 1830,
+      "y": 0
+    },
+    "v6title": {
+      "kind": "title1",
+      "maxW": 1750,
+      "page": "v6",
+      "text": "Version 6 · Version 5 with a call-first first screen",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    }
+  },
+  "order": [
+    "V2Phone.dc.html",
+    "V2Desktop.dc.html",
+    "V3Phone.dc.html",
+    "V3Desktop.dc.html",
+    "ConceptPulse.dc.html",
+    "ConceptClock.dc.html",
+    "ConceptTalk.dc.html",
+    "V5Phone.dc.html",
+    "V5Desktop.dc.html",
+    "V6Phone.dc.html",
+    "V6Desktop.dc.html",
+    "Main.dc.html",
+    "AfterHours.dc.html",
+    "PhoneFull.dc.html",
+    "Desktop.dc.html",
+    "Headlines.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "v1",
+      "name": "Version 1"
+    },
+    {
+      "id": "v2",
+      "name": "Version 2 · Gazelle pack"
+    },
+    {
+      "id": "v3",
+      "name": "Version 3 · Refreshed look"
+    },
+    {
+      "id": "v4",
+      "name": "Version 4 · Three directions"
+    },
+    {
+      "id": "v5",
+      "name": "Version 5 · The easy conversation"
+    },
+    {
+      "id": "v6",
+      "name": "Version 6 · Call-first hero"
+    }
+  ],
+  "title": "Gazelle Landing Page"
+}
