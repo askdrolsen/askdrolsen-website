@@ -11,6 +11,7 @@ export const site = {
   // conversation, and nothing passes through the website.
   smsHref: `sms:+19498595192?&body=${encodeURIComponent('Hi, I’d like to schedule an appointment.')}`,
   smsOfferHref: `sms:+19498595192?&body=${encodeURIComponent('Hi, I’d like to schedule my $99 New Patient exam.')}`,
+  smsGazelleHref: `sms:+19498595192?&body=${encodeURIComponent('Hi, I’d like to ask about the Gazelle chair.')}`, // pelvic floor landing page
   bookingUrl: 'https://booking.adit.com/cc622bee-0c84-4144-b08d-8ff955b2ab2d',
   address: {
     street: '22691 Lambert St #503',

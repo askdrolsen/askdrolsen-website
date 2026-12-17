@@ -1,0 +1,326 @@
+---
+// Pelvic floor / bladder leakage ad landing page (Dec 17 2026; noindex, not in the sitemap, not linked from the site).
+// For campaign 2 in docs/keyword-research/ (Smart campaign keyword themes: pelvic floor therapy, bladder leakage,
+// incontinence treatment). Built new in the clinical modern style, with copy and structure from the owner's Gazelle
+// canvas v6 (docs/reference/gazelle-landing-page/) and the vetted Pelvic Floor Therapy page, checked against
+// docs/landing-pages/research.md and emotion-research.md.
+// Left out on purpose: outcome promises; "getting up at night" (nocturia, not leakage; check the clearance first);
+// a fixed plan length (owner: plans vary); "private room" (unconfirmed); Dr. Olsen's first-person note (draft is in
+// DECISIONS.md for him to approve); a sample staff reply to the text (staff wording not confirmed).
+import '../../../styles/concepts/clinical-modern.css';
+import Base from '../../../layouts/Base.astro';
+import RatingBadge from '../../../components/RatingBadge.astro';
+import Reviews from '../../../components/Reviews.astro';
+import Faq from '../../../components/Faq.astro';
+import AditForm from '../../../components/AditForm.astro';
+import TextUs from '../../../components/TextUs.astro';
+import { site } from '../../../data/site';
+import { pelvicFloorTherapy as pf } from '../../../data/services/pelvic-floor-therapy';
+
+const familiar = [
+  'You cross your legs before you laugh, cough or sneeze',
+  'You wear a pad every day, just in case',
+  'You look for the restroom as soon as you walk in somewhere',
+  'You sit out the run, the pickleball game or the trampoline with the grandkids',
+  'You were told it’s normal after having kids or with age',
+];
+
+const gets = [
+  { t: 'Stay fully clothed', b: 'Nothing to change into, and nothing internal.' },
+  { t: 'About 22 minutes', b: 'Two 10-minute rounds with a short rest. Back to your day right after.' },
+  { t: 'No pills or surgery', b: 'A non-invasive option.' },
+  { t: 'Nothing to practice', b: 'You sit. The chair does the work.' },
+];
+
+const options = [
+  { t: 'Pads and liners', b: 'Manage leaks, but don’t treat the cause.' },
+  { t: 'Kegels at home', b: 'Free, but hard to do correctly, and they take daily effort.' },
+  { t: 'Medication', b: 'Can calm urgency, but doesn’t build muscle.' },
+  { t: 'Surgery', b: 'Means anesthesia and recovery time.' },
+  { t: 'Pelvic floor physical therapy', b: 'Hands-on guidance; it can be used alongside the chair.' },
+];
+
+// Shy questions first. Answers from the vetted Pelvic Floor Therapy page.
+const pick = (q: string) => pf.faqs.items.find((i) => i.q === q)!;
+const faqs = [
+  pick('Do I have to undress?'),
+  pick('What does it feel like? Is it painful?'),
+  pick('Is it for men too?'),
+  pick('How long is a session, and how many will I need?'),
+  pick('Who should not use it?'),
+  pick('Is it FDA-cleared?'),
+  {
+    q: 'What does it cost? Do you take insurance?',
+    a: 'Your first visit is the $99 New Patient Consultation & Exam. Chair sessions are separate and self-pay, and we go over the full cost with you before you begin. We accept most FSA and HSA cards and offer financing.',
+  },
+  pick('Is it right for me?'),
+];
+---
+<Base title="Bladder Leakage Treatment in Lake Forest, CA | Gazelle Chair | OC Integrative Health" description="Non-surgical bladder leakage treatment in Lake Forest, CA with the Gazelle chair: sit fully clothed for about 22 minutes. Start with a $99 New Patient Consultation & Exam with Dr. Greg Olsen, D.C." theme="clinical" landing noindex>
+
+  <!-- Hero -->
+  <section class="pf-hero">
+    <div class="wrap wrap--wide pf-hero-grid">
+      <div class="pf-hero-text">
+        <p class="pf-kicker"><span class="pf-dot" aria-hidden="true"></span>Gazelle pelvic floor chair · {site.address.city}, CA</p>
+        <p class="pf-big">Bladder leakage. It’s common. It’s awkward to bring up. <span>We make it easy.</span></p>
+        <h1 class="pf-h1">Bladder leakage treatment in Lake Forest, with the Gazelle chair</h1>
+        <p class="pf-lede">You sit fully clothed for about 22 minutes while the chair works the muscles behind bladder control. Nothing internal, no surgery, no recovery time.</p>
+
+        <div class="pf-offer">
+          <p class="pf-price">$99</p>
+          <p class="pf-offer-text"><strong>New Patient Consultation &amp; Exam</strong>One-on-one with Dr. Olsen, and an honest answer on whether the chair is right for you.</p>
+        </div>
+
+        <div class="pf-btns">
+          <a class="btn btn--primary" href={site.phoneHref}>Call {site.phone}</a>
+          <a class="btn btn--outline pf-white" href={site.bookingUrl}>Book online</a>
+        </div>
+        <p class="pf-soft pf-mobile">Rather not call? <a href={site.smsGazelleHref}>Send us a text</a>. Just say “Gazelle.”</p>
+        <p class="pf-soft pf-desktop">Rather not call? <a href="#call-back">Request a call back</a>, or text “Gazelle” to {site.phone}.</p>
+
+        <div class="pf-proof">
+          <RatingBadge />
+          <p class="pf-trust">{site.doctor} · in Lake Forest since {site.since}</p>
+          <p class="pf-trust">The only Gazelle provider in Orange County</p>
+        </div>
+      </div>
+
+      <figure class="pf-hero-fig">
+        <img src="/images/pelvic-floor-gazelle-chair.webp" alt="The Gazelle pelvic floor chair and its control unit" width="1080" height="1350" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- Sound familiar? -->
+  <section class="section bg-white">
+    <div class="wrap pf-two">
+      <div>
+        <p class="eyebrow">Sound familiar?</p>
+        <h2 class="h2">You don’t have to keep working around it</h2>
+        <p class="body-2">Bladder leaks happen to women and men: after a baby, with age, after surgery, or for no clear reason at all. Many people wait years before bringing them up. Whenever you’re ready is fine.</p>
+        <p class="pf-quiet">Common doesn’t mean you have to keep quiet about it.</p>
+      </div>
+      <ul class="pf-checks">
+        {familiar.map((f) => <li>{f}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <!-- What it's like -->
+  <section class="section bg-sky">
+    <div class="wrap">
+      <p class="eyebrow">What it’s like</p>
+      <h2 class="h2">Treatment that fits into a normal day</h2>
+      <ul class="pf-cards">
+        {gets.map((g) => <li><h3 class="pf-card-t">{g.t}</h3><p>{g.b}</p></li>)}
+      </ul>
+      <p class="pf-note">For women and men. Sessions are about 22 minutes, two 10-minute rounds with a 2-minute rest.</p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section bg-white">
+    <div class="wrap pf-two pf-how">
+      <div>
+        <p class="eyebrow">How it works</p>
+        <h2 class="h2">It works the muscles you can’t easily exercise on your own</h2>
+        <p class="body-2">Your pelvic floor is a hammock of muscles that supports your bladder. Pregnancy, childbirth, aging, hormonal changes, heavy lifting or past surgery can weaken it.</p>
+        <p class="body-2">The chair sends magnetic pulses through your clothing to the nerves that control those muscles, so they contract thousands of times in one session, far more than you could do on your own. Control also depends on timing: the muscles have to fire in a split second when you cough, laugh or lift. The chair is designed to work on both.</p>
+        <p class="body-2">Dr. Olsen’s extensive postgraduate training in functional neurology means your care looks at the nervous system side too, not only the muscle.</p>
+      </div>
+      <img class="pf-field" src="/images/pelvic-floor-gazelle-chair-field.webp" alt="Illustration of the Gazelle chair, with a glowing field rising from the seat to show where the stimulation works" width="1366" height="768" loading="lazy" />
+    </div>
+  </section>
+
+  <!-- Getting started: texting first -->
+  <section class="section bg-sky">
+    <div class="wrap pf-two pf-start">
+      <div>
+        <p class="eyebrow">Getting started</p>
+        <h2 class="h2">No explaining needed. Just say “Gazelle.”</h2>
+        <p class="body-2">Text us, call or book online, whichever feels easiest. You don’t need to describe your symptoms to get started.</p>
+        <div class="pf-bubble-wrap">
+          <p class="pf-bubble-label">Start with this message</p>
+          <p class="pf-bubble">Hi, I’d like to ask about the Gazelle chair.</p>
+          <div class="pf-mobile"><TextUs href={site.smsGazelleHref} label="Send this text" /></div>
+          <p class="pf-soft pf-desktop">Text it from your phone to <a href={site.phoneHref}>{site.phone}</a>.</p>
+        </div>
+      </div>
+      <ol class="pf-steps">
+        <li><span class="pf-num" aria-hidden="true">1</span><div><h3 class="pf-card-t">You text, call or book</h3><p>No health details needed by text or form.</p></div></li>
+        <li><span class="pf-num" aria-hidden="true">2</span><div><h3 class="pf-card-t">We find a time</h3><p>For your $99 New Patient Consultation &amp; Exam.</p></div></li>
+        <li><span class="pf-num" aria-hidden="true">3</span><div><h3 class="pf-card-t">You talk one-on-one with Dr. Olsen</h3><p>He’ll go over your health history, examine you, and tell you honestly whether the chair is a good fit.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Your doctor -->
+  <section class="section bg-white">
+    <div class="wrap pf-doctor">
+      <img class="pf-doc-img" src="/images/dr-greg-olsen-portrait-office.webp" width="960" height="1108" loading="lazy" alt="Dr. Greg Olsen, D.C. in his office in Lake Forest, CA" />
+      <div>
+        <p class="eyebrow">Your doctor</p>
+        <h2 class="h2">{site.doctor}</h2>
+        <p class="body-2">You won’t be rushed, and you don’t need the right words. Dr. Olsen listens to the whole story, looks at the nervous system side as well as the muscles, and tells you honestly if the chair isn’t right for you.</p>
+        <p class="body-2">He graduated cum laude from the Los Angeles College of Chiropractic in 1994 and has practiced in Lake Forest ever since. We’re the only Gazelle provider in Orange County.</p>
+      </div>
+    </div>
+  </section>
+
+  <Reviews reviews={pf.reviews} title={pf.reviewsTitle} bg="bg-sky" />
+
+  <!-- Plan and cost -->
+  <section class="section bg-white">
+    <div class="wrap">
+      <p class="eyebrow">Your plan and cost</p>
+      <h2 class="h2">Know what you’re signing up for</h2>
+      <ul class="pf-cards pf-cards--3">
+        <li><p class="pf-stat">$99</p><h3 class="pf-card-t">Your first visit</h3><p>A New Patient Consultation &amp; Exam with Dr. Olsen.</p></li>
+        <li><p class="pf-stat">22 min</p><h3 class="pf-card-t">A series of sessions</h3><p>How many depends on your symptoms and how you respond. Dr. Olsen recommends a plan after your exam.</p></li>
+        <li><p class="pf-stat">Up front</p><h3 class="pf-card-t">No surprises on cost</h3><p>Sessions are self-pay, and we go over the full cost before you begin. Most FSA and HSA cards accepted; financing available.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Options -->
+  <section class="section bg-alt">
+    <div class="wrap">
+      <p class="eyebrow">Your options</p>
+      <h2 class="h2">Another option between pads and surgery</h2>
+      <div class="pf-options">
+        <div class="pf-opt-main">
+          <h3 class="pf-card-t">The Gazelle chair</h3>
+          <p>Fully clothed, nothing internal, no recovery time. A series of sessions, and it can be used alongside Kegels or physical therapy.</p>
+        </div>
+        <ul class="pf-opt-list">
+          {options.map((o) => <li><strong>{o.t}</strong> {o.b}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Request a call back (Adit web form) -->
+  <section class="section bg-sky" id="call-back">
+    <div class="wrap two-col pf-form-row">
+      <div>
+        <p class="eyebrow">Or have us call you</p>
+        <h2 class="h2">Take the first step, your way</h2>
+        <p class="body-2">Leave your name and number and we’ll call you to set up your $99 New Patient Consultation &amp; Exam. Or book online, or call <a class="pf-strong" href={site.phoneHref}>{site.phone}</a>.</p>
+        <div class="pf-mobile pf-text"><TextUs href={site.smsGazelleHref} label="Text “Gazelle”" /></div>
+        <p class="pf-small">Please don’t include health details in the form. We’ll talk about them in private. Not for medical emergencies: call 911.</p>
+      </div>
+      <div class="pf-form-card">
+        <AditForm />
+      </div>
+    </div>
+  </section>
+
+  <Faq eyebrow="Questions" title="The questions people are shy to ask" items={faqs} />
+
+  <!-- Last nudge -->
+  <section class="section pf-final">
+    <div class="wrap pf-final-row">
+      <h2 class="h2">Whenever you’re ready, we’ll keep it simple.</h2>
+      <div class="pf-btns">
+        <a class="btn pf-btn-white" href={site.phoneHref}>Call {site.phone}</a>
+        <a class="btn pf-btn-ghost" href={site.bookingUrl}>Book online</a>
+      </div>
+    </div>
+    <p class="wrap pf-legal">Gazelle™ is a trademark of Bedrock Bioscience. Chair images © Bedrock Bioscience. Individual results vary. Your consultation determines whether treatment is appropriate for you.</p>
+  </section>
+</Base>
+
+<style>
+  .pf-hero { background: #e2f1f8; padding-block: clamp(32px, 5vw, 80px); }
+  .pf-hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .pf-hero-text { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+  .pf-kicker { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; color: #133055; }
+  .pf-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #009344; box-shadow: 0 0 0 4px rgba(0, 147, 68, 0.15); }
+  .pf-big { font-weight: 700; font-size: clamp(31px, 4vw, 54px); line-height: 1.06; letter-spacing: -0.025em; color: #133055; }
+  .pf-big span { display: block; color: #007498; }
+  .pf-h1 { font-size: clamp(19px, 1.7vw, 23px); line-height: 1.3; font-weight: 700; color: #133055; letter-spacing: -0.01em; }
+  .pf-lede { font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: #1b2a3a; max-width: 34em; }
+  .pf-offer { display: flex; align-items: center; gap: 18px; background: #fff; border-radius: 16px; padding: 16px 20px; box-shadow: 0 10px 30px rgba(10, 30, 60, 0.08); max-width: 34em; }
+  .pf-price { font-weight: 800; font-size: 44px; line-height: 1; letter-spacing: -0.03em; color: #007498; }
+  .pf-offer-text { color: #44515f; line-height: 1.45; font-size: 15.5px; }
+  .pf-offer-text strong { display: block; color: #133055; font-size: 16.5px; }
+  .pf-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .pf-btns .pf-white { background: #fff; }
+  .pf-btns .pf-white:hover { background: #f3f8fa; }
+  .pf-soft { color: #44515f; font-size: 16px; }
+  .pf-soft a { font-weight: 700; }
+  .pf-proof { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; }
+  .pf-trust { font-weight: 700; font-size: 15px; color: #133055; }
+  .pf-hero-fig { margin: 0; justify-self: end; width: 100%; max-width: 400px; }
+  .pf-hero-fig img { width: 100%; height: auto; border-radius: 24px; box-shadow: 0 18px 44px rgba(10, 30, 60, 0.14); }
+
+  .pf-mobile { display: block; }
+  .pf-desktop { display: none; }
+  @media (min-width: 1100px) { .pf-mobile { display: none; } .pf-desktop { display: block; } }
+
+  .pf-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+  .pf-quiet { margin-top: 18px; font-weight: 700; color: #133055; font-size: 18px; }
+  .pf-checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+  .pf-checks li { position: relative; padding: 16px 0 16px 36px; border-bottom: 1px solid #dfe8ee; color: #1b2a3a; font-size: 17px; line-height: 1.45; }
+  .pf-checks li:first-child { border-top: 1px solid #dfe8ee; }
+  .pf-checks li::before {
+    content: ''; position: absolute; left: 0; top: 18px; width: 20px; height: 20px; background: #009344;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  .pf-cards { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; }
+  .pf-cards--3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+  .pf-cards li { background: #fff; border-radius: 18px; padding: 24px; border: 1px solid #dfe8ee; }
+  .pf-cards p { color: #44515f; line-height: 1.5; margin-top: 6px; }
+  .pf-card-t { font-size: 19px; font-weight: 700; color: #133055; line-height: 1.3; }
+  .pf-cards .pf-stat { font-weight: 800; font-size: 34px; line-height: 1; letter-spacing: -0.02em; color: #007498; margin: 0 0 12px; }
+  .pf-note { margin-top: 20px; color: #44515f; }
+
+  .pf-field { width: 100%; height: auto; border-radius: 20px; }
+
+  .pf-bubble-wrap { margin-top: 22px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+  .pf-bubble-label { font-size: 14px; font-weight: 700; color: #44515f; }
+  .pf-bubble { background: #007498; color: #fff; padding: 14px 18px; border-radius: 20px 20px 6px 20px; font-size: 17px; line-height: 1.4; max-width: 22em; }
+  .pf-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .pf-steps li { display: flex; gap: 16px; align-items: flex-start; background: #fff; border-radius: 18px; padding: 20px 22px; }
+  .pf-steps p { color: #44515f; line-height: 1.5; margin-top: 4px; }
+  .pf-num { flex: none; width: 36px; height: 36px; border-radius: 50%; background: #c7e3ef; color: #133055; font-weight: 800; display: grid; place-items: center; }
+
+  .pf-doctor { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+  .pf-doc-img { width: 100%; max-width: 360px; border-radius: 28px; }
+
+  .pf-options { margin-top: 28px; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 20px; align-items: start; }
+  .pf-opt-main { background: #133055; color: #fff; border-radius: 20px; padding: 28px; }
+  .pf-opt-main .pf-card-t { color: #fff; font-size: 22px; }
+  .pf-opt-main p { color: #d6e4ee; margin-top: 10px; line-height: 1.55; }
+  .pf-opt-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; background: #fff; border-radius: 20px; padding: 6px 24px; }
+  .pf-opt-list li { padding: 14px 0; border-bottom: 1px solid #dfe8ee; color: #44515f; line-height: 1.5; }
+  .pf-opt-list li:last-child { border-bottom: 0; }
+  .pf-opt-list strong { color: #133055; display: block; }
+
+  .pf-form-row { align-items: start; }
+  .pf-form-card { background: #fff; border-radius: 20px; padding: clamp(22px, 3vw, 34px); }
+  .pf-strong { font-weight: 800; text-decoration: none; white-space: nowrap; }
+  .pf-text { margin-top: 20px; }
+  .pf-small { margin-top: 18px; font-size: 14.5px; color: #5b6774; }
+
+  .pf-final { background: #133055; color: #fff; }
+  .pf-final-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; }
+  .pf-final .h2 { color: #fff; margin: 0; }
+  .pf-btn-white { background: #fff; color: #133055; min-height: 52px; }
+  .pf-btn-white:hover { background: #e2f1f8; color: #133055; }
+  .pf-btn-ghost { color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.55); min-height: 52px; }
+  .pf-btn-ghost:hover { color: #fff; border-color: #fff; }
+  .pf-legal { margin-top: 36px; font-size: 13.5px; line-height: 1.5; color: #b9cbd8; }
+
+  @media (max-width: 900px) {
+    .pf-hero-grid, .pf-two, .pf-doctor, .pf-options { grid-template-columns: minmax(0, 1fr); }
+    .pf-hero-fig { justify-self: center; max-width: 300px; }
+    .pf-btns .btn { width: 100%; }
+    .pf-doc-img { max-width: 280px; }
+    .pf-offer { padding: 14px 16px; gap: 14px; }
+    .pf-price { font-size: 38px; }
+  }
+</style>

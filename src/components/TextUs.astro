@@ -3,12 +3,12 @@
 // reliably; same breakpoint as the bottom call bar). Opens the visitor's messaging app with a starter message;
 // the text lands in Adit's inbox as a two-way conversation (see site.ts).
 import { site } from '../data/site';
-interface Props { offer?: boolean } // offer: the $99 starter message (ad landing page)
-const { offer = false } = Astro.props;
+interface Props { offer?: boolean; href?: string; label?: string } // offer: the $99 starter message; href: another starter message (site.sms…Href)
+const { offer = false, href, label = 'Text us' } = Astro.props;
 ---
-<a class="btn btn--outline text-us" href={offer ? site.smsOfferHref : site.smsHref}>
+<a class="btn btn--outline text-us" href={href ?? (offer ? site.smsOfferHref : site.smsHref)}>
   <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-  Text us
+  {label}
 </a>
 
 <style>
