@@ -132,3 +132,17 @@ Removed (AI-made, no longer used): `the-hidden-reality-of-losing-bladder-control
 ## Video testimonial thumbnails (Dec 14 2026)
 
 YouTube thumbnails of the six testimonial videos on the current Video Testimonials page, cropped to 16:9 at 640 × 360: `public/images/testimonials/video-<YouTube id>.webp` (640 × 360 from YouTube's sddefault, Marlene's 1280 × 720). The three Vimeo testimonials: `video-vimeo-<id>.webp` (1280 × 720, from Vimeo's oEmbed thumbnail; Adriana's video is square, cropped to 16:9).
+
+
+## Clinical modern Home: condition card stand-ins (Dec 19 2026)
+
+**Stand-ins only.** Used on `/concepts/home-clinical/` (noindex, unlinked). Replace with licensed stock with model releases or original images before any of them reach the live site (see DECISIONS.md, "Stock photos of people (main site)"). Everyday life only; never shown as patients.
+
+| File | Used on | Source | Licence |
+| --- | --- | --- | --- |
+| `stock/stock-man-reading-sofa.webp` (800 × 600) | Cognitive Decline card | Unsplash, photo by Vitaly Gariev: https://unsplash.com/photos/an-elderly-man-with-glasses-reading-a-book-SKu7Ued7PXU | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-woman-walking-sunlit-path.webp` (800 × 600) | Thyroid Transformation card | Unsplash, photo by Emma Simpson: https://unsplash.com/photos/woman-walking-on-pathway-during-daytime-mNGaaLeWEp0 | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-couple-walking-birch-path.webp` (800 × 600) | Peripheral Neuropathy card | Unsplash, photo by Osman İçli: https://unsplash.com/photos/adults-walking-on-path-through-trees-SkIGHBmBWOQ | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-woman-gardening.webp` (800 × 600) | Chronic Pain card | Unsplash, photo by Hasan Hasanzadeh: https://unsplash.com/photos/a-woman-kneeling-down-in-a-garden-holding-an-apple--4lNMuL4qJ4 | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-boy-soccer-goalkeeper.webp` (800 × 600) | Concussion card | Unsplash, photo by Baylee Gramling: https://unsplash.com/photos/boy-playing-soccer-R5eoT-c-jkY | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-woman-tai-chi-beach.webp` (800 × 600) | Vertigo & Dizziness card | Unsplash, photo by Age Cymru: https://unsplash.com/photos/woman-practices-tai-chi-on-the-beach-eVTv0dsBgt8 | Unsplash License (free commercial use, no credit required) |

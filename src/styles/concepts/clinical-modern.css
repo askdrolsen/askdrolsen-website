@@ -144,3 +144,8 @@ html:root .adit-form input[type="text"], html:root .adit-form input[type="email"
 html:root .adit-form .aawform-btn button { background: #007498; color: #fff; font-weight: 700; font-size: 16px; letter-spacing: 0; text-transform: none; min-height: 52px; }
 html:root .adit-form .aawform-btn button:hover { background: #133055; }
 html:root .form-card { --radius-form: 20px; }
+
+/* Header: Schibsted Grotesk runs wider than the main font, so the nav is a size smaller here; with the logo
+   at its true shape (Dec 19) the main-site sizes pushed the bar past the edge from 1240px up */
+html:root .site-header .nav-top.nav-top { font-size: 16px; padding: 0 5px; }
+@media (max-width: 1239px) { html:root .site-header .nav-top.nav-top { font-size: 15px; padding: 0 4px; } }

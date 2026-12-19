@@ -84,7 +84,9 @@ const groupHasCurrent = (g: (typeof nav)[number]) => g.links.some((l) => isCurre
     min-height: 96px;
     padding-block: 14px;
   }
-  .logo img { height: var(--logo-height); width: auto; }
+  /* flex: none and max-width: none keep the logo at its true shape when the nav is long (it was squeezed sideways, Dec 19) */
+  .logo { flex: none; }
+  .logo img { height: var(--logo-height); width: auto; max-width: none; }
 
   /* Desktop nav */
   .desk-nav { flex: 1; }

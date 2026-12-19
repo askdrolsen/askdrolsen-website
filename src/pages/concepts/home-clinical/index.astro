@@ -1,6 +1,6 @@
 ---
 // Home in the clinical modern style (concept, Dec 19 2026; noindex, unlinked), to compare with the live Home for Dr. Olsen.
-// Same content as Home; theme="clinical" swaps the tokens. Hero: Dr. Olsen in his office under a neutral charcoal shade.
+// theme="clinical" swaps the tokens. Below the hero: its own layout (Dec 19, after Lam Clinic and OC Well Studio; DESIGN.md "Home").
 // (Original Home note:) Benefit first: the reader's frustration (struck through), then the promise, over the
 // waiting-room panorama. Copy: src/data/home.ts. See DESIGN.md "Home".
 import '../../../styles/concepts/clinical-modern.css';
@@ -8,23 +8,49 @@ import '../../../styles/concepts/sleek-neutral.css';
 import Base from '../../../layouts/Base.astro';
 import RatingBadge from '../../../components/RatingBadge.astro';
 import Reviews from '../../../components/Reviews.astro';
-import Steps from '../../../components/Steps.astro';
+import Faq from '../../../components/Faq.astro';
 import OfferBand from '../../../components/OfferBand.astro';
 import ContactSection from '../../../components/ContactSection.astro';
 import { site, nav } from '../../../data/site';
 import { homeReviews, homeSteps, homeReasons, homeOfferQuote } from '../../../data/home';
 
 const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
-// One line under each condition (each page's lede).
-const condLines: Record<string, string> = {
-  '/cognitive-decline/': 'Memory loss and brain fog',
-  '/thyroid-transformation/': 'Low thyroid and Hashimoto’s',
-  '/peripheral-neuropathy/': 'Burning, tingling or numb feet',
-  '/chronic-pain/': 'Pain other care hasn’t fixed',
-  '/concussion-care/': 'Concussions slow to heal',
-  '/vertigo-dizziness/': 'Dizziness other care hasn’t explained',
+// One line under each condition (each page's lede), and an everyday-life photo.
+// STAND-IN PHOTOS: free Unsplash photos (credits in docs/image-inventory.md), to be replaced with
+// licensed or original images before launch. Everyday life only: no distress, no one shown as a patient.
+const condCards: Record<string, { line: string; img: string; alt: string }> = {
+  '/cognitive-decline/': { line: 'Memory loss and brain fog', img: 'stock-man-reading-sofa', alt: 'An older man reading a book on a sofa at home' },
+  '/thyroid-transformation/': { line: 'Low thyroid and Hashimoto’s', img: 'stock-woman-walking-sunlit-path', alt: 'A woman walking down a sunlit country path' },
+  '/peripheral-neuropathy/': { line: 'Burning, tingling or numb feet', img: 'stock-couple-walking-birch-path', alt: 'Two people walking along a path through birch trees' },
+  '/chronic-pain/': { line: 'Pain other care hasn’t fixed', img: 'stock-woman-gardening', alt: 'A woman kneeling in her garden, smiling' },
+  '/concussion-care/': { line: 'Concussions slow to heal', img: 'stock-boy-soccer-goalkeeper', alt: 'A boy diving for the ball in a soccer goal' },
+  '/vertigo-dizziness/': { line: 'Dizziness other care hasn’t explained', img: 'stock-woman-tai-chi-beach', alt: 'An older woman doing tai chi on the beach' },
 };
 
+// Treatments with Dr. Olsen's own photos (one line from each service page's lede).
+const treatments = [
+  { name: 'Shockwave Therapy', href: '/shockwave-therapy/', line: 'Focused pressure waves that stimulate blood flow and tissue repair.', img: '/images/shockwave-knee-dr-olsen.webp', w: 960, h: 1176, alt: 'Dr. Olsen giving shockwave therapy to a patient’s knee' },
+  { name: 'PEMF Therapy', href: '/pemf/', line: 'Gentle, pulsing magnetic fields to support circulation and recovery.', img: '/images/pemf-chair-dr-olsen.webp', w: 960, h: 1280, alt: 'Dr. Olsen beside the PEMF therapy chair' },
+  { name: 'Laser Therapy', href: '/laser-therapy/', line: 'Gentle light energy that helps injured tissue repair itself.', img: '/images/laser-therapy-body-heads.webp', w: 508, h: 490, alt: 'Low-level laser therapy heads' },
+  { name: 'Pelvic Floor Therapy', href: '/pelvic-floor-therapy/', line: 'A non-surgical, non-invasive treatment for bladder leaks.', img: '/images/pelvic-floor-gazelle-chair-front.webp', w: 1080, h: 1350, alt: 'The Gazelle pelvic floor chair' },
+  { name: 'Neurofeedback', href: '/neurofeedback-biofeedback/', line: 'Brain training with painless sensors and feedback.', img: '/images/neurofeedback-sensor-placement.webp', w: 1200, h: 900, alt: 'Neurofeedback sensors being placed' },
+];
+
+// Short FAQ from New Patient Experience (same wording).
+const faqs = [
+  { q: 'What’s included in the $99 New Patient Special?', a: 'Two visits: your comprehensive consultation and exam, and a second visit for your Report of Findings, where Dr. Olsen explains what he found and what he recommends. Additional testing and treatment are separate, and we go over costs with you before you begin.' },
+  { q: 'How long is the first visit?', a: 'About 30 minutes. That’s your comprehensive consultation and exam with Dr. Olsen.' },
+  { q: 'When does treatment start?', a: 'After your Report of Findings. Once Dr. Olsen has gone over what he found and what he recommends, you schedule your treatment visits. If you come in with acute pain, treatment may start at your first visit.' },
+  { q: 'Do you take insurance?', html: 'We’re a self-pay practice. We can provide superbills you can submit to your insurance, we accept most FSA and HSA cards, and we offer financing and credit options. We work with you to make sure care is affordable. See <a href="/insurance/">insurance and payment</a>.', a: 'We’re a self-pay practice. We can provide superbills you can submit to your insurance, we accept most FSA and HSA cards, and we offer financing and credit options. We work with you to make sure care is affordable.' },
+];
+
+const trust = [
+  { big: `Since ${site.since}`, small: 'In practice in Lake Forest' },
+  { big: `${site.googleRating.value} on Google`, small: `${site.googleRating.count} reviews` },
+  { big: 'One doctor, one plan', small: 'Coordinated by Dr. Olsen' },
+  { big: '$99 New Patient Exam', small: 'Consultation, exam and findings' },
+  { big: `${site.address.city}, CA`, small: site.address.street },
+];
 ---
 <Base
   theme="clinical"
@@ -52,23 +78,46 @@ const condLines: Record<string, string> = {
     </div>
   </section>
 
-  <Reviews reviews={homeReviews} bg="bg-sky" />
+  <!-- Trust row (Lam Clinic style) -->
+  <section class="trust" aria-label="About the practice">
+    <ul class="wrap wrap--wide trust-row">
+      {trust.map((t) => <li><strong>{t.big}</strong><span>{t.small}</span></li>)}
+    </ul>
+  </section>
 
-  <!-- Conditions -->
-  <section class="section bg-slate on-dark">
-    <div class="wrap">
-      <p class="eyebrow">What brings people in</p>
-      <h2 class="h2">Conditions Dr. Olsen sees most often</h2>
-      <ul class="cond-links">
-        {conditions.map((c) => <li><a href={c.href}><span><span class="c-name">{c.label}</span>{condLines[c.href] && <span class="c-line">{condLines[c.href]}</span>}</span></a></li>)}
+  <!-- Conditions as photo cards (OC Well Studio style) -->
+  <section class="section bg-white">
+    <div class="wrap wrap--wide">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">What brings people in</p>
+          <h2 class="h2">Conditions Dr. Olsen sees most often</h2>
+        </div>
+        <p class="sec-note">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
+      </div>
+      <ul class="cards cards--cond">
+        {conditions.map((c) => {
+          const k = condCards[c.href];
+          return (
+            <li class="card">
+              <a href={c.href}>
+                {k && <img src={`/images/stock/${k.img}.webp`} width="800" height="600" loading="lazy" alt={k.alt} />}
+                <span class="card-body">
+                  <span class="card-name">{c.label}</span>
+                  {k && <span class="card-line">{k.line}</span>}
+                  <span class="card-more" aria-hidden="true">Learn more</span>
+                </span>
+              </a>
+            </li>
+          );
+        })}
       </ul>
-      <p class="cond-foot">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
     </div>
   </section>
 
   <!-- Circle of Health: the method, briefly -->
-  <section class="section bg-white">
-    <div class="wrap circle">
+  <section class="section bg-alt">
+    <div class="wrap wrap--wide circle">
       <figure class="circle-fig">
         <img src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy"
              alt="The Circle of Health: the connected areas Dr. Olsen looks at, around the patient" />
@@ -76,41 +125,84 @@ const condLines: Record<string, string> = {
       <div class="circle-text">
         <p class="eyebrow">The Circle of Health</p>
         <h2 class="h2">Most care treats the symptom. We look for what keeps it going.</h2>
-        <p class="body-2">Dr. Olsen looks at the whole picture of your health and focuses on getting you real results. <strong>Problems that won’t go away usually involve more than one part of the body</strong>, so he looks at how they connect, not just where it hurts.</p>
+        <p class="body-2"><strong>Problems that won’t go away usually involve more than one part of the body</strong>, so Dr. Olsen looks at how they connect, not just where it hurts.</p>
         <a class="doctor-link" href="/our-approach/">How the Circle of Health works</a>
       </div>
     </div>
   </section>
 
-  <!-- Your doctor -->
+  <Reviews reviews={homeReviews} bg="bg-white" wide />
+
+  <!-- Treatments with Dr. Olsen's own photos -->
   <section class="section bg-alt">
-    <div class="wrap doctor">
+    <div class="wrap wrap--wide">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Treatments</p>
+          <h2 class="h2">Care under one roof</h2>
+        </div>
+        <p class="sec-note">Dr. Olsen makes each one part of a single, coordinated plan with the rest of your care.</p>
+      </div>
+      <ul class="cards cards--treat">
+        {treatments.map((t) => (
+          <li class="card">
+            <a href={t.href}>
+              <img src={t.img} width={t.w} height={t.h} loading="lazy" alt={t.alt} />
+              <span class="card-body">
+                <span class="card-name">{t.name}</span>
+                <span class="card-line">{t.line}</span>
+                <span class="card-more" aria-hidden="true">Learn more</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Your doctor -->
+  <section class="section bg-white">
+    <div class="wrap wrap--wide doctor">
       <figure class="doctor-fig">
         <img src="/images/dr-greg-olsen-portrait-office.webp" width="960" height="1108" loading="lazy"
              alt="Dr. Greg Olsen, D.C. in his office in Lake Forest, CA" />
-        <figcaption>{site.doctor}, in his office in Lake Forest.</figcaption>
       </figure>
       <div>
         <p class="eyebrow">Your doctor</p>
         <h2 class="h2">One doctor who connects the dots</h2>
-        <p class="body-2">Dr. Olsen doesn’t stop at “normal.” He finds out why you’re still not well and treats the cause. Because he looks at how your symptoms connect, he sees what specialists working alone can miss.</p>
-        <p class="body-2">He graduated cum laude from the Los Angeles College of Chiropractic in 1994, has practiced in Lake Forest ever since, and holds certifications including Amen Clinics’ Clinical Elite Brain Health Certification.</p>
+        <p class="body-2">Dr. Olsen doesn’t stop at “normal.” He finds out why you’re still not well and treats the cause. He graduated cum laude from the Los Angeles College of Chiropractic in 1994, has practiced in Lake Forest ever since, and holds certifications including Amen Clinics’ Clinical Elite Brain Health Certification.</p>
+        <h3 class="why-h">Why patients choose Dr. Olsen</h3>
         <ul class="reasons">
           {homeReasons.map((r) => <li><strong>{r.title}</strong> {r.body}</li>)}
         </ul>
-        <p class="doc-links"><a class="doctor-link" href="/dr-greg-olsen/">Meet Dr. Olsen</a><a class="doctor-link" href="/new-patient-experience/">What to expect at your first visit</a></p>
+        <p class="doc-links"><a class="doctor-link" href="/dr-greg-olsen/">Meet Dr. Olsen</a></p>
       </div>
     </div>
   </section>
 
-  <Steps
-    steps={homeSteps}
-    eyebrow="How it works"
-    title="Your first visit is about answers"
-    intro="It starts with the $99 New Patient Special: two visits with Dr. Olsen. Any treatment is separate, and our team walks you through costs before you begin."
-    bg="bg-white"
-    cta
-  />
+  <!-- How your first visit works, beside a consultation photo -->
+  <section class="section bg-alt">
+    <div class="wrap wrap--wide visit">
+      <div>
+        <p class="eyebrow">How it works</p>
+        <h2 class="h2">Your first visit is about answers</h2>
+        <p class="body-2 visit-intro">It starts with the $99 New Patient Special: two visits with Dr. Olsen. Any treatment is separate, and our team walks you through costs before you begin.</p>
+        <ol class="visit-steps">
+          {homeSteps.map((st) => <li><strong>{st.title}</strong><span>{st.body}</span></li>)}
+        </ol>
+        <div class="visit-btns">
+          <a class="btn btn--cta" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="doctor-link" href="/new-patient-experience/">What to expect at your first visit</a>
+        </div>
+      </div>
+      <figure class="visit-fig">
+        <img src="/images/dr-olsen-patient-consultation.webp" width="1200" height="675" loading="lazy"
+             alt="Dr. Olsen talking with a patient during a consultation" />
+      </figure>
+    </div>
+  </section>
+
+  <Faq title="Questions about your first visit" items={faqs} />
 
   <OfferBand quote={homeOfferQuote} />
   <ContactSection />
@@ -151,14 +243,58 @@ const condLines: Record<string, string> = {
     .k-doc { display: none; }
   }
 
-  /* Your doctor */
-  .doctor { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
-  .doctor-fig { margin: 0; justify-self: center; max-width: 380px; width: 100%; }
+  /* Trust row: five facts on a white strip under the hero (Lam Clinic style) */
+  .trust { background: #fff; border-bottom: 1px solid var(--line); }
+  .trust-row { list-style: none; margin: 0 auto; padding-block: 22px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px 24px; }
+  .trust-row li { display: flex; flex-direction: column; gap: 2px; padding-left: 16px; border-left: 2px solid var(--cyan-500); }
+  .trust-row strong { font-family: var(--font-display); font-size: 17.5px; line-height: 1.3; color: var(--ink-strong); }
+  .trust-row span { font-size: 14.5px; line-height: 1.4; color: var(--ink-muted); }
+  @media (max-width: 1000px) { .trust-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  /* Phones: one fact per line, label and detail side by side */
+  @media (max-width: 600px) {
+    .trust-row { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-block: 18px; }
+    .trust-row li { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0 8px; padding-left: 12px; }
+    .trust-row strong { font-size: 16px; }
+    .trust-row span { font-size: 14px; }
+  }
+
+  /* Section heading with a note on the right */
+  .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px 48px; flex-wrap: wrap; margin-bottom: clamp(24px, 3vw, 36px); }
+  .sec-head .h2 { margin-bottom: 0; }
+  .sec-note { max-width: 30em; color: var(--ink-3); font-size: 16.5px; line-height: 1.55; margin: 0; }
+  .sec-note a { color: var(--blue-700); font-weight: 700; white-space: nowrap; }
+
+  /* Photo cards: conditions (stand-in photos) and treatments (Dr. Olsen's photos) */
+  .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(16px, 2vw, 24px); }
+  .cards--cond { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cards--treat { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .card a { display: flex; flex-direction: column; height: 100%; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-photo); overflow: hidden; color: inherit; text-decoration: none; transition: box-shadow 0.2s, transform 0.2s; }
+  .card a:hover { box-shadow: 0 10px 28px rgba(21, 25, 28, 0.1); transform: translateY(-2px); }
+  .card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .cards--treat .card img { aspect-ratio: 4 / 5; }
+  .card-body { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1; }
+  .card-name { font-family: var(--font-display); font-size: 20px; line-height: 1.25; color: var(--ink-strong); font-weight: 700; }
+  .cards--treat .card-name { font-size: 18px; }
+  .card-line { font-size: 15.5px; line-height: 1.45; color: var(--ink-3); }
+  .card-more { margin-top: auto; padding-top: 8px; font-weight: 700; font-size: 15px; color: var(--blue-700); }
+  .card-more::after { content: " →"; }
+  .card a:hover .card-name { color: var(--blue-700); }
+  @media (max-width: 1100px) { .cards--treat { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 860px) { .cards--cond { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cards--treat { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  /* Phones: one row that scrolls sideways inside the section (the page itself never scrolls sideways) */
+  @media (max-width: 600px) {
+    .cards--cond, .cards--treat { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-inline: calc(var(--space-gutter) * -1); padding: 2px var(--space-gutter) 12px; scroll-padding-inline: var(--space-gutter); }
+    .cards .card { flex: 0 0 78%; scroll-snap-align: start; }
+    .cards--treat .card { flex-basis: 66%; }
+  }
+
+  /* Your doctor: bigger photo, and the "why" checklist */
+  .doctor { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+  .doctor-fig { margin: 0; width: 100%; max-width: 520px; justify-self: start; }
   .doctor-fig img { width: 100%; height: auto; border-radius: var(--radius-photo); }
-  .doctor-fig figcaption { margin-top: 10px; font-size: 14.5px; color: var(--ink-muted); }
-  .doctor .body-2 { max-width: 34em; }
-  .doctor .body-2 + .body-2 { margin-top: 12px; }
-  .reasons { list-style: none; margin: 22px 0 24px; padding: 0; display: grid; gap: 12px; max-width: 34em; }
+  .doctor .body-2 { max-width: 36em; }
+  .why-h { margin: 26px 0 14px; font-family: var(--font-display); font-size: 19px; color: var(--ink-strong); }
+  .reasons { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 12px; max-width: 34em; }
   .reasons li { position: relative; padding-left: 34px; color: var(--ink-2); font-size: 16.5px; line-height: 1.55; }
   .reasons li::before {
     content: ""; position: absolute; left: 0; top: 2px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent-dot)
@@ -167,37 +303,35 @@ const condLines: Record<string, string> = {
   .reasons strong { color: var(--navy-900); }
   .doctor-link { color: var(--blue-700); font-weight: 700; text-decoration: underline; text-decoration-color: var(--sky-300); text-underline-offset: 3px; }
   .doctor-link:hover { text-decoration-color: currentColor; }
-  @media (max-width: 860px) { .doctor { grid-template-columns: minmax(0, 1fr); } .doctor-fig { max-width: 280px; } }
+  @media (max-width: 860px) { .doctor { grid-template-columns: minmax(0, 1fr); } .doctor-fig { max-width: 420px; } }
 
   /* Circle of Health */
   .circle { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
-  .circle-fig { margin: 0; justify-self: center; max-width: 420px; width: 100%; }
-  .circle-fig img { width: 100%; height: auto; }
+  .circle-fig { margin: 0; justify-self: center; max-width: 380px; width: 100%; }
+  .circle-fig img { width: 100%; height: auto; mix-blend-mode: multiply; } /* the diagram's white ground takes the grey band */
   .circle .body-2 { max-width: 34em; margin-top: 4px; }
   .circle .body-2 strong { color: var(--ink-strong); font-weight: 600; }
   .circle .body-2 + .doctor-link { display: inline-block; margin-top: 22px; }
-  /* Phones: heading, then the diagram, then the text and link */
   @media (max-width: 860px) {
     .circle { grid-template-columns: minmax(0, 1fr); gap: 0; }
     .circle-text { display: contents; }
     .circle .eyebrow, .circle .h2 { order: 1; }
-    .circle-fig { order: 2; max-width: 300px; margin: 8px 0 24px; }
+    .circle-fig { order: 2; max-width: 280px; margin: 8px 0 24px; }
     .circle .body-2, .circle .doctor-link { order: 3; justify-self: start; }
   }
   .doc-links { display: flex; flex-wrap: wrap; gap: 10px 28px; }
 
-  /* Conditions */
-  .cond-links { list-style: none; margin: clamp(24px, 3vw, 36px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 0 var(--space-columns); }
-  .cond-links a {
-    display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 2px;
-    border-bottom: 1px solid var(--on-dark-divider); color: #fff; text-decoration: none;
-    font-family: var(--font-display); font-size: clamp(22px, 2.2vw, 28px); line-height: 1.25;
-  }
-  .cond-links a::after { content: ""; flex: none; width: 10px; height: 10px; border-top: 2px solid var(--cyan-300); border-right: 2px solid var(--cyan-300); transform: rotate(45deg); }
-  .cond-links a:hover { color: var(--cyan-300); }
-  .cond-links a > span { display: flex; flex-direction: column; gap: 4px; }
-  .c-line { font-family: var(--font-body); font-size: 15.5px; line-height: 1.4; color: var(--on-dark-muted); }
-  .cond-links a:hover .c-line { color: var(--on-dark); }
-  .cond-foot { margin-top: 28px; color: var(--on-dark); font-size: 16.5px; }
-  .cond-foot a { color: var(--cyan-300); font-weight: 700; white-space: nowrap; text-decoration: none; }
+  /* First visit: steps beside the consultation photo */
+  .visit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+  .visit-intro { max-width: 34em; }
+  .visit-steps { list-style: none; counter-reset: st; margin: 24px 0 28px; padding: 0; display: grid; gap: 18px; max-width: 34em; }
+  .visit-steps li { counter-increment: st; position: relative; padding-left: 52px; display: flex; flex-direction: column; gap: 4px; }
+  .visit-steps li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 36px; height: 36px; border-radius: 50%; background: #fff; border: 1.5px solid var(--cyan-500); color: var(--ink-strong); font: 700 16px/33px var(--font-display); text-align: center; }
+  .visit-steps strong { font-family: var(--font-display); font-size: 18px; color: var(--ink-strong); }
+  .visit-steps span { color: var(--ink-3); font-size: 16px; line-height: 1.55; }
+  .visit-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
+  .visit-fig { margin: 0; }
+  .visit-fig img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-photo); }
+  @media (max-width: 860px) { .visit { grid-template-columns: minmax(0, 1fr); } .visit-fig { order: -1; } }
+  @media (max-width: 600px) { .visit-btns .btn { width: 100%; } }
 </style>

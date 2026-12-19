@@ -5,10 +5,12 @@ interface Props {
   eyebrow?: string;
   title?: string;
   bg?: 'bg-white' | 'bg-sky' | 'bg-alt'; // background class, default bg-white
+  wide?: boolean; // wider container (wrap--wide), to line up with wide sections around it
 }
 const {
   reviews,
   bg = 'bg-white',
+  wide = false,
   eyebrow = 'Patient experiences',
   title = 'When someone finally looks at the whole picture.',
 } = Astro.props;
@@ -16,7 +18,7 @@ const many = reviews.length > 3; // more than three: a carousel with arrows on e
 const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
 ---
 <section class:list={['section', 'reviews-sec', bg]}>
-  <div class="wrap">
+  <div class:list={['wrap', { 'wrap--wide': wide }]}>
     <p class="eyebrow">{eyebrow}</p>
     <div class="reviews-head">
       <h2 class="h2 reviews-h">{title}</h2>
