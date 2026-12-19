@@ -1,0 +1,200 @@
+---
+// Home in the clinical modern style (concept, Dec 19 2026; noindex, unlinked), to compare with the live Home for Dr. Olsen.
+// Same content as Home; theme="clinical" swaps the tokens. Hero: Dr. Olsen in his office under a neutral charcoal shade.
+// (Original Home note:) Benefit first: the reader's frustration (struck through), then the promise, over the
+// waiting-room panorama. Copy: src/data/home.ts. See DESIGN.md "Home".
+import '../../../styles/concepts/clinical-modern.css';
+import Base from '../../../layouts/Base.astro';
+import RatingBadge from '../../../components/RatingBadge.astro';
+import Reviews from '../../../components/Reviews.astro';
+import Steps from '../../../components/Steps.astro';
+import OfferBand from '../../../components/OfferBand.astro';
+import ContactSection from '../../../components/ContactSection.astro';
+import { site, nav } from '../../../data/site';
+import { homeReviews, homeSteps, homeReasons, homeOfferQuote } from '../../../data/home';
+
+const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
+// One line under each condition (each page's lede).
+const condLines: Record<string, string> = {
+  '/cognitive-decline/': 'Memory loss and brain fog',
+  '/thyroid-transformation/': 'Low thyroid and Hashimoto’s',
+  '/peripheral-neuropathy/': 'Burning, tingling or numb feet',
+  '/chronic-pain/': 'Pain other care hasn’t fixed',
+  '/concussion-care/': 'Concussions slow to heal',
+  '/vertigo-dizziness/': 'Dizziness other care hasn’t explained',
+};
+
+---
+<Base
+  theme="clinical"
+  noindex
+  title="OC Integrative Health | Dr. Greg Olsen, D.C. | Lake Forest, CA"
+  description="Still not feeling better? Dr. Greg Olsen, D.C. looks at the whole picture and builds one plan. Integrative health in Lake Forest, CA. $99 new patient exam."
+  pageType="WebPage"
+>
+  <!-- Hero: text over Dr. Olsen in his office (wide photo on desktop, tall photo on phones) -->
+  <section class="hero">
+    <picture>
+      <source media="(max-width: 760px)" srcset="/images/dr-olsen-office-hero-tall.webp" width="750" height="1333" />
+      <img class="hero-bg" src="/images/dr-olsen-office-hero-wide.webp" width="2000" height="1045"
+           alt="Dr. Greg Olsen, D.C. smiling in his office in Lake Forest, CA" fetchpriority="high" />
+    </picture>
+    <div class="wrap wrap--wide hero-inner">
+      <h1 class="hero-title">Integrative Health &amp; Functional Neurology <span class="hero-place">in Lake Forest, CA</span></h1>
+      <p class="hero-lede">Still not feeling better? {site.doctor} looks for the root of your symptoms and treats you as a whole person. In practice since {site.since}.</p>
+      <div class="hero-btns">
+        <a class="btn btn--light" href={site.bookingUrl}>Schedule your $99 exam</a>
+        <a class="btn btn--ghost" href={site.phoneHref}>Call or text {site.phone}</a>
+      </div>
+      <RatingBadge onDark />
+    </div>
+  </section>
+
+  <Reviews reviews={homeReviews} bg="bg-sky" />
+
+  <!-- Conditions -->
+  <section class="section bg-slate on-dark">
+    <div class="wrap">
+      <p class="eyebrow">What brings people in</p>
+      <h2 class="h2">Conditions Dr. Olsen sees most often</h2>
+      <ul class="cond-links">
+        {conditions.map((c) => <li><a href={c.href}><span><span class="c-name">{c.label}</span>{condLines[c.href] && <span class="c-line">{condLines[c.href]}</span>}</span></a></li>)}
+      </ul>
+      <p class="cond-foot">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
+    </div>
+  </section>
+
+  <!-- Circle of Health: the method, briefly -->
+  <section class="section bg-white">
+    <div class="wrap circle">
+      <figure class="circle-fig">
+        <img src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy"
+             alt="The Circle of Health: the connected areas Dr. Olsen looks at, around the patient" />
+      </figure>
+      <div class="circle-text">
+        <p class="eyebrow">The Circle of Health</p>
+        <h2 class="h2">Most care treats the symptom. We look for what keeps it going.</h2>
+        <p class="body-2">Dr. Olsen looks at the whole picture of your health and focuses on getting you real results. <strong>Problems that won’t go away usually involve more than one part of the body</strong>, so he looks at how they connect, not just where it hurts.</p>
+        <a class="doctor-link" href="/our-approach/">How the Circle of Health works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Your doctor -->
+  <section class="section bg-alt">
+    <div class="wrap doctor">
+      <figure class="doctor-fig">
+        <img src="/images/dr-greg-olsen-portrait-office.webp" width="960" height="1108" loading="lazy"
+             alt="Dr. Greg Olsen, D.C. in his office in Lake Forest, CA" />
+        <figcaption>{site.doctor}, in his office in Lake Forest.</figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow">Your doctor</p>
+        <h2 class="h2">One doctor who connects the dots</h2>
+        <p class="body-2">Dr. Olsen doesn’t stop at “normal.” He finds out why you’re still not well and treats the cause. Because he looks at how your symptoms connect, he sees what specialists working alone can miss.</p>
+        <p class="body-2">He graduated cum laude from the Los Angeles College of Chiropractic in 1994, has practiced in Lake Forest ever since, and holds certifications including Amen Clinics’ Clinical Elite Brain Health Certification.</p>
+        <ul class="reasons">
+          {homeReasons.map((r) => <li><strong>{r.title}</strong> {r.body}</li>)}
+        </ul>
+        <p class="doc-links"><a class="doctor-link" href="/dr-greg-olsen/">Meet Dr. Olsen</a><a class="doctor-link" href="/new-patient-experience/">What to expect at your first visit</a></p>
+      </div>
+    </div>
+  </section>
+
+  <Steps
+    steps={homeSteps}
+    eyebrow="How it works"
+    title="Your first visit is about answers"
+    intro="It starts with the $99 New Patient Special: two visits with Dr. Olsen. Any treatment is separate, and our team walks you through costs before you begin."
+    bg="bg-white"
+    cta
+  />
+
+  <OfferBand quote={homeOfferQuote} />
+  <ContactSection />
+</Base>
+
+<style>
+  /* Hero: full-bleed photo of Dr. Olsen (he stands on the right) under a neutral charcoal shade from the left:
+     sleek and clinical, no blue tint (owner, Dec 19); service-led headline in the style of the current site and Lam Clinic */
+  .hero { position: relative; isolation: isolate; overflow: hidden; background: #15191c; color: #fff; }
+  .hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(90deg, rgba(16, 19, 22, 0.86) 0%, rgba(16, 19, 22, 0.74) 36%, rgba(16, 19, 22, 0.32) 64%, rgba(16, 19, 22, 0.05) 100%);
+  }
+  .hero-inner { padding-block: clamp(56px, 7vw, 112px); min-height: clamp(560px, 44vw, 660px); display: flex; flex-direction: column; justify-content: center; }
+  .hero-inner > * { max-width: 620px; }
+
+  .hero-title {
+    font-family: var(--font-display); font-weight: 700; color: #fff; letter-spacing: -0.03em;
+    font-size: clamp(38px, 4.4vw, 62px); line-height: 1.06; letter-spacing: -0.02em; margin-bottom: 22px; text-wrap: balance;
+  }
+  .hero-place { display: block; margin-top: 10px; font-family: var(--font-sans); font-weight: 400; font-size: 0.42em; letter-spacing: 0.02em; color: rgba(255, 255, 255, 0.82); }
+  .hero-lede { font-size: clamp(17px, 1.45vw, 19.5px); line-height: 1.6; color: rgba(255, 255, 255, 0.86); margin-bottom: 30px; max-width: 32em; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+  .btn--light { background: #fff; color: #15191c; min-height: 56px; }
+  .btn--light:hover { background: #eef1f3; color: #15191c; }
+  .btn--ghost { color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.6); min-height: 56px; }
+  .btn--ghost:hover { border-color: #fff; color: #fff; background: rgba(255, 255, 255, 0.08); }
+
+  @media (max-width: 760px) {
+    /* Tall photo: Dr. Olsen's face at the top, the text on a charcoal fade below */
+    .hero-bg { inset: 0 0 auto 0; height: clamp(340px, 96vw, 520px); object-position: 50% 30%; }
+    .hero::before { background: linear-gradient(180deg, rgba(21, 25, 28, 0) 0, rgba(21, 25, 28, 0) clamp(170px, 48vw, 260px), rgba(21, 25, 28, 0.9) clamp(290px, 80vw, 430px), #15191c clamp(340px, 96vw, 520px)); }
+    .hero-inner { min-height: 0; padding-top: clamp(260px, 72vw, 390px); }
+  }
+  @media (max-width: 600px) {
+    .hero-btns .btn { width: 100%; }
+  }
+
+  /* Your doctor */
+  .doctor { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .doctor-fig { margin: 0; justify-self: center; max-width: 380px; width: 100%; }
+  .doctor-fig img { width: 100%; height: auto; border-radius: var(--radius-photo); }
+  .doctor-fig figcaption { margin-top: 10px; font-size: 14.5px; color: var(--ink-muted); }
+  .doctor .body-2 { max-width: 34em; }
+  .doctor .body-2 + .body-2 { margin-top: 12px; }
+  .reasons { list-style: none; margin: 22px 0 24px; padding: 0; display: grid; gap: 12px; max-width: 34em; }
+  .reasons li { position: relative; padding-left: 34px; color: var(--ink-2); font-size: 16.5px; line-height: 1.55; }
+  .reasons li::before {
+    content: ""; position: absolute; left: 0; top: 2px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent-dot)
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 13px no-repeat;
+  }
+  .reasons strong { color: var(--navy-900); }
+  .doctor-link { color: var(--blue-700); font-weight: 700; text-decoration: underline; text-decoration-color: var(--sky-300); text-underline-offset: 3px; }
+  .doctor-link:hover { text-decoration-color: currentColor; }
+  @media (max-width: 860px) { .doctor { grid-template-columns: minmax(0, 1fr); } .doctor-fig { max-width: 280px; } }
+
+  /* Circle of Health */
+  .circle { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+  .circle-fig { margin: 0; justify-self: center; max-width: 420px; width: 100%; }
+  .circle-fig img { width: 100%; height: auto; }
+  .circle .body-2 { max-width: 34em; margin-top: 4px; }
+  .circle .body-2 strong { color: var(--ink-strong); font-weight: 600; }
+  .circle .body-2 + .doctor-link { display: inline-block; margin-top: 22px; }
+  /* Phones: heading, then the diagram, then the text and link */
+  @media (max-width: 860px) {
+    .circle { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .circle-text { display: contents; }
+    .circle .eyebrow, .circle .h2 { order: 1; }
+    .circle-fig { order: 2; max-width: 300px; margin: 8px 0 24px; }
+    .circle .body-2, .circle .doctor-link { order: 3; justify-self: start; }
+  }
+  .doc-links { display: flex; flex-wrap: wrap; gap: 10px 28px; }
+
+  /* Conditions */
+  .cond-links { list-style: none; margin: clamp(24px, 3vw, 36px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 0 var(--space-columns); }
+  .cond-links a {
+    display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 2px;
+    border-bottom: 1px solid var(--on-dark-divider); color: #fff; text-decoration: none;
+    font-family: var(--font-display); font-size: clamp(22px, 2.2vw, 28px); line-height: 1.25;
+  }
+  .cond-links a::after { content: ""; flex: none; width: 10px; height: 10px; border-top: 2px solid var(--cyan-300); border-right: 2px solid var(--cyan-300); transform: rotate(45deg); }
+  .cond-links a:hover { color: var(--cyan-300); }
+  .cond-links a > span { display: flex; flex-direction: column; gap: 4px; }
+  .c-line { font-family: var(--font-body); font-size: 15.5px; line-height: 1.4; color: var(--on-dark-muted); }
+  .cond-links a:hover .c-line { color: var(--on-dark); }
+  .cond-foot { margin-top: 28px; color: var(--on-dark); font-size: 16.5px; }
+  .cond-foot a { color: var(--cyan-300); font-weight: 700; white-space: nowrap; text-decoration: none; }
+</style>

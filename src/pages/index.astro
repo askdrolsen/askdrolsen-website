@@ -38,7 +38,7 @@ const condLines: Record<string, string> = {
       <h1 class="hero-title">Integrative Health &amp; Functional Neurology <span class="hero-place">in Lake Forest, CA</span></h1>
       <p class="hero-lede">Still not feeling better? {site.doctor} looks for the root of your symptoms and treats you as a whole person. In practice since {site.since}.</p>
       <div class="hero-btns">
-        <a class="btn btn--light" href={site.bookingUrl}>Schedule your $99 exam</a>
+        <a class="btn btn--cta" href={site.bookingUrl}>Schedule your $99 exam</a>
         <a class="btn btn--ghost" href={site.phoneHref}>Call or text {site.phone}</a>
       </div>
       <RatingBadge onDark />
@@ -110,13 +110,13 @@ const condLines: Record<string, string> = {
 </Base>
 
 <style>
-  /* Hero: full-bleed photo of Dr. Olsen (he stands on the right) under a neutral charcoal shade from the left:
-     sleek and clinical, no blue tint (owner, Dec 19); service-led headline in the style of the current site and Lam Clinic */
-  .hero { position: relative; isolation: isolate; overflow: hidden; background: #15191c; color: #fff; }
+  /* Hero: full-bleed photo of Dr. Olsen (he stands on the right) under the site's dark slate shade from the left:
+     sleek, with only a hint of blue, tied to the rest of the site (owner, Dec 19); service-led headline in the style of the current site and Lam Clinic */
+  .hero { position: relative; isolation: isolate; overflow: hidden; background: var(--slate-800); color: #fff; }
   .hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
   .hero::before {
     content: ""; position: absolute; inset: 0; z-index: -1;
-    background: linear-gradient(90deg, rgba(16, 19, 22, 0.86) 0%, rgba(16, 19, 22, 0.74) 36%, rgba(16, 19, 22, 0.32) 64%, rgba(16, 19, 22, 0.05) 100%);
+    background: linear-gradient(90deg, rgba(36, 48, 56, 0.88) 0%, rgba(36, 48, 56, 0.76) 36%, rgba(36, 48, 56, 0.34) 64%, rgba(36, 48, 56, 0.06) 100%);
   }
   .hero-inner { padding-block: clamp(56px, 7vw, 112px); min-height: clamp(560px, 44vw, 660px); display: flex; flex-direction: column; justify-content: center; }
   .hero-inner > * { max-width: 620px; }
@@ -136,7 +136,7 @@ const condLines: Record<string, string> = {
   @media (max-width: 760px) {
     /* Tall photo: Dr. Olsen's face at the top, the text on a charcoal fade below */
     .hero-bg { inset: 0 0 auto 0; height: clamp(340px, 96vw, 520px); object-position: 50% 30%; }
-    .hero::before { background: linear-gradient(180deg, rgba(21, 25, 28, 0) 0, rgba(21, 25, 28, 0) clamp(170px, 48vw, 260px), rgba(21, 25, 28, 0.9) clamp(290px, 80vw, 430px), #15191c clamp(340px, 96vw, 520px)); }
+    .hero::before { background: linear-gradient(180deg, rgba(36, 48, 56, 0) 0, rgba(36, 48, 56, 0) clamp(170px, 48vw, 260px), rgba(36, 48, 56, 0.9) clamp(290px, 80vw, 430px), var(--slate-800) clamp(340px, 96vw, 520px)); }
     .hero-inner { min-height: 0; padding-top: clamp(260px, 72vw, 390px); }
   }
   @media (max-width: 600px) {
