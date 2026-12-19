@@ -17,14 +17,15 @@ import { homeReviews, homeSteps, homeReasons, homeOfferQuote } from '../../../da
 const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
 // One line under each condition (each page's lede), and an everyday-life photo.
 // STAND-IN PHOTOS: free Unsplash photos (credits in docs/image-inventory.md), to be replaced with
-// licensed or original images before launch. Everyday life only: no distress, no one shown as a patient.
+// licensed or original images before launch. Close, warm, natural photos in the OC Well Studio style (owner, Dec 19):
+// someone quietly feeling the problem (a hand at the neck, the feet, the back), never dramatic distress, never shown as a patient.
 const condCards: Record<string, { line: string; img: string; alt: string }> = {
-  '/cognitive-decline/': { line: 'Memory loss and brain fog', img: 'stock-man-reading-sofa', alt: 'An older man reading a book on a sofa at home' },
-  '/thyroid-transformation/': { line: 'Low thyroid and Hashimoto’s', img: 'stock-woman-walking-sunlit-path', alt: 'A woman walking down a sunlit country path' },
-  '/peripheral-neuropathy/': { line: 'Burning, tingling or numb feet', img: 'stock-couple-walking-birch-path', alt: 'Two people walking along a path through birch trees' },
-  '/chronic-pain/': { line: 'Pain other care hasn’t fixed', img: 'stock-woman-gardening', alt: 'A woman kneeling in her garden, smiling' },
-  '/concussion-care/': { line: 'Concussions slow to heal', img: 'stock-boy-soccer-goalkeeper', alt: 'A boy diving for the ball in a soccer goal' },
-  '/vertigo-dizziness/': { line: 'Dizziness other care hasn’t explained', img: 'stock-woman-tai-chi-beach', alt: 'An older woman doing tai chi on the beach' },
+  '/cognitive-decline/': { line: 'Memory loss and brain fog', img: 'stock-man-thinking-hand-chin', alt: 'An older man resting his chin on his hand, deep in thought' },
+  '/thyroid-transformation/': { line: 'Low thyroid and Hashimoto’s', img: 'stock-woman-hand-at-throat', alt: 'A woman resting her hand at the front of her neck' },
+  '/peripheral-neuropathy/': { line: 'Burning, tingling or numb feet', img: 'stock-woman-holding-feet', alt: 'A woman sitting on a wooden floor holding her bare feet' },
+  '/chronic-pain/': { line: 'Pain other care hasn’t fixed', img: 'stock-woman-hand-lower-back', alt: 'A woman with her hand on her lower back' },
+  '/concussion-care/': { line: 'Concussions slow to heal', img: 'stock-man-holding-temples', alt: 'A young man with his eyes closed, fingers on his temples' },
+  '/vertigo-dizziness/': { line: 'Dizziness other care hasn’t explained', img: 'stock-woman-hand-forehead', alt: 'A young woman with her eyes closed and a hand on her forehead' },
 };
 
 // Treatments with Dr. Olsen's own photos (one line from each service page's lede).
@@ -44,12 +45,13 @@ const faqs = [
   { q: 'Do you take insurance?', html: 'We’re a self-pay practice. We can provide superbills you can submit to your insurance, we accept most FSA and HSA cards, and we offer financing and credit options. We work with you to make sure care is affordable. See <a href="/insurance/">insurance and payment</a>.', a: 'We’re a self-pay practice. We can provide superbills you can submit to your insurance, we accept most FSA and HSA cards, and we offer financing and credit options. We work with you to make sure care is affordable.' },
 ];
 
+// Trust cards under the hero (Lam Clinic style): a line icon, a label and one short detail. Icon paths: 24px, stroke.
 const trust = [
-  { big: `Since ${site.since}`, small: 'In practice in Lake Forest' },
-  { big: `${site.googleRating.value} on Google`, small: `${site.googleRating.count} reviews` },
-  { big: 'One doctor, one plan', small: 'Coordinated by Dr. Olsen' },
-  { big: '$99 New Patient Exam', small: 'Consultation, exam and findings' },
-  { big: `${site.address.city}, CA`, small: site.address.street },
+  { big: `Since ${site.since}`, small: 'In practice in Lake Forest', icon: 'M8 2v4M16 2v4M3 9h18M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z' },
+  { big: `${site.googleRating.value} on Google`, small: `${site.googleRating.count} reviews`, icon: 'M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z' },
+  { big: 'One doctor, one plan', small: 'Coordinated by Dr. Olsen', icon: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0' },
+  { big: '$99 New Patient Exam', small: 'Consultation, exam and findings', icon: 'M9 4h6a1 1 0 0 1 1 1v1H8V5a1 1 0 0 1 1-1zM8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M8.5 13.5l2.5 2.5 4.5-5' },
+  { big: `${site.address.city}, CA`, small: site.address.street, icon: 'M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z' },
 ];
 ---
 <Base
@@ -78,10 +80,15 @@ const trust = [
     </div>
   </section>
 
-  <!-- Trust row (Lam Clinic style) -->
+  <!-- Trust cards (Lam Clinic style) -->
   <section class="trust" aria-label="About the practice">
     <ul class="wrap wrap--wide trust-row">
-      {trust.map((t) => <li><strong>{t.big}</strong><span>{t.small}</span></li>)}
+      {trust.map((t) => (
+        <li>
+          <svg class="t-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={t.icon} /></svg>
+          <strong>{t.big}</strong><span>{t.small}</span>
+        </li>
+      ))}
     </ul>
   </section>
 
@@ -101,7 +108,7 @@ const trust = [
           return (
             <li class="card">
               <a href={c.href}>
-                {k && <img src={`/images/stock/${k.img}.webp`} width="800" height="600" loading="lazy" alt={k.alt} />}
+                {k && <img src={`/images/stock/${k.img}.webp`} width="800" height="800" loading="lazy" alt={k.alt} />}
                 <span class="card-body">
                   <span class="card-name">{c.label}</span>
                   {k && <span class="card-line">{k.line}</span>}
@@ -243,19 +250,22 @@ const trust = [
     .k-doc { display: none; }
   }
 
-  /* Trust row: five facts on a white strip under the hero (Lam Clinic style) */
-  .trust { background: #fff; border-bottom: 1px solid var(--line); }
-  .trust-row { list-style: none; margin: 0 auto; padding-block: 22px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px 24px; }
-  .trust-row li { display: flex; flex-direction: column; gap: 2px; padding-left: 16px; border-left: 2px solid var(--cyan-500); }
-  .trust-row strong { font-family: var(--font-display); font-size: 17.5px; line-height: 1.3; color: var(--ink-strong); }
+  /* Trust cards: five facts as white cards on a light grey band under the hero (Lam Clinic style) */
+  .trust { background: var(--surface-alt); }
+  .trust-row { list-style: none; margin: 0 auto; padding-block: clamp(28px, 3vw, 44px); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 20px); }
+  .trust-row li { display: flex; flex-direction: column; gap: 4px; background: #fff; border-radius: 14px; padding: clamp(18px, 2vw, 26px); box-shadow: 0 1px 2px rgba(21, 25, 28, 0.05), 0 6px 20px rgba(21, 25, 28, 0.05); }
+  .t-icon { color: var(--cyan-500); margin-bottom: 14px; }
+  .trust-row strong { font-family: var(--font-display); font-weight: 600; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.25; color: var(--ink-strong); }
   .trust-row span { font-size: 14.5px; line-height: 1.4; color: var(--ink-muted); }
   @media (max-width: 1000px) { .trust-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  /* Phones: one fact per line, label and detail side by side */
+  /* Phones: two cards a row, the last one full width with its icon beside the text */
   @media (max-width: 600px) {
-    .trust-row { grid-template-columns: minmax(0, 1fr); gap: 10px; padding-block: 18px; }
-    .trust-row li { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0 8px; padding-left: 12px; }
-    .trust-row strong { font-size: 16px; }
-    .trust-row span { font-size: 14px; }
+    .trust-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-block: 20px; }
+    .trust-row li { padding: 16px; }
+    .t-icon { width: 26px; height: 26px; margin-bottom: 8px; }
+    .trust-row strong { font-size: 16.5px; }
+    .trust-row span { font-size: 13.5px; }
+    .trust-row li:last-child { grid-column: 1 / -1; }
   }
 
   /* Section heading with a note on the right */
@@ -270,7 +280,7 @@ const trust = [
   .cards--treat { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .card a { display: flex; flex-direction: column; height: 100%; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-photo); overflow: hidden; color: inherit; text-decoration: none; transition: box-shadow 0.2s, transform 0.2s; }
   .card a:hover { box-shadow: 0 10px 28px rgba(21, 25, 28, 0.1); transform: translateY(-2px); }
-  .card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+  .card img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; } /* square, as on OC Well Studio */
   .cards--treat .card img { aspect-ratio: 4 / 5; }
   .card-body { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1; }
   .card-name { font-family: var(--font-display); font-size: 20px; line-height: 1.25; color: var(--ink-strong); font-weight: 700; }

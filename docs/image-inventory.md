@@ -136,13 +136,13 @@ YouTube thumbnails of the six testimonial videos on the current Video Testimonia
 
 ## Clinical modern Home: condition card stand-ins (Dec 19 2026)
 
-**Stand-ins only.** Used on `/concepts/home-clinical/` (noindex, unlinked). Replace with licensed stock with model releases or original images before any of them reach the live site (see DECISIONS.md, "Stock photos of people (main site)"). Everyday life only; never shown as patients.
+**Stand-ins only.** Used on `/concepts/home-clinical/` (noindex, unlinked). Replace with licensed stock with model releases or original images before any of them reach the live site (see DECISIONS.md, "Stock photos of people (main site)"). Close, warm, natural photos in the OC Well Studio style (owner): someone quietly feeling the problem, never dramatic distress, never shown as patients. (The first set, everyday-life photos, was replaced the same day and deleted.)
 
 | File | Used on | Source | Licence |
 | --- | --- | --- | --- |
-| `stock/stock-man-reading-sofa.webp` (800 × 600) | Cognitive Decline card | Unsplash, photo by Vitaly Gariev: https://unsplash.com/photos/an-elderly-man-with-glasses-reading-a-book-SKu7Ued7PXU | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-woman-walking-sunlit-path.webp` (800 × 600) | Thyroid Transformation card | Unsplash, photo by Emma Simpson: https://unsplash.com/photos/woman-walking-on-pathway-during-daytime-mNGaaLeWEp0 | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-couple-walking-birch-path.webp` (800 × 600) | Peripheral Neuropathy card | Unsplash, photo by Osman İçli: https://unsplash.com/photos/adults-walking-on-path-through-trees-SkIGHBmBWOQ | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-woman-gardening.webp` (800 × 600) | Chronic Pain card | Unsplash, photo by Hasan Hasanzadeh: https://unsplash.com/photos/a-woman-kneeling-down-in-a-garden-holding-an-apple--4lNMuL4qJ4 | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-boy-soccer-goalkeeper.webp` (800 × 600) | Concussion card | Unsplash, photo by Baylee Gramling: https://unsplash.com/photos/boy-playing-soccer-R5eoT-c-jkY | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-woman-tai-chi-beach.webp` (800 × 600) | Vertigo & Dizziness card | Unsplash, photo by Age Cymru: https://unsplash.com/photos/woman-practices-tai-chi-on-the-beach-eVTv0dsBgt8 | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-man-thinking-hand-chin.webp` (800 × 800) | Cognitive Decline card | Unsplash, photo by Tim Doerfler: https://unsplash.com/photos/man-holding-chin-dYNar7pk9_Y | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-woman-hand-at-throat.webp` (800 × 800) | Thyroid Transformation card | Unsplash, photo by Kateryna Hliznitsova: https://unsplash.com/photos/woman-in-white-lace-top-tkU1lEdDAy4 | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-woman-holding-feet.webp` (800 × 800) | Peripheral Neuropathy card | Unsplash, photo by Femme Spirit: https://unsplash.com/photos/woman-in-black-shorts-sitting-on-brown-wooden-floor-CsfBkFXJd_w | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-woman-hand-lower-back.webp` (800 × 800) | Chronic Pain card | Unsplash, photo by Sasun Bughdaryan: https://unsplash.com/photos/woman-wearing-a-white-ribbed-band-and-denim-shorts-rArjMQ0rT7Y | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-man-holding-temples.webp` (800 × 800) | Concussion card | Unsplash, photo by Vitaly Gariev: https://unsplash.com/photos/man-holding-temples-with-eyes-closed-gK_ifZrZ0oc | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-woman-hand-forehead.webp` (800 × 800) | Vertigo & Dizziness card | Unsplash, photo by Artur Rekstad: https://unsplash.com/photos/young-woman-with-auburn-hair-touching-her-forehead--fCYlbnBNs8 | Unsplash License (free commercial use, no credit required) |
