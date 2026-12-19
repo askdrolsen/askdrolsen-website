@@ -6,23 +6,25 @@ interface Props {
   title?: string;
   bg?: 'bg-white' | 'bg-sky' | 'bg-alt'; // background class, default bg-white
   wide?: boolean; // wider container (wrap--wide), to line up with wide sections around it
+  center?: boolean; // centered heading, arrows under the cards (clinical modern Home)
 }
 const {
   reviews,
   bg = 'bg-white',
   wide = false,
+  center = false,
   eyebrow = 'Patient experiences',
   title = 'When someone finally looks at the whole picture.',
 } = Astro.props;
 const many = reviews.length > 3; // more than three: a carousel with arrows on every screen size
 const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
 ---
-<section class:list={['section', 'reviews-sec', bg]}>
+<section class:list={['section', 'reviews-sec', bg, { 'rv-center': center }]}>
   <div class:list={['wrap', { 'wrap--wide': wide }]}>
     <p class="eyebrow">{eyebrow}</p>
     <div class="reviews-head">
       <h2 class="h2 reviews-h">{title}</h2>
-      {many && (
+      {many && !center && (
         <div class="rv-arrows">
           <button type="button" class="rv-arrow" data-dir="-1" aria-label="Previous reviews"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
           <button type="button" class="rv-arrow" data-dir="1" aria-label="Next reviews"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -50,6 +52,12 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
         {reviews.map((_, i) => <span class:list={['dot', { on: i === 0 }]} />)}
       </div>
     )}
+    {many && center && (
+        <div class="rv-arrows">
+          <button type="button" class="rv-arrow" data-dir="-1" aria-label="Previous reviews"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="rv-arrow" data-dir="1" aria-label="Next reviews"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      )}
     <div class="reviews-foot">
       <a class="link-caps" href="/reviews/">Read more patient reviews →</a>
       <span>Reviews are from real patients. Individual results vary.</span>
@@ -81,6 +89,11 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
   .rv-arrow:hover { border-color: var(--blue-600); color: var(--blue-600); }
   .rv-arrow:disabled { opacity: 0.35; cursor: default; }
   @media (max-width: 700px) { .rv-arrows { display: none; } } /* phones swipe, with dots */
+  /* Centered: heading centered, arrows under the cards instead of dots on computers */
+  .rv-center .eyebrow, .rv-center .reviews-h { text-align: center; }
+  .rv-center .reviews-head { justify-content: center; }
+  .rv-center .rv-arrows { justify-content: center; margin: 28px 0 0; }
+  @media (min-width: 701px) { .rv-center .reviews.many + .dots { display: none; } }
   /* Desktop carousel when there are more than three reviews: three at a time, arrows to move */
   @media (min-width: 701px) {
     .reviews.many { display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 6px 4px 28px; margin: -6px -4px -16px; }
