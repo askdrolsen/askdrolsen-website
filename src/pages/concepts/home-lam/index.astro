@@ -34,8 +34,8 @@ const condLines: Record<string, string> = {
   <!-- Hero: text over Dr. Olsen in his office (wide photo on desktop, tall photo on phones) -->
   <section class="hero">
     <picture>
-      <source media="(max-width: 760px)" srcset="/images/dr-olsen-office-hero-tall.webp" width="750" height="1333" />
-      <img class="hero-bg" src="/images/dr-olsen-office-hero-wide.webp" width="2000" height="1045"
+      <source media="(max-width: 760px)" srcset="/images/dr-olsen-office-hero-tall.webp" width="1125" height="2000" />
+      <img class="hero-bg" src="/images/dr-olsen-office-hero-wide.webp" srcset="/images/dr-olsen-office-hero-wide.webp 2000w, /images/dr-olsen-office-hero-wide-3000.webp 3000w" sizes="100vw" width="2000" height="1045"
            alt="Dr. Greg Olsen, D.C. smiling in his office in Lake Forest, CA" fetchpriority="high" />
     </picture>
     <div class="wrap wrap--wide hero-inner">
