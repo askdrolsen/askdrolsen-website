@@ -10,7 +10,6 @@ import ContactSection from '../components/ContactSection.astro';
 import { site, nav } from '../data/site';
 import { homeReviews, homeSteps, homeReasons, homeOfferQuote } from '../data/home';
 
-const tried = ['Another specialist.', 'Another round of tests.', '“Everything looks normal.”'];
 const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
 // One line under each condition (each page's lede).
 const condLines: Record<string, string> = {
@@ -36,14 +35,10 @@ const condLines: Record<string, string> = {
            alt="Dr. Greg Olsen, D.C. smiling in his office in Lake Forest, CA" fetchpriority="high" />
     </picture>
     <div class="wrap wrap--wide hero-inner">
-      <p class="tried">
-        <span class="sr-only">You may have already tried: </span>
-        {tried.map((t, i) => <s style={`--i:${i}`}>{t}</s>)}
-      </p>
-      <h1 class="hero-title">Still not feeling better? Let’s find out why.</h1>
-      <p class="hero-lede">You deserve a doctor who treats you as a whole person and gets results. {site.doctor} has been changing lives in Lake Forest, CA since 1994.</p>
+      <h1 class="hero-title">Integrative Health &amp; Functional Neurology <span class="hero-place">in Lake Forest, CA</span></h1>
+      <p class="hero-lede">Still not feeling better? {site.doctor} looks for the root of your symptoms and treats you as a whole person. In practice since {site.since}.</p>
       <div class="hero-btns">
-        <a class="btn btn--cta" href={site.bookingUrl}>Schedule your $99 exam</a>
+        <a class="btn btn--light" href={site.bookingUrl}>Schedule your $99 exam</a>
         <a class="btn btn--ghost" href={site.phoneHref}>Call or text {site.phone}</a>
       </div>
       <RatingBadge onDark />
@@ -115,42 +110,37 @@ const condLines: Record<string, string> = {
 </Base>
 
 <style>
-  /* Hero: full-bleed photo of Dr. Olsen (he stands on the right), navy shade from the left so the text reads */
-  .hero { position: relative; isolation: isolate; overflow: hidden; background: var(--navy-900); color: #fff; }
+  /* Hero: full-bleed photo of Dr. Olsen (he stands on the right) under a neutral charcoal shade from the left:
+     sleek and clinical, no blue tint (owner, Dec 19); service-led headline in the style of the current site and Lam Clinic */
+  .hero { position: relative; isolation: isolate; overflow: hidden; background: #15191c; color: #fff; }
   .hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
   .hero::before {
     content: ""; position: absolute; inset: 0; z-index: -1;
-    background: linear-gradient(90deg, rgba(28, 43, 51, 0.94) 0%, rgba(28, 43, 51, 0.86) 38%, rgba(28, 43, 51, 0.45) 66%, rgba(28, 43, 51, 0.12) 100%);
+    background: linear-gradient(90deg, rgba(16, 19, 22, 0.86) 0%, rgba(16, 19, 22, 0.74) 36%, rgba(16, 19, 22, 0.32) 64%, rgba(16, 19, 22, 0.05) 100%);
   }
   .hero-inner { padding-block: clamp(56px, 7vw, 112px); min-height: clamp(560px, 44vw, 660px); display: flex; flex-direction: column; justify-content: center; }
-  .hero-inner > * { max-width: 600px; }
+  .hero-inner > * { max-width: 620px; }
 
-  .tried { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 18px; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.4; color: var(--on-dark-muted); }
-  .tried s { text-decoration-line: line-through; text-decoration-color: var(--accent-dot); text-decoration-thickness: 2px; }
   .hero-title {
-    font-family: var(--font-display); font-weight: 500; color: #fff;
-    font-size: clamp(40px, 5vw, 66px); line-height: 1.04; letter-spacing: -0.02em; margin-bottom: 22px; text-wrap: balance;
+    font-family: var(--font-display); font-weight: 400; color: #fff;
+    font-size: clamp(38px, 4.4vw, 62px); line-height: 1.06; letter-spacing: -0.02em; margin-bottom: 22px; text-wrap: balance;
   }
-  .hero-lede { font-size: clamp(17px, 1.45vw, 19.5px); line-height: 1.6; color: var(--on-dark); margin-bottom: 30px; max-width: 34em; }
-  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 10px; }
-  .btn--ghost { color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.55); min-height: 56px; }
+  .hero-place { display: block; margin-top: 10px; font-family: var(--font-sans); font-weight: 400; font-size: 0.42em; letter-spacing: 0.02em; color: rgba(255, 255, 255, 0.82); }
+  .hero-lede { font-size: clamp(17px, 1.45vw, 19.5px); line-height: 1.6; color: rgba(255, 255, 255, 0.86); margin-bottom: 30px; max-width: 32em; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+  .btn--light { background: #fff; color: #15191c; min-height: 56px; }
+  .btn--light:hover { background: #eef1f3; color: #15191c; }
+  .btn--ghost { color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.6); min-height: 56px; }
   .btn--ghost:hover { border-color: #fff; color: #fff; background: rgba(255, 255, 255, 0.08); }
 
-  /* The page's one motion moment: each thing already tried is struck through, in turn */
-  @media (prefers-reduced-motion: no-preference) {
-    .tried s { text-decoration-color: transparent; animation: strike .35s ease-out forwards; animation-delay: calc(350ms + var(--i) * 380ms); }
-    @keyframes strike { to { text-decoration-color: var(--accent-dot); } }
-  }
-
   @media (max-width: 760px) {
-    /* Tall photo: Dr. Olsen's face shows at the top, the text sits on a navy fade over his coat */
+    /* Tall photo: Dr. Olsen's face at the top, the text on a charcoal fade below */
     .hero-bg { inset: 0 0 auto 0; height: clamp(340px, 96vw, 520px); object-position: 50% 30%; }
-    .hero::before { background: linear-gradient(180deg, rgba(28, 43, 51, 0) 0, rgba(28, 43, 51, 0) clamp(170px, 48vw, 260px), rgba(28, 43, 51, 0.9) clamp(290px, 80vw, 430px), var(--navy-900) clamp(340px, 96vw, 520px)); }
-    .hero-inner { min-height: 0; padding-top: clamp(250px, 70vw, 380px); }
+    .hero::before { background: linear-gradient(180deg, rgba(21, 25, 28, 0) 0, rgba(21, 25, 28, 0) clamp(170px, 48vw, 260px), rgba(21, 25, 28, 0.9) clamp(290px, 80vw, 430px), #15191c clamp(340px, 96vw, 520px)); }
+    .hero-inner { min-height: 0; padding-top: clamp(260px, 72vw, 390px); }
   }
   @media (max-width: 600px) {
     .hero-btns .btn { width: 100%; }
-    .tried { flex-direction: column; gap: 2px; }
   }
 
   /* Your doctor */
