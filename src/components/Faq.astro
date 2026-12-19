@@ -6,10 +6,11 @@ interface Props {
   items: FaqItem[];
   title: string;
   eyebrow?: string;
+  bg?: 'bg-white' | 'bg-alt'; // background class, default bg-white
 }
-const { items, title, eyebrow = 'Frequently asked questions' } = Astro.props;
+const { items, title, eyebrow = 'Frequently asked questions', bg = 'bg-white' } = Astro.props;
 ---
-<section class="section bg-white">
+<section class:list={['section', bg]}>
   <div class="wrap wrap--narrow">
     <p class="eyebrow">{eyebrow}</p>
     <h2 class="h2 faq-h">{title}</h2>

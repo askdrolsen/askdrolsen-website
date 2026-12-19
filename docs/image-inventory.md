@@ -146,3 +146,5 @@ YouTube thumbnails of the six testimonial videos on the current Video Testimonia
 | `stock/stock-woman-hand-lower-back.webp` (800 × 800) | Chronic Pain card | Unsplash, photo by Sasun Bughdaryan: https://unsplash.com/photos/woman-wearing-a-white-ribbed-band-and-denim-shorts-rArjMQ0rT7Y | Unsplash License (free commercial use, no credit required) |
 | `stock/stock-man-holding-temples.webp` (800 × 800) | Concussion card | Unsplash, photo by Vitaly Gariev: https://unsplash.com/photos/man-holding-temples-with-eyes-closed-gK_ifZrZ0oc | Unsplash License (free commercial use, no credit required) |
 | `stock/stock-woman-hand-forehead.webp` (800 × 800) | Vertigo & Dizziness card | Unsplash, photo by Artur Rekstad: https://unsplash.com/photos/young-woman-with-auburn-hair-touching-her-forehead--fCYlbnBNs8 | Unsplash License (free commercial use, no credit required) |
+
+| `office-waiting-room-seating.webp` (894 × 671) | Clinical modern Home "Why OC Integrative Health" | 4:3 crop of `office-waiting-room-panorama.webp` (practice's own) | Practice's own |
