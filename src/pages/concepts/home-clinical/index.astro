@@ -28,14 +28,26 @@ const condCards: Record<string, { line: string; img: string; alt: string }> = {
   '/vertigo-dizziness/': { line: 'Dizziness other care hasn’t explained', img: 'stock-woman-hand-forehead', alt: 'A young woman with her eyes closed and a hand on her forehead' },
 };
 
-// Treatments with Dr. Olsen's own photos (one line from each service page's lede).
+// Every service in the menu (owner, Dec 19: the home page should list all of them), each with its own practice
+// photo and one line from its page's lede. Square photos; `pos` sets the crop.
 const treatments = [
-  { name: 'Shockwave Therapy', href: '/shockwave-therapy/', line: 'Focused pressure waves that stimulate blood flow and tissue repair.', img: '/images/shockwave-knee-dr-olsen.webp', w: 960, h: 1176, alt: 'Dr. Olsen giving shockwave therapy to a patient’s knee' },
-  { name: 'PEMF Therapy', href: '/pemf/', line: 'Gentle, pulsing magnetic fields to support circulation and recovery.', img: '/images/pemf-chair-dr-olsen.webp', w: 960, h: 1280, alt: 'Dr. Olsen beside the PEMF therapy chair' },
-  { name: 'Laser Therapy', href: '/laser-therapy/', line: 'Gentle light energy that helps injured tissue repair itself.', img: '/images/laser-therapy-body-heads.webp', w: 508, h: 490, alt: 'Low-level laser therapy heads' },
-  { name: 'Pelvic Floor Therapy', href: '/pelvic-floor-therapy/', line: 'A non-surgical, non-invasive treatment for bladder leaks.', img: '/images/pelvic-floor-gazelle-chair-front.webp', w: 1080, h: 1350, alt: 'The Gazelle pelvic floor chair' },
-  { name: 'Neurofeedback', href: '/neurofeedback-biofeedback/', line: 'Brain training with painless sensors and feedback.', img: '/images/neurofeedback-sensor-placement.webp', w: 1200, h: 900, alt: 'Neurofeedback sensors being placed' },
+  { name: 'Shockwave Therapy', href: '/shockwave-therapy/', line: 'Focused pressure waves that stimulate blood flow and tissue repair.', img: '/images/shockwave-knee-dr-olsen.webp', w: 960, h: 1176, pos: '50% 40%', alt: 'Dr. Olsen giving shockwave therapy to a patient’s knee' },
+  { name: 'Pelvic Floor Therapy', href: '/pelvic-floor-therapy/', line: 'A non-surgical, non-invasive treatment for bladder leaks.', img: '/images/pelvic-floor-gazelle-chair-front.webp', w: 1080, h: 1350, pos: '50% 60%', alt: 'The Gazelle pelvic floor chair' },
+  { name: 'PEMF Therapy', href: '/pemf/', line: 'Gentle, pulsing magnetic fields to support circulation and recovery.', img: '/images/pemf-chair-dr-olsen.webp', w: 960, h: 1280, pos: '50% 45%', alt: 'Dr. Olsen beside the PEMF therapy chair' },
+  { name: 'Laser Therapy', href: '/laser-therapy/', line: 'Gentle light energy that helps injured tissue repair itself.', img: '/images/laser-therapy-body-heads.webp', w: 508, h: 490, pos: '50% 50%', alt: 'Low-level laser therapy heads' },
+  { name: 'Spinal Traction Therapy', href: '/spinal-traction-therapy/', line: 'Gently stretches the spine to relieve pressure on the discs and nerves.', img: '/images/library/spinal-traction-session.webp', w: 1200, h: 1357, pos: '50% 40%', alt: 'A patient relaxing during cervical spinal traction' },
+  { name: 'Biofeedback / Neurofeedback', href: '/neurofeedback-biofeedback/', line: 'Brain training with painless sensors and feedback.', img: '/images/neurofeedback-sensor-placement.webp', w: 1200, h: 900, pos: '50% 50%', alt: 'Neurofeedback sensors being placed' },
+  { name: 'Brain-Based Therapy', href: '/brain-based-therapy/', line: 'A detailed neurological exam, then gentle, targeted therapies.', img: '/images/righteye-patient-test.webp', w: 538, h: 602, pos: '50% 50%', alt: 'A patient taking the RightEye eye-tracking test' },
+  { name: 'Cranial Facial Release', href: '/cranial-facial-release/', line: 'A small balloon, briefly inflated, to free up the bones of the face and skull.', img: '/images/library/cranial-facial-release.webp', w: 350, h: 350, pos: '50% 50%', alt: 'Dr. Olsen performing Cranial Facial Release' },
+  { name: 'Brain Tap Therapy', href: '/braintap-therapy/', line: 'Light and sound with a guided audio session for deep relaxation.', img: '/images/braintap-headset-session.webp', w: 787, h: 531, pos: '45% 50%', alt: 'A patient relaxing in a BrainTap headset' },
+  { name: 'Stress Response Evaluation', href: '/stress-response-evaluation/', line: 'Objective measurements of brain and nervous system function under mild stress.', img: '/images/stress-response-evaluation-sensors.webp', w: 600, h: 600, pos: '50% 50%', alt: 'A patient relaxing in a chair with sensors during a Stress Response Evaluation' },
+  { name: 'Root Cause Lab Testing', href: '/root-cause-lab-testing/', line: 'Functional lab tests, from gut and hormones to toxins and nutrients.', img: '/images/root-cause-lab-testing-video-thumb.webp', w: 1080, h: 1080, pos: '50% 50%', alt: 'Labs “normal” but still don’t feel right? Your result against the normal and optimal ranges' },
+  { name: 'Carotid Ultrasound', href: '/carotid-ultrasound/', line: 'A painless ultrasound that spots early plaque buildup.', img: '/images/cimt-carotid-hero-sky.webp', w: 584, h: 436, pos: '50% 50%', alt: 'Diagram of the carotid arteries in the neck' },
 ];
+// Fails the build if a service in the menu is missing here.
+const svcMenu = nav.find((g) => g.label === 'Services')?.links ?? [];
+const missing = svcMenu.filter((l) => !treatments.some((t) => t.href === l.href));
+if (missing.length) throw new Error('home-clinical: services missing from the carousel: ' + missing.map((m) => m.href).join(', '));
 
 // Short FAQ from New Patient Experience (same wording).
 const faqs = [
@@ -99,10 +111,14 @@ const trust = [
         <div>
           <p class="eyebrow">What brings people in</p>
           <h2 class="h2">Conditions Dr. Olsen sees most often</h2>
+          <p class="sec-note cond-note">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
         </div>
-        <p class="sec-note">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
+        <div class="c-arrows">
+          <button type="button" class="c-arrow" data-dir="-1" aria-label="Previous conditions"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="c-arrow" data-dir="1" aria-label="Next conditions"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
       </div>
-      <ul class="cards cards--cond">
+      <ul class="cards cards--row" data-track role="region" aria-label="Conditions" tabindex="0">
         {conditions.map((c) => {
           const k = condCards[c.href];
           return (
@@ -140,21 +156,25 @@ const trust = [
 
   <Reviews reviews={homeReviews} bg="bg-white" wide />
 
-  <!-- Treatments with Dr. Olsen's own photos -->
+  <!-- Services: every service in the menu, with the practice's own photos -->
   <section class="section bg-alt">
     <div class="wrap wrap--wide">
       <div class="sec-head">
         <div>
-          <p class="eyebrow">Treatments</p>
+          <p class="eyebrow">Services</p>
           <h2 class="h2">Care under one roof</h2>
+          <p class="sec-note cond-note">Dr. Olsen makes each one part of a single, coordinated plan with the rest of your care.</p>
         </div>
-        <p class="sec-note">Dr. Olsen makes each one part of a single, coordinated plan with the rest of your care.</p>
+        <div class="c-arrows">
+          <button type="button" class="c-arrow" data-dir="-1" aria-label="Previous services"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="c-arrow" data-dir="1" aria-label="Next services"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
       </div>
-      <ul class="cards cards--treat">
+      <ul class="cards cards--row" data-track role="region" aria-label="Services" tabindex="0">
         {treatments.map((t) => (
           <li class="card">
             <a href={t.href}>
-              <img src={t.img} width={t.w} height={t.h} loading="lazy" alt={t.alt} />
+              <img src={t.img} width={t.w} height={t.h} loading="lazy" alt={t.alt} style={`object-position:${t.pos}`} />
               <span class="card-body">
                 <span class="card-name">{t.name}</span>
                 <span class="card-line">{t.line}</span>
@@ -215,6 +235,23 @@ const trust = [
   <ContactSection />
 </Base>
 
+<script>
+  // Condition and service cards: one row that scrolls sideways (OC Well Studio style); arrows move one card at a time.
+  document.querySelectorAll<HTMLElement>('[data-track]').forEach((track) => {
+    const btns = track.closest('section')?.querySelectorAll<HTMLButtonElement>('.c-arrow');
+    if (!btns?.length) return;
+    const step = () => (track.firstElementChild as HTMLElement).getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || '0');
+    const update = () => {
+      btns[0].disabled = track.scrollLeft < 4;
+      btns[1].disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 4;
+    };
+    btns.forEach((b) => b.addEventListener('click', () => track.scrollBy({ left: Number(b.dataset.dir) * step(), behavior: 'smooth' })));
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+</script>
+
 <style>
   /* Hero: full-bleed photo of Dr. Olsen (he stands on the right) under a neutral charcoal shade from the left:
      sleek and clinical, no blue tint (owner, Dec 19); service-led headline in the style of the current site and Lam Clinic */
@@ -274,28 +311,33 @@ const trust = [
   .sec-note { max-width: 30em; color: var(--ink-3); font-size: 16.5px; line-height: 1.55; margin: 0; }
   .sec-note a { color: var(--blue-700); font-weight: 700; white-space: nowrap; }
 
-  /* Photo cards: conditions (stand-in photos) and treatments (Dr. Olsen's photos) */
+  /* Photo cards in one sideways row: conditions (stand-in photos) and services (the practice's photos) */
   .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(16px, 2vw, 24px); }
-  .cards--cond { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .cards--treat { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  /* One row on every screen size, about three and a half cards on desktop (the next one peeks in) */
+  .cards--row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: clamp(16px, 2vw, 24px); padding: 4px 2px 8px; margin: -4px -2px -8px; }
+  .cards--row::-webkit-scrollbar { display: none; }
+  .cards--row .card { flex: 0 0 calc((100% - 3 * clamp(16px, 2vw, 24px)) / 3.4); scroll-snap-align: start; }
+  .cards--row:focus-visible { outline: 2px solid var(--cyan-500); outline-offset: 4px; }
+  .cond-note { margin-top: 12px; }
+  .c-arrows { display: flex; gap: 10px; flex: none; }
+  .c-arrow { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--line); background: #fff; color: var(--ink-strong); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+  .c-arrow:hover { border-color: var(--cyan-500); color: var(--cyan-500); }
+  .c-arrow:disabled { opacity: 0.35; cursor: default; }
+  @media (max-width: 860px) { .cards--row .card { flex-basis: calc((100% - 16px) / 2.2); } }
+  @media (max-width: 600px) { .c-arrows { display: none; } } /* phones swipe */
   .card a { display: flex; flex-direction: column; height: 100%; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-photo); overflow: hidden; color: inherit; text-decoration: none; transition: box-shadow 0.2s, transform 0.2s; }
   .card a:hover { box-shadow: 0 10px 28px rgba(21, 25, 28, 0.1); transform: translateY(-2px); }
   .card img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; } /* square, as on OC Well Studio */
-  .cards--treat .card img { aspect-ratio: 4 / 5; }
   .card-body { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1; }
   .card-name { font-family: var(--font-display); font-size: 20px; line-height: 1.25; color: var(--ink-strong); font-weight: 700; }
-  .cards--treat .card-name { font-size: 18px; }
   .card-line { font-size: 15.5px; line-height: 1.45; color: var(--ink-3); }
   .card-more { margin-top: auto; padding-top: 8px; font-weight: 700; font-size: 15px; color: var(--blue-700); }
   .card-more::after { content: " →"; }
   .card a:hover .card-name { color: var(--blue-700); }
-  @media (max-width: 1100px) { .cards--treat { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  @media (max-width: 860px) { .cards--cond { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cards--treat { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   /* Phones: one row that scrolls sideways inside the section (the page itself never scrolls sideways) */
   @media (max-width: 600px) {
-    .cards--cond, .cards--treat { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-inline: calc(var(--space-gutter) * -1); padding: 2px var(--space-gutter) 12px; scroll-padding-inline: var(--space-gutter); }
+    .cards--row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-inline: calc(var(--space-gutter) * -1); padding: 2px var(--space-gutter) 12px; scroll-padding-inline: var(--space-gutter); }
     .cards .card { flex: 0 0 78%; scroll-snap-align: start; }
-    .cards--treat .card { flex-basis: 66%; }
   }
 
   /* Your doctor: bigger photo, and the "why" checklist */
