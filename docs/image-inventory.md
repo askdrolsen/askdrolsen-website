@@ -101,7 +101,7 @@ Also in that project: `cimt-report.png` (a sample VasoLabs report, both sides "n
 | `dr-olsen-and-team-front-door.webp` | Google profile photo, Dr. Olsen and two team members at the front door | 989 × 633 | Home "Your doctor" |
 | `pelvic-floor-gazelle-chair.webp` | Manufacturer's photo (© Bedrock Bioscience 2026, credit kept in the image), used with permission per owner, Dec 11 2026 | 1080 × 1350 | Pelvic Floor Therapy hero |
 | `pelvic-floor-gazelle-chair-field.webp` | Manufacturer's illustration (© Bedrock Bioscience 2026, credit kept in the image), shared by owner Dec 11 2026 | 1366 × 768 | Pelvic Floor Therapy "What it is" |
-| `dr-greg-olsen-portrait-office.webp` | owner upload, Dec 12 2026: Dr. Olsen in a blue shirt in the office, full-size original of `dr-olsen-portrait.webp` | 960 × 1108 | Meet Dr. Greg Olsen hero, Our Approach hero, Home "Your doctor", blog author box, Person structured data image |
+| `dr-greg-olsen-portrait-office.webp` | owner upload, Dec 12 2026: Dr. Olsen in a blue shirt in the office, full-size original of `dr-olsen-portrait.webp` | 1200 × 1385 (sharper version from the owner, Dec 19 2026, same framing) | Meet Dr. Greg Olsen hero, Our Approach hero, Home "Your doctor", blog author box, Person structured data image |
 | `dr-olsen-treating-patient.webp` | current site photo: Dr. Olsen, smiling, treating a patient's neck on the table | 600 × 400 | replaced on Meet Dr. Greg Olsen by the sharper Google profile version below |
 | `dr-olsen-treating-patient-neck.webp` | Google profile photo (same scene as `dr-olsen-treating-patient.webp`, wider and sharper) | 929 × 527 | Meet Dr. Greg Olsen "His work" |
 
