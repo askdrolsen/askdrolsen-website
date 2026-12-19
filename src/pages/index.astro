@@ -28,10 +28,13 @@ const condLines: Record<string, string> = {
   description="Still not feeling better? Dr. Greg Olsen, D.C. looks at the whole picture and builds one plan. Integrative health in Lake Forest, CA. $99 new patient exam."
   pageType="WebPage"
 >
-  <!-- Hero: text over the waiting-room panorama -->
+  <!-- Hero: text over Dr. Olsen in his office (wide photo on desktop, tall photo on phones) -->
   <section class="hero">
-    <img class="hero-bg" src="/images/office-waiting-room-panorama.webp" width="1600" height="671"
-         alt="" fetchpriority="high" />
+    <picture>
+      <source media="(max-width: 760px)" srcset="/images/dr-olsen-office-hero-tall.webp" width="750" height="1333" />
+      <img class="hero-bg" src="/images/dr-olsen-office-hero-wide.webp" width="2000" height="1045"
+           alt="Dr. Greg Olsen, D.C. smiling in his office in Lake Forest, CA" fetchpriority="high" />
+    </picture>
     <div class="wrap wrap--wide hero-inner">
       <p class="tried">
         <span class="sr-only">You may have already tried: </span>
@@ -112,9 +115,9 @@ const condLines: Record<string, string> = {
 </Base>
 
 <style>
-  /* Hero: full-bleed panorama, navy shade from the left so the text reads */
+  /* Hero: full-bleed photo of Dr. Olsen (he stands on the right), navy shade from the left so the text reads */
   .hero { position: relative; isolation: isolate; overflow: hidden; background: var(--navy-900); color: #fff; }
-  .hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 62% 50%; }
+  .hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
   .hero::before {
     content: ""; position: absolute; inset: 0; z-index: -1;
     background: linear-gradient(90deg, rgba(28, 43, 51, 0.94) 0%, rgba(28, 43, 51, 0.86) 38%, rgba(28, 43, 51, 0.45) 66%, rgba(28, 43, 51, 0.12) 100%);
@@ -140,9 +143,10 @@ const condLines: Record<string, string> = {
   }
 
   @media (max-width: 760px) {
-    .hero-bg { object-position: 50% 50%; }
-    .hero::before { background: linear-gradient(180deg, rgba(28, 43, 51, 0.62) 0%, rgba(28, 43, 51, 0.84) 45%, rgba(28, 43, 51, 0.93) 100%); }
-    .hero-inner { min-height: 0; }
+    /* Tall photo: Dr. Olsen's face shows at the top, the text sits on a navy fade over his coat */
+    .hero-bg { inset: 0 0 auto 0; height: clamp(340px, 96vw, 520px); object-position: 50% 30%; }
+    .hero::before { background: linear-gradient(180deg, rgba(28, 43, 51, 0) 0, rgba(28, 43, 51, 0) clamp(170px, 48vw, 260px), rgba(28, 43, 51, 0.9) clamp(290px, 80vw, 430px), var(--navy-900) clamp(340px, 96vw, 520px)); }
+    .hero-inner { min-height: 0; padding-top: clamp(250px, 70vw, 380px); }
   }
   @media (max-width: 600px) {
     .hero-btns .btn { width: 100%; }
