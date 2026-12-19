@@ -108,7 +108,7 @@ Shared pieces live in `src/components/`; use them rather than rebuilding.
 
 | Pattern | Where | Notes |
 | --- | --- | --- |
-| Header | `Header.astro` | Sticky, white, 1px `--line` rule, about 84px tall. Logo 52px tall (`--logo-height`), six dropdown menus in 16px text from `site.ts`, phone number in 16px bold (hidden below 1240px), 48px teal Schedule button. Active section in `--teal-600`. Dropdowns open on hover (mouse) and click/tap; Escape closes. |
+| Header | `Header.astro` | Sticky, white, 1px `--line` rule, about 96px tall. Logo 62px tall (`--logo-height`), six dropdown menus in bold 17px `--navy-900` text on one line each from `site.ts` (16px between 1100 and 1239px), phone number in 16px bold (hidden below 1240px), 48px teal Schedule button. Active section in `--teal-600`. Dropdowns open on hover (mouse) and click/tap; Escape closes. |
 | Footer | `Footer.astro` | Slate closing CTA ("Care that sees the whole picture.", the Google rating badge, address, big phone, Schedule here), then `--slate-800` columns: logo + address + directions, hours, About, Integrative care, Patients; Instagram and Google profile links under the address; legal row with Privacy Policy, Notice of Privacy Practices, Accessibility and "Individual results vary." |
 | Mobile call bar | `CallBar.astro` | See Mobile. |
 | Eyebrow + heading | `.eyebrow` + `.h2` | Every section starts this way. |
@@ -186,7 +186,7 @@ Built into `Base.astro`, `src/data/site.ts` and `src/data/schema.ts`; every page
 Most visitors, and most ad clicks, are on phones. Design for a 390px screen first.
 
 - **Test widths:** 360, 390, 430, 768, 1280 and 1440px. No sideways scrolling at any width.
-- **Header below 1100px:** logo (38px tall), tap-to-call icon, menu button. The menu opens a full-screen panel with each section as an expandable group plus "Book online" and "Call or text" buttons. Between 1100 and 1239px the desktop header hides the phone number.
+- **Header below 1100px:** logo (44px tall), tap-to-call icon, menu button. The menu opens a full-screen panel with each section as an expandable group plus "Book online" and "Call or text" buttons. Between 1100 and 1239px the desktop header hides the phone number.
 - **Sticky call bar below 1100px:** fixed to the bottom, white with `--shadow-callbar`, "Call" and "Text" (outline) and "Book online" (blue), 50px tall, "Text" opens the visitor's messaging app addressed to the office with a starter message (`site.smsHref`), respects the iPhone safe area, hidden while the menu is open. The footer leaves room for it.
 - **Tap targets:** at least 44 × 44px (`--tap-min`).
 - **Type on phones:** h1 40px, h2 28px, body 17px, form inputs 16px (prevents iPhone zoom), nothing under 13px.

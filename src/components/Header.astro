@@ -81,8 +81,8 @@ const groupHasCurrent = (g: (typeof nav)[number]) => g.links.some((l) => isCurre
     display: flex;
     align-items: center;
     gap: 28px;
-    min-height: 84px;
-    padding-block: 12px;
+    min-height: 96px;
+    padding-block: 14px;
   }
   .logo img { height: var(--logo-height); width: auto; }
 
@@ -92,9 +92,9 @@ const groupHasCurrent = (g: (typeof nav)[number]) => g.links.some((l) => isCurre
   .nav-item { position: relative; }
   .nav-top {
     display: inline-flex; align-items: center; gap: 5px;
-    min-height: var(--tap-min); padding: 0 10px;
+    min-height: var(--tap-min); padding: 0 8px; white-space: nowrap;
     background: none; border: 0; cursor: pointer;
-    font: 500 16px/1.4 var(--font-sans); color: var(--ink);
+    font: 700 17px/1.4 var(--font-sans); color: var(--navy-900);
     border-radius: var(--radius-btn);
   }
   .nav-top:hover, .nav-top[aria-expanded='true'] { color: var(--teal-600); }
@@ -136,12 +136,12 @@ const groupHasCurrent = (g: (typeof nav)[number]) => g.links.some((l) => isCurre
   .menu-btn[aria-expanded='true'] .i-close { display: block; }
 
   /* Hide the phone number text when space gets tight */
-  @media (max-width: 1239px) { .phone-text { display: none; } }
+  @media (max-width: 1239px) { .phone-text { display: none; } .nav-top { font-size: 16px; padding: 0 6px; } .bar { gap: 20px; } }
 
   /* Compact header below 1100px: logo, call, menu */
   @media (max-width: 1099px) {
     .bar { min-height: 64px; gap: 12px; }
-    .logo img { height: 38px; }
+    .logo img { height: 44px; }
     .desk-nav, .schedule { display: none; }
     .icon-btn { display: inline-flex; }
     .actions { gap: 4px; }
