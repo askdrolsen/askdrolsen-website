@@ -4,6 +4,7 @@
 // (Original Home note:) Benefit first: the reader's frustration (struck through), then the promise, over the
 // waiting-room panorama. Copy: src/data/home.ts. See DESIGN.md "Home".
 import '../../../styles/concepts/clinical-modern.css';
+import '../../../styles/concepts/sleek-neutral.css';
 import Base from '../../../layouts/Base.astro';
 import RatingBadge from '../../../components/RatingBadge.astro';
 import Reviews from '../../../components/Reviews.astro';
@@ -40,8 +41,9 @@ const condLines: Record<string, string> = {
            alt="Dr. Greg Olsen, D.C. smiling in his office in Lake Forest, CA" fetchpriority="high" />
     </picture>
     <div class="wrap wrap--wide hero-inner">
-      <h1 class="hero-title">Integrative Health &amp; Functional Neurology <span class="hero-place">in Lake Forest, CA</span></h1>
-      <p class="hero-lede">Still not feeling better? {site.doctor} looks for the root of your symptoms and treats you as a whole person. In practice since {site.since}.</p>
+      <p class="hero-kicker"><span class="k-doc">{site.doctor} · </span>Lake Forest, CA · Since {site.since}</p>
+      <h1 class="hero-title">Integrative Health &amp; Functional Neurology</h1>
+      <p class="hero-lede">Still not feeling better? Dr. Olsen takes the time to hear what you feel, what you’ve tried and what’s been ruled out, then looks for what keeps it going.</p>
       <div class="hero-btns">
         <a class="btn btn--light" href={site.bookingUrl}>Schedule your $99 exam</a>
         <a class="btn btn--ghost" href={site.phoneHref}>Call or text {site.phone}</a>
@@ -130,8 +132,8 @@ const condLines: Record<string, string> = {
     font-family: var(--font-display); font-weight: 700; color: #fff; letter-spacing: -0.03em;
     font-size: clamp(38px, 4.4vw, 62px); line-height: 1.06; letter-spacing: -0.02em; margin-bottom: 22px; text-wrap: balance;
   }
-  .hero-place { display: block; margin-top: 10px; font-family: var(--font-sans); font-weight: 400; font-size: 0.42em; letter-spacing: 0.02em; color: rgba(255, 255, 255, 0.82); }
-  .hero-lede { font-size: clamp(17px, 1.45vw, 19.5px); line-height: 1.6; color: rgba(255, 255, 255, 0.86); margin-bottom: 30px; max-width: 32em; }
+  .hero-kicker { margin: 0 0 18px; font-family: var(--font-sans); font-weight: 700; font-size: 13.5px; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.8); }
+  .hero-lede { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: rgba(255, 255, 255, 0.9); margin-bottom: 30px; max-width: 31em; }
   .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
   .btn--light { background: #fff; color: #15191c; min-height: 56px; }
   .btn--light:hover { background: #eef1f3; color: #15191c; }
@@ -146,6 +148,7 @@ const condLines: Record<string, string> = {
   }
   @media (max-width: 600px) {
     .hero-btns .btn { width: 100%; }
+    .k-doc { display: none; }
   }
 
   /* Your doctor */

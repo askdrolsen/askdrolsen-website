@@ -1,0 +1,52 @@
+/* "Sleek neutral" palette (concept pages only, Dec 19 2026): matches the Home hero's charcoal shade.
+   Owner: the colours below the hero didn't match it. White, soft greys and charcoal, with the logo teal as the
+   one accent (buttons, labels, links) and the logo green only as small dots. Imported after the page's other
+   styles (and after clinical-modern.css where used); selectors use html:root like the clinical concept. */
+html:root {
+  --navy-900: #15191c;
+  --ink: #1f2428;
+  --ink-strong: #15191c;
+  --ink-2: #4a5056;
+  --ink-3: #4a5056;
+  --ink-muted: #5c636a;
+  --fine: #646b72;
+
+  --blue-600: #00778c;
+  --blue-700: #00778c;
+  --blue-800: #15191c;
+  --teal-600: #00778c;
+  --teal-700: #00768b;
+  --teal-800: #15191c;
+  --cyan-500: #00778c;   /* booking buttons: logo teal with white text, on light and dark */
+  --cyan-400: #006a7d;
+  --cyan-300: #9fd3d9;   /* labels and links on charcoal */
+  --cyan-ink: #ffffff;
+
+  --slate-700: #1d2226;
+  --slate-800: #15191c;
+  --on-dark: #d9dcdf;
+  --on-dark-2: #cdd1d5;
+  --on-dark-muted: #b6bbc0;
+  --on-dark-divider: rgba(255, 255, 255, 0.14);
+
+  --surface-alt: #f6f7f8;
+  --sky-50: #f2f3f4;
+  --sky-100: #eaecee;
+  --sky-200: #e0e3e6;
+  --sky-300: #cdd2d6;
+  --line: #e3e6e9;
+  --line-soft: #eef0f2;
+}
+html:root .btn--cta, html:root .btn--cta:visited { color: #fff; }
+html:root .btn--cta:hover { background: var(--cyan-400); color: #fff; }
+
+/* Where clinical-modern.css hard-codes its navy, use charcoal instead (same specificity, later file wins) */
+html:root a:hover { color: #15191c; }
+html:root .h1 { color: #15191c; }
+html:root .btn--outline { background: #f2f3f4; color: #15191c; }
+html:root .btn--outline:hover { background: #e7e9eb; color: #15191c; }
+html:root .site-footer .cols-band { background: #101315; }
+html:root .kicker { color: #15191c; }
+html:root .site-header .nav-top.nav-top { color: #15191c; }
+html:root .site-header .phone-text.phone-text { color: #15191c; }
+html:root .form.form .btn--cta:hover, html:root .adit-form .aawform-btn button:hover { background: #15191c; }
