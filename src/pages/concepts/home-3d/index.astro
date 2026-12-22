@@ -1,0 +1,125 @@
+---
+// Concept (Dec 22 2026; noindex, unlinked): the clinical modern Home with a 3D hero. A porcelain brain and spine stand in for
+// "functional neurology" and chiropractic care; the areas of the Circle of Health travel around them, each joined to the spine.
+// Light instead of the photo hero's charcoal. Everything below the hero is the same as /concepts/home-clinical/.
+// Scene: src/scripts/anatomy-hero.js; models: scripts/3d and src/assets/anatomy. DESIGN.md "Home".
+import '../../../styles/concepts/clinical-modern.css';
+import '../../../styles/concepts/sleek-neutral.css';
+import Base from '../../../layouts/Base.astro';
+import RatingBadge from '../../../components/RatingBadge.astro';
+import ClinicalHomeBody from '../../../components/concepts/ClinicalHomeBody.astro';
+import { site } from '../../../data/site';
+
+// Same names and order as the practice's Circle of Health diagram
+const areas = ['The Nervous System', 'Hormonal Signaling', 'Immune & Inflammation', 'Emotions', 'Structural Patterns', 'Gut Health & Toxic Load'];
+---
+<Base
+  theme="clinical"
+  noindex
+  title="OC Integrative Health | Dr. Greg Olsen, D.C. | Lake Forest, CA"
+  description="Dr. Greg Olsen, D.C. looks at the whole picture and builds one plan. Integrative health in Lake Forest, CA. $99 new patient exam."
+  pageType="WebPage"
+>
+  <section class="hero3" id="hero3">
+    <div class="stage" data-stage>
+      <img class="poster" src="/images/anatomy-3d-still.webp" width="1300" height="1366" alt="" loading="lazy" />
+      <canvas aria-hidden="true"></canvas>
+      <div class="chips" aria-hidden="true">
+        {areas.map((a) => <span class="chip" data-area>{a}</span>)}
+      </div>
+      <p class="sr-only">Illustration: a model of the brain and spine with the areas of the Circle of Health moving around it, each connected to the spine: {areas.join(', ')}.</p>
+    </div>
+    <div class="wrap wrap--wide hero3-inner">
+      <div class="hero3-text">
+        <div class="who">
+          <img src="/images/dr-olsen-face-small.webp" width="112" height="112" alt="" />
+          <p><strong>{site.doctor}</strong><span>In {site.address.city} since {site.since}</span></p>
+        </div>
+        <h1 class="hero3-title">Integrative Health &amp; Functional Neurology</h1>
+        <p class="hero3-lede">One doctor, one plan. Dr. Olsen brings functional medicine, functional neurology and chiropractic care together to look for what’s behind your symptoms.</p>
+        <div class="hero3-btns">
+          <a class="btn btn--cta" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="btn hero3-call" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+        <RatingBadge />
+      </div>
+    </div>
+    <button class="motion" type="button" data-motion hidden>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg>
+      <span>Pause motion</span>
+    </button>
+    <noscript><style is:inline>#hero3 .poster { display: block; }</style></noscript>
+  </section>
+
+  <ClinicalHomeBody />
+</Base>
+
+<script>
+  // The words come first; the 3D loads after them, and the page works the same without it.
+  const root = document.getElementById('hero3')!, btn = root.querySelector<HTMLButtonElement>('[data-motion]')!;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const load = async () => {
+    try {
+      const { mount } = await import('../../../scripts/anatomy-hero.js');
+      const view = mount(root.querySelector<HTMLElement>('[data-stage]')!, { still });
+      (root as any).view = view;
+      requestAnimationFrame(() => root.classList.add('is-ready'));
+      if (still) return;
+      btn.hidden = false;
+      btn.addEventListener('click', () => {
+        const on = view.toggle(); btn.classList.toggle('is-paused', !on); btn.querySelector('span')!.textContent = on ? 'Pause motion' : 'Play motion';
+      });
+    } catch { root.classList.add('no-3d'); }
+  };
+  if (document.readyState === 'complete') load(); else window.addEventListener('load', load, { once: true });
+</script>
+
+<style>
+  /* Cool daylight ground so the warm porcelain stands out; the model runs off the bottom edge */
+  .hero3 { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(97deg, #eef2f2 0%, #e4eaeb 34%, #c0ced1 62%, #a9bbc0 100%); color: var(--ink-strong); }
+  .stage { position: absolute; inset: 0; z-index: 0; }
+  .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 0.7s ease; cursor: grab; touch-action: pan-y; }
+  .stage.is-held canvas { cursor: grabbing; }
+  .is-ready .stage canvas { opacity: 1; }
+  /* Still picture for devices that can't show 3D */
+  .poster { display: none; position: absolute; top: 0; height: 100%; width: auto; left: calc(50% + min(100vw, 1440px) * 0.215); transform: translateX(-50%); }
+  .no-3d .poster { display: block; }
+  .no-3d canvas, .no-3d .chips { display: none; }
+  .chips { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+  .chip { position: absolute; left: 0; top: 0; opacity: 0; padding: 5px 12px 6px; border-radius: 999px; background: rgba(250, 251, 251, 0.93); color: var(--ink-strong); font: 600 13.5px/1.3 var(--font-sans); white-space: nowrap; pointer-events: auto; cursor: default; transform-origin: 50% 0; transition: background 0.25s, color 0.25s; will-change: transform, opacity; }
+  .chip.is-hot { background: #00778c; color: #fff; }
+
+  .hero3-inner { position: relative; z-index: 1; display: flex; align-items: center; min-height: clamp(600px, 47vw, 720px); padding-block: clamp(48px, 5vw, 80px); pointer-events: none; }
+  .hero3-text { max-width: 560px; }
+  .hero3-text :is(a, .who) { pointer-events: auto; }
+  .who { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+  .who img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+  .who p { margin: 0; display: flex; flex-direction: column; font-size: 15.5px; line-height: 1.4; }
+  .who strong { font-weight: 700; } .who span { color: var(--ink-2); }
+  .hero3-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(38px, 4.3vw, 62px); line-height: 1.05; letter-spacing: -0.028em; margin: 0 0 22px; text-wrap: balance; }
+  .hero3-lede { font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; color: #333b40; margin: 0 0 30px; max-width: 30em; }
+  .hero3-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+  .hero3-btns .btn { min-height: 56px; }
+  .hero3-call { color: var(--ink-strong); border: 1.5px solid #7f8c91; background: transparent; }
+  .hero3-call:hover { border-color: var(--ink-strong); background: rgba(255, 255, 255, 0.35); }
+
+  .motion { position: absolute; right: max(24px, calc((100vw - 1440px) / 2 + 24px)); bottom: 18px; z-index: 3; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px 8px 12px; border: 0; border-radius: 999px; background: rgba(250, 251, 251, 0.75); color: var(--ink-strong); font: 600 13.5px/1 var(--font-sans); cursor: pointer; }
+  .motion[hidden] { display: none; }
+  .motion:hover { background: #fff; }
+  .motion .i-play, .motion.is-paused .i-pause { display: none; }
+  .motion.is-paused .i-play { display: inline; }
+
+  @media (max-width: 1100px) and (min-width: 761px) { .hero3-text { max-width: 440px; } }
+  /* Phones: the model first, then the words */
+  @media (max-width: 760px) {
+    .hero3 { background: linear-gradient(180deg, #c6d2d4 0, #bccacd clamp(220px, 60vw, 380px), #e6ebec clamp(380px, 104vw, 620px)); }
+    .stage { inset: 0 0 auto 0; height: clamp(330px, 90vw, 540px); -webkit-mask-image: linear-gradient(#000 91%, transparent); mask-image: linear-gradient(#000 91%, transparent); }
+    .chip { font-size: 12px; padding: 4px 9px 5px; }
+    .hero3-inner { min-height: 0; padding-top: clamp(330px, 90vw, 540px); padding-bottom: 40px; }
+    .motion { top: 12px; bottom: auto; right: 12px; width: 44px; padding: 0; justify-content: center; }
+    .motion span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .who { margin-bottom: 18px; }
+  }
+  @media (max-width: 600px) { .hero3-btns .btn { width: 100%; } }
+  @media (max-width: 760px) { .poster { left: 50%; } }
+</style>

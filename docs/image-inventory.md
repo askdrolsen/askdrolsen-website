@@ -149,3 +149,5 @@ YouTube thumbnails of the six testimonial videos on the current Video Testimonia
 
 | `office-waiting-room-seating.webp` (894 × 671) | Clinical modern Home "Why OC Integrative Health" | 4:3 crop of `office-waiting-room-panorama.webp` (practice's own) | Practice's own |
 | `dr-olsen-office-hero-wide.webp` (2000 × 1045), `dr-olsen-office-hero-wide-3000.webp` (3000 × 1568), `dr-olsen-office-hero-tall.webp` (1125 × 2000) | Home hero (all three Homes) | Owner's AI-edited office photos (wide: Dec 22 2026 edit, coat logo carried over from the Dec 19 edit; tall: Dec 22 2026 edit); background softly blurred Dec 22 2026 (the AI-edited originals have garbled small text on the wall); the 3000px file is a 2x EDSR upscale of the 2000px one, for Retina screens | Practice's own |
+| `anatomy-3d-still.webp` (1300 × 1364) | `/concepts/home-3d/`, shown where 3D isn't available | Still of the site's own 3D model (`scripts/3d`) | Original |
+| `dr-olsen-face-small.webp` (224 × 224) | `/concepts/home-3d/` name line | Crop of `dr-greg-olsen-portrait-office.webp` | Practice's own |

@@ -1,0 +1,313 @@
+---
+// Everything below the hero on the clinical modern Home, shared by its versions: /concepts/home-clinical/ (photo hero)
+// and /concepts/home-3d/ (3D hero). Layout after Lam Clinic and OC Well Studio (Dec 19 2026); see DESIGN.md "Home".
+import Reviews from '../Reviews.astro';
+import Faq from '../Faq.astro';
+import ContactSection from '../ContactSection.astro';
+import { site, nav } from '../../data/site';
+import { homeReviews, homeSteps, homeReasons } from '../../data/home';
+
+const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
+// One line under each condition (each page's lede), and an everyday-life photo.
+// STAND-IN PHOTOS: free Unsplash photos (credits in docs/image-inventory.md), to be replaced with
+// licensed or original images before launch. Close, warm, natural photos in the OC Well Studio style (owner, Dec 19):
+// someone quietly feeling the problem (a hand at the neck, the feet, the back), never dramatic distress, never shown as a patient.
+const condCards: Record<string, { line: string; img: string; alt: string }> = {
+  '/cognitive-decline/': { line: 'Memory loss and brain fog', img: 'stock-man-thinking-hand-chin', alt: 'An older man resting his chin on his hand, deep in thought' },
+  '/thyroid-transformation/': { line: 'Low thyroid and Hashimoto’s', img: 'stock-woman-hand-at-throat', alt: 'A woman resting her hand at the front of her neck' },
+  '/peripheral-neuropathy/': { line: 'Burning, tingling or numb feet', img: 'stock-woman-holding-feet', alt: 'A woman sitting on a wooden floor holding her bare feet' },
+  '/chronic-pain/': { line: 'Pain other care hasn’t fixed', img: 'stock-woman-hand-lower-back', alt: 'A woman with her hand on her lower back' },
+  '/concussion-care/': { line: 'Concussions slow to heal', img: 'stock-man-holding-temples', alt: 'A young man with his eyes closed, fingers on his temples' },
+  '/vertigo-dizziness/': { line: 'Dizziness other care hasn’t explained', img: 'stock-woman-hand-forehead', alt: 'A young woman with her eyes closed and a hand on her forehead' },
+};
+
+// Every service in the menu (owner, Dec 19: the home page should list all of them), each with its own practice
+// photo and one line from its page's lede. Square photos; `pos` sets the crop.
+const treatments = [
+  { name: 'Shockwave Therapy', href: '/shockwave-therapy/', line: 'Focused pressure waves that stimulate blood flow and tissue repair.', img: '/images/shockwave-knee-dr-olsen.webp', w: 960, h: 1176, pos: '50% 40%', alt: 'Dr. Olsen giving shockwave therapy to a patient’s knee' },
+  { name: 'Pelvic Floor Therapy', href: '/pelvic-floor-therapy/', line: 'A non-surgical, non-invasive treatment for bladder leaks.', img: '/images/pelvic-floor-gazelle-chair-front.webp', w: 1080, h: 1350, pos: '50% 60%', alt: 'The Gazelle pelvic floor chair' },
+  { name: 'PEMF Therapy', href: '/pemf/', line: 'Gentle, pulsing magnetic fields to support circulation and recovery.', img: '/images/pemf-chair-dr-olsen.webp', w: 960, h: 1280, pos: '50% 45%', alt: 'Dr. Olsen beside the PEMF therapy chair' },
+  { name: 'Laser Therapy', href: '/laser-therapy/', line: 'Gentle light energy that helps injured tissue repair itself.', img: '/images/laser-therapy-body-heads.webp', w: 508, h: 490, pos: '50% 50%', alt: 'Low-level laser therapy heads' },
+  { name: 'Spinal Traction Therapy', href: '/spinal-traction-therapy/', line: 'Gently stretches the spine to relieve pressure on the discs and nerves.', img: '/images/library/spinal-traction-session.webp', w: 1200, h: 1357, pos: '50% 40%', alt: 'A patient relaxing during cervical spinal traction' },
+  { name: 'Biofeedback / Neurofeedback', href: '/neurofeedback-biofeedback/', line: 'Brain training with painless sensors and feedback.', img: '/images/neurofeedback-sensor-placement.webp', w: 1200, h: 900, pos: '50% 50%', alt: 'Neurofeedback sensors being placed' },
+  { name: 'Brain-Based Therapy', href: '/brain-based-therapy/', line: 'A detailed neurological exam, then gentle, targeted therapies.', img: '/images/righteye-patient-test.webp', w: 538, h: 602, pos: '50% 50%', alt: 'A patient taking the RightEye eye-tracking test' },
+  { name: 'Cranial Facial Release', href: '/cranial-facial-release/', line: 'A small balloon, briefly inflated, to free up the bones of the face and skull.', img: '/images/library/cranial-facial-release.webp', w: 350, h: 350, pos: '50% 50%', alt: 'Dr. Olsen performing Cranial Facial Release' },
+  { name: 'Brain Tap Therapy', href: '/braintap-therapy/', line: 'Light and sound with a guided audio session for deep relaxation.', img: '/images/braintap-headset-session.webp', w: 787, h: 531, pos: '45% 50%', alt: 'A patient relaxing in a BrainTap headset' },
+  { name: 'Stress Response Evaluation', href: '/stress-response-evaluation/', line: 'Objective measurements of brain and nervous system function under mild stress.', img: '/images/stress-response-evaluation-sensors.webp', w: 600, h: 600, pos: '50% 50%', alt: 'A patient relaxing in a chair with sensors during a Stress Response Evaluation' },
+  { name: 'Root Cause Lab Testing', href: '/root-cause-lab-testing/', line: 'Functional lab tests, from gut and hormones to toxins and nutrients.', img: '/images/root-cause-lab-testing-video-thumb.webp', w: 1080, h: 1080, pos: '50% 50%', alt: 'Labs “normal” but still don’t feel right? Your result against the normal and optimal ranges' },
+  { name: 'Carotid Ultrasound', href: '/carotid-ultrasound/', line: 'A painless ultrasound that spots early plaque buildup.', img: '/images/cimt-carotid-hero-sky.webp', w: 584, h: 436, pos: '50% 50%', alt: 'Diagram of the carotid arteries in the neck' },
+];
+// Fails the build if a service in the menu is missing here.
+const svcMenu = nav.find((g) => g.label === 'Services')?.links ?? [];
+const missing = svcMenu.filter((l) => !treatments.some((t) => t.href === l.href));
+if (missing.length) throw new Error('home-clinical: services missing from the carousel: ' + missing.map((m) => m.href).join(', '));
+
+// Short FAQ from New Patient Experience (same wording).
+const faqs = [
+  { q: 'What’s included in the $99 New Patient Special?', a: 'Two visits: your comprehensive consultation and exam, and a second visit for your Report of Findings, where Dr. Olsen explains what he found and what he recommends. Additional testing and treatment are separate, and we go over costs with you before you begin.' },
+  { q: 'How long is the first visit?', a: 'About 30 minutes. That’s your comprehensive consultation and exam with Dr. Olsen.' },
+  { q: 'When does treatment start?', a: 'After your Report of Findings. Once Dr. Olsen has gone over what he found and what he recommends, you schedule your treatment visits. If you come in with acute pain, treatment may start at your first visit.' },
+  { q: 'Do you take insurance?', html: 'We’re a self-pay practice. We can provide superbills you can submit to your insurance, we accept most FSA and HSA cards, and we offer financing and credit options. We work with you to make sure care is affordable. See <a href="/insurance/">insurance and payment</a>.', a: 'We’re a self-pay practice. We can provide superbills you can submit to your insurance, we accept most FSA and HSA cards, and we offer financing and credit options. We work with you to make sure care is affordable.' },
+];
+
+// Why us: the brand message, the owner's three reasons (src/data/home.ts) and how costs work (New Patient Experience).
+const whyUs = [
+  { title: 'One doctor, one plan.', body: 'Dr. Olsen brings functional medicine, functional neurology and chiropractic care together and coordinates one plan for you.' },
+  ...homeReasons,
+  { title: 'Costs explained first.', body: 'The $99 New Patient Special covers two visits, and our team walks you through any treatment costs before you begin.' },
+];
+
+// Trust cards under the hero (Lam Clinic style): a line icon and a short label. Icon paths: 24px, stroke.
+const trust = [
+  { big: `Since ${site.since}`, small: 'In practice in Lake Forest', icon: 'M8 2v4M16 2v4M3 9h18M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z' },
+  { big: `${site.googleRating.value} on Google`, small: `${site.googleRating.count} reviews`, icon: 'M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z' },
+  { big: 'One doctor, one plan', small: 'Coordinated by Dr. Olsen', icon: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0' },
+  { big: '$99 New Patient Exam', small: 'Consultation, exam and findings', icon: 'M9 4h6a1 1 0 0 1 1 1v1H8V5a1 1 0 0 1 1-1zM8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M8.5 13.5l2.5 2.5 4.5-5' },
+  { big: `${site.address.city}, CA`, small: site.address.street, icon: 'M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z' },
+];
+---
+<div class="hc">
+<!-- Trust cards (Lam Clinic style): icon and label -->
+<section class="trust" aria-label="About the practice">
+  <ul class="wrap wrap--wide trust-row">
+    {trust.map((t) => (
+      <li>
+        <svg class="t-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={t.icon} /></svg>
+        <span>{t.big}</span>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<!-- Conditions: photo cards in one sideways row (OC Well Studio style) -->
+<section class="section bg-white">
+  <div class="wrap wrap--wide">
+    <header class="hc-head">
+      <p class="eyebrow">What brings people in</p>
+      <h2 class="h2">Conditions Dr. Olsen sees most often</h2>
+      <p class="hc-sub">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
+    </header>
+    <ul class="cards" data-track aria-label="Conditions" tabindex="0">
+      {conditions.map((c) => {
+        const k = condCards[c.href];
+        return (
+          <li class="card">
+            <a href={c.href}>
+              {k && <img src={`/images/stock/${k.img}.webp`} width="800" height="800" loading="lazy" alt={k.alt} />}
+              <span class="card-name">{c.label}</span>
+              {k && <span class="card-line">{k.line}</span>}
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+    <div class="c-nav">
+      <button type="button" class="c-arrow" data-dir="-1" aria-label="Previous conditions"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="c-arrow" data-dir="1" aria-label="Next conditions"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- Circle of Health: the method, briefly -->
+<section class="section bg-alt">
+  <div class="wrap wrap--wide circle">
+    <figure class="circle-fig">
+      <img src="/images/library/circle-of-health-diagram.webp" width="600" height="600" loading="lazy"
+           alt="The Circle of Health: the connected areas Dr. Olsen looks at, around the patient" />
+    </figure>
+    <div class="circle-text">
+      <p class="eyebrow">The Circle of Health</p>
+      <h2 class="h2">Most care treats the symptom. We look for what keeps it going.</h2>
+      <p class="body-2">Problems that won’t go away usually involve more than one part of the body, so Dr. Olsen looks at how they connect, not just where it hurts.</p>
+      <a class="pill" href="/our-approach/">How the Circle of Health works</a>
+    </div>
+  </div>
+</section>
+
+<Reviews reviews={homeReviews} bg="bg-white" wide center />
+
+<!-- Services: every service in the menu, with the practice's own photos -->
+<section class="section bg-alt">
+  <div class="wrap wrap--wide">
+    <header class="hc-head">
+      <p class="eyebrow">Services</p>
+      <h2 class="h2">Care under one roof</h2>
+      <p class="hc-sub">Dr. Olsen makes each one part of a single, coordinated plan with the rest of your care.</p>
+    </header>
+    <ul class="cards" data-track aria-label="Services" tabindex="0">
+      {treatments.map((t) => (
+        <li class="card">
+          <a href={t.href}>
+            <img src={t.img} width={t.w} height={t.h} loading="lazy" alt={t.alt} style={`object-position:${t.pos}`} />
+            <span class="card-name">{t.name}</span>
+            <span class="card-line">{t.line}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <div class="c-nav">
+      <button type="button" class="c-arrow" data-dir="-1" aria-label="Previous services"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="c-arrow" data-dir="1" aria-label="Next services"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- Why us: OC Integrative Health is the name, Dr. Olsen is the reason (DESIGN.md writing guidelines) -->
+<section class="section bg-white">
+  <div class="wrap wrap--wide">
+    <header class="hc-head">
+      <p class="eyebrow">Why us</p>
+      <h2 class="h2">Why OC Integrative Health</h2>
+    </header>
+    <div class="why">
+      <figure class="why-fig">
+        <img src="/images/dr-greg-olsen-portrait-office.webp" width="1200" height="1385" loading="lazy"
+             alt="Dr. Greg Olsen, D.C. in his office in Lake Forest, CA" />
+      </figure>
+      <div class="why-text">
+        <h3 class="why-name">{site.doctor}</h3>
+        <p class="body-2">Dr. Olsen doesn’t stop at “normal.” He graduated cum laude from the Los Angeles College of Chiropractic in 1994, has practiced in Lake Forest ever since, and holds certifications including Amen Clinics’ Clinical Elite Brain Health Certification.</p>
+        <ul class="reasons">
+          {whyUs.map((r) => <li><strong>{r.title}</strong> {r.body}</li>)}
+        </ul>
+        <a class="pill" href="/dr-greg-olsen/">Meet Dr. Olsen</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How your first visit works: three steps across -->
+<section class="section bg-alt">
+  <div class="wrap wrap--wide">
+    <header class="hc-head">
+      <p class="eyebrow">How it works</p>
+      <h2 class="h2">Your first visit is about answers</h2>
+      <p class="hc-sub">It starts with the $99 New Patient Special: two visits with Dr. Olsen. Any treatment is separate, and our team walks you through costs before you begin.</p>
+    </header>
+    <ol class="steps">
+      {homeSteps.map((st) => <li><strong>{st.title}</strong><span>{st.body}</span></li>)}
+    </ol>
+    <div class="steps-cta">
+      <a class="btn btn--cta" href={site.bookingUrl}>Schedule your $99 exam</a>
+      <a class="pill" href="/new-patient-experience/">What to expect at your first visit</a>
+    </div>
+  </div>
+</section>
+
+<Faq title="Questions about your first visit" items={faqs} />
+
+<ContactSection />
+</div>
+
+<script>
+  // Condition and service cards: one row that scrolls sideways (OC Well Studio style); arrows move one card at a time.
+  document.querySelectorAll<HTMLElement>('[data-track]').forEach((track) => {
+    const btns = track.parentElement?.querySelectorAll<HTMLButtonElement>('.c-arrow');
+    if (!btns?.length) return;
+    const step = () => (track.firstElementChild as HTMLElement).getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || '0');
+    const update = () => {
+      btns[0].disabled = track.scrollLeft < 4;
+      btns[1].disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 4;
+    };
+    btns.forEach((b) => b.addEventListener('click', () => track.scrollBy({ left: Number(b.dataset.dir) * step(), behavior: 'smooth' })));
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+</script>
+
+<style>
+  /* ---------- Below the hero: one calm system (owner, Dec 19: "not as clean or put together as" Lam Clinic and OC Well Studio).
+     Every section opens with the same centered heading; lighter headings; cards are just a photo, a name and a line;
+     links are small outline pills; at most two side-by-side sections. ---------- */
+  .hc :global(.h2) { font-weight: 600; letter-spacing: -0.02em; line-height: 1.12; font-size: clamp(30px, 3.1vw, 42px); text-wrap: balance; }
+  .hc :global(.section) { padding-block: clamp(64px, 7vw, 104px); }
+  .hc-head { text-align: center; max-width: 760px; margin: 0 auto clamp(32px, 4vw, 52px); }
+  .hc-head .h2 { margin-bottom: 0; }
+  .hc-sub { margin: 14px auto 0; max-width: 34em; color: var(--ink-3); font-size: 17px; line-height: 1.6; }
+  .hc-sub a { color: var(--ink-strong); font-weight: 600; white-space: nowrap; }
+
+  /* FAQ heading centered like the rest */
+  .hc :global(section:has(.faq) .eyebrow), .hc :global(.faq-h) { text-align: center; }
+
+  /* Outline pill link (both example sites use these for secondary links) */
+  .pill { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 22px; border: 1.5px solid var(--line); border-radius: 999px; color: var(--ink-strong); font-weight: 600; font-size: 15.5px; text-decoration: none; background: #fff; transition: border-color 0.2s, color 0.2s; }
+  .pill:hover { border-color: var(--cyan-500); color: var(--cyan-500); }
+
+  /* Trust cards: icon and label on a light grey band under the hero (Lam Clinic style) */
+  .trust { background: var(--surface-alt); }
+  .trust-row { list-style: none; margin: 0 auto; padding-block: clamp(28px, 3vw, 44px); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 20px); }
+  .trust-row li { display: flex; flex-direction: column; gap: 14px; background: #fff; border-radius: 14px; padding: clamp(20px, 2vw, 28px); box-shadow: 0 1px 2px rgba(21, 25, 28, 0.04), 0 8px 24px rgba(21, 25, 28, 0.05); }
+  .t-icon { color: var(--cyan-500); }
+  .trust-row span { font-family: var(--font-display); font-weight: 500; font-size: clamp(17px, 1.45vw, 20px); line-height: 1.3; color: var(--ink-strong); }
+  @media (max-width: 1000px) { .trust-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 600px) {
+    .trust-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-block: 20px; }
+    .trust-row li { padding: 16px; gap: 10px; }
+    .t-icon { width: 24px; height: 24px; }
+    .trust-row span { font-size: 16px; }
+    .trust-row li:last-child { grid-column: 1 / -1; }
+  }
+
+  /* Photo cards in one sideways row: a square photo, the name and one line; the whole card is the link */
+  .cards { list-style: none; margin: 0; padding: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: clamp(16px, 2vw, 24px); }
+  .cards::-webkit-scrollbar { display: none; }
+  .cards:focus-visible { outline: 2px solid var(--cyan-500); outline-offset: 6px; }
+  .card { flex: 0 0 calc((100% - 3 * clamp(16px, 2vw, 24px)) / 3.4); scroll-snap-align: start; }
+  .card a { display: flex; flex-direction: column; gap: 6px; color: inherit; text-decoration: none; }
+  .card img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 16px; margin-bottom: 12px; transition: opacity 0.2s; }
+  .card a:hover img { opacity: 0.88; }
+  .card-name { font-family: var(--font-display); font-size: 19px; line-height: 1.3; font-weight: 600; color: var(--ink-strong); }
+  .card a:hover .card-name { color: var(--cyan-500); }
+  .card-line { font-size: 15.5px; line-height: 1.5; color: var(--ink-3); max-width: 30em; }
+  .c-nav { display: flex; justify-content: center; gap: 10px; margin-top: clamp(24px, 3vw, 36px); }
+  .c-arrow { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--line); background: #fff; color: var(--ink-strong); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+  .c-arrow:hover { border-color: var(--cyan-500); color: var(--cyan-500); }
+  .c-arrow:disabled { opacity: 0.35; cursor: default; }
+  @media (max-width: 860px) { .card { flex-basis: calc((100% - 16px) / 2.2); } }
+  /* Phones: swipe (the row runs to the screen edge; the page itself never scrolls sideways) */
+  @media (max-width: 600px) {
+    .cards { gap: 14px; margin-inline: calc(var(--space-gutter) * -1); padding-inline: var(--space-gutter); scroll-padding-inline: var(--space-gutter); }
+    .card { flex-basis: 74%; }
+    .c-nav { display: none; }
+  }
+
+  /* Circle of Health: diagram beside the text */
+  .circle { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+  .circle-fig { margin: 0; justify-self: center; max-width: 400px; width: 100%; }
+  .circle-fig img { width: 100%; height: auto; mix-blend-mode: multiply; } /* the diagram's white ground takes the grey band */
+  .circle .body-2 { max-width: 32em; margin: 16px 0 26px; color: var(--ink-3); }
+  @media (max-width: 860px) {
+    .circle { grid-template-columns: minmax(0, 1fr); gap: 0; text-align: center; }
+    .circle-text { display: contents; }
+    .circle .eyebrow, .circle .h2 { order: 1; }
+    .circle-fig { order: 2; max-width: 280px; margin: 20px auto 8px; }
+    .circle .body-2 { order: 3; margin-inline: auto; }
+    .circle .pill { order: 4; justify-self: center; }
+  }
+
+  /* Why us: Dr. Olsen's photo beside his short bio and the reasons */
+  .why { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+  .why-fig { margin: 0; width: 100%; max-width: 500px; justify-self: end; }
+  .why-fig img { width: 100%; height: auto; border-radius: 20px; }
+  .why-name { font-family: var(--font-display); font-weight: 600; font-size: 22px; color: var(--ink-strong); margin: 0 0 10px; }
+  .why-text .body-2 { color: var(--ink-3); max-width: 34em; }
+  .reasons { list-style: none; margin: 26px 0 30px; padding: 0; display: grid; gap: 14px; max-width: 34em; }
+  .reasons li { position: relative; padding-left: 34px; color: var(--ink-3); font-size: 16.5px; line-height: 1.55; }
+  .reasons li::before {
+    content: ""; position: absolute; left: 0; top: 2px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent-dot)
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 13px no-repeat;
+  }
+  .reasons strong { color: var(--ink-strong); font-weight: 600; }
+  @media (max-width: 860px) { .why { grid-template-columns: minmax(0, 1fr); } .why-fig { justify-self: center; max-width: 420px; } }
+
+  /* First visit: three steps across, then the booking button */
+  .steps { list-style: none; counter-reset: st; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 24px); }
+  .steps li { counter-increment: st; background: #fff; border-radius: 16px; padding: clamp(24px, 2.4vw, 32px); display: flex; flex-direction: column; gap: 8px; box-shadow: 0 1px 2px rgba(21, 25, 28, 0.04), 0 8px 24px rgba(21, 25, 28, 0.05); }
+  .steps li::before { content: counter(st); width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid var(--cyan-500); color: var(--cyan-500); font: 600 16px/33px var(--font-display); text-align: center; margin-bottom: 8px; }
+  .steps strong { font-family: var(--font-display); font-weight: 600; font-size: 19px; line-height: 1.3; color: var(--ink-strong); }
+  .steps span { color: var(--ink-3); font-size: 16px; line-height: 1.55; }
+  .steps-cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 18px; margin-top: clamp(28px, 3.5vw, 44px); }
+  @media (max-width: 860px) { .steps { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 600px) { .steps-cta .btn, .steps-cta .pill { width: 100%; justify-content: center; } }
+</style>
