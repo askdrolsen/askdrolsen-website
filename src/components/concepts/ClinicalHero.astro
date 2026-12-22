@@ -1,0 +1,64 @@
+---
+// The clinical modern hero (owner's pick, Dec 22 2026), shared by /concepts/home-clinical/ and /concepts/home-lam-full/.
+// Needs theme="clinical" on Base plus clinical-modern.css and sleek-neutral.css. DESIGN.md "Home".
+import RatingBadge from '../RatingBadge.astro';
+import { site } from '../../data/site';
+import { homeLede } from '../../data/home';
+---
+<!-- Hero: text over Dr. Olsen in his office (wide photo on desktop, tall photo on phones) -->
+<section class="hero">
+  <picture>
+    <source media="(max-width: 760px)" srcset="/images/dr-olsen-office-hero-tall.webp" width="1125" height="2000" />
+    <img class="hero-bg" src="/images/dr-olsen-office-hero-wide.webp" srcset="/images/dr-olsen-office-hero-wide.webp 2000w, /images/dr-olsen-office-hero-wide-3000.webp 3000w" sizes="100vw" width="2000" height="1045"
+         alt="Dr. Greg Olsen, D.C. smiling in his office in Lake Forest, CA" fetchpriority="high" />
+  </picture>
+  <div class="wrap wrap--wide hero-inner">
+    <p class="hero-kicker"><span class="k-doc">{site.doctor} · </span>Lake Forest, CA · Since {site.since}</p>
+    <h1 class="hero-title">Integrative Health &amp; Functional Neurology</h1>
+    <p class="hero-lede">{homeLede}</p>
+    <div class="hero-btns">
+      <a class="btn btn--light" href={site.bookingUrl}>Schedule your $99 exam</a>
+      <a class="btn btn--ghost" href={site.phoneHref}>Call or text {site.phone}</a>
+    </div>
+    <RatingBadge onDark />
+  </div>
+</section>
+
+<style>
+  /* Hero: full-bleed photo of Dr. Olsen (he stands on the right) under a neutral charcoal shade from the left:
+     sleek and clinical, no blue tint (owner, Dec 19); service-led headline in the style of the current site and Lam Clinic */
+  .hero { position: relative; isolation: isolate; overflow: hidden; background: #15191c; color: #fff; }
+  .hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(90deg, rgba(16, 19, 22, 0.86) 0%, rgba(16, 19, 22, 0.74) 36%, rgba(16, 19, 22, 0.32) 64%, rgba(16, 19, 22, 0.05) 100%);
+  }
+  .hero-inner { padding-block: clamp(56px, 7vw, 112px); min-height: clamp(560px, 44vw, 660px); display: flex; flex-direction: column; justify-content: center; }
+  .hero-inner > * { max-width: 620px; }
+
+  .hero-title {
+    font-family: var(--font-display); font-weight: 700; color: #fff; letter-spacing: -0.03em;
+    font-size: clamp(38px, 4.4vw, 62px); line-height: 1.06; letter-spacing: -0.02em; margin-bottom: 22px; text-wrap: balance;
+  }
+  .hero-kicker { margin: 0 0 18px; font-family: var(--font-sans); font-weight: 700; font-size: 13.5px; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.8); }
+  .hero-lede { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: rgba(255, 255, 255, 0.9); margin-bottom: 30px; max-width: 31em; text-wrap: balance; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+  .btn--light { background: #fff; color: #15191c; min-height: 56px; }
+  .btn--light:hover { background: #eef1f3; color: #15191c; }
+  .btn--ghost { color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.6); min-height: 56px; }
+  .btn--ghost:hover { border-color: #fff; color: #fff; background: rgba(255, 255, 255, 0.08); }
+
+  /* Tablets: keep the words clear of his coat */
+  @media (min-width: 761px) and (max-width: 1000px) { .hero-inner > :not(.hero-kicker) { max-width: 46vw; } }
+  @media (max-width: 760px) {
+    /* Tall photo: Dr. Olsen's face at the top, the text on a charcoal fade below, high enough that both buttons clear the bottom bar */
+    .hero-bg { inset: 0 0 auto 0; height: clamp(340px, 96vw, 520px); object-position: 50% 47%; }
+    .hero::before { background: linear-gradient(180deg, rgba(21, 25, 28, 0) 0, rgba(21, 25, 28, 0) clamp(135px, 38vw, 206px), rgba(21, 25, 28, 0.9) clamp(255px, 70vw, 376px), #15191c clamp(330px, 92vw, 500px)); }
+    .hero-inner { min-height: 0; padding-top: clamp(224px, 62vw, 336px); }
+  }
+  @media (max-width: 600px) {
+    .hero-btns .btn { width: 100%; }
+    .k-doc { display: none; }
+  }
+  @media (max-width: 380px) { .hero-title { font-size: 34px; } } /* three lines, not four */
+</style>
