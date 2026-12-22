@@ -8,7 +8,7 @@ import Steps from '../../../components/Steps.astro';
 import OfferBand from '../../../components/OfferBand.astro';
 import ContactSection from '../../../components/ContactSection.astro';
 import { site, nav } from '../../../data/site';
-import { homeSteps, homeReasons, homeOfferQuote } from '../../../data/home';
+import { homeLede, homeSteps, homeReasons, homeOfferQuote } from '../../../data/home';
 
 const tried = ['Another specialist.', 'Another round of tests.', '“Everything looks normal.”'];
 const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
@@ -56,7 +56,7 @@ const star = 'M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25
         {tried.map((t, i) => <s style={`--i:${i}`}>{t}</s>)}
       </p>
       <h1 class="hero-title">Functional neurology &amp; integrative care in Lake Forest.</h1>
-      <p class="hero-lede">You deserve a doctor who treats you as a whole person and gets results. {site.doctor} has been changing lives in Lake Forest, CA since 1994.</p>
+      <p class="hero-lede">{homeLede}</p>
       <ul class="hero-conds" aria-label="Conditions Dr. Olsen sees most often">
         {conditions.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
       </ul>
@@ -190,7 +190,7 @@ const star = 'M12 2.5l2.9 6.06 6.6.8-4.86 4.56 1.25 6.58L12 17.27 6.11 20.5l1.25
     font-family: var(--font-display); font-weight: 500; color: #fff;
     font-size: clamp(40px, 5vw, 66px); line-height: 1.04; letter-spacing: -0.02em; margin-bottom: 22px; text-wrap: balance;
   }
-  .hero-lede { font-size: clamp(17px, 1.45vw, 19.5px); line-height: 1.6; color: var(--on-dark); margin-bottom: 30px; max-width: 34em; }
+  .hero-lede { font-size: clamp(17px, 1.45vw, 19.5px); line-height: 1.6; color: var(--on-dark); margin-bottom: 30px; max-width: 34em; text-wrap: balance; }
   .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 10px; }
   .btn--ghost { color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.55); min-height: 56px; }
   .btn--ghost:hover { border-color: #fff; color: #fff; background: rgba(255, 255, 255, 0.08); }

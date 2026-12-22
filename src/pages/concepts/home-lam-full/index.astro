@@ -9,10 +9,10 @@ import Base from '../../../layouts/Base.astro';
 import Faq from '../../../components/Faq.astro';
 import ContactSection from '../../../components/ContactSection.astro';
 import { site, nav } from '../../../data/site';
-import { homeSteps, homeReasons } from '../../../data/home';
+import { homeLede, homeSteps, homeReasons } from '../../../data/home';
 
 const facts = [
-  { t: `Since ${site.since}`, d: `in ${site.address.city}` },
+  { t: site.doctor, d: `in ${site.address.city} since ${site.since}` },
   { t: `${site.googleRating.value} on Google`, d: `${site.googleRating.count} reviews` },
   { t: 'One doctor, one plan', d: 'coordinated by Dr. Olsen' },
   { t: '$99 New Patient Special', d: 'two visits with Dr. Olsen' },
@@ -100,7 +100,7 @@ const faqs = [
       </picture>
       <div class="lf-hero-text">
         <h1>Integrative Health &amp; Functional Neurology</h1>
-        <p>One doctor, one plan. Dr. Olsen brings functional medicine, functional neurology and chiropractic care together to look for what’s behind your symptoms.</p>
+        <p>{homeLede}</p>
         <div class="lf-btns">
           <a class="pill pill--solid" href={site.bookingUrl}>Schedule your $99 exam</a>
           <a class="pill pill--light" href={site.phoneHref}>Call or text {site.phone}</a>
@@ -293,25 +293,34 @@ const faqs = [
   .pill--line { border-color: #8fb0b7; color: #14606f; } .pill--line:hover { border-color: #14606f; background: #14606f; color: #fff; }
   .mid { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: clamp(28px, 3.4vw, 44px); } .mid--left { justify-content: flex-start; }
 
-  /* Hero: Dr. Olsen centred, words over the lower half */
-  .lf-hero { position: relative; isolation: isolate; overflow: hidden; min-height: clamp(660px, 56vw, 860px); display: flex; align-items: flex-end; background: #1a1c1d; color: #fff; }
-  .lf-hero-img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
-  .lf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(20, 24, 26, 0.06) 0%, rgba(20, 24, 26, 0.08) 22%, rgba(20, 24, 26, 0.74) 43%, rgba(20, 24, 26, 0.84) 60%, rgba(20, 24, 26, 0.92) 100%); }
-  .lf-hero-text { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px clamp(100px, 7.6vw, 118px); text-align: center; }
-  .lf-hero h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(38px, 5.2vw, 74px); line-height: 1.06; letter-spacing: -0.022em; margin: 0 auto 18px; color: #fff; text-wrap: balance; }
-  .lf-hero p { max-width: 41em; margin: 0 auto 28px; font-size: clamp(18px, 1.45vw, 20.5px); line-height: 1.55; color: rgba(255, 255, 255, 0.94); text-wrap: balance; }
+  /* Hero: Dr. Olsen centred. The photo is as wide as the window, so his chin is always about 15.5vw down; the words start
+     just under it (18.4vw) and the shade follows the same measure. The heading stays on one line, so the text, both buttons
+     and the top of the fact sheet fit on a laptop screen without scrolling. */
+  .lf-hero { position: relative; isolation: isolate; overflow: hidden; background: #1a1c1d; color: #fff; }
+  .lf-hero-img { position: absolute; inset: 0 0 auto 0; z-index: -2; width: 100%; height: auto; }
+  .lf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(26, 28, 29, 0.04) 0, rgba(26, 28, 29, 0.08) 12vw, rgba(26, 28, 29, 0.74) 18.6vw, rgba(26, 28, 29, 0.94) 23.5vw, #1a1c1d 38vw); }
+  .lf-hero-text { width: 100%; max-width: 1440px; margin: 0 auto; padding: 18.4vw 24px 104px; text-align: center; }
+  .lf-hero h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(40px, 4.3vw, 78px); line-height: 1.08; letter-spacing: -0.022em; margin: 0 auto 14px; color: #fff; text-wrap: balance; }
+  .lf-hero p { max-width: 34em; margin: 0 auto 26px; font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: rgba(255, 255, 255, 0.94); text-wrap: balance; }
   .lf-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; } .lf-btns .pill { min-width: 262px; }
+  /* Tablets: the photo runs 150% wide so he isn't tiny (same measures, one and a half times) */
+  @media (min-width: 761px) and (max-width: 1000px) {
+    .lf-hero-img { width: 150%; max-width: none; left: -25%; }
+    .lf-hero::before { background: linear-gradient(180deg, rgba(26, 28, 29, 0.04) 0, rgba(26, 28, 29, 0.08) 18vw, rgba(26, 28, 29, 0.74) 28vw, rgba(26, 28, 29, 0.94) 35vw, #1a1c1d 57vw); }
+    .lf-hero-text { padding-top: 27.6vw; }
+  }
+  /* Phones: the tall photo, pulled up so the ceiling isn't wasted; chin about 50vw down, words from 60vw */
   @media (max-width: 760px) {
-    .lf-hero { min-height: 0; } .lf-hero-img { height: clamp(380px, 112vw, 620px); inset: 0 0 auto 0; object-position: 50% 40%; }
-    .lf-hero::before { background: linear-gradient(180deg, rgba(26, 28, 29, 0) 0, rgba(26, 28, 29, 0) clamp(190px, 56vw, 310px), rgba(26, 28, 29, 0.86) clamp(300px, 86vw, 480px), #1a1c1d clamp(380px, 112vw, 620px)); }
-    .lf-hero-text { padding-top: clamp(280px, 80vw, 450px); padding-bottom: 76px; } .lf-btns .pill { width: 100%; }
+    .lf-hero-img { height: 112vw; object-fit: cover; object-position: 50% 68%; }
+    .lf-hero::before { background: linear-gradient(180deg, rgba(26, 28, 29, 0) 0, rgba(26, 28, 29, 0) 40vw, rgba(26, 28, 29, 0.8) 64vw, #1a1c1d 100vw); }
+    .lf-hero-text { padding: 60vw 18px 76px; } .lf-hero h1 { font-size: clamp(29px, 9.6vw, 60px); } .lf-btns .pill { width: 100%; }
   }
 
   /* Five facts on one sheet that overlaps the hero */
-  .facts { position: relative; z-index: 2; list-style: none; margin: -58px 0 0; padding: 26px 8px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); background: #fff; border-radius: 22px; box-shadow: 0 18px 50px rgba(24, 40, 46, 0.12); }
-  .facts li { display: flex; flex-direction: column; gap: 5px; padding: 6px 20px; border-left: 1px solid #dde5e6; } .facts li:first-child { border-left: 0; }
-  .facts strong { font-family: var(--serif); font-weight: 400; font-size: clamp(18px, 1.5vw, 21.5px); line-height: 1.22; color: #1b2529; } .facts span { font-size: 15px; line-height: 1.4; color: #56636a; }
-  @media (max-width: 1000px) { .facts { grid-template-columns: 1fr 1fr; padding: 10px 22px; margin-top: -40px; } .facts li { border-left: 0; border-top: 1px solid #dde5e6; padding: 15px 6px; } .facts li:nth-child(-n+2) { border-top: 0; } .facts li:last-child { grid-column: 1 / -1; } }
+  .facts { position: relative; z-index: 2; list-style: none; margin: -58px 0 0; padding: 24px 6px; display: grid; grid-template-columns: repeat(5, auto); background: #fff; border-radius: 22px; box-shadow: 0 18px 50px rgba(24, 40, 46, 0.12); }
+  .facts li { display: flex; flex-direction: column; gap: 5px; padding: 6px 18px; border-left: 1px solid #dde5e6; } .facts li:first-child { border-left: 0; }
+  .facts strong { font-family: var(--serif); font-weight: 400; font-size: clamp(18px, 1.36vw, 20px); line-height: 1.22; color: #1b2529; } .facts span { font-size: 15px; line-height: 1.4; color: #56636a; }
+  @media (max-width: 1000px) { .facts { grid-template-columns: 1fr 1fr; padding: 10px 22px; margin-top: -40px; } .facts li { border-left: 0; border-top: 1px solid #dde5e6; padding: 15px 6px; } .facts li:first-child { border-top: 0; grid-column: 1 / -1; } }
 
   .dots { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(28px, 6vw, 92px); align-items: start; max-width: 1080px; margin: 0 auto; }
   .dots p { margin: 0 0 18px; font-size: 18px; line-height: 1.7; color: var(--ink2); }

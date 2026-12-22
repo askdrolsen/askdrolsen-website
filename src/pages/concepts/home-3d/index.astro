@@ -9,6 +9,7 @@ import Base from '../../../layouts/Base.astro';
 import RatingBadge from '../../../components/RatingBadge.astro';
 import ClinicalHomeBody from '../../../components/concepts/ClinicalHomeBody.astro';
 import { site } from '../../../data/site';
+import { homeLede } from '../../../data/home';
 
 // Same names and order as the practice's Circle of Health diagram
 const areas = ['The Nervous System', 'Hormonal Signaling', 'Immune & Inflammation', 'Emotions', 'Structural Patterns', 'Gut Health & Toxic Load'];
@@ -36,7 +37,7 @@ const areas = ['The Nervous System', 'Hormonal Signaling', 'Immune & Inflammatio
           <p><strong>{site.doctor}</strong><span>In {site.address.city} since {site.since}</span></p>
         </div>
         <h1 class="hero3-title">Integrative Health &amp; Functional Neurology</h1>
-        <p class="hero3-lede">One doctor, one plan. Dr. Olsen brings functional medicine, functional neurology and chiropractic care together to look for what’s behind your symptoms.</p>
+        <p class="hero3-lede">{homeLede}</p>
         <div class="hero3-btns">
           <a class="btn btn--cta" href={site.bookingUrl}>Schedule your $99 exam</a>
           <a class="btn hero3-call" href={site.phoneHref}>Call or text {site.phone}</a>
@@ -97,7 +98,7 @@ const areas = ['The Nervous System', 'Hormonal Signaling', 'Immune & Inflammatio
   .who p { margin: 0; display: flex; flex-direction: column; font-size: 15.5px; line-height: 1.4; }
   .who strong { font-weight: 700; } .who span { color: var(--ink-2); }
   .hero3-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(38px, 4.3vw, 62px); line-height: 1.05; letter-spacing: -0.028em; margin: 0 0 22px; text-wrap: balance; }
-  .hero3-lede { font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; color: #333b40; margin: 0 0 30px; max-width: 30em; }
+  .hero3-lede { font-size: clamp(18px, 1.5vw, 20px); line-height: 1.55; color: #333b40; margin: 0 0 30px; max-width: 30em; text-wrap: balance; }
   .hero3-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
   .hero3-btns .btn { min-height: 56px; }
   .hero3-call { color: var(--ink-strong); border: 1.5px solid #7f8c91; background: transparent; }

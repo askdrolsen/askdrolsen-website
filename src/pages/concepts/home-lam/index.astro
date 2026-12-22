@@ -11,7 +11,7 @@ import Steps from '../../../components/Steps.astro';
 import OfferBand from '../../../components/OfferBand.astro';
 import ContactSection from '../../../components/ContactSection.astro';
 import { site, nav } from '../../../data/site';
-import { homeReviews, homeSteps, homeReasons, homeOfferQuote } from '../../../data/home';
+import { homeLede, homeReviews, homeSteps, homeReasons, homeOfferQuote } from '../../../data/home';
 
 const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
 // One line under each condition (each page's lede).
@@ -41,7 +41,7 @@ const condLines: Record<string, string> = {
     <div class="wrap wrap--wide hero-inner">
       <p class="hero-kicker"><span class="k-doc">{site.doctor} · </span>Lake Forest, CA · Since {site.since}</p>
       <h1 class="hero-title">Integrative Health &amp; Functional Neurology</h1>
-      <p class="hero-lede">One doctor, one plan. Dr. Olsen brings functional medicine, functional neurology and chiropractic care together to look for what’s behind your symptoms.</p>
+      <p class="hero-lede">{homeLede}</p>
       <div class="hero-btns">
         <a class="btn btn--light" href={site.bookingUrl}>Schedule your $99 exam</a>
         <a class="btn btn--ghost" href={site.phoneHref}>Call or text {site.phone}</a>
@@ -131,7 +131,7 @@ const condLines: Record<string, string> = {
     font-size: clamp(38px, 4.4vw, 62px); line-height: 1.06; letter-spacing: -0.02em; margin-bottom: 22px; text-wrap: balance;
   }
   .hero-kicker { margin: 0 0 18px; font-family: var(--font-sans); font-weight: 700; font-size: 13.5px; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.8); }
-  .hero-lede { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: rgba(255, 255, 255, 0.9); margin-bottom: 30px; max-width: 31em; }
+  .hero-lede { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: rgba(255, 255, 255, 0.9); margin-bottom: 30px; max-width: 31em; text-wrap: balance; }
   .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
   .btn--light { background: #fff; color: #15191c; min-height: 56px; }
   .btn--light:hover { background: #eef1f3; color: #15191c; }

@@ -1,6 +1,11 @@
 // Home page content (copy drafted with landing-page-copy from repo facts, Dec 9 2026).
 import type { Review } from '../components/Reviews.astro';
 
+// The small text under the Home heading. One sentence, shared by the live Home and every Home concept, so it is changed once here.
+// Who it is for, then what is different here; the disciplines and "one doctor, one plan" are told just below the hero.
+export const homeLede =
+  'When answers have been hard to find, you deserve a doctor who listens, sees the whole picture and builds a plan around you.';
+
 export const homeReviews: Review[] = [
   {
     quote: 'For over 7 years, I have been on quite a medical journey… Dr. Olsen is the only medical professional to get a complete picture and build a proactive, individualised treatment plan.',
