@@ -23,7 +23,7 @@ Images pulled from the current askdrolsen.com on 2026-12-02 (from its sitemaps: 
 | `chiropractic-adjustment-neck.webp` | 600×400 | 300px | Dr. Greg Olsen adjusting a patient’s neck | `2025_02_greg-olsen-adjusting-chiropractic-patient.png` |
 | `laser-therapy-session.webp` | 600×400 | 300px | Dr. Greg Olsen performing laser therapy on a patient’s neck | `2025_02_dr-olsen-performing-laser-therapy.png` |
 | `dr-olsen-consultation-standing.webp` | 600×400 | 300px | Dr. Greg Olsen talking with a patient seated in a treatment chair | `2023_03_integrative-health.png` |
-| `dr-olsen-consultation-desk.webp` | 600×400 | 300px | Dr. Greg Olsen in consultation with a patient at his desk (Thyroid Transformation "How we help" and share image) | `2023_03_OC-Integrative-Health-chiropractor.png` |
+| `dr-olsen-consultation-desk.webp` | 1200×800 | 600px | Dr. Greg Olsen in consultation with a patient at his desk (Thyroid Transformation "How we help" and share image, New Patient Experience, $99 landing page) | Owner's AI-sharpened version of the same photo (Dec 22; it was 600×400 from `2023_03_OC-Integrative-Health-chiropractor.png`). Laptop text and the framed family picture softened, because the AI garbled them |
 | `dr-olsen-holistic-care.webp` | 600×400 | 300px | Dr. Greg Olsen with a seated patient holding her head | `2023_03_greg-olsen-holistic-care.png` |
 | `circle-of-health-diagram.webp` | 600×600 | 300px | The Circle of Health: nervous system, hormonal signaling, immune and inflammation, emotions, structural patterns, gut health and toxic load | `2026_06_Circle-of-Health-Diagram-Lake-Forest-Functional-Medicine.png` |
 | `normal-brain-function-diagram.webp` | 547×413 | 273px | Diagram of normal brain function | `2018_03_Normal-Brain-Function.jpg` |
@@ -165,5 +165,6 @@ Portraits are **stand-ins only** (models, never shown as patients). Replace with
 | `stock/stock-athlete-holding-head.webp` (960 × 1368) | Concussion card | Unsplash, photo by Tanzeel ur Rehman Mughal: https://unsplash.com/photos/man-adjusting-hair-during-outdoor-game-gi71G-mIiA4 | Unsplash License (free commercial use, no credit required) |
 | `stock/stock-woman-motion-blur.webp` (960 × 1368) | Vertigo & Dizziness card | Unsplash, photo by Екатерина Гаврилюк: https://unsplash.com/photos/a-blurry-photo-of-a-woman-with-her-eyes-closed-MXvoHBdX9Sc | Unsplash License (free commercial use, no credit required) |
 | `dr-olsen-office-hero-centre.webp` (2000 × 1093), `-3000.webp` | Hero | Dr. Olsen's cutout and blurred office from the owner's hero photo, recomposed with him in the middle | Practice's own (AI-edited original) |
-| `dr-olsen-treatment-wide.webp` (1920 × 1042) | Services | `dr-olsen-head-treatment.webp`, enlarged 2x | Practice's own |
-| `dr-olsen-consultation-desk-large.webp` (1020 × 800) | First visit | `library/dr-olsen-consultation-desk.webp`, enlarged 2x | Practice's own |
+| `office-waiting-room-warm.webp` (1620 × 1080) | Services, large photo | `office-waiting-room-chairs.webp`, purple cast taken out of the blinds | Practice's own |
+| `chiropractic-adjustment-table.webp`, `chiropractic-instrument-adjustment.webp` | Services, two small photos | Also on Chiropractic Care | Practice's own |
+| `dr-olsen-consultation-desk-large.webp` (1400 × 1400) | First visit | Owner's AI-sharpened version of the consultation photo (Dec 22), square | Practice's own (AI-sharpened) |

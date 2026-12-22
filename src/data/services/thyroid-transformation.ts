@@ -31,8 +31,8 @@ export const thyroidTransformation: Service = {
     image: {
       src: '/images/library/dr-olsen-consultation-desk.webp',
       alt: 'Dr. Greg Olsen listening to a patient during a consultation at OC Integrative Health in Lake Forest, CA',
-      width: 600,
-      height: 400,
+      width: 1200,
+      height: 800,
     },
     facts: [
       { value: 'Root cause', label: 'Why your thyroid struggles' },
@@ -69,8 +69,8 @@ export const thyroidTransformation: Service = {
     image: {
       src: '/images/library/dr-olsen-consultation-desk.webp',
       alt: 'Dr. Greg Olsen listening to a patient during a consultation at his desk',
-      width: 600,
-      height: 400,
+      width: 1200,
+      height: 800,
     },
   },
   reviewsTitle: 'Patients who got their energy back.',

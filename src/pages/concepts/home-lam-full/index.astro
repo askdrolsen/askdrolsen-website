@@ -153,7 +153,7 @@ const faqs = [
 
     <section class="sec">
       <div class="wrap wrap--wide split">
-        <img class="split-pic" src="/images/dr-olsen-consultation-desk-large.webp" width="1020" height="800" loading="lazy" alt="Dr. Olsen talking with a patient during a consultation" />
+        <img class="split-pic" src="/images/dr-olsen-consultation-desk-large.webp" width="1400" height="1400" loading="lazy" alt="Dr. Olsen talking with a patient during a consultation" />
         <div>
           <h2 class="hd hd--left">Your first visit is about answers</h2>
           <ol class="steps">
@@ -184,7 +184,11 @@ const faqs = [
     <section class="sec">
       <div class="wrap wrap--wide">
         <h2 class="hd">Care under one roof, <br class="wide" />planned around you</h2>
-        <img class="wide-pic" src="/images/dr-olsen-treatment-wide.webp" width="1920" height="1042" loading="lazy" alt="Dr. Olsen smiling while treating a patient" />
+        <div class="trio">
+          <img src="/images/office-waiting-room-warm.webp" width="1620" height="1080" loading="lazy" alt="The waiting room, with leather chairs, plants and a mountain picture" />
+          <img src="/images/chiropractic-adjustment-table.webp" width="952" height="505" loading="lazy" alt="Dr. Olsen smiling while adjusting a patient on the treatment table" />
+          <img src="/images/chiropractic-instrument-adjustment.webp" width="1200" height="800" loading="lazy" alt="A close-up of hands-on treatment with a handheld therapy device" />
+        </div>
         <ul class="svcs" data-track aria-label="Services" tabindex="0">
           {services.map((s) => (
             <li><a href={s.href}>
@@ -363,7 +367,11 @@ const faqs = [
   .nav2 { display: flex; justify-content: center; gap: 10px; margin-top: 26px; } .nav2 button { width: 46px; height: 46px; border-radius: 50%; border: 1.5px solid #c4d2d5; background: #fff; color: #1b2529; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; } .nav2 button:hover { border-color: #00778c; color: #00778c; } .nav2 button:disabled { opacity: 0.35; cursor: default; }
   .nav2 + .fine { margin-top: 18px; }
 
-  .wide-pic { display: block; width: 100%; height: auto; aspect-ratio: 1920 / 940; object-fit: cover; object-position: 50% 30%; border-radius: 22px; margin-bottom: clamp(18px, 2vw, 26px); }
+/* Three of the practice's own photos: the office, Dr. Olsen treating a patient, a treatment close up */
+  .trio { display: grid; grid-template-columns: 1.92fr 1fr; grid-template-rows: 1fr 1fr; gap: clamp(10px, 1.4vw, 20px); height: clamp(420px, 38vw, 590px); margin-bottom: clamp(18px, 2vw, 26px); }
+  .trio img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 22px; }
+  .trio img:nth-child(1) { grid-row: 1 / 3; object-position: 74% 50%; } .trio img:nth-child(2) { object-position: 45% 30%; } .trio img:nth-child(3) { object-position: 70% 40%; }
+  @media (max-width: 700px) { .trio { height: auto; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; } .trio img:nth-child(1) { grid-row: auto; grid-column: 1 / 3; aspect-ratio: 4 / 3; } .trio img:nth-child(n+2) { aspect-ratio: 1; } .trio img { border-radius: 16px; } }
   .svcs a { flex: 1; display: flex; flex-direction: column; padding: 28px 24px 30px; border: 1px solid #dbe4e6; border-radius: 22px; color: inherit; text-decoration: none; transition: border-color 0.2s; } .svcs a:hover { border-color: #00778c; }
   .svcs svg { color: #00778c; margin-bottom: 22px; } .svcs strong { font-family: var(--serif); font-weight: 400; font-size: 22px; line-height: 1.2; margin-bottom: 10px; } .svcs a > span { font-size: 16px; line-height: 1.55; color: var(--ink2); }
   @media (max-width: 1000px) { .faces li, .svcs li { flex-basis: calc((100% - 2 * 18px) / 2.4); } }
