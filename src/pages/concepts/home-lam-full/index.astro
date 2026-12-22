@@ -298,25 +298,25 @@ const faqs = [
   .pill--line { border-color: #8fb0b7; color: #14606f; } .pill--line:hover { border-color: #14606f; background: #14606f; color: #fff; }
   .mid { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: clamp(28px, 3.4vw, 44px); } .mid--left { justify-content: flex-start; }
 
-  /* Hero: Dr. Olsen centred. The photo is as wide as the window, so his chin is always about 15.5vw down; the words start
-     below it at --top and the shade follows the same measure. --top is 20.9vw (clear of his collar) when the window is tall
+  /* Hero: Dr. Olsen centred. The photo is as wide as the window, so his chin is always about 12vw down and the logo on
+     his coat ends about 20vw down; the words start below it at --top and the shade follows the same measure. --top is 20.9vw (clear of the logo) when the window is tall
      enough to show both buttons and the top of the fact sheet, and never less than 18.4vw. The heading stays on one line. */
   .lf-hero { --top: clamp(18.4vw, calc(100svh - 400px), 20.9vw); position: relative; isolation: isolate; overflow: hidden; background: #1a1c1d; color: #fff; }
-  .lf-hero-img { position: absolute; inset: 0 0 auto 0; z-index: -2; width: 100%; height: auto; }
-  .lf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(26, 28, 29, 0.04) 0, rgba(26, 28, 29, 0.08) 12vw, rgba(26, 28, 29, 0.8) calc(var(--top) + 0.4vw), rgba(26, 28, 29, 0.97) calc(var(--top) + 4vw), #1a1c1d 34vw); }
+  .lf-hero-img { position: absolute; inset: calc((var(--top) - 20.9vw) * 0.6) 0 auto 0; z-index: -2; width: 100%; height: auto; } /* moves up a little when the words do */
+  .lf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(26, 28, 29, 0.02) 0, rgba(26, 28, 29, 0.05) calc(var(--top) - 7vw), rgba(26, 28, 29, 0.8) calc(var(--top) + 0.4vw), rgba(26, 28, 29, 0.97) calc(var(--top) + 4vw), #1a1c1d 34vw); }
   .lf-hero-text { width: 100%; max-width: 1440px; margin: 0 auto; padding: var(--top) 24px 104px; text-align: center; }
   .lf-hero h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(40px, 4.3vw, 78px); line-height: 1.08; letter-spacing: -0.022em; margin: 0 auto 14px; color: #fff; text-wrap: balance; }
   .lf-hero p { max-width: 34em; margin: 0 auto 26px; font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: rgba(255, 255, 255, 0.94); text-wrap: balance; }
   .lf-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; } .lf-btns .pill { min-width: 262px; }
   /* Tablets: the photo runs 150% wide so he isn't tiny (same measures, one and a half times) */
   @media (min-width: 761px) and (max-width: 1000px) {
-    .lf-hero-img { width: 150%; max-width: none; left: -25%; }
-    .lf-hero::before { background: linear-gradient(180deg, rgba(26, 28, 29, 0.04) 0, rgba(26, 28, 29, 0.08) 18vw, rgba(26, 28, 29, 0.74) 28vw, rgba(26, 28, 29, 0.94) 35vw, #1a1c1d 57vw); }
-    .lf-hero-text { padding-top: 27.6vw; }
+    .lf-hero-img { width: 150%; max-width: none; inset: 0 auto auto -25%; }
+    .lf-hero::before { background: linear-gradient(180deg, rgba(26, 28, 29, 0.02) 0, rgba(26, 28, 29, 0.05) 21vw, rgba(26, 28, 29, 0.8) 32vw, rgba(26, 28, 29, 0.97) 37vw, #1a1c1d 57vw); }
+    .lf-hero-text { padding-top: 31.4vw; }
   }
   /* Phones: the tall photo, pulled up so the ceiling isn't wasted; chin about 50vw down, words from 60vw */
   @media (max-width: 760px) {
-    .lf-hero-img { height: 112vw; object-fit: cover; object-position: 50% 68%; }
+    .lf-hero-img { top: 0; height: 112vw; object-fit: cover; object-position: 50% 68%; }
     .lf-hero::before { background: linear-gradient(180deg, rgba(26, 28, 29, 0) 0, rgba(26, 28, 29, 0) 40vw, rgba(26, 28, 29, 0.8) 64vw, #1a1c1d 100vw); }
     .lf-hero-text { padding: 60vw 18px 76px; } .lf-hero h1 { font-size: clamp(29px, 9.6vw, 60px); } .lf-btns .pill { width: 100%; }
   }
