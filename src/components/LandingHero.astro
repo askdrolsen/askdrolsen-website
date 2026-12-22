@@ -3,10 +3,11 @@
 // charcoal, white words on the left, the photo on the right fading into the dark; on phones the photo is on top.
 // Needs sleek-neutral.css + landing-home.css. Keep the words few: small line, headline, one sentence, offer, buttons, rating.
 // `narrow`: line the words up with the article column. `pos`: the part of the photo to keep. `credit`: photo credit, if owed. `tall`: another crop for upright tablets.
-interface Props { src: string; alt: string; width: number; height: number; pos?: string; credit?: string; tall?: string; narrow?: boolean }
-const { src, alt, width, height, pos = '50% 50%', credit, tall, narrow = false } = Astro.props;
+// `light`: light gray instead of charcoal. Colour the words with --ch-ink, --ch-soft, --ch-quiet and --ch-key.
+interface Props { src: string; alt: string; width: number; height: number; pos?: string; credit?: string; tall?: string; narrow?: boolean; light?: boolean }
+const { src, alt, width, height, pos = '50% 50%', credit, tall, narrow = false, light = false } = Astro.props;
 ---
-<section class:list={['ch', { 'ch--narrow': narrow }]}>
+<section class:list={['ch', { 'ch--narrow': narrow, 'ch--light': light }]}>
   <div class="ch-pic">
     <picture>
       {tall && <source media="(min-width: 761px) and (max-width: 960px)" srcset={tall} />}
@@ -18,10 +19,11 @@ const { src, alt, width, height, pos = '50% 50%', credit, tall, narrow = false }
 </section>
 
 <style>
-  .ch { position: relative; isolation: isolate; overflow: hidden; background: #15191c; color: #fff; }
+  .ch { --ch-bg: 21 25 28; --ch-ink: #fff; --ch-soft: rgba(255, 255, 255, 0.88); --ch-quiet: rgba(255, 255, 255, 0.8); --ch-key: #fff; position: relative; isolation: isolate; overflow: hidden; background: rgb(var(--ch-bg)); color: var(--ch-ink); }
+  .ch--light { --ch-bg: 243 246 246; --ch-ink: #1b2529; --ch-soft: #47535a; --ch-quiet: #47535a; --ch-key: #00778c; }
   .ch-pic { position: absolute; z-index: -1; inset: 0 0 0 auto; width: 47%; }
   .ch-pic img { width: 100%; height: 100%; object-fit: cover; }
-  .ch-pic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #15191c 0, rgba(21, 25, 28, 0.72) 16%, rgba(21, 25, 28, 0.2) 42%, rgba(21, 25, 28, 0) 62%), linear-gradient(0deg, rgba(21, 25, 28, 0.55) 0, rgba(21, 25, 28, 0) 16%); }
+  .ch-pic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(var(--ch-bg)) 0, rgb(var(--ch-bg) / 0.72) 16%, rgb(var(--ch-bg) / 0.2) 42%, rgb(var(--ch-bg) / 0) 62%), linear-gradient(0deg, rgb(var(--ch-bg) / 0.55) 0, rgb(var(--ch-bg) / 0) 16%); }
   .ch-in { display: flex; flex-direction: column; justify-content: center; min-height: 34vw; padding-block: clamp(34px, 2.5vw, 60px); }
   .ch-in > :global(*) { max-width: min(640px, 50vw); }
   .ch-col { max-width: 760px; }
@@ -30,9 +32,21 @@ const { src, alt, width, height, pos = '50% 50%', credit, tall, narrow = false }
 
   @media (max-width: 760px) {
     .ch-pic { inset: 0 0 auto 0; width: 100%; height: clamp(290px, 82vw, 520px); }
-    .ch-pic::after { background: linear-gradient(180deg, rgba(21, 25, 28, 0) 0, rgba(21, 25, 28, 0) 40%, rgba(21, 25, 28, 0.88) 72%, #15191c 100%); }
+    .ch-pic::after { background: linear-gradient(180deg, rgb(var(--ch-bg) / 0) 0, rgb(var(--ch-bg) / 0) 40%, rgb(var(--ch-bg) / 0.88) 72%, rgb(var(--ch-bg)) 100%); }
     .ch-in { min-height: 0; padding-block: clamp(160px, 44.5vw, 330px) 44px; }
     .ch-in > :global(*) { max-width: 560px; }
     .ch-credit { left: var(--space-gutter); right: auto; bottom: 12px; color: rgba(255, 255, 255, 0.7); text-shadow: none; }
+  }
+  /* Light: the fade stops before the subject, so it doesn't look foggy. On phones the photo has a clean edge and the
+     words start below it, since dark words can't be read on a black chair. */
+  .ch--light .ch-pic::after { background: linear-gradient(90deg, rgb(var(--ch-bg)) 0, rgb(var(--ch-bg) / 0.6) 6%, rgb(var(--ch-bg) / 0) 14%); }
+  @media (min-width: 761px) { .ch--light .ch-pic { width: 46%; } }
+  @media (max-width: 1299px) { .ch--light .ch-pic::after { content: none; } }
+  .ch--light .ch-credit { padding: 3px 8px; border-radius: 6px; background: rgba(21, 25, 28, 0.66); text-shadow: none; }
+  @media (max-width: 760px) {
+    .ch--light .ch-pic { height: clamp(180px, 51vw, 390px); }
+    .ch--light .ch-pic img { object-position: 50% 4% !important; }
+    .ch--light .ch-in { padding-top: calc(clamp(180px, 51vw, 390px) + 18px); }
+    .ch--light .ch-credit { padding: 0; background: none; color: #5a666d; }
   }
 </style>
