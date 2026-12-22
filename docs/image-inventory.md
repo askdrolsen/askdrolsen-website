@@ -158,12 +158,12 @@ Portraits are **stand-ins only** (models, never shown as patients). Replace with
 
 | File | Used on | Source | Licence |
 | --- | --- | --- | --- |
-| `stock/stock-portrait-older-man-window.webp` (720 × 1026) | Cognitive Decline card | Unsplash, photo by Tim Myrzakhan: https://unsplash.com/photos/elderly-man-in-light-polo-shirt-K8yXdp7kAco | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-portrait-woman-laughing.webp` (720 × 1026) | Thyroid Transformation card | Unsplash, photo by Jonathan Borba: https://unsplash.com/photos/smiling-woman-in-black-fur-coat-5rQG1mib90I | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-portrait-older-woman-smiling.webp` (720 × 1026) | Peripheral Neuropathy card | Unsplash, photo by Daniel Lara: https://unsplash.com/photos/a-woman-smiling-for-the-camera-t9tDSXN2U2E | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-portrait-man-plaid-shirt.webp` (720 × 1026) | Chronic Pain card | Unsplash, photo by Luke Southern: https://unsplash.com/photos/low-light-photography-of-man-wearing-blue-collared-shirt-yyvx_eYqtKY | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-portrait-young-athlete.webp` (720 × 1026) | Concussion card | Unsplash, photo by Sinitta Leunen: https://unsplash.com/photos/man-in-white-tank-top-t2Uqq-pGXzg | Unsplash License (free commercial use, no credit required) |
-| `stock/stock-portrait-woman-by-plants.webp` (720 × 1026) | Vertigo & Dizziness card | Unsplash, photo by Andrey K: https://unsplash.com/photos/woman-in-gray-and-white-crew-neck-shirt-TEyKtgLKuNw | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-man-studying-old-photo.webp` (960 × 1368) | Cognitive Decline card | Unsplash, photo by David Cayeros: https://unsplash.com/photos/elderly-man-looking-at-vintage-photograph-7Dgj7Qe5zIg | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-woman-resting-eyes-closed.webp` (960 × 1368) | Thyroid Transformation card | Unsplash, photo by Sindy Süßengut: https://unsplash.com/photos/woman-in-white-long-sleeve-shirt-hQgLJYZJVlY | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-man-rubbing-foot.webp` (960 × 1368) | Peripheral Neuropathy card | Unsplash, photo by Alina Prokudina: https://unsplash.com/photos/a-man-sitting-on-a-bed-with-his-feet-up-_w-v2QxDTrc | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-hand-on-sore-neck.webp` (960 × 1368) | Chronic Pain card | Unsplash, photo by Andrey K: https://unsplash.com/photos/a-woman-standing-in-a-field-with-her-hands-on-her-neck-wVY-mmR6Q_g | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-athlete-holding-head.webp` (960 × 1368) | Concussion card | Unsplash, photo by Tanzeel ur Rehman Mughal: https://unsplash.com/photos/man-adjusting-hair-during-outdoor-game-gi71G-mIiA4 | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-woman-motion-blur.webp` (960 × 1368) | Vertigo & Dizziness card | Unsplash, photo by Екатерина Гаврилюк: https://unsplash.com/photos/a-blurry-photo-of-a-woman-with-her-eyes-closed-MXvoHBdX9Sc | Unsplash License (free commercial use, no credit required) |
 | `dr-olsen-office-hero-centre.webp` (2000 × 1093), `-3000.webp` | Hero | Dr. Olsen's cutout and blurred office from the owner's hero photo, recomposed with him in the middle | Practice's own (AI-edited original) |
 | `dr-olsen-treatment-wide.webp` (1920 × 1042) | Services | `dr-olsen-head-treatment.webp`, enlarged 2x | Practice's own |
 | `dr-olsen-consultation-desk-large.webp` (1020 × 800) | First visit | `library/dr-olsen-consultation-desk.webp`, enlarged 2x | Practice's own |

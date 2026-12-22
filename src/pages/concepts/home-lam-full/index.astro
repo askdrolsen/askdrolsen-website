@@ -32,14 +32,15 @@ const videos = [
   { n: 'Chrissie', t: 'Neck pain', img: 'video-hWPrDr1bOLU' },
 ];
 
-// STAND-IN PORTRAITS: free Unsplash photos of models (credits in docs/image-inventory.md); replace before launch.
+// STAND-IN PHOTOS: free Unsplash photos of models (credits in docs/image-inventory.md); replace before launch.
+// Each one shows the condition in the top 60% of the picture; the coloured curve covers the rest.
 const cond: Record<string, { l: string; img: string; c: string }> = {
-  '/cognitive-decline/': { l: 'Memory loss and brain fog', img: 'stock-portrait-older-man-window', c: 'blue' },
-  '/thyroid-transformation/': { l: 'Low thyroid and Hashimoto’s', img: 'stock-portrait-woman-laughing', c: 'plum' },
-  '/peripheral-neuropathy/': { l: 'Burning, tingling or numb feet', img: 'stock-portrait-older-woman-smiling', c: 'teal' },
-  '/chronic-pain/': { l: 'Pain other care hasn’t fixed', img: 'stock-portrait-man-plaid-shirt', c: 'leather' },
-  '/concussion-care/': { l: 'Concussions slow to heal', img: 'stock-portrait-young-athlete', c: 'green' },
-  '/vertigo-dizziness/': { l: 'Dizziness other care hasn’t explained', img: 'stock-portrait-woman-by-plants', c: 'slate' },
+  '/cognitive-decline/': { l: 'Memory loss and brain fog', img: 'stock-man-studying-old-photo', c: 'blue' },
+  '/thyroid-transformation/': { l: 'Low thyroid and Hashimoto’s', img: 'stock-woman-resting-eyes-closed', c: 'plum' },
+  '/peripheral-neuropathy/': { l: 'Burning, tingling or numb feet', img: 'stock-man-rubbing-foot', c: 'teal' },
+  '/chronic-pain/': { l: 'Pain other care hasn’t fixed', img: 'stock-hand-on-sore-neck', c: 'leather' },
+  '/concussion-care/': { l: 'Concussions slow to heal', img: 'stock-athlete-holding-head', c: 'green' },
+  '/vertigo-dizziness/': { l: 'Dizziness other care hasn’t explained', img: 'stock-woman-motion-blur', c: 'slate' },
 };
 const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
 
@@ -170,7 +171,7 @@ const faqs = [
         <ul class="faces" data-track aria-label="Conditions" tabindex="0">
           {conditions.map((c) => { const k = cond[c.href]; return k && (
             <li><a class={`face c-${k.c}`} href={c.href}>
-              <img src={`/images/stock/${k.img}.webp`} width="720" height="1026" loading="lazy" alt="" />
+              <img src={`/images/stock/${k.img}.webp`} width="960" height="1368" loading="lazy" alt="" />
               <span class="face-t"><strong>{c.label}</strong><span>{k.l}</span></span>
             </a></li>
           ); })}
@@ -282,7 +283,7 @@ const faqs = [
   .hd { font-family: var(--serif); font-weight: 300; font-size: clamp(32px, 3.7vw, 50px); line-height: 1.14; letter-spacing: -0.018em; color: #1b2529; text-align: center; text-wrap: balance; max-width: 20em; margin: 0 auto clamp(28px, 3.6vw, 48px); }
   .hd--left { text-align: left; margin-inline: 0; margin-bottom: 26px; }
   @media (max-width: 700px) { .wide { display: none; } }
-  .sub { text-align: center; max-width: 36em; margin: -18px auto clamp(28px, 3.6vw, 48px); font-size: 18px; line-height: 1.6; color: var(--ink2); }
+  .sub { text-align: center; max-width: 36em; margin: -18px auto clamp(28px, 3.6vw, 48px); font-size: 18px; line-height: 1.6; color: var(--ink2); text-wrap: balance; }
   .sub a { color: #1b2529; font-weight: 700; white-space: nowrap; }
   .fine { margin: 26px 0 0; text-align: center; font-size: 14.5px; color: #5a666d; } .fine a { color: var(--teal); font-weight: 700; }
   .more { display: inline-block; color: var(--teal); font-weight: 700; font-size: 17px; text-underline-offset: 5px; text-decoration-thickness: 1px; }
