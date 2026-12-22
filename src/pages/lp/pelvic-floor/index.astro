@@ -14,7 +14,7 @@ import '../../../styles/concepts/clinical-modern.css';
 import '../../../styles/concepts/sleek-neutral.css';
 import '../../../styles/concepts/landing-home.css';
 import Base from '../../../layouts/Base.astro';
-import ChairHero from '../../../components/ChairHero.astro';
+import LandingHero from '../../../components/LandingHero.astro';
 import RatingBadge from '../../../components/RatingBadge.astro';
 import Reviews from '../../../components/Reviews.astro';
 import Faq from '../../../components/Faq.astro';
@@ -65,27 +65,17 @@ const faqs = [
 <Base title="Bladder Leakage Treatment in Lake Forest, CA | Gazelle Chair | OC Integrative Health" description="Non-surgical bladder leakage treatment in Lake Forest, CA with the Gazelle chair: sit fully clothed for about 22 minutes. Start with a $99 New Patient Consultation & Exam with Dr. Greg Olsen, D.C." theme="clinical" landing noindex>
 
   <!-- Hero -->
-  <ChairHero>
-    <p class="pf-kicker">Gazelle pelvic floor chair<span class="pf-city"> · {site.address.city}, CA</span></p>
-    <p class="pf-big">Bladder leakage. It’s common. <span class="pf-line">It’s awkward to bring up.</span> <span>We make it easy.</span></p>
+  <LandingHero src="/images/pelvic-floor-gazelle-chair-close.webp" tall="/images/pelvic-floor-gazelle-chair-front.webp" alt="The Gazelle pelvic floor chair, an upholstered black armchair" width={1000} height={732} credit="Photo © Bedrock Bioscience">
     <h1 class="pf-h1">Bladder leakage treatment in Lake Forest, with the Gazelle chair</h1>
-    <p class="pf-lede">You sit fully clothed for about 22 minutes while the chair works the muscles behind bladder control. Nothing internal, no surgery, no recovery time.</p>
-    <div class="pf-offer">
-      <p class="pf-price">$99</p>
-      <p class="pf-offer-text"><strong>New Patient Consultation &amp; Exam</strong>One-on-one with Dr. Olsen, and an honest answer on whether the chair is right for you.</p>
-    </div>
+    <p class="pf-big">Bladder leakage. It’s common. <span class="pf-line">It’s awkward to bring up.</span> <span>We make it easy.</span></p>
+    <p class="pf-lede">You sit fully clothed for about 22 minutes while the chair works the muscles behind bladder control. Nothing internal, no surgery.</p>
+    <p class="pf-offer"><strong>$99</strong> New Patient Consultation &amp; Exam with Dr. Olsen</p>
     <div class="pf-btns">
       <a class="btn pf-btn-white" href={site.phoneHref}>Call {site.phone}</a>
       <a class="btn pf-btn-ghost" href={site.bookingUrl}>Book online</a>
     </div>
-    <p class="pf-soft pf-mobile">Rather not call? <a href={site.smsGazelleHref}>Send us a text</a>. Just say “Gazelle.”</p>
-    <p class="pf-soft pf-desktop">Rather not call? <a href="#call-back">Request a call back</a>, or text “Gazelle” to {site.phone}.</p>
-    <div class="pf-proof">
-      <RatingBadge onDark />
-      <p class="pf-trust">{site.doctor} · in Lake Forest since {site.since}</p>
-      <p class="pf-trust">The only Gazelle provider in Orange County</p>
-    </div>
-  </ChairHero>
+    <div class="pf-proof"><RatingBadge onDark /></div>
+  </LandingHero>
 
   <!-- Sound familiar? -->
   <section class="section bg-white">
@@ -220,23 +210,18 @@ const faqs = [
 </Base>
 
 <style>
-  /* Words on the charcoal hero (ChairHero.astro) */
-  .pf-kicker { font-weight: 700; font-size: 13.5px; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.8); margin-bottom: 14px; }
-  .pf-big { font-weight: 700; font-size: clamp(31px, 2.9vw, 48px); line-height: 1.08; letter-spacing: -0.025em; color: #fff; margin-bottom: 14px; }
+  /* Words on the charcoal hero (LandingHero.astro) */
+  .pf-h1 { font-size: clamp(16px, 1.15vw, 18px); line-height: 1.4; font-weight: 600; letter-spacing: 0; color: rgba(255, 255, 255, 0.8); margin-bottom: 16px; }
+  .pf-big { font-weight: 700; font-size: clamp(33px, 3.05vw, 50px); line-height: 1.08; letter-spacing: -0.025em; color: #fff; margin-bottom: 20px; }
   .pf-big.pf-big.pf-big { max-width: 54vw; }
   .pf-big span { display: block; }
-  .pf-h1 { font-size: clamp(18px, 1.3vw, 21px); line-height: 1.35; font-weight: 700; color: #fff; letter-spacing: -0.01em; margin-bottom: 12px; }
-  .pf-lede { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.55; color: rgba(255, 255, 255, 0.88); margin-bottom: 20px; }
-  .pf-offer { display: flex; align-items: center; gap: 20px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.22); margin-bottom: 20px; }
-  .pf-price { font-weight: 700; font-size: 44px; line-height: 1; letter-spacing: -0.03em; color: #fff; }
-  .pf-offer-text { color: rgba(255, 255, 255, 0.82); line-height: 1.45; font-size: 15.5px; }
-  .pf-offer-text strong { display: block; color: #fff; font-size: 16.5px; }
+  .pf-lede.pf-lede.pf-lede { max-width: min(560px, 46vw); }
+  .pf-lede { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.55; color: rgba(255, 255, 255, 0.88); margin-bottom: 24px; }
+  .pf-offer { font-size: clamp(16.5px, 1.2vw, 18px); line-height: 1.4; color: rgba(255, 255, 255, 0.88); margin-bottom: 18px; }
+  .pf-offer strong { font-size: 1.5em; line-height: 1; letter-spacing: -0.02em; color: #fff; margin-right: 6px; }
   .pf-btns { display: flex; flex-wrap: wrap; gap: 12px; }
-  .pf-soft { margin-top: 14px; color: rgba(255, 255, 255, 0.82); font-size: 16px; }
-  .pf-soft a { font-weight: 700; color: #fff; text-underline-offset: 4px; }
-  .pf-bubble-wrap .pf-soft { margin: 0; color: #47535a; } .pf-bubble-wrap .pf-soft a { color: #00778c; }
-  .pf-proof { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; margin-top: 18px; }
-  .pf-trust { font-weight: 700; font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, 0.92); }
+  .pf-soft { color: #47535a; font-size: 16px; } .pf-soft a { font-weight: 700; color: #00778c; text-underline-offset: 4px; }
+  .pf-proof { margin-top: 22px; }
 
   .pf-nb { white-space: nowrap; }
   .pf-mobile { display: block; }
@@ -311,15 +296,11 @@ const faqs = [
   }
   @media (max-width: 760px) {
     .pf-btns .btn { width: 100%; }
-    .pf-kicker { font-size: 13px; margin-bottom: 8px; }
-    .pf-city { display: none; }
-    .pf-big.pf-big.pf-big { max-width: none; margin-bottom: 12px; text-wrap: balance; }
+    .pf-btn-ghost.pf-btn-ghost { display: none; } /* the bottom bar has Book online */
+    .pf-h1 { font-size: 15.5px; margin-bottom: 10px; }
+    .pf-big.pf-big.pf-big { max-width: none; font-size: clamp(29px, 8.4vw, 40px); margin-bottom: 14px; text-wrap: balance; }
     .pf-big .pf-line { display: inline; }
-    .pf-h1 { margin-bottom: 10px; }
-    .pf-lede { line-height: 1.5; margin-bottom: 16px; }
-    .pf-offer { gap: 14px; padding-top: 15px; margin-bottom: 16px; }
-    .pf-price { font-size: 36px; }
-    .pf-offer-text { font-size: 15px; line-height: 1.4; }
-    .pf-offer-text strong { font-size: 15.5px; letter-spacing: -0.01em; }
+    .pf-lede.pf-lede.pf-lede { max-width: none; line-height: 1.5; margin-bottom: 18px; }
+    .pf-proof { margin-top: 18px; }
   }
 </style>

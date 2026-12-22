@@ -5,12 +5,12 @@
 // Facts: the three studies were checked on PubMed (abstracts, Dec 17); the how-to steps are standard bladder-control
 // advice (NIDDK). Dr. Olsen must review the article before ads point at it (DECISIONS.md). No outcome promises.
 // Photo: the owner's AI-generated image of a couple walking (models, not patients).
-// Look: the new Home (charcoal hero with the chair photo, white and light tint, teal; owner, Dec 22 2026).
+// Look: the new Home (charcoal hero with a photo of people; the chair sits beside tip 1, white and light tint, teal; owner, Dec 22 2026).
 import '../../../styles/concepts/clinical-modern.css';
 import '../../../styles/concepts/sleek-neutral.css';
 import '../../../styles/concepts/landing-home.css';
 import Base from '../../../layouts/Base.astro';
-import ChairHero from '../../../components/ChairHero.astro';
+import LandingHero from '../../../components/LandingHero.astro';
 import RatingBadge from '../../../components/RatingBadge.astro';
 import Reviews from '../../../components/Reviews.astro';
 import AditForm from '../../../components/AditForm.astro';
@@ -30,12 +30,12 @@ const sources = [
   <article>
     <!-- Header -->
     <header>
-      <ChairHero narrow>
+      <LandingHero src="/images/couple-walking-park-autumn-hero.webp" alt="A man and a woman in their sixties walking hand in hand on a park path in autumn" width={1500} height={1200} pos="50% 26%" narrow>
         <p class="ar-kicker">Bladder health · {site.address.city}, CA</p>
         <h1 class="ar-h1">5 ways to reduce bladder leakage</h1>
         <p class="ar-dek">Leaks are common in women and men, and there’s a lot you can do. Here are five ways, starting with a chair that does the exercises for you.</p>
         <p class="ar-by">From OC Integrative Health in Lake Forest · About a 5-minute read</p>
-      </ChairHero>
+      </LandingHero>
     </header>
 
     <div class="wrap ar-narrow ar-body">
@@ -45,6 +45,10 @@ const sources = [
         <li id="gazelle">
           <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">1</span>Let a chair do the exercises: the Gazelle</h2>
           <p>Kegels take daily effort, and it’s hard to tell whether you’re working the right muscles. The Gazelle chair does the work for you. You sit fully clothed for about 22 minutes while magnetic pulses through the seat make those muscles contract thousands of times.</p>
+          <figure class="ar-fig">
+            <img class="ar-photo" src="/images/pelvic-floor-gazelle-chair-front.webp" alt="The Gazelle pelvic floor chair, an upholstered black armchair, with its control unit on a table behind it" width="1080" height="1350" loading="lazy" />
+            <figcaption>The Gazelle chair. Photo © Bedrock Bioscience</figcaption>
+          </figure>
           <ul class="ar-how">
             <li><strong>Nothing internal,</strong> no surgery and no recovery time. Back to your day right after.</li>
             <li><strong>For women and men,</strong> and it can be used alongside Kegels.</li>
@@ -63,10 +67,6 @@ const sources = [
           </ul>
           <p>Not sure you’re using the right muscles? That’s a good question to ask a professional.</p>
         </li>
-
-
-        <li class="ar-photo-li"><img class="ar-photo" src="/images/couple-walking-park-autumn.webp" alt="A man and a woman in their sixties walking hand in hand on a park path in autumn" width="720" height="960" loading="lazy" /></li>
-
         <li>
           <h2 class="ar-h2"><span class="ar-num" aria-hidden="true">3</span>Squeeze before you sneeze</h2>
           <p>Timing matters as much as strength. Tighten your pelvic floor just before and during a cough, sneeze, laugh or lift. In a small study of older women with mild leaks, learning this timing reduced how much they leaked during a cough within a week.<sup><a href="#sources">2</a></sup></p>
@@ -147,7 +147,7 @@ const sources = [
       <ol class="ar-src">
         {sources.map((s) => <li><a href={s.href} rel="noopener">{s.label}</a></li>)}
       </ol>
-      <p class="ar-legal">This article is general information, not medical advice. Talk with a health professional about your own situation. Individual results vary. Gazelle™ is a trademark of Bedrock Bioscience. Photo: models, not patients.</p>
+      <p class="ar-legal">This article is general information, not medical advice. Talk with a health professional about your own situation. Individual results vary. Gazelle™ is a trademark of Bedrock Bioscience. People pictured are models, not patients.</p>
     </div>
   </section>
 </Base>
@@ -161,8 +161,9 @@ const sources = [
   .ar-by { margin-top: 16px; font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, 0.75); }
 
   .ar-body { padding-block: clamp(22px, 4vw, 48px) clamp(40px, 5vw, 72px); }
-  .ar-photo-li { list-style: none; }
-  .ar-photo { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: center 38%; border-radius: 22px; }
+  .ar-fig { margin: 20px 0 22px; }
+  .ar-fig figcaption { margin-top: 8px; font-size: 14px; line-height: 1.4; color: #5a666d; }
+  .ar-photo { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: center 62%; border-radius: 22px; }
   .ar-lead { margin-top: 0; font-size: 19px; line-height: 1.65; color: #1b2529; }
 
   #gazelle { scroll-margin-top: 90px; }
