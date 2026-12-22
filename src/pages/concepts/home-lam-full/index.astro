@@ -1,6 +1,6 @@
 ---
 // Concept (Dec 22 2026; noindex, unlinked): a full Home built on what the owner likes about Lam Clinic, in our own words, photos and
-// colours. Taken from Lam: the doctor centred in the hero, large calm headings, warm close portraits, a soft colour per topic
+// colours. The hero is the clinical modern one on computers (owner, Dec 22) and Dr. Olsen centred on tablets and phones. Taken from Lam: large calm headings, warm close portraits, a soft colour per topic
 // that repeats down the page, and their section order. Ours: colours from the logo and the office, a circle motif from the Circle of
 // Health instead of their waves, the 3D Circle of Health in place of their method wheel, and clear costs in place of insurance logos.
 // Headings: Schibsted Grotesk, the clinical modern font, at medium weight (owner, Dec 22); text: Lato. The inner pages still use Source Serif 4. DESIGN.md "Home".
@@ -96,10 +96,11 @@ const faqs = [
     <section class="lf-hero">
       <picture>
         <source media="(max-width: 760px)" srcset="/images/dr-olsen-office-hero-tall.webp" width="1125" height="2000" />
-        <img class="lf-hero-img" src="/images/dr-olsen-office-hero-centre.webp" srcset="/images/dr-olsen-office-hero-centre.webp 2000w, /images/dr-olsen-office-hero-centre-3000.webp 3000w" sizes="100vw" width="2000" height="1093"
+        <source media="(max-width: 1000px)" srcset="/images/dr-olsen-office-hero-centre.webp 2000w, /images/dr-olsen-office-hero-centre-3000.webp 3000w" sizes="150vw" width="2000" height="1093" />
+        <img class="lf-hero-img" src="/images/dr-olsen-office-hero-wide.webp" srcset="/images/dr-olsen-office-hero-wide.webp 2000w, /images/dr-olsen-office-hero-wide-3000.webp 3000w" sizes="100vw" width="2000" height="1045"
              alt="Dr. Greg Olsen, D.C. smiling in his office in Lake Forest, CA" fetchpriority="high" />
       </picture>
-      <div class="lf-hero-text">
+      <div class="wrap wrap--wide lf-hero-text">
         <h1>Integrative Health &amp; Functional Neurology</h1>
         <p>{homeLede}</p>
         <div class="lf-btns">
@@ -298,25 +299,28 @@ const faqs = [
   .pill--line { border-color: #8fb0b7; color: #14606f; } .pill--line:hover { border-color: #14606f; background: #14606f; color: #fff; }
   .mid { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: clamp(28px, 3.4vw, 44px); } .mid--left { justify-content: flex-start; }
 
-  /* Hero: Dr. Olsen centred. The photo is as wide as the window, so his chin is always about 12vw down and the logo on
-     his coat ends about 20vw down; the words start below it at --top and the shade follows the same measure. --top is 20.9vw (clear of the logo) when the window is tall
-     enough to show both buttons and the top of the fact sheet, and never less than 18.4vw. The heading stays on one line. */
-  .lf-hero { --top: clamp(18.4vw, calc(100svh - 400px), 20.9vw); position: relative; isolation: isolate; overflow: hidden; background: #1a1c1d; color: #fff; }
-  .lf-hero-img { position: absolute; inset: calc((var(--top) - 20.9vw) * 0.6) 0 auto 0; z-index: -2; width: 100%; height: auto; } /* moves up a little when the words do */
-  .lf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(26, 28, 29, 0.02) 0, rgba(26, 28, 29, 0.05) calc(var(--top) - 7vw), rgba(26, 28, 29, 0.8) calc(var(--top) + 0.4vw), rgba(26, 28, 29, 0.97) calc(var(--top) + 4vw), #1a1c1d 34vw); }
-  .lf-hero-text { width: 100%; max-width: 1440px; margin: 0 auto; padding: var(--top) 24px 104px; text-align: center; }
-  .lf-hero h1 { font-family: var(--head); font-weight: 500; font-size: clamp(30px, 3.85vw, 70px); line-height: 1.1; letter-spacing: -0.03em; margin: 0 auto 14px; color: #fff; text-wrap: balance; }
-  .lf-hero p { max-width: 34em; margin: 0 auto 26px; font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: rgba(255, 255, 255, 0.94); text-wrap: balance; }
-  .lf-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; } .lf-btns .pill { min-width: 262px; }
-  /* Tablets: the photo runs 150% wide so he isn't tiny (same measures, one and a half times) */
-  @media (min-width: 761px) and (max-width: 1000px) {
-    .lf-hero-img { width: 150%; max-width: none; inset: 0 auto auto -25%; }
+  /* Hero on computers: words on the left, Dr. Olsen on the right, standing behind the fact sheet (its overlap is the extra 58px).
+     The name, city, years and rating are on the sheet, so they are not repeated here. */
+  .lf-hero { position: relative; isolation: isolate; overflow: hidden; background: #15191c; color: #fff; }
+  .lf-hero-img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 70% 22%; }
+  .lf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(16, 19, 22, 0.88) 0, rgba(16, 19, 22, 0.76) 34%, rgba(16, 19, 22, 0.3) 62%, rgba(16, 19, 22, 0.02) 100%); }
+  .lf-hero-text { box-sizing: border-box; min-height: min(36vw, calc(100svh - 160px)); display: flex; flex-direction: column; justify-content: center; padding-block: 52px 110px; }
+  .lf-hero h1 { font-family: var(--head); font-weight: 600; font-size: clamp(44px, 4.5vw, 76px); line-height: 1.07; letter-spacing: -0.03em; max-width: 10.6em; margin: 0 0 20px; color: #fff; text-wrap: balance; }
+  .lf-hero p { max-width: 30em; margin: 0 0 30px; font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: rgba(255, 255, 255, 0.94); text-wrap: balance; }
+  .lf-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  /* Tablets and phones: Dr. Olsen centred, the words starting below the logo on his coat. Tablets: the photo runs 150% wide so he isn't tiny */
+  @media (max-width: 1000px) {
+    .lf-hero { background: #1a1c1d; }
+    .lf-hero-img { width: 150%; height: auto; max-width: none; inset: 0 auto auto -25%; }
     .lf-hero::before { background: linear-gradient(180deg, rgba(26, 28, 29, 0.02) 0, rgba(26, 28, 29, 0.05) 21vw, rgba(26, 28, 29, 0.8) 32vw, rgba(26, 28, 29, 0.97) 37vw, #1a1c1d 57vw); }
-    .lf-hero-text { padding-top: 31.4vw; }
+    .lf-hero-text { display: block; min-height: 0; padding: 31.4vw 24px 104px; text-align: center; }
+    .lf-hero h1 { font-weight: 500; font-size: clamp(30px, 3.85vw, 70px); line-height: 1.1; max-width: none; margin: 0 auto 14px; }
+    .lf-hero p { max-width: 34em; margin: 0 auto 26px; }
+    .lf-btns { justify-content: center; } .lf-btns .pill { min-width: 262px; }
   }
   /* Phones: the tall photo, pulled up so the ceiling isn't wasted; chin about 50vw down, words from 60vw */
   @media (max-width: 760px) {
-    .lf-hero-img { top: 0; height: 112vw; object-fit: cover; object-position: 50% 68%; }
+    .lf-hero-img { width: 100%; inset: 0 0 auto 0; height: 112vw; object-position: 50% 68%; }
     .lf-hero::before { background: linear-gradient(180deg, rgba(26, 28, 29, 0) 0, rgba(26, 28, 29, 0) 40vw, rgba(26, 28, 29, 0.8) 64vw, #1a1c1d 100vw); }
     .lf-hero-text { padding: 60vw 18px 76px; } .lf-hero h1 { font-size: clamp(27px, 8.6vw, 56px); } .lf-btns .pill { width: 100%; }
   }
