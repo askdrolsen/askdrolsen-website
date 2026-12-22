@@ -44,6 +44,8 @@ What was decided for the new askdrolsen.com, why, and what is still open. Newest
 
 ## Design
 
+**2026-12-22 · Pelvic floor landing page: small line off the phone hero.** Owner (preview comment): take "Bladder leakage treatment in Lake Forest, with the Gazelle chair" out on mobile. It is hidden on phones only, and stays in the page for screen readers because it is the h1. Tablets and desktop still show it.
+
 **2026-12-22 · Pelvic floor landing page: the light hero is chosen.** Owner: use the light hero. `/lp/pelvic-floor/` now has it and the comparison page is gone (the dark version is in the git history, commit "Pelvic floor landing page: light hero to compare"). The article keeps the charcoal hero, since the couple photo is bright. **Open:** the $99 and thank-you pages still have the older pale blue look.
 
 **2026-12-22 · Pelvic floor landing page: a light hero to compare.** Owner asked which look is better, older or newer. The newer one is simpler and matches the Home, but a black chair on charcoal feels heavy for a sensitive topic, so a light version (light gray, dark words, teal last line, price and Call button; same words) is at `/concepts/pelvic-floor-light/`. `/lp/pelvic-floor/` is still the dark one. 

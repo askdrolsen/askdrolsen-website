@@ -300,7 +300,8 @@ const faqs = [
   @media (max-width: 760px) {
     .pf-btns .btn { width: 100%; }
     .pf-hero-book.pf-hero-book { display: none; } /* the bottom bar has Book online */
-    .pf-h1 { font-size: 15.5px; margin-bottom: 10px; }
+    /* Owner, Dec 22: not shown on phones. Kept for screen readers, since it is the page's h1 */
+    .pf-h1.pf-h1.pf-h1 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     .pf-big.pf-big.pf-big { max-width: none; font-size: clamp(29px, 8.4vw, 40px); margin-bottom: 14px; text-wrap: balance; }
     .pf-big .pf-line { display: inline; }
     .pf-lede.pf-lede.pf-lede { max-width: none; line-height: 1.5; margin-bottom: 18px; }
