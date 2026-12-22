@@ -151,3 +151,19 @@ YouTube thumbnails of the six testimonial videos on the current Video Testimonia
 | `dr-olsen-office-hero-wide.webp` (2000 × 1045), `dr-olsen-office-hero-wide-3000.webp` (3000 × 1568), `dr-olsen-office-hero-tall.webp` (1125 × 2000) | Home hero (all three Homes) | Owner's AI-edited office photos (wide: Dec 22 2026 edit, coat logo carried over from the Dec 19 edit; tall: Dec 22 2026 edit); background softly blurred Dec 22 2026 (the AI-edited originals have garbled small text on the wall); the 3000px file is a 2x EDSR upscale of the 2000px one, for Retina screens | Practice's own |
 | `anatomy-3d-still.webp` (1300 × 1364) | `/concepts/home-3d/`, shown where 3D isn't available | Still of the site's own 3D model (`scripts/3d`) | Original |
 | `dr-olsen-face-small.webp` (224 × 224) | `/concepts/home-3d/` name line | Crop of `dr-greg-olsen-portrait-office.webp` | Practice's own |
+
+## Lam-inspired Home concept (Dec 22 2026)
+
+Portraits are **stand-ins only** (models, never shown as patients). Replace with licensed or original photos before any reach the live site.
+
+| File | Used on | Source | Licence |
+| --- | --- | --- | --- |
+| `stock/stock-portrait-older-man-window.webp` (720 × 1026) | Cognitive Decline card | Unsplash, photo by Tim Myrzakhan: https://unsplash.com/photos/elderly-man-in-light-polo-shirt-K8yXdp7kAco | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-portrait-woman-laughing.webp` (720 × 1026) | Thyroid Transformation card | Unsplash, photo by Jonathan Borba: https://unsplash.com/photos/smiling-woman-in-black-fur-coat-5rQG1mib90I | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-portrait-older-woman-smiling.webp` (720 × 1026) | Peripheral Neuropathy card | Unsplash, photo by Daniel Lara: https://unsplash.com/photos/a-woman-smiling-for-the-camera-t9tDSXN2U2E | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-portrait-man-plaid-shirt.webp` (720 × 1026) | Chronic Pain card | Unsplash, photo by Luke Southern: https://unsplash.com/photos/low-light-photography-of-man-wearing-blue-collared-shirt-yyvx_eYqtKY | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-portrait-young-athlete.webp` (720 × 1026) | Concussion card | Unsplash, photo by Sinitta Leunen: https://unsplash.com/photos/man-in-white-tank-top-t2Uqq-pGXzg | Unsplash License (free commercial use, no credit required) |
+| `stock/stock-portrait-woman-by-plants.webp` (720 × 1026) | Vertigo & Dizziness card | Unsplash, photo by Andrey K: https://unsplash.com/photos/woman-in-gray-and-white-crew-neck-shirt-TEyKtgLKuNw | Unsplash License (free commercial use, no credit required) |
+| `dr-olsen-office-hero-centre.webp` (2000 × 1093), `-3000.webp` | Hero | Dr. Olsen's cutout and blurred office from the owner's hero photo, recomposed with him in the middle | Practice's own (AI-edited original) |
+| `dr-olsen-treatment-wide.webp` (1920 × 1042) | Services | `dr-olsen-head-treatment.webp`, enlarged 2x | Practice's own |
+| `dr-olsen-consultation-desk-large.webp` (1020 × 800) | First visit | `library/dr-olsen-consultation-desk.webp`, enlarged 2x | Practice's own |

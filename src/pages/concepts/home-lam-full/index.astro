@@ -1,0 +1,381 @@
+---
+// Concept (Dec 22 2026; noindex, unlinked): a full Home built on what the owner likes about Lam Clinic, in our own words, photos and
+// colours. Taken from Lam: the doctor centred in the hero, large light serif headings, warm close portraits, a soft colour per topic
+// that repeats down the page, and their section order. Ours: colours from the logo and the office, a circle motif from the Circle of
+// Health instead of their waves, the 3D Circle of Health in place of their method wheel, and clear costs in place of insurance logos.
+// Uses the site's own fonts (Source Serif 4, Lato), so it would match the inner pages. DESIGN.md "Home".
+import '../../../styles/concepts/sleek-neutral.css';
+import Base from '../../../layouts/Base.astro';
+import Faq from '../../../components/Faq.astro';
+import ContactSection from '../../../components/ContactSection.astro';
+import { site, nav } from '../../../data/site';
+import { homeSteps, homeReasons } from '../../../data/home';
+
+const facts = [
+  { t: `Since ${site.since}`, d: `in ${site.address.city}` },
+  { t: `${site.googleRating.value} on Google`, d: `${site.googleRating.count} reviews` },
+  { t: 'One doctor, one plan', d: 'coordinated by Dr. Olsen' },
+  { t: '$99 New Patient Special', d: 'two visits with Dr. Olsen' },
+  { t: 'Functional lab testing', d: 'when it answers a question' },
+];
+
+// Word for word from Google and Yelp (whole sentences; see src/data/home.ts)
+const stories = [
+  { q: 'Dr. Olsen has been able to find things that were brushed off or not considered by other doctors that had helped to improve my health.', n: 'Dejah B.', s: 'Google review', c: 'teal' },
+  { q: 'Dr. Olsen is the only medical professional to get a complete picture and build a proactive, individualised treatment plan.', n: 'O S.', s: 'Google review', c: 'plum' },
+  { q: 'He’s the first doctor to give me an answer to what has been causing me pain!!', n: 'Ashley H.', s: 'Google review', c: 'leather' },
+  { q: 'I can honestly say Dr. Olsen was the first doctor who took his time hearing my concerns.', n: 'Maria B.', s: 'Yelp review', c: 'green' },
+];
+const videos = [
+  { n: 'Marlene', t: 'After 20 years with Dr. Olsen', img: 'video-d5UNBBaeJbg' },
+  { n: 'Ken', t: 'Nutritional counseling and chiropractic care', img: 'video-RBjdw_v9ljU' },
+  { n: 'Chrissie', t: 'Neck pain', img: 'video-hWPrDr1bOLU' },
+];
+
+// STAND-IN PORTRAITS: free Unsplash photos of models (credits in docs/image-inventory.md); replace before launch.
+const cond: Record<string, { l: string; img: string; c: string }> = {
+  '/cognitive-decline/': { l: 'Memory loss and brain fog', img: 'stock-portrait-older-man-window', c: 'blue' },
+  '/thyroid-transformation/': { l: 'Low thyroid and Hashimoto’s', img: 'stock-portrait-woman-laughing', c: 'plum' },
+  '/peripheral-neuropathy/': { l: 'Burning, tingling or numb feet', img: 'stock-portrait-older-woman-smiling', c: 'teal' },
+  '/chronic-pain/': { l: 'Pain other care hasn’t fixed', img: 'stock-portrait-man-plaid-shirt', c: 'leather' },
+  '/concussion-care/': { l: 'Concussions slow to heal', img: 'stock-portrait-young-athlete', c: 'green' },
+  '/vertigo-dizziness/': { l: 'Dizziness other care hasn’t explained', img: 'stock-portrait-woman-by-plants', c: 'slate' },
+};
+const conditions = nav.find((g) => g.label === 'Conditions')?.links ?? [];
+
+// Every service in the menu; one line from each page's lede. Icons: 24px strokes drawn for this page.
+const svc: Record<string, { l: string; i: string }> = {
+  '/shockwave-therapy/': { l: 'Focused pressure waves that stimulate blood flow and tissue repair.', i: 'M4 9.5v5M8 7c1.8 3.2 1.8 6.8 0 10M12.2 5c2.8 4.4 2.8 9.6 0 14M16.6 3c4 5.6 4 12.4 0 18' },
+  '/pelvic-floor-therapy/': { l: 'A non-surgical, non-invasive treatment for bladder leaks.', i: 'M7 11V5.5A1.5 1.5 0 0 1 8.5 4h7A1.5 1.5 0 0 1 17 5.5V11M4 11.5a1.5 1.5 0 0 1 3 0V14h10v-2.5a1.5 1.5 0 0 1 3 0V18H4zM6 18v2.5M18 18v2.5' },
+  '/pemf/': { l: 'Gentle, pulsing magnetic fields to support circulation and recovery.', i: 'M5 4h4v8a3 3 0 0 0 6 0V4h4v8a7 7 0 0 1-14 0zM5 8h4M15 8h4' },
+  '/laser-therapy/': { l: 'Gentle light energy that helps injured tissue repair itself.', i: 'M12 3v4M4.9 5.9l2.8 2.8M19.1 5.9l-2.8 2.8M3 13h4M17 13h4M12 16a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 20.5h12' },
+  '/spinal-traction-therapy/': { l: 'Gently stretches the spine to relieve pressure on the discs and nerves.', i: 'M5 3.5h14M5 20.5h14M12 7v10M9 10l3-3 3 3M9 14l3 3 3-3' },
+  '/neurofeedback-biofeedback/': { l: 'Brain training with painless sensors and feedback.', i: 'M2.5 12.5h3.5l2-6 3.5 12 3-9.5 1.8 3.5h5.2' },
+  '/brain-based-therapy/': { l: 'A detailed neurological exam, then gentle, targeted therapies.', i: 'M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z' },
+  '/cranial-facial-release/': { l: 'A small balloon, briefly inflated, to free up the bones of the face and skull.', i: 'M3 8.5h9.5a2.7 2.7 0 1 0-2.7-2.7M3 12.5h14.5a2.9 2.9 0 1 1-2.9 2.9M3 16.5h7.5a2.2 2.2 0 1 1-2.2 2.2' },
+  '/braintap-therapy/': { l: 'Light and sound with a guided audio session for deep relaxation.', i: 'M4 15v-3a8 8 0 0 1 16 0v3M4 14h3.5v6H6a2 2 0 0 1-2-2zM20 14h-3.5v6H18a2 2 0 0 0 2-2z' },
+  '/stress-response-evaluation/': { l: 'Objective measurements of brain and nervous system function under mild stress.', i: 'M4 17a8.5 8.5 0 1 1 16 0M12 16l4-5.5M12 17.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM4 20.5h16' },
+  '/root-cause-lab-testing/': { l: 'Functional lab tests, from gut and hormones to toxins and nutrients.', i: 'M9 3h6M10 3v6.5l-5 8.3A2.1 2.1 0 0 0 6.8 21h10.4a2.1 2.1 0 0 0 1.8-3.2l-5-8.3V3M7.6 15h8.8' },
+  '/carotid-ultrasound/': { l: 'A painless ultrasound that spots early plaque buildup.', i: 'M3.5 4.5h17v12h-17zM8 20.5h8M12 16.5v4M7 10.8h2.4l1.6-3 2 5.4 1.4-2.4H17' },
+};
+const services = (nav.find((g) => g.label === 'Services')?.links ?? []).map((s) => {
+  if (!svc[s.href]) throw new Error('home-lam-full: no line or icon for ' + s.href);
+  return { ...s, ...svc[s.href] };
+});
+
+const areas = ['The Nervous System', 'Hormonal Signaling', 'Immune & Inflammation', 'Emotions', 'Structural Patterns', 'Gut Health & Toxic Load'];
+// Exact names from docs/dr-olsen-credentials.md
+const training = [
+  'Doctor of Chiropractic, cum laude, Los Angeles College of Chiropractic, 1994',
+  'Amen Clinics Clinical Elite Brain Health Certification',
+  'Cranial Facial Release Advanced Certification',
+  'Mastering the Thyroid Certificate',
+];
+const costs = [
+  { t: '$99 to start', d: 'Two visits: your consultation and exam, then your Report of Findings.' },
+  { t: 'HSA and FSA', d: 'We accept most FSA and HSA cards.' },
+  { t: 'Superbills', d: 'We can provide superbills you can submit to your insurance.' },
+  { t: 'Financing', d: 'We offer financing and credit options.' },
+];
+const faqs = [
+  { q: 'What’s included in the $99 New Patient Special?', a: 'Two visits: your comprehensive consultation and exam, and a second visit for your Report of Findings, where Dr. Olsen explains what he found and what he recommends. Additional testing and treatment are separate, and we go over costs with you before you begin.' },
+  { q: 'How long is the first visit?', a: 'About 30 minutes. That’s your comprehensive consultation and exam with Dr. Olsen.' },
+  { q: 'When does treatment start?', a: 'After your Report of Findings. Once Dr. Olsen has gone over what he found and what he recommends, you schedule your treatment visits. If you come in with acute pain, treatment may start at your first visit.' },
+  { q: 'Will I need more tests?', a: 'Not always. Dr. Olsen starts with a comprehensive consultation and exam. If additional testing would answer a question about your case, he typically recommends it at your Report of Findings.' },
+];
+---
+<Base
+  noindex
+  title="OC Integrative Health | Dr. Greg Olsen, D.C. | Lake Forest, CA"
+  description="Dr. Greg Olsen, D.C. looks at the whole picture and builds one plan. Integrative health in Lake Forest, CA. $99 new patient exam."
+  pageType="WebPage"
+>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300&display=swap" />
+  <div class="lf">
+    <section class="lf-hero">
+      <picture>
+        <source media="(max-width: 760px)" srcset="/images/dr-olsen-office-hero-tall.webp" width="1125" height="2000" />
+        <img class="lf-hero-img" src="/images/dr-olsen-office-hero-centre.webp" srcset="/images/dr-olsen-office-hero-centre.webp 2000w, /images/dr-olsen-office-hero-centre-3000.webp 3000w" sizes="100vw" width="2000" height="1093"
+             alt="Dr. Greg Olsen, D.C. smiling in his office in Lake Forest, CA" fetchpriority="high" />
+      </picture>
+      <div class="lf-hero-text">
+        <h1>Integrative Health &amp; Functional Neurology</h1>
+        <p>One doctor, one plan. Dr. Olsen brings functional medicine, functional neurology and chiropractic care together to look for what’s behind your symptoms.</p>
+        <div class="lf-btns">
+          <a class="pill pill--solid" href={site.bookingUrl}>Schedule your $99 exam</a>
+          <a class="pill pill--light" href={site.phoneHref}>Call or text {site.phone}</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap wrap--wide">
+      <ul class="facts" aria-label="About the practice">
+        {facts.map((f) => <li><strong>{f.t}</strong><span>{f.d}</span></li>)}
+      </ul>
+    </div>
+
+    <section class="sec">
+      <div class="wrap wrap--wide">
+        <h2 class="hd">Most care treats the symptom. <br class="wide" />We look for what keeps it going.</h2>
+        <div class="dots">
+          <p class="say">Problems that won’t go away usually involve more than one part of the body, so Dr. Olsen looks at how they connect, not just where it hurts.</p>
+          <div>
+            <p>It starts with a thorough history: what you feel, what you have tried, and what has been ruled out. Then Dr. Olsen brings functional medicine, functional neurology and chiropractic care together into one plan, and adjusts it as you improve.</p>
+            <a class="more" href="/our-approach/">Read about our approach</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--tint">
+      <div class="wrap wrap--wide">
+        <h2 class="hd">When someone finally looks at the whole picture</h2>
+        <ul class="stories">
+          {stories.map((s) => (
+            <li class={`story t-${s.c}`}>
+              <blockquote>“{s.q}”</blockquote>
+              <p><strong>{s.n}</strong><span>{s.s}</span></p>
+            </li>
+          ))}
+        </ul>
+        <div class="vids">
+          <p>Patients tell it in their own words</p>
+          <ul>
+            {videos.map((v) => (
+              <li><a href="/video-testimonials/"><span class="vid-pic"><img src={`/images/testimonials/${v.img}.webp`} width="640" height="360" loading="lazy" alt="" /><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></span><span><strong>{v.n}</strong><span class="vt">{v.t}</span></span></a></li>
+            ))}
+          </ul>
+        </div>
+        <p class="fine">Reviews and videos are from real patients. Individual results vary. <a href="/reviews/">Read more reviews</a></p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap wrap--wide split">
+        <img class="split-pic" src="/images/dr-olsen-consultation-desk-large.webp" width="1020" height="800" loading="lazy" alt="Dr. Olsen talking with a patient during a consultation" />
+        <div>
+          <h2 class="hd hd--left">Your first visit is about answers</h2>
+          <ol class="steps">
+            {homeSteps.map((s) => <li><strong>{s.title}</strong><span>{s.body}</span></li>)}
+          </ol>
+          <a class="pill pill--line" href="/new-patient-experience/">What to expect at your first visit</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--tint">
+      <div class="wrap wrap--wide">
+        <h2 class="hd">Conditions Dr. Olsen sees most often</h2>
+        <p class="sub">Not on the list? Call or text <a href={site.phoneHref}>{site.phone}</a> and we’ll tell you straight whether we can help.</p>
+        <ul class="faces" data-track aria-label="Conditions" tabindex="0">
+          {conditions.map((c) => { const k = cond[c.href]; return k && (
+            <li><a class={`face c-${k.c}`} href={c.href}>
+              <img src={`/images/stock/${k.img}.webp`} width="720" height="1026" loading="lazy" alt="" />
+              <span class="face-t"><strong>{c.label}</strong><span>{k.l}</span></span>
+            </a></li>
+          ); })}
+        </ul>
+        <div class="nav2"><button type="button" data-dir="-1" aria-label="Previous conditions"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next conditions"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+        <p class="fine">Photos are of models, not patients.</p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap wrap--wide">
+        <h2 class="hd">Care under one roof, <br class="wide" />planned around you</h2>
+        <img class="wide-pic" src="/images/dr-olsen-treatment-wide.webp" width="1920" height="1042" loading="lazy" alt="Dr. Olsen smiling while treating a patient" />
+        <ul class="svcs" data-track aria-label="Services" tabindex="0">
+          {services.map((s) => (
+            <li><a href={s.href}>
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={s.i} /></svg>
+              <strong>{s.label}</strong><span>{s.l}</span>
+            </a></li>
+          ))}
+        </ul>
+        <div class="nav2"><button type="button" data-dir="-1" aria-label="Previous services"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next services"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+    </section>
+
+    <section class="sec sec--top0">
+      <div class="wrap wrap--wide">
+        <h2 class="hd">One doctor who connects the dots</h2>
+        <div class="doc">
+          <img src="/images/dr-greg-olsen-portrait-office.webp" width="1200" height="1385" loading="lazy" alt="Dr. Greg Olsen, D.C. in his office in Lake Forest, CA" />
+          <div>
+            <h3>{site.doctor}</h3>
+            <p>Dr. Olsen doesn’t stop at “normal.” He has practiced in Lake Forest since {site.since}.</p>
+            <ul class="why">{homeReasons.map((r) => <li><strong>{r.title}</strong> {r.body}</li>)}</ul>
+            <h3 class="small">Training and certifications</h3>
+            <ul class="train">{training.map((t) => <li>{t}</li>)}</ul>
+            <a class="pill pill--line" href="/dr-greg-olsen/">Meet Dr. Olsen</a>
+          </div>
+        </div>
+        <div class="circle">
+          <div class="circle-3d" data-circle>
+            <img src="/images/anatomy-3d-still.webp" width="1300" height="1364" loading="lazy" alt="" />
+            <canvas aria-hidden="true"></canvas>
+            <div class="chips" aria-hidden="true">{areas.map((a) => <span class="chip" data-area>{a}</span>)}</div>
+            <button class="motion" type="button" data-motion hidden aria-label="Pause motion"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+          </div>
+          <div class="circle-text">
+            <h3>The Circle of Health shows how it all connects</h3>
+            <p>It’s how Dr. Olsen looks at your case: the nervous system, hormones, immune system, emotions, structure and gut, and how they affect each other.</p>
+            <a class="more" href="/our-approach/">See how the Circle of Health works</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--tint">
+      <div class="wrap wrap--wide">
+        <h2 class="hd">Clear costs, before you begin</h2>
+        <p class="sub">Any testing or treatment after your first two visits is separate, and our team walks you through what it costs first.</p>
+        <ul class="costs">{costs.map((c) => <li><strong>{c.t}</strong><span>{c.d}</span></li>)}</ul>
+        <div class="mid"><a class="pill pill--solid" href={site.bookingUrl}>Schedule your $99 exam</a><a class="pill pill--line" href="/insurance/">Insurance and payment</a></div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap wrap--wide split split--flip">
+        <div>
+          <h2 class="hd hd--left">Visit us in Lake Forest</h2>
+          <p class="addr">{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.zip}</p>
+          <dl class="hours">{site.hours.map((h) => <div><dt>{h.days}</dt><dd>{h.time}</dd></div>)}</dl>
+          <div class="mid mid--left"><a class="pill pill--line" href={site.mapUrl}>Get directions</a><a class="pill pill--line" href={site.phoneHref}>Call or text {site.phone}</a></div>
+        </div>
+        <img class="split-pic split-pic--wide" src="/images/office-waiting-room-seating.webp" width="894" height="671" loading="lazy" alt="The waiting room at OC Integrative Health, with leather chairs and plants" />
+      </div>
+    </section>
+
+    <Faq title="Questions about your first visit" items={faqs} bg="bg-alt" />
+    <ContactSection />
+  </div>
+</Base>
+
+<script>
+  // Card rows: arrows move one card at a time (phones swipe)
+  document.querySelectorAll<HTMLElement>('.lf [data-track]').forEach((track) => {
+    const btns = track.nextElementSibling?.querySelectorAll<HTMLButtonElement>('button'); if (!btns?.length) return;
+    const step = () => track.firstElementChild!.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || '0');
+    const update = () => { btns[0].disabled = track.scrollLeft < 4; btns[1].disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 4; };
+    btns.forEach((b) => b.addEventListener('click', () => track.scrollBy({ left: Number(b.dataset.dir) * step(), behavior: 'smooth' })));
+    track.addEventListener('scroll', update, { passive: true }); window.addEventListener('resize', update); update();
+  });
+  // The 3D Circle of Health loads only when someone scrolls near it; until then (or without 3D) its picture shows
+  const box = document.querySelector<HTMLElement>('[data-circle]')!, btn = box.querySelector<HTMLButtonElement>('[data-motion]')!;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  new IntersectionObserver(async ([e], io) => {
+    if (!e.isIntersecting) return; io.disconnect();
+    try {
+      const { mount } = await import('../../../scripts/anatomy-hero.js');
+      const view = mount(box, { still, centered: true, soloBelow: 520 }); (box as any).view = view; box.classList.add('is-ready');
+      if (still) return; btn.hidden = false;
+      btn.addEventListener('click', () => { const on = view.toggle(); btn.classList.toggle('is-paused', !on); btn.setAttribute('aria-label', on ? 'Pause motion' : 'Play motion'); });
+    } catch { /* the picture stays */ }
+  }, { rootMargin: '500px' }).observe(box);
+</script>
+
+<style>
+  /* Colours: teal, plum, blue and green from the logo; leather and slate from the office */
+  .lf { --teal: #1b6f80; --plum: #6c5284; --blue: #3a5c86; --green: #3c7656; --leather: #875a3c; --slate2: #475a66; --ink2: #47535a; --serif: "Source Serif 4", Georgia, serif; color: #1b2529; }
+  .sec { padding-block: clamp(64px, 8vw, 116px); } .sec--tint { background: #f3f6f6; } .sec--top0 { padding-top: 0; }
+  .hd { font-family: var(--serif); font-weight: 300; font-size: clamp(32px, 3.7vw, 50px); line-height: 1.14; letter-spacing: -0.018em; color: #1b2529; text-align: center; text-wrap: balance; max-width: 20em; margin: 0 auto clamp(28px, 3.6vw, 48px); }
+  .hd--left { text-align: left; margin-inline: 0; margin-bottom: 26px; }
+  @media (max-width: 700px) { .wide { display: none; } }
+  .sub { text-align: center; max-width: 36em; margin: -18px auto clamp(28px, 3.6vw, 48px); font-size: 18px; line-height: 1.6; color: var(--ink2); }
+  .sub a { color: #1b2529; font-weight: 700; white-space: nowrap; }
+  .fine { margin: 26px 0 0; text-align: center; font-size: 14.5px; color: #5a666d; } .fine a { color: var(--teal); font-weight: 700; }
+  .more { display: inline-block; color: var(--teal); font-weight: 700; font-size: 17px; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+  .more:hover { text-decoration-thickness: 2px; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 28px; border-radius: 999px; font-weight: 700; font-size: 17px; line-height: 1.2; text-decoration: none; text-align: center; border: 1.5px solid transparent; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+  .pill--solid { background: #00778c; color: #fff; } .pill--solid:hover { background: #00606f; color: #fff; }
+  .pill--light { border-color: rgba(255, 255, 255, 0.75); color: #fff; } .pill--light:hover { background: #fff; color: #1b2529; }
+  .pill--line { border-color: #8fb0b7; color: #14606f; } .pill--line:hover { border-color: #14606f; background: #14606f; color: #fff; }
+  .mid { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: clamp(28px, 3.4vw, 44px); } .mid--left { justify-content: flex-start; }
+
+  /* Hero: Dr. Olsen centred, words over the lower half */
+  .lf-hero { position: relative; isolation: isolate; overflow: hidden; min-height: clamp(660px, 56vw, 860px); display: flex; align-items: flex-end; background: #1a1c1d; color: #fff; }
+  .lf-hero-img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+  .lf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(20, 24, 26, 0.06) 0%, rgba(20, 24, 26, 0.08) 22%, rgba(20, 24, 26, 0.74) 43%, rgba(20, 24, 26, 0.84) 60%, rgba(20, 24, 26, 0.92) 100%); }
+  .lf-hero-text { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px clamp(100px, 7.6vw, 118px); text-align: center; }
+  .lf-hero h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(38px, 5.2vw, 74px); line-height: 1.06; letter-spacing: -0.022em; margin: 0 auto 18px; color: #fff; text-wrap: balance; }
+  .lf-hero p { max-width: 41em; margin: 0 auto 28px; font-size: clamp(18px, 1.45vw, 20.5px); line-height: 1.55; color: rgba(255, 255, 255, 0.94); text-wrap: balance; }
+  .lf-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; } .lf-btns .pill { min-width: 262px; }
+  @media (max-width: 760px) {
+    .lf-hero { min-height: 0; } .lf-hero-img { height: clamp(380px, 112vw, 620px); inset: 0 0 auto 0; object-position: 50% 40%; }
+    .lf-hero::before { background: linear-gradient(180deg, rgba(26, 28, 29, 0) 0, rgba(26, 28, 29, 0) clamp(190px, 56vw, 310px), rgba(26, 28, 29, 0.86) clamp(300px, 86vw, 480px), #1a1c1d clamp(380px, 112vw, 620px)); }
+    .lf-hero-text { padding-top: clamp(280px, 80vw, 450px); padding-bottom: 76px; } .lf-btns .pill { width: 100%; }
+  }
+
+  /* Five facts on one sheet that overlaps the hero */
+  .facts { position: relative; z-index: 2; list-style: none; margin: -58px 0 0; padding: 26px 8px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); background: #fff; border-radius: 22px; box-shadow: 0 18px 50px rgba(24, 40, 46, 0.12); }
+  .facts li { display: flex; flex-direction: column; gap: 5px; padding: 6px 20px; border-left: 1px solid #dde5e6; } .facts li:first-child { border-left: 0; }
+  .facts strong { font-family: var(--serif); font-weight: 400; font-size: clamp(18px, 1.5vw, 21.5px); line-height: 1.22; color: #1b2529; } .facts span { font-size: 15px; line-height: 1.4; color: #56636a; }
+  @media (max-width: 1000px) { .facts { grid-template-columns: 1fr 1fr; padding: 10px 22px; margin-top: -40px; } .facts li { border-left: 0; border-top: 1px solid #dde5e6; padding: 15px 6px; } .facts li:nth-child(-n+2) { border-top: 0; } .facts li:last-child { grid-column: 1 / -1; } }
+
+  .dots { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(28px, 6vw, 92px); align-items: start; max-width: 1080px; margin: 0 auto; }
+  .dots p { margin: 0 0 18px; font-size: 18px; line-height: 1.7; color: var(--ink2); }
+  .dots .say { font-family: var(--serif); font-weight: 300; font-size: clamp(23px, 2.1vw, 29px); line-height: 1.42; letter-spacing: -0.008em; color: var(--teal); }
+  @media (max-width: 860px) { .dots { grid-template-columns: 1fr; gap: 10px; } }
+
+  /* Stories: a soft colour each, with rings from the Circle of Health */
+  .stories { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(14px, 1.7vw, 24px); }
+  .story { position: relative; overflow: hidden; border-radius: 22px; padding: clamp(28px, 3.2vw, 46px); display: flex; flex-direction: column; gap: 26px; justify-content: space-between; isolation: isolate; }
+  .story::after { content: ""; position: absolute; z-index: -1; width: 340px; height: 340px; right: -130px; bottom: -170px; border-radius: 50%; background: radial-gradient(circle, currentColor 0 27%, transparent 27.4% 40%, currentColor 40.4% 54%, transparent 54.4% 70%); opacity: 0.09; }
+  .story blockquote { margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(21px, 1.85vw, 26px); line-height: 1.4; letter-spacing: -0.006em; }
+  .story p { margin: 0; font-size: 16px; line-height: 1.4; } .story p strong { display: block; } .story p span { font-size: 14.5px; color: #4c585e; }
+  .t-teal { background: #dfecee; color: #124f5c; } .t-plum { background: #ebe5f0; color: #4c3860; } .t-leather { background: #f2e9e2; color: #633f28; } .t-green { background: #e1ede6; color: #285740; }
+  .vids { margin-top: clamp(26px, 3vw, 40px); display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 16px 44px; }
+  .vids > p { margin: 0; font-family: var(--serif); font-weight: 300; font-size: 24px; line-height: 1.25; max-width: 9em; }
+  .vids ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .vids a { display: flex; align-items: center; gap: 14px; color: inherit; text-decoration: none; }
+  .vid-pic { position: relative; flex: none; width: 76px; height: 76px; } .vid-pic img { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; } .vid-pic svg { position: absolute; right: -4px; bottom: -2px; width: 28px; height: 28px; padding: 7px 6px 7px 8px; border-radius: 50%; background: #00778c; color: #fff; }
+  .vids strong { display: block; font-size: 16.5px; } .vt { display: block; font-size: 14.5px; line-height: 1.35; color: #56636a; } .vids a:hover strong { color: var(--teal); }
+  @media (max-width: 900px) { .stories, .vids, .vids ul { grid-template-columns: 1fr; } }
+
+  .split { display: grid; grid-template-columns: 0.92fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: center; } .split--flip { grid-template-columns: 0.8fr 1fr; }
+  .split-pic { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 22px; } .split-pic--wide { aspect-ratio: 4 / 3; }
+  .steps { list-style: none; counter-reset: s; margin: 0 0 32px; padding: 0; } .steps li { counter-increment: s; position: relative; padding: 20px 0 20px 62px; border-top: 1px solid #dde5e6; } .steps li:last-child { border-bottom: 1px solid #dde5e6; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 14px; font: 300 40px/1 var(--serif); color: var(--teal); } .steps strong { display: block; font-size: 18.5px; margin-bottom: 4px; } .steps span { font-size: 17px; line-height: 1.6; color: var(--ink2); }
+  .addr { font-size: 19px; line-height: 1.6; margin: 0 0 14px; } .hours { margin: 0; } .hours div { display: flex; gap: 18px; font-size: 17px; line-height: 1.8; } .hours dt { min-width: 84px; font-weight: 700; } .hours dd { margin: 0; color: var(--ink2); }
+  @media (max-width: 860px) { .split, .split--flip { grid-template-columns: 1fr; } .split-pic { aspect-ratio: 5 / 4; } }
+
+  /* Conditions: warm close portraits, each rising out of its own colour */
+  .faces, .svcs { list-style: none; margin: 0; padding: 4px 2px; display: flex; gap: clamp(14px, 1.6vw, 22px); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; } .faces::-webkit-scrollbar, .svcs::-webkit-scrollbar { display: none; }
+  .faces:focus-visible, .svcs:focus-visible { outline: 2px solid #00778c; outline-offset: 6px; }
+  .faces li { flex: 0 0 calc((100% - 4 * 22px) / 4.32); scroll-snap-align: start; } .svcs li { flex: 0 0 calc((100% - 4 * 22px) / 4.32); scroll-snap-align: start; display: flex; }
+  .face { --c: var(--teal); position: relative; display: block; overflow: hidden; border-radius: 22px; isolation: isolate; color: #fff; text-decoration: none; background: var(--c); }
+  .face img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5.7; object-fit: cover; transition: transform 0.6s ease; } .face:hover img { transform: scale(1.035); }
+  .face::before, .face::after { content: ""; position: absolute; left: 50%; border-radius: 50%; transform: translateX(-42%); }
+  .face::before { z-index: 1; width: 250%; aspect-ratio: 1; top: 61%; background: var(--c); opacity: 0.55; } .face::after { z-index: 1; width: 236%; aspect-ratio: 1; top: 66%; background: var(--c); }
+  .face-t { position: absolute; z-index: 2; left: 22px; right: 18px; bottom: 22px; } .face-t strong { display: block; font-family: var(--serif); font-weight: 400; font-size: clamp(21px, 1.750vw, 25px); line-height: 1.15; } .face-t span { display: block; margin-top: 6px; font-size: 15px; line-height: 1.4; }
+  .c-plum { --c: var(--plum); } .c-blue { --c: var(--blue); } .c-green { --c: var(--green); } .c-leather { --c: var(--leather); } .c-slate { --c: var(--slate2); }
+  .nav2 { display: flex; justify-content: center; gap: 10px; margin-top: 26px; } .nav2 button { width: 46px; height: 46px; border-radius: 50%; border: 1.5px solid #c4d2d5; background: #fff; color: #1b2529; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; } .nav2 button:hover { border-color: #00778c; color: #00778c; } .nav2 button:disabled { opacity: 0.35; cursor: default; }
+  .nav2 + .fine { margin-top: 18px; }
+
+  .wide-pic { display: block; width: 100%; height: auto; aspect-ratio: 1920 / 940; object-fit: cover; object-position: 50% 30%; border-radius: 22px; margin-bottom: clamp(18px, 2vw, 26px); }
+  .svcs a { flex: 1; display: flex; flex-direction: column; padding: 28px 24px 30px; border: 1px solid #dbe4e6; border-radius: 22px; color: inherit; text-decoration: none; transition: border-color 0.2s; } .svcs a:hover { border-color: #00778c; }
+  .svcs svg { color: #00778c; margin-bottom: 22px; } .svcs strong { font-family: var(--serif); font-weight: 400; font-size: 22px; line-height: 1.2; margin-bottom: 10px; } .svcs a > span { font-size: 16px; line-height: 1.55; color: var(--ink2); }
+  @media (max-width: 1000px) { .faces li, .svcs li { flex-basis: calc((100% - 2 * 18px) / 2.4); } }
+  @media (max-width: 600px) { .faces, .svcs { margin-inline: calc(var(--space-gutter) * -1); padding-inline: var(--space-gutter); scroll-padding-inline: var(--space-gutter); } .faces li { flex-basis: 72%; } .svcs li { flex-basis: 76%; } .nav2 { display: none; } }
+
+  .doc { display: grid; grid-template-columns: 0.86fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: center; } .doc img { width: 100%; height: auto; border-radius: 22px; } .doc h3, .circle h3 { font-family: var(--serif); font-weight: 300; font-size: clamp(26px, 2.4vw, 33px); line-height: 1.2; letter-spacing: -0.012em; margin: 0 0 12px; }
+  .doc p { font-size: 18px; line-height: 1.65; color: var(--ink2); margin: 0 0 20px; } .doc .small { font-family: var(--font-sans); font-weight: 700; font-size: 17px; letter-spacing: 0; margin: 28px 0 8px; }
+  .why { list-style: none; margin: 0; padding: 0; } .why li { padding: 14px 0; border-top: 1px solid #dde5e6; font-size: 17px; line-height: 1.55; color: var(--ink2); } .why strong { color: #1b2529; }
+  .train { margin: 0 0 30px; padding-left: 1.1em; color: var(--ink2); font-size: 16px; line-height: 1.6; } .train li { padding: 2px 0; } .train li::marker { color: #00778c; }
+  .circle { margin-top: clamp(48px, 6.5vw, 92px); display: grid; grid-template-columns: 1.12fr 1fr; border-radius: 26px; overflow: hidden; background: #fff; border: 1px solid #d5e0e2; }
+  .circle-3d { position: relative; min-height: 580px; overflow: hidden; background: linear-gradient(120deg, #dbe5e6, #b3c4c8); }
+  .circle-3d img { position: absolute; left: 50%; top: 0; height: 100%; width: auto; max-width: none; transform: translateX(-50%); transition: opacity 0.5s; } .circle-3d.is-ready img { opacity: 0; }
+  .circle-3d canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
+  .chips { position: absolute; inset: 0; pointer-events: none; overflow: hidden; } .chip { position: absolute; left: 0; top: 0; opacity: 0; padding: 5px 12px 6px; border-radius: 999px; background: rgba(250, 252, 252, 0.94); font: 700 14px/1.3 var(--font-sans); white-space: nowrap; transition: background 0.25s, color 0.25s; } .chip.is-hot { background: #00778c; color: #fff; }
+  .motion { position: absolute; right: 14px; top: 14px; z-index: 3; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 50%; background: rgba(250, 252, 252, 0.8); color: #1b2529; cursor: pointer; } .motion[hidden] { display: none; } .motion .i-play, .motion.is-paused .i-pause { display: none; } .motion.is-paused .i-play { display: inline; }
+  .circle-text { align-self: center; padding: clamp(30px, 4.5vw, 68px); } .circle-text p { font-size: 18px; line-height: 1.65; color: var(--ink2); margin: 0 0 22px; }
+  @media (max-width: 860px) { .doc, .circle { grid-template-columns: 1fr; } .circle-3d { min-height: clamp(400px, 108vw, 600px); } }
+
+  .costs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); } .costs li { padding: 4px 28px; border-left: 1px solid #cbd8da; } .costs strong { display: block; font-family: var(--serif); font-weight: 300; font-size: clamp(25px, 2.2vw, 31px); line-height: 1.2; margin-bottom: 8px; color: var(--teal); } .costs span { font-size: 16.5px; line-height: 1.55; color: var(--ink2); }
+  @media (max-width: 900px) { .costs { grid-template-columns: 1fr 1fr; gap: 28px 0; } } @media (max-width: 560px) { .costs { grid-template-columns: 1fr; gap: 22px; } }
+
+  /* Shared FAQ and contact sections, in the same light headings */
+  .lf :global(.faq-h), .lf :global(#contact .h2) { font-family: var(--serif); font-weight: 300; letter-spacing: -0.018em; font-size: clamp(30px, 3.3vw, 44px); line-height: 1.16; }
+  .lf :global(section:has(.faq) .eyebrow), .lf :global(#contact .eyebrow) { display: none; }
+</style>

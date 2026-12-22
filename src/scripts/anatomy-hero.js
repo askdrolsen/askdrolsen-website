@@ -85,7 +85,9 @@ function strandMaterial(u) {
   return m;
 }
 
-export function mount(root, { still = false } = {}) {
+/** `centered`: stand the model in the middle of its box (a card) instead of beside the hero text. `soloBelow`: box width under
+ *  which only one label shows at a time. */
+export function mount(root, { still = false, centered = false, soloBelow = 760 } = {}) {
   const canvas = root.querySelector('canvas'), chips = [...root.querySelectorAll('[data-area]')];
   const small = matchMedia('(max-width: 760px)').matches;
   const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
@@ -163,7 +165,7 @@ export function mount(root, { still = false } = {}) {
   const look = new Vector3(0, -10.5, -1);
   function resize() {
     const r = root.getBoundingClientRect(); W = Math.max(1, r.width); H = Math.max(1, r.height);
-    const phone = W <= 760, wide = Math.min(W, 1440);
+    const phone = centered || W <= 760, wide = Math.min(W, 1440);
     const ppc = phone ? Math.min(W / 36, H / 36.5) : Math.min(H / 34.5, wide / 74);
     const cx = phone ? W * 0.5 : W / 2 + wide * 0.215, cy = phone ? H * 0.485 : H * 0.5;
     look.y = phone ? -9.2 : -10.2;
@@ -225,10 +227,10 @@ export function mount(root, { still = false } = {}) {
 
     renderer.render(scene, camera);
     // Labels follow their beads and dim when they pass behind. Phones have room for one: the area whose turn it is.
-    const one = W <= 760 && (focus || areas.reduce((x, y) => (still || x.sent === y.sent ? (y.p.z > x.p.z ? y : x) : y.sent > x.sent ? y : x)));
+    const one = W <= soloBelow && (focus || areas.reduce((x, y) => (still || x.sent === y.sent ? (y.p.z > x.p.z ? y : x) : y.sent > x.sent ? y : x)));
     for (const a of areas) {
       const depth = clamp((a.p.z - centre.z) / R, -1, 1); V.copy(a.p); V.y -= 1.25; V.project(camera);
-      const hw = a.w || (a.w = a.chip.offsetWidth / 2), x = clamp((V.x * 0.5 + 0.5) * W, hw + 8, W - hw - 8), y = Math.min((0.5 - V.y * 0.5) * H, H * (W <= 760 ? 0.9 : 0.97) - 28);
+      const hw = a.w || (a.w = a.chip.offsetWidth / 2), x = clamp((V.x * 0.5 + 0.5) * W, hw + 8, W - hw - 8), y = Math.min((0.5 - V.y * 0.5) * H, H * (W <= 760 && !centered ? 0.9 : 0.97) - 28);
       a.chip.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%, 0) scale(${lerp(0.88, 1, (depth + 1) / 2).toFixed(3)})`;
       a.show = lerp(a.show ?? 0, !one || a === one ? 1 : 0, dt ? 1 - Math.exp(-dt * 7) : 1);
       a.chip.style.opacity = (smoothstep(settled, 0.6, 1) * a.show * (focus && a !== focus ? 0.35 : Math.max(a.hot * 0.95, one ? 1 : lerp(0.3, 1, smoothstep(depth, -0.75, 0.15))))).toFixed(3);
