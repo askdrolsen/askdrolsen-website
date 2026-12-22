@@ -101,6 +101,9 @@ html:root .offer-call.offer-call a { font-weight: 700; color: #fff; }
 html:root .form.form .btn--cta { background: #007498; color: #fff; }
 html:root .form.form .btn--cta:hover { background: #133055; color: #fff; }
 
+/* FAQ plus signs sit on white: blue, not the white of --cyan-500 */
+html:root .faq .plus { color: var(--blue-600); }
+
 /* Footer: phone in white, bottom strip in the exact footer navy */
 html:root .site-footer .cta-phone { color: #fff; font-weight: 700; }
 html:root .site-footer .cols-band { background: #071629; }
