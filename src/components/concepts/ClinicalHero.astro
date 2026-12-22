@@ -4,9 +4,11 @@
 import RatingBadge from '../RatingBadge.astro';
 import { site } from '../../data/site';
 import { homeLede } from '../../data/home';
+/** sheet: a white sheet of facts overlaps the bottom of the hero by 58px, so leave room for it */
+const { sheet = false } = Astro.props;
 ---
 <!-- Hero: text over Dr. Olsen in his office (wide photo on desktop, tall photo on phones) -->
-<section class="hero">
+<section class:list={["hero", { "hero--sheet": sheet }]}>
   <picture>
     <source media="(max-width: 760px)" srcset="/images/dr-olsen-office-hero-tall.webp" width="1125" height="2000" />
     <img class="hero-bg" src="/images/dr-olsen-office-hero-wide.webp" srcset="/images/dr-olsen-office-hero-wide.webp 2000w, /images/dr-olsen-office-hero-wide-3000.webp 3000w" sizes="100vw" width="2000" height="1045"
@@ -28,12 +30,13 @@ import { homeLede } from '../../data/home';
   /* Hero: full-bleed photo of Dr. Olsen (he stands on the right) under a neutral charcoal shade from the left:
      sleek and clinical, no blue tint (owner, Dec 19); service-led headline in the style of the current site and Lam Clinic */
   .hero { position: relative; isolation: isolate; overflow: hidden; background: #15191c; color: #fff; }
-  .hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
+  .hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 70% 22%; }
   .hero::before {
     content: ""; position: absolute; inset: 0; z-index: -1;
     background: linear-gradient(90deg, rgba(16, 19, 22, 0.86) 0%, rgba(16, 19, 22, 0.74) 36%, rgba(16, 19, 22, 0.32) 64%, rgba(16, 19, 22, 0.05) 100%);
   }
-  .hero-inner { padding-block: clamp(56px, 7vw, 112px); min-height: clamp(560px, 44vw, 660px); display: flex; flex-direction: column; justify-content: center; }
+  .hero-inner { padding-block: clamp(40px, 3.1vw, 64px); min-height: 32vw; display: flex; flex-direction: column; justify-content: center; }
+  .hero--sheet .hero-inner { padding-block: clamp(32px, 2.3vw, 60px) calc(58px + clamp(16px, 1.2vw, 40px)); }
   .hero-inner > * { max-width: 620px; }
 
   .hero-title {
@@ -54,7 +57,7 @@ import { homeLede } from '../../data/home';
     /* Tall photo: Dr. Olsen's face at the top, the text on a charcoal fade below, high enough that both buttons clear the bottom bar */
     .hero-bg { inset: 0 0 auto 0; height: clamp(340px, 96vw, 520px); object-position: 50% 47%; }
     .hero::before { background: linear-gradient(180deg, rgba(21, 25, 28, 0) 0, rgba(21, 25, 28, 0) clamp(135px, 38vw, 206px), rgba(21, 25, 28, 0.9) clamp(255px, 70vw, 376px), #15191c clamp(330px, 92vw, 500px)); }
-    .hero-inner { min-height: 0; padding-top: clamp(224px, 62vw, 336px); }
+    .hero-inner { min-height: 0; padding-top: clamp(224px, 62vw, 336px); } .hero--sheet .hero-inner { padding-bottom: 72px; }
   }
   @media (max-width: 600px) {
     .hero-btns .btn { width: 100%; }
