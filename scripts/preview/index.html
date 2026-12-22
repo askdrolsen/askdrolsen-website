@@ -30,9 +30,14 @@ h2{margin:0 0 16px;font:500 24px/1.25 Lora,Georgia,serif;color:var(--navy)}
 .cols h3{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--navy)}
 .cols ul{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:15px;color:var(--muted)}
 .cols a{color:var(--link);font-weight:700}
-.extra-h{margin:26px 0 8px;font-size:15px;font-weight:700;color:var(--navy)}.extra{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px;color:var(--muted)}.extra a{color:var(--link);font-weight:700}.extra span{color:var(--muted)}.home-card{max-width:560px}
+.extra-h{margin:28px 0 4px;font-size:16px;font-weight:700;color:var(--navy)}
+.pairs{list-style:none;margin:0;padding:0;max-width:820px}
+.pairs li{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.pairs .p{flex:1;font-size:16px;line-height:1.4}.pairs b{color:var(--ink)}.pairs .n{display:block;color:var(--muted);font-size:14.5px}
+.pairs a{flex:none;min-width:84px;min-height:40px;display:inline-flex;align-items:center;justify-content:center;padding:6px 12px;border:1px solid var(--sky3);border-radius:8px;color:var(--blue);font-weight:700;font-size:14.5px;text-decoration:none;background:#fff}
+.pairs a:first-of-type{background:var(--sky)}.pairs a:hover{border-color:var(--link)}
+.tip a{color:var(--blue);font-weight:700}.card .go{text-transform:none!important;letter-spacing:0!important;font-size:15px!important}
 .live{padding-block:28px 8px}.live-p{margin:0 0 12px;color:var(--ink2);font-size:15px;max-width:44em}
-.legend{margin:20px 0 0;font-size:14px;color:var(--muted)}
 </style>
 
 <header class="band top">
@@ -45,46 +50,47 @@ h2{margin:0 0 16px;font:500 24px/1.25 Lora,Georgia,serif;color:var(--navy)}
 <main>
   <section class="band built">
     <div class="inner">
-      <h2>Preview</h2>
+      <h2>The website</h2>
       <div class="cards">
-        <a class="card home-card" href="site/index.html"><span class="t">Open the site</span><span>Start on Home and use the menus to reach every page, as visitors will. Each page has an “All preview pages” button (bottom left) to come back here.</span><span class="go">Open Home →</span></a>
+        <a class="card" href="site/index.html"><span class="t">Open the preview</span><span>Start on Home and use the menus to reach every page, as visitors will. Each page has an “All preview pages” button (bottom left) to come back here.</span><span class="go">Open Home</span></a>
+        <a class="card" href="https://askdrolsen-website.pages.dev/" target="_blank" rel="noopener"><span class="t">Open the test site</span><span>The same site at a real web address, with a working contact form. It updates a few minutes after each change.</span><span class="go">askdrolsen-website.pages.dev</span></a>
       </div>
-      <h3 class="extra-h">Not in the site’s menus</h3>
-      <ul class="extra">
-        <li><a href="site/lp/new-patient/index.html">$99 New Patient landing page</a> <span>for ads; clinical modern</span></li>
-        <li><a href="site/lp/pelvic-floor/index.html">Pelvic floor landing page</a> <span>for ads; Gazelle; clinical modern</span></li>
-        <li><a href="site/lp/bladder-leakage-tips/index.html">“5 ways to reduce bladder leakage” article</a> <span>for ads; article-style option</span></li>
-        <li><a href="site/thank-you/index.html">Thank-you page</a> <span>after booking or the form</span></li>
-        <li><a href="site/concepts/clinical-modern-service/index.html">Shockwave in clinical modern</a> <span>design option</span></li>
-        <li><a href="site/concepts/shockwave-hero-a/index.html">Hero idea A: Navy stage</a></li>
-        <li><a href="site/concepts/shockwave-hero-b/index.html">Hero idea B: Where does it hurt?</a></li>
-        <li><a href="site/concepts/home-lam/index.html">Home, Lam Clinic style</a> <span>serif headline, neutral colours</span></li>
-        <li><a href="site/concepts/home-clinical/index.html">Home in clinical modern</a> <span>bold sans, neutral colours</span></li>
-        <li><a href="site/concepts/home-3d/index.html">Home with a 3D hero</a> <span>concept: brain, spine and Circle of Health</span></li>
-        <li><a href="site/concepts/home-b/index.html">Home, version B</a></li>
-        <li><a href="site/concepts/home-v10/index.html">Home v10</a> <span>design reference</span></li>
-        <li><a href="site/concepts/b/index.html">Concept B</a>, <a href="site/concepts/b2/index.html">B2</a>, <a href="site/concepts/c/index.html">C</a> <span>earlier Home top sections</span></li>
-      </ul>
-      <p class="tip">Menu links to pages that aren’t built yet open the site’s “page not found” page. The contact form (Adit) only works on the test site, askdrolsen-website.pages.dev; here it shows “Invalid Host URL”. Some blog videos may not play inside this preview.</p>
     </div>
   </section>
 
   <section class="band live">
     <div class="inner">
-      <h2>Test site (real web addresses)</h2>
-      <p class="live-p">The same pages at their real addresses, where the contact form works. Hidden from Google, but anyone with a link can open them. Updates a few minutes after each change.</p>
-      <ul class="extra">
-        <li><a href="https://askdrolsen-website.pages.dev/" target="_blank" rel="noopener">Home</a> <span>askdrolsen-website.pages.dev</span></li>
-        <li><a href="https://askdrolsen-website.pages.dev/lp/pelvic-floor/" target="_blank" rel="noopener">Pelvic floor landing page</a> <span>/lp/pelvic-floor/</span></li>
-        <li><a href="https://askdrolsen-website.pages.dev/lp/bladder-leakage-tips/" target="_blank" rel="noopener">“5 ways to reduce bladder leakage” article</a> <span>/lp/bladder-leakage-tips/</span></li>
-        <li><a href="https://askdrolsen-website.pages.dev/lp/new-patient/" target="_blank" rel="noopener">$99 New Patient landing page</a> <span>/lp/new-patient/</span></li>
+      <h2>Pages to compare</h2>
+      <p class="live-p">Apart from the current Home, these aren’t in the site’s menus. “Preview” opens the page here. “Test site” opens it at its real address (askdrolsen-website.pages.dev), where the contact form works too. The test site is hidden from Google, but anyone with a link can open it.</p>
+      <h3 class="extra-h">Home page versions</h3>
+      <ul class="pairs">
+        <li><span class="p"><b>Current Home</b><span class="n">the standard design, used by the rest of the site</span></span><a href="site/index.html" aria-label="Current Home: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/" target="_blank" rel="noopener" aria-label="Current Home: test site">Test site</a></li>
+        <li><span class="p"><b>Clinical modern Home</b><span class="n">bold headings, photo cards, blurred office photo</span></span><a href="site/concepts/home-clinical/index.html" aria-label="Clinical modern Home: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/concepts/home-clinical/" target="_blank" rel="noopener" aria-label="Clinical modern Home: test site">Test site</a></li>
+        <li><span class="p"><b>3D Home</b><span class="n">brain, spine and Circle of Health in 3D</span></span><a href="site/concepts/home-3d/index.html" aria-label="3D Home: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/concepts/home-3d/" target="_blank" rel="noopener" aria-label="3D Home: test site">Test site</a></li>
+        <li><span class="p"><b>Lam Clinic style Home</b><span class="n">serif headline, neutral colours</span></span><a href="site/concepts/home-lam/index.html" aria-label="Lam Clinic style Home: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/concepts/home-lam/" target="_blank" rel="noopener" aria-label="Lam Clinic style Home: test site">Test site</a></li>
+        <li><span class="p"><b>Home, version B</b></span><a href="site/concepts/home-b/index.html" aria-label="Home, version B: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/concepts/home-b/" target="_blank" rel="noopener" aria-label="Home, version B: test site">Test site</a></li>
+        <li><span class="p"><b>Home v10</b><span class="n">design reference</span></span><a href="site/concepts/home-v10/index.html" aria-label="Home v10: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/concepts/home-v10/" target="_blank" rel="noopener" aria-label="Home v10: test site">Test site</a></li>
       </ul>
+      <h3 class="extra-h">Ad landing pages</h3>
+      <ul class="pairs">
+        <li><span class="p"><b>Pelvic floor</b><span class="n">the Gazelle chair</span></span><a href="site/lp/pelvic-floor/index.html" aria-label="Pelvic floor: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/lp/pelvic-floor/" target="_blank" rel="noopener" aria-label="Pelvic floor: test site">Test site</a></li>
+        <li><span class="p"><b>“5 ways to reduce bladder leakage”</b><span class="n">article style</span></span><a href="site/lp/bladder-leakage-tips/index.html" aria-label="“5 ways to reduce bladder leakage”: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/lp/bladder-leakage-tips/" target="_blank" rel="noopener" aria-label="“5 ways to reduce bladder leakage”: test site">Test site</a></li>
+        <li><span class="p"><b>$99 New Patient</b></span><a href="site/lp/new-patient/index.html" aria-label="$99 New Patient: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/lp/new-patient/" target="_blank" rel="noopener" aria-label="$99 New Patient: test site">Test site</a></li>
+        <li><span class="p"><b>Thank-you page</b><span class="n">after booking or the form</span></span><a href="site/thank-you/index.html" aria-label="Thank-you page: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/thank-you/" target="_blank" rel="noopener" aria-label="Thank-you page: test site">Test site</a></li>
+      </ul>
+      <h3 class="extra-h">Service page ideas</h3>
+      <ul class="pairs">
+        <li><span class="p"><b>Shockwave in clinical modern</b></span><a href="site/concepts/clinical-modern-service/index.html" aria-label="Shockwave in clinical modern: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/concepts/clinical-modern-service/" target="_blank" rel="noopener" aria-label="Shockwave in clinical modern: test site">Test site</a></li>
+        <li><span class="p"><b>Shockwave hero A</b><span class="n">navy stage</span></span><a href="site/concepts/shockwave-hero-a/index.html" aria-label="Shockwave hero A: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/concepts/shockwave-hero-a/" target="_blank" rel="noopener" aria-label="Shockwave hero A: test site">Test site</a></li>
+        <li><span class="p"><b>Shockwave hero B</b><span class="n">where does it hurt?</span></span><a href="site/concepts/shockwave-hero-b/index.html" aria-label="Shockwave hero B: preview">Preview</a><a href="https://askdrolsen-website.pages.dev/concepts/shockwave-hero-b/" target="_blank" rel="noopener" aria-label="Shockwave hero B: test site">Test site</a></li>
+      </ul>
+      <p class="tip">The contact form (Adit) only works on the test site; here it shows “Invalid Host URL”. Some blog videos may not play inside this preview. Earlier Home top sections, in this preview only: <a href="site/concepts/b/index.html">Concept B</a>, <a href="site/concepts/b2/index.html">B2</a>, <a href="site/concepts/c/index.html">C</a>.</p>
     </div>
   </section>
 
   <section class="band map">
     <div class="inner">
-      <h2>Sitemap progress</h2>
+      <h2>Every page in the menus</h2>
       <div class="cols">
         <div><h3>About</h3><ul><li><a href="site/our-approach/index.html">Our Approach</a></li><li><a href="site/new-patient-experience/index.html">New Patient Experience</a></li><li><a href="site/dr-greg-olsen/index.html">Meet Dr. Greg Olsen</a></li><li><a href="site/blog/index.html">Health Blog</a></li></ul></div>
         <div><h3>Integrative Care</h3><ul><li><a href="site/integrative-health/index.html">Integrative Health</a></li><li><a href="site/functional-neurology/index.html">Functional Neurology</a></li><li><a href="site/functional-nutrition/index.html">Functional Nutrition</a></li><li><a href="site/functional-medicine/index.html">Functional Medicine</a></li><li><a href="site/chiropractor/index.html">Chiropractic Care</a></li></ul></div>
@@ -93,7 +99,6 @@ h2{margin:0 0 16px;font:500 24px/1.25 Lora,Georgia,serif;color:var(--navy)}
         <div><h3>Patients’ Talk</h3><ul><li><a href="site/reviews/index.html">Online Reviews</a></li><li><a href="site/video-testimonials/index.html">Video Testimonials</a></li><li><a href="site/written-testimonials/index.html">Written Testimonials</a></li></ul></div>
         <div><h3>Contact</h3><ul><li><a href="site/contact-us/index.html">Schedule an Appointment</a></li><li><a href="site/insurance/index.html">Insurance and Payment</a></li><li><a href="site/patient-forms/index.html">Patient Forms</a></li></ul></div>
       </div>
-      <p class="legend">Linked = built. Everything else is still to come.</p>
     </div>
   </section>
 </main>

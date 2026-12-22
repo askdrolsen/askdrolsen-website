@@ -68,4 +68,17 @@ for rel in existing:
         s = CSSURL.sub(lambda m: f'url({m.group(1)}{prefix}{m.group(2)}{m.group(1)})', s)
         open(p, 'w', encoding='utf-8').write(s)
 
+# The preview's front page (scripts/preview/index.html) lists every page that isn't in the menus, with a preview and a
+# test-site link. Stop here if a page is missing from it or a link points nowhere, so the list stays current.
+front = open(os.path.join(ROOT, 'scripts', 'preview', 'index.html'), encoding='utf-8').read()
+PREVIEW_ONLY = {'concepts/b/index.html', 'concepts/b2/index.html', 'concepts/c/index.html'}   # old pages kept in the published preview
+UNLISTED = {'form-test/index.html'}
+listed = set(re.findall(r'href="site/([^"#]+)"', front))
+live = {u + 'index.html' for u in re.findall(r'href="https://askdrolsen-website\.pages\.dev/([^"#]*)"', front)}
+hidden = {r for r in existing if re.match(r'(concepts|lp|thank-you|form-test)/', r) and r.endswith('.html')} - UNLISTED
+problems = ([f'front page: no preview link to {r}' for r in sorted(hidden - listed)] + [f'front page: no test-site link to {r}' for r in sorted(hidden - live)]
+            + [f'front page: broken link to {r}' for r in sorted((listed | live) - existing - PREVIEW_ONLY)])
+if problems:
+    sys.exit('\n'.join(problems) + '\nUpdate scripts/preview/index.html.')
+
 print('\n'.join(sorted(existing)))
