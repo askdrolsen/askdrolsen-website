@@ -1,0 +1,31 @@
+/* Ad landing pages in the new Home look (owner, Dec 22 2026). Import after clinical-modern.css and sleek-neutral.css.
+   Charcoal, white and a light grey-green tint, logo teal for buttons and links; section headings at the lighter
+   weight of /concepts/home-lam-full/, no small labels above them; 22px corners; soft review colours from that page. */
+html:root {
+  --sky-50: #f3f6f6;
+  --surface-alt: #f3f6f6;
+  --ink: #1b2529;
+  --ink-strong: #1b2529;
+  --ink-2: #47535a;
+  --ink-3: #47535a;
+  --line: #dbe4e6;
+  --radius-review: 22px;
+  --radius-photo: 22px;
+}
+html:root .h2 { font-weight: 500; letter-spacing: -0.03em; line-height: 1.16; color: #1b2529; text-wrap: balance; }
+/* Second buttons: teal outline on white, as on the Home */
+html:root .btn--outline { background: #fff; border: 1.5px solid #8fb0b7; color: #14606f; }
+html:root .btn--outline:hover { background: #14606f; border-color: #14606f; color: #fff; }
+html:root .lp-footer { background: #101315; }
+html:root .adit-form .aawform-btn button { background: #00778c; }
+
+/* Reviews: a soft colour each, as on the Home */
+html:root .reviews .review { border: 0; box-shadow: none; background: #dfecee; }
+html:root .reviews .review:nth-child(3n + 2) { background: #ebe5f0; }
+html:root .reviews .review:nth-child(3n) { background: #f2e9e2; }
+html:root .reviews .review blockquote { color: #124f5c; }
+html:root .reviews .review:nth-child(3n + 2) blockquote { color: #4c3860; }
+html:root .reviews .review:nth-child(3n) blockquote { color: #633f28; }
+html:root .reviews .review figcaption { border-top-color: rgba(27, 37, 41, 0.12); }
+html:root .reviews .review .initials { background: rgba(255, 255, 255, 0.75); color: #1b2529; }
+html:root .reviews .review .src { color: #4c585e; }

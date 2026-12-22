@@ -5,8 +5,12 @@
 // Facts: the three studies were checked on PubMed (abstracts, Dec 17); the how-to steps are standard bladder-control
 // advice (NIDDK). Dr. Olsen must review the article before ads point at it (DECISIONS.md). No outcome promises.
 // Photo: the owner's AI-generated image of a couple walking (models, not patients).
+// Look: the new Home (charcoal hero with the chair photo, white and light tint, teal; owner, Dec 22 2026).
 import '../../../styles/concepts/clinical-modern.css';
+import '../../../styles/concepts/sleek-neutral.css';
+import '../../../styles/concepts/landing-home.css';
 import Base from '../../../layouts/Base.astro';
+import ChairHero from '../../../components/ChairHero.astro';
 import RatingBadge from '../../../components/RatingBadge.astro';
 import Reviews from '../../../components/Reviews.astro';
 import AditForm from '../../../components/AditForm.astro';
@@ -25,13 +29,13 @@ const sources = [
 
   <article>
     <!-- Header -->
-    <header class="ar-head">
-      <div class="wrap ar-narrow">
-        <p class="ar-kicker"><span class="ar-dot" aria-hidden="true"></span>Bladder health · {site.address.city}, CA</p>
+    <header>
+      <ChairHero narrow>
+        <p class="ar-kicker">Bladder health · {site.address.city}, CA</p>
         <h1 class="ar-h1">5 ways to reduce bladder leakage</h1>
         <p class="ar-dek">Leaks are common in women and men, and there’s a lot you can do. Here are five ways, starting with a chair that does the exercises for you.</p>
         <p class="ar-by">From OC Integrative Health in Lake Forest · About a 5-minute read</p>
-      </div>
+      </ChairHero>
     </header>
 
     <div class="wrap ar-narrow ar-body">
@@ -104,7 +108,6 @@ const sources = [
   <section class="section bg-sky" id="next-step">
     <div class="wrap ar-next">
       <div>
-        <p class="eyebrow">Your next step</p>
         <h2 class="h2">Start with an honest answer</h2>
         <p class="body-2">Your first visit is a one-on-one consultation and exam with {site.doctor} He’ll go over your health history, examine you, and tell you honestly whether the Gazelle chair is right for you.</p>
         <p class="body-2">Rather not call? Text the word “Gazelle” to {site.phone}. No explaining needed; our front office team answers your texts.</p>
@@ -121,13 +124,12 @@ const sources = [
     </div>
   </section>
 
-  <Reviews reviews={pf.reviews} title={pf.reviewsTitle} />
+  <Reviews reviews={pf.reviews} eyebrow="" title={pf.reviewsTitle} />
 
   <!-- Request a call back (Adit web form) -->
   <section class="section bg-sky" id="call-back">
     <div class="wrap two-col ar-form-row">
       <div>
-        <p class="eyebrow">Questions first?</p>
         <h2 class="h2">Have us call you</h2>
         <p class="body-2">Leave your name and number and we’ll call you about the Gazelle chair and your $99 New Patient Consultation &amp; Exam.</p>
         <p class="ar-small">Please don’t include health details in the form. Not for medical emergencies: call 911.</p>
@@ -152,27 +154,26 @@ const sources = [
 
 <style>
   .ar-narrow { max-width: 760px; }
-  .ar-head { background: #e2f1f8; padding-block: clamp(32px, 5vw, 64px); }
-  .ar-kicker { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; color: #133055; }
-  .ar-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #009344; box-shadow: 0 0 0 4px rgba(0, 147, 68, 0.15); }
-  .ar-h1 { margin-top: 14px; font-weight: 700; font-size: clamp(34px, 4.6vw, 54px); line-height: 1.06; letter-spacing: -0.025em; color: #133055; }
-  .ar-dek { margin-top: 16px; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; color: #1b2a3a; }
-  .ar-by { margin-top: 16px; font-size: 15px; color: #44515f; }
+  /* Words on the charcoal hero (ChairHero.astro) */
+  .ar-kicker { font-weight: 700; font-size: 13.5px; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.8); }
+  .ar-h1 { margin-top: 16px; font-weight: 700; font-size: clamp(36px, 3.9vw, 56px); line-height: 1.06; letter-spacing: -0.025em; color: #fff; text-wrap: balance; }
+  .ar-dek { margin-top: 18px; font-size: clamp(18px, 1.4vw, 20px); line-height: 1.55; color: rgba(255, 255, 255, 0.9); }
+  .ar-by { margin-top: 16px; font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, 0.75); }
 
   .ar-body { padding-block: clamp(22px, 4vw, 48px) clamp(40px, 5vw, 72px); }
   .ar-photo-li { list-style: none; }
   .ar-photo { width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; object-position: center 38%; border-radius: 22px; }
-  .ar-lead { margin-top: 0; font-size: 19px; line-height: 1.65; color: #1b2a3a; }
+  .ar-lead { margin-top: 0; font-size: 19px; line-height: 1.65; color: #1b2529; }
 
   #gazelle { scroll-margin-top: 90px; }
   .ar-tips { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 40px; }
-  .ar-tips p { margin-top: 12px; font-size: 17.5px; line-height: 1.65; color: #2a3846; }
-  .ar-h2 { display: flex; align-items: center; gap: 14px; font-size: clamp(23px, 2.4vw, 28px); line-height: 1.2; font-weight: 700; color: #133055; letter-spacing: -0.01em; }
-  .ar-num { flex: none; width: 40px; height: 40px; border-radius: 50%; background: #007498; color: #fff; font-size: 19px; font-weight: 800; display: grid; place-items: center; }
+  .ar-tips p { margin-top: 12px; font-size: 17.5px; line-height: 1.65; color: #3a454b; }
+  .ar-h2 { display: flex; align-items: center; gap: 14px; font-size: clamp(23px, 2.4vw, 28px); line-height: 1.2; font-weight: 600; color: #1b2529; letter-spacing: -0.02em; }
+  .ar-num { flex: none; min-width: 26px; font-weight: 500; font-size: 1.4em; line-height: 1; color: #1b6f80; } /* large teal number, as on the Home */
   .ar-how { margin: 14px 0 0; padding: 0 0 0 4px; list-style: none; display: grid; gap: 10px; }
-  .ar-how li { position: relative; padding-left: 26px; font-size: 17.5px; line-height: 1.6; color: #2a3846; }
+  .ar-how li { position: relative; padding-left: 26px; font-size: 17.5px; line-height: 1.6; color: #3a454b; }
   .ar-how li::before { content: ''; position: absolute; left: 4px; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: #009344; }
-  .ar-how strong { color: #133055; }
+  .ar-how strong { color: #1b2529; }
   .ar-tips sup a { text-decoration: none; font-weight: 700; padding: 0 2px; }
 
   .ar-warn { margin-top: 44px; background: #fff7e8; border: 1px solid #f1dfb8; border-radius: 18px; padding: 22px 24px; }
@@ -183,10 +184,10 @@ const sources = [
   .ar-more { margin-top: 18px; }
   .ar-more a { font-weight: 700; text-decoration: none; }
   .ar-more a:hover { text-decoration: underline; }
-  .ar-card { background: #fff; border-radius: 20px; padding: 26px 26px 22px; box-shadow: 0 18px 44px rgba(10, 30, 60, 0.12); display: flex; flex-direction: column; gap: 10px; }
-  .ar-price { font-weight: 800; font-size: 48px; line-height: 1; letter-spacing: -0.03em; color: #007498; }
-  .ar-card-t { font-weight: 700; font-size: 18px; color: #133055; }
-  .ar-card-s { font-size: 15px; line-height: 1.5; color: #44515f; }
+  .ar-card { background: #fff; border-radius: 22px; padding: 26px 26px 22px; box-shadow: 0 18px 50px rgba(24, 40, 46, 0.1); display: flex; flex-direction: column; gap: 10px; }
+  .ar-price { font-weight: 500; font-size: 48px; line-height: 1; letter-spacing: -0.03em; color: #00778c; }
+  .ar-card-t { font-weight: 700; font-size: 18px; color: #1b2529; }
+  .ar-card-s { font-size: 15px; line-height: 1.5; color: #47535a; }
   .ar-btn { width: 100%; }
   .ar-rating { margin-top: 6px; }
   .ar-mobile { display: block; }
@@ -194,13 +195,13 @@ const sources = [
   @media (min-width: 1100px) { .ar-mobile { display: none; } }
 
   .ar-form-row { align-items: start; }
-  .ar-form-card { background: #fff; border-radius: 20px; padding: clamp(22px, 3vw, 34px); }
-  .ar-small { margin-top: 18px; font-size: 14.5px; color: #5b6774; }
+  .ar-form-card { background: #fff; border-radius: 22px; padding: clamp(22px, 3vw, 34px); }
+  .ar-small { margin-top: 18px; font-size: 14.5px; color: #5a666d; }
 
-  .ar-src-h { font-size: 20px; font-weight: 700; color: #133055; }
-  .ar-src { margin: 12px 0 0; padding-left: 22px; display: grid; gap: 8px; font-size: 15px; line-height: 1.5; color: #44515f; }
-  .ar-src a { color: #44515f; }
-  .ar-legal { margin-top: 22px; font-size: 14px; line-height: 1.5; color: #5b6774; }
+  .ar-src-h { font-size: 20px; font-weight: 700; color: #1b2529; }
+  .ar-src { margin: 12px 0 0; padding-left: 22px; display: grid; gap: 8px; font-size: 15px; line-height: 1.5; color: #47535a; }
+  .ar-src a { color: #47535a; }
+  .ar-legal { margin-top: 22px; font-size: 14px; line-height: 1.5; color: #5a666d; }
 
   @media (max-width: 900px) {
     .ar-next { grid-template-columns: minmax(0, 1fr); }

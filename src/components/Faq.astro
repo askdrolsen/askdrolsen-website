@@ -12,7 +12,7 @@ const { items, title, eyebrow = 'Frequently asked questions', bg = 'bg-white' } 
 ---
 <section class:list={['section', bg]}>
   <div class="wrap wrap--narrow">
-    <p class="eyebrow">{eyebrow}</p>
+    {eyebrow && <p class="eyebrow">{eyebrow}</p>}
     <h2 class="h2 faq-h">{title}</h2>
     <div class="faq">
       {items.map((f) => (

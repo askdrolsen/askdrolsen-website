@@ -21,7 +21,7 @@ const initials = (n: string) => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(B
 ---
 <section class:list={['section', 'reviews-sec', bg, { 'rv-center': center }]}>
   <div class:list={['wrap', { 'wrap--wide': wide }]}>
-    <p class="eyebrow">{eyebrow}</p>
+    {eyebrow && <p class="eyebrow">{eyebrow}</p>}
     <div class="reviews-head">
       <h2 class="h2 reviews-h">{title}</h2>
       {many && !center && (
