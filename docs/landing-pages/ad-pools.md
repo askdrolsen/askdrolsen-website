@@ -32,14 +32,14 @@ The same pools are on the "Ad pool" slides of the Google Ads search research dec
 | Text "Gazelle" to Start | 23 |
 | Only Gazelle Provider in OC | 27 |
 | Rated 5.0 on Google (129) | 25 |
-| $99 New Patient Exam | 20 |
+| $99 New Patient Consultation | 28 |
 
 | Description | Characters |
 |---|---|
 | Non-surgical pelvic floor treatment. Sit fully clothed for about 22 minutes. | 76 |
 | For leaks when you laugh, cough, sneeze or exercise, and sudden urges to go. Non-surgical. | 90 |
 | Prefer not to call? Text the word "Gazelle" and our front office will reply. | 76 |
-| $99 New Patient Consultation & Exam. Dr. Greg Olsen, D.C., in Lake Forest since 1994. | 85 |
+| $99 visit with Dr. Greg Olsen, D.C.: exam and, if the chair is a good fit, first session. | 89 |
 
 ## "5 ways" article: `/lp/bladder-leakage-tips/`
 
@@ -72,5 +72,6 @@ Also check "kegel exercises" in Keyword Planner; it wasn't in the December expor
 
 ## Notes
 
+- **The $99 offer (changed December 23, 2026):** consultation, exam and, if the chair is a good fit, the first chair session at the same visit. Google mixes lines, so the headline only names the consultation, and the line that mentions the session always says "if the chair is a good fit". Never call the session free. The article ad's "$99 first visit" is still accurate.
 - **Google may ask for proof** of "Only Gazelle Provider in OC". Owner confirmed it on Dec 11, and the landing page says it too.
 - **The Kegel line** comes from Bump et al., 1991 (PubMed 1872333), which is cited on the article page.

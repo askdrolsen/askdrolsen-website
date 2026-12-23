@@ -2,6 +2,8 @@
 
 # Emotional messaging on healthcare landing pages and ads: what works, and how to use it responsibly
 
+> **Offer changed December 22, 2026:** the pelvic floor offer is now one $99 New Patient Consultation & First Session (the first chair session is at the same visit, if the chair is a good fit). Lines below that say chair sessions are separate from the first visit are out of date; see `DECISIONS.md`.
+
 For OC Integrative Health (Dr. Greg Olsen, D.C., Lake Forest, CA). Pages in scope: Pelvic Floor Therapy (Gazelle chair, bladder leakage, men and women), Peripheral Neuropathy (later), and a general "Still not feeling better? Let's find out why." page (later). Offer: $99 New Patient Consultation & Exam. Mostly phone traffic from Google Ads (one Smart campaign today).
 
 Researched 17 Dec 2026. Companion to `landing-page-research.md` (structure, CTAs, trust, Google Ads, legal), which this report does not repeat.
