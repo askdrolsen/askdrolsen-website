@@ -21,7 +21,6 @@ import LandingHero from '../../../components/LandingHero.astro';
 import Reviews from '../../../components/Reviews.astro';
 import Faq from '../../../components/Faq.astro';
 import AditForm from '../../../components/AditForm.astro';
-import RatingBadge from '../../../components/RatingBadge.astro';
 import TextUs from '../../../components/TextUs.astro';
 import { site } from '../../../data/site';
 import { pelvicFloorTherapy as pf } from '../../../data/services/pelvic-floor-therapy';
@@ -71,19 +70,16 @@ const faqs = [
   <LandingHero src="/images/pelvic-floor-gazelle-chair-close.webp" tall="/images/pelvic-floor-gazelle-chair-front.webp" alt="The Gazelle pelvic floor chair, an upholstered black armchair" width={1000} height={732} credit="Photo © Bedrock Bioscience" light>
     <h1 class="pf-h1">Bladder leakage treatment in Lake Forest, with the Gazelle chair</h1>
     <p class="pf-big">Bladder leakage. It’s common. <span class="pf-line">It’s awkward to bring up.</span> <span class="pf-easy">We make it easy.</span></p>
-    <p class="pf-lede">Sit fully clothed for about 22 minutes while the chair works the muscles behind bladder control.</p>
+    <p class="pf-lede">You sit fully clothed for about 22 minutes while the chair works the muscles behind bladder control. Nothing internal, no surgery.</p>
     <div class="pf-doc">
       <img src="/images/dr-olsen-face-small.webp" alt="" width="224" height="224" />
       <div>
         <p class="pf-doc-name">{site.doctor}</p>
         <p class="pf-doc-only">Orange County’s only Gazelle provider</p>
+        <a class="pf-doc-rate" href={site.googleProfileUrl} rel="noopener"><span class="pf-star" aria-hidden="true">★</span> {site.googleRating.value} from <span class="pf-u">{site.googleRating.count} Google reviews</span><span class="sr-only"> (opens our Google profile)</span></a>
       </div>
     </div>
-    <p class="pf-offer">
-      <strong>$99</strong>
-      <span>New Patient Consultation &amp; First Session <small><span class="pf-wide">Includes your exam. </span>Chair session if it’s a good fit.</small></span>
-    </p>
-    <div class="pf-btns pf-hero-btns">
+    <div class="pf-btns">
       <a class="btn pf-btn-teal" href={site.phoneHref}><span class="pf-tab-in">Call {site.phone}</span><span class="pf-desk-in">Call or text {site.phone}</span></a>
       <a class="btn btn--outline pf-hero-text" href={site.smsGazelleHref}>Text us</a>
     </div>
@@ -163,7 +159,6 @@ const faqs = [
         <h2 class="h2">{site.doctor}</h2>
         <p class="body-2">You won’t be rushed, and you don’t need the right words. Dr. Olsen listens to the whole story, looks at the nervous system side as well as the muscles, and tells you honestly if the chair isn’t right for you.</p>
         <p class="body-2">He graduated cum laude from the Los Angeles College of Chiropractic in 1994 and has practiced in Lake Forest ever since. We’re the only Gazelle provider in Orange County.</p>
-        <div class="pf-rating"><RatingBadge /></div>
       </div>
     </div>
   </section>
@@ -231,27 +226,25 @@ const faqs = [
 
 <style>
   /* Words on the light hero (LandingHero.astro) */
-  /* The page's h1 is for screen readers only (owner: off on phones Dec 22; hero too busy Dec 23) */
-  .pf-h1.pf-h1.pf-h1 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .pf-h1 { font-size: clamp(16px, 1.15vw, 18px); line-height: 1.4; font-weight: 600; letter-spacing: 0; color: var(--ch-quiet); margin-bottom: 16px; }
   .pf-big { font-weight: 700; font-size: clamp(33px, 3.05vw, 50px); line-height: 1.08; letter-spacing: -0.025em; color: var(--ch-ink); margin-bottom: 20px; }
   .pf-big.pf-big.pf-big { max-width: 54vw; }
   .pf-big span { display: block; }
   .pf-easy { color: var(--ch-key); }
   .pf-lede.pf-lede.pf-lede { max-width: min(560px, 46vw); }
   .pf-lede { font-size: clamp(17px, 1.35vw, 20px); line-height: 1.55; color: var(--ch-soft); margin-bottom: 30px; }
-  .pf-offer { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; align-items: center; margin-bottom: 22px; font-size: clamp(17px, 1.25vw, 19px); line-height: 1.3; font-weight: 600; color: var(--ch-ink); }
-  .pf-offer strong { font-size: 2.3em; line-height: 1; letter-spacing: -0.03em; font-weight: 700; color: var(--ch-key); }
-  .pf-offer small { display: block; margin-top: 3px; font-size: 15px; line-height: 1.4; font-weight: 400; color: var(--ch-soft); }
-  @media (max-width: 960px) { .pf-wide { display: none; } } /* keeps the small line to one row */
   .pf-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
   .pf-same { font-size: 16px; line-height: 1.4; color: var(--ch-soft, #d9dcdf); }
   .pf-soft { color: #47535a; font-size: 16px; } .pf-soft a { font-weight: 700; color: #00778c; text-underline-offset: 4px; }
-  /* Who you'll see: face, name and "only provider". The Google rating is in Dr. Olsen's section. */
+  /* Who you'll see: face, name, "only provider" and the Google rating. The offer is not in the hero (owner, Dec 23). */
   .pf-doc { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
   .pf-doc img { flex: none; width: 60px; height: 60px; border-radius: 50%; object-fit: cover; }
   .pf-doc-name { font-weight: 700; font-size: 17px; line-height: 1.3; color: var(--ch-ink); }
   .pf-doc-only { font-size: 15.5px; line-height: 1.35; font-weight: 600; color: var(--ch-soft); }
-  .pf-rating { margin-top: 18px; }
+  .pf-doc-rate { display: inline-block; padding: 3px 0; font-size: 15.5px; line-height: 1.4; color: var(--ch-soft); text-decoration: none; }
+  .pf-star { color: #b86e00; }
+  .pf-u { text-decoration: underline; text-decoration-color: #9fb9be; text-underline-offset: 3px; }
+  .pf-doc-rate:hover .pf-u { color: #00778c; text-decoration-color: currentColor; }
 
   .pf-nb { white-space: nowrap; }
   .pf-mobile { display: block; }
@@ -341,16 +334,15 @@ const faqs = [
   }
   @media (max-width: 760px) {
     .pf-btns .btn { width: 100%; }
-    .pf-hero-btns { display: none; } /* the bottom bar has Call and Text, always in view */
+    .pf-hero-text.pf-hero-text { display: none; } /* the bottom bar has Text */
+    /* Owner, Dec 22: not shown on phones. Kept for screen readers, since it is the page's h1 */
+    .pf-h1.pf-h1.pf-h1 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     .pf-big.pf-big.pf-big { max-width: none; font-size: clamp(29px, 8.4vw, 40px); margin-bottom: 14px; text-wrap: balance; }
     .pf-big .pf-line { display: inline; }
     .pf-lede.pf-lede.pf-lede { max-width: none; line-height: 1.5; margin-bottom: 22px; }
     .pf-doc { gap: 12px; margin-bottom: 22px; }
     .pf-doc img { width: 52px; height: 52px; }
     .pf-doc-only { font-size: clamp(14px, 3.8vw, 15.5px); letter-spacing: -0.01em; }
-    .pf-offer { margin-bottom: 0; column-gap: 12px; }
-    .pf-offer strong { font-size: 2.1em; }
-    .pf-offer small { font-size: 14.5px; }
-  }
+        }
   @media (max-width: 380px) { .pf-doc { gap: 9px; } .pf-doc img { width: 46px; height: 46px; } }
 </style>
