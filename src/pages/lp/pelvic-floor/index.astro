@@ -9,7 +9,7 @@
 // DECISIONS.md for him to approve); staff's real reply to the text (the one shown is the owner's, labelled "Example reply"; front office to confirm).
 // Photo beside "Sound familiar?": the owner's AI-generated image of a couple walking (Dec 17). Models, not patients:
 // never present them as patients. A new image, not a recreation of a stock photo (an earlier try copied one; not used).
-// Offer (owner, Dec 23 2026): the $99 New Patient Consultation & Exam, then a free first chair session. No online booking on
+// Offer (owner, Dec 23 2026): the $99 New Patient Consultation & Exam, then a free first chair session at the same visit. No online booking on
 // this page: call first, text second. Never "no explaining needed": the front office does ask questions.
 // Look: the new Home's colours with a light hero (owner, Dec 22 2026: the black chair looked heavy on charcoal).
 import '../../../styles/concepts/clinical-modern.css';
@@ -58,7 +58,7 @@ const faqs = [
   pick('Is it FDA-cleared?'),
   {
     q: 'What does it cost? Do you take insurance?',
-    a: 'You start with the $99 New Patient Consultation & Exam. If the chair is a good fit, your first chair session is free. Sessions after that are self-pay, and we go over the full cost with you before you begin. We accept most FSA and HSA cards and offer financing.',
+    a: 'You start with the $99 New Patient Consultation & Exam. If the chair is a good fit, your first chair session is free, at the same visit. Sessions after that are self-pay, and we go over the full cost with you before you begin. We accept most FSA and HSA cards and offer financing.',
   },
   pick('Is it right for me?'),
 ];
@@ -143,14 +143,14 @@ const faqs = [
         <p class="pf-chat-hint pf-mobile" aria-hidden="true">Tap to send this text ↑</p>
         <p class="pf-bubble pf-desktop">Hi, I’d like to ask about the Gazelle chair.</p>
         <p class="pf-chat-label pf-chat-label--reply">Example reply</p>
-        <p class="pf-reply">Happy to help! The first step is a $99 consultation with Dr. Olsen. If the chair is a good fit, your first session is free. What day works for you?</p>
+        <p class="pf-reply">Happy to help! Your first visit is a $99 consultation with Dr. Olsen. If the chair is a good fit, you can try a session that day for free. What day works for you?</p>
         <p class="pf-chat-foot pf-desktop">Text it from your phone to <strong>{site.phone}</strong></p>
       </div>
       <ol class="pf-steps">
         <li><span class="pf-num" aria-hidden="true">1</span><div><h3 class="pf-card-t">You call or text</h3><p>Tell us you’re asking about the Gazelle chair.</p></div></li>
         <li><span class="pf-num" aria-hidden="true">2</span><div><h3 class="pf-card-t">We ask a few questions and find a time</h3><p>For your $99 New Patient Consultation &amp; Exam.</p></div></li>
         <li><span class="pf-num" aria-hidden="true">3</span><div><h3 class="pf-card-t">You talk <span class="pf-nb">one-on-one</span> with Dr. Olsen</h3><p>He’ll go over your health history, examine you, and tell you honestly whether the chair is a good fit.</p></div></li>
-        <li><span class="pf-num" aria-hidden="true">4</span><div><h3 class="pf-card-t">You try the chair</h3><p>If it’s a good fit, your first session is free.</p></div></li>
+        <li><span class="pf-num" aria-hidden="true">4</span><div><h3 class="pf-card-t">You try the chair that day</h3><p>If it’s a good fit, your first session is free, at the same visit.</p></div></li>
       </ol>
     </div>
   </section>
@@ -175,7 +175,7 @@ const faqs = [
       <h2 class="h2">Know what you’re signing up for</h2>
       <ul class="pf-cards pf-cards--3">
         <li><p class="pf-stat">$99</p><h3 class="pf-card-t">Consultation and exam</h3><p>Your New Patient Consultation &amp; Exam with Dr. Olsen.</p></li>
-        <li><p class="pf-stat">Free</p><h3 class="pf-card-t">Your first chair session</h3><p>If Dr. Olsen finds the chair is a good fit, you try one session, about 22 minutes, at no charge.</p></li>
+        <li><p class="pf-stat">Free</p><h3 class="pf-card-t">Your first chair session</h3><p>If Dr. Olsen finds the chair is a good fit, you try a session at the same visit. About 22 minutes, at no charge.</p></li>
         <li><p class="pf-stat">Up front</p><h3 class="pf-card-t">No surprises on cost</h3><p>After that, sessions are self-pay, and we go over the full cost before you begin. Most FSA and HSA cards accepted; financing available.</p></li>
       </ul>
     </div>
