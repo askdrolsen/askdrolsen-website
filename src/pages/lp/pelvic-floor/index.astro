@@ -7,12 +7,12 @@
 // Left out on purpose: outcome promises; "getting up at night" (nocturia, not leakage; check the clearance first);
 // a fixed plan length (owner: plans vary); "private room" (owner: sessions are not in a private room, so never mention it); Dr. Olsen's first-person note (draft is in
 // DECISIONS.md for him to approve); staff's real reply to the text (the one shown is the owner's, labelled "Example reply"; front office to confirm).
-// Photo beside "Sound familiar?": the owner's AI-generated image of a couple walking (Dec 17). Models, not patients:
+// Hero photo: the owner's AI-generated image of a couple walking (Dec 17; in the hero since Dec 23, the chair moved to the next section). Models, not patients:
 // never present them as patients. A new image, not a recreation of a stock photo (an earlier try copied one; not used).
 // Offer (owner, Dec 23 2026): one price, "$99 New Patient Consultation & First Session". It covers the consultation, the exam and,
 // if the chair is a good fit, a first chair session at the same visit. Don't call the session "free". No online booking on
 // this page: call first, text second. Never "no explaining needed": the front office does ask questions.
-// Look: the new Home's colours with a light hero (owner, Dec 22 2026: the black chair looked heavy on charcoal).
+// Look: the new Home's colours with a light hero (owner, Dec 22 2026).
 import '../../../styles/concepts/clinical-modern.css';
 import '../../../styles/concepts/sleek-neutral.css';
 import '../../../styles/concepts/landing-home.css';
@@ -67,10 +67,10 @@ const faqs = [
 <Base title="Bladder Leakage Treatment in Lake Forest, CA | Gazelle Chair | OC Integrative Health" description="Non-surgical bladder leakage treatment in Lake Forest, CA with the Gazelle chair: sit fully clothed for about 22 minutes. $99 covers your consultation, exam and, if it’s a good fit, your first session." theme="clinical" landing callText={site.smsGazelleHref} noindex>
 
   <!-- Hero -->
-  <LandingHero src="/images/pelvic-floor-gazelle-chair-close.webp" tall="/images/pelvic-floor-gazelle-chair-front.webp" alt="The Gazelle pelvic floor chair, an upholstered black armchair" width={1000} height={732} credit="Photo © Bedrock Bioscience" light>
+  <LandingHero src="/images/couple-walking-park-autumn-hero.webp" phone="/images/couple-walking-park-autumn-phone.webp" alt="A man and a woman in their sixties walking hand in hand on a park path in autumn" width={1500} height={1200} pos="62% 40%" light>
     <h1 class="pf-h1">Bladder leakage treatment in Lake Forest, with the Gazelle chair</h1>
     <p class="pf-big">Bladder leakage. It’s common. <span class="pf-line">It’s awkward to bring up.</span> <span class="pf-easy">We make it easy.</span></p>
-    <p class="pf-lede">The Gazelle chair works the muscles behind bladder control thousands of times in one session. You just sit there for about 22 minutes, fully clothed.</p>
+    <p class="pf-lede">You don’t have to live with leaks. Sit fully clothed for about 22 minutes while the Gazelle chair works your pelvic floor muscles thousands of times.</p>
     <div class="pf-doc">
       <img src="/images/dr-olsen-face-small.webp" alt="" width="224" height="224" />
       <div>
@@ -88,9 +88,15 @@ const faqs = [
   <!-- Sound familiar? -->
   <section class="section bg-white">
     <div class="wrap pf-two pf-familiar">
-      <img class="pf-life" src="/images/couple-walking-park-autumn.webp" alt="A man and a woman in their sixties walking hand in hand on a park path in autumn" width="720" height="960" loading="lazy" />
+      <figure class="pf-life">
+        <picture>
+          <source media="(max-width: 760px)" srcset="/images/pelvic-floor-gazelle-chair-close.webp" width="1000" height="732" />
+          <img src="/images/pelvic-floor-gazelle-chair-front.webp" alt="The Gazelle pelvic floor chair, an upholstered black armchair" width="1080" height="1350" loading="lazy" />
+        </picture>
+        <figcaption>The Gazelle chair. Photo © Bedrock Bioscience</figcaption>
+      </figure>
       <div>
-        <h2 class="h2">You don’t have to keep working around it</h2>
+        <h2 class="h2">You’re not the only one working around it</h2>
         <p class="body-2">Bladder leaks happen to women and men: after a baby, with age, after surgery, or for no clear reason at all. Many people wait years before bringing them up. Whenever you’re ready is fine.</p>
         <ul class="pf-checks">
           {familiar.map((f) => <li>{f}</li>)}
@@ -242,7 +248,7 @@ const faqs = [
         <p class="pf-same pf-desktop">Or text the same number.</p>
       </div>
     </div>
-    <p class="wrap pf-legal">Gazelle™ is a trademark of Bedrock Bioscience. Chair images © Bedrock Bioscience. Individual results vary. Your consultation determines whether treatment is appropriate for you.</p>
+    <p class="wrap pf-legal">Gazelle™ is a trademark of Bedrock Bioscience. Chair images © Bedrock Bioscience. People pictured are models, not patients. Individual results vary. Your consultation determines whether treatment is appropriate for you.</p>
   </section>
 </Base>
 
@@ -276,7 +282,9 @@ const faqs = [
 
   .pf-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
   .pf-familiar { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
-  .pf-life { width: 100%; max-width: 460px; height: auto; border-radius: 22px; justify-self: center; }
+  .pf-life { width: 100%; max-width: 460px; margin: 0; justify-self: center; }
+  .pf-life img { display: block; width: 100%; height: auto; border-radius: 22px; }
+  .pf-life figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: #5a666d; text-wrap: balance; }
   .pf-familiar .pf-checks { margin-top: 22px; }
   .pf-quiet { margin-top: 18px; font-weight: 700; color: #1b2529; font-size: 18px; }
   .pf-checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
@@ -367,10 +375,11 @@ const faqs = [
     .pf-doc-img { max-width: 280px; }
   }
   @media (max-width: 760px) {
-    /* The couple sits between the paragraph and the checklist, cropped wide, so the closing line leads into the $99 card (owner, Dec 23) */
+    /* The photo sits between the paragraph and the checklist, cropped wide, so the closing line leads into the $99 card (owner, Dec 23) */
     .pf-familiar { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
     .pf-familiar > div { display: contents; }
-    .pf-familiar .pf-life { order: 1; max-width: none; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 46%; margin-top: 26px; }
+    .pf-familiar .pf-life { order: 1; max-width: none; margin-top: 26px; }
+    .pf-life img { aspect-ratio: 10 / 7; object-fit: cover; object-position: 50% 45%; }
     .pf-familiar .pf-checks, .pf-familiar .pf-quiet { order: 2; }
     .pf-btns .btn { width: 100%; }
     .pf-hero-text.pf-hero-text, .pf-deal-text { display: none; } /* the bottom bar has Text */

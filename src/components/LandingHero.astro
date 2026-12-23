@@ -2,14 +2,15 @@
 // Hero for the Gazelle landing pages (owner, Dec 22 2026: match the new Home look). Same idea as ClinicalHero.astro:
 // charcoal, white words on the left, the photo on the right fading into the dark; on phones the photo is on top.
 // Needs sleek-neutral.css + landing-home.css. Keep the words few: small line, headline, one sentence, offer, buttons, rating.
-// `narrow`: line the words up with the article column. `pos`: the part of the photo to keep. `credit`: photo credit, if owed. `tall`: another crop for upright tablets.
+// `narrow`: line the words up with the article column. `pos`: the part of the photo to keep. `credit`: photo credit, if owed. `tall`: another crop for upright tablets. `phone`: a smaller crop for phones.
 // `light`: light gray instead of charcoal. Colour the words with --ch-ink, --ch-soft, --ch-quiet and --ch-key.
-interface Props { src: string; alt: string; width: number; height: number; pos?: string; credit?: string; tall?: string; narrow?: boolean; light?: boolean }
-const { src, alt, width, height, pos = '50% 50%', credit, tall, narrow = false, light = false } = Astro.props;
+interface Props { src: string; alt: string; width: number; height: number; pos?: string; credit?: string; tall?: string; phone?: string; narrow?: boolean; light?: boolean }
+const { src, alt, width, height, pos = '50% 50%', credit, tall, phone, narrow = false, light = false } = Astro.props;
 ---
 <section class:list={['ch', { 'ch--narrow': narrow, 'ch--light': light }]}>
   <div class="ch-pic">
     <picture>
+      {phone && <source media="(max-width: 760px)" srcset={phone} />}
       {tall && <source media="(min-width: 761px) and (max-width: 960px)" srcset={tall} />}
       <img src={src} alt={alt} width={width} height={height} style={`object-position:${pos}`} fetchpriority="high" />
     </picture>
