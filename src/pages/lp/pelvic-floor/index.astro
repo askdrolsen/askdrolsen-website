@@ -100,6 +100,28 @@ const faqs = [
     </div>
   </section>
 
+  <!-- The offer (from the owner's Gazelle canvas, version 1). First place the price appears; it stays out of the hero. -->
+  <section class="section bg-white pf-deal-sec" id="offer">
+    <div class="wrap">
+      <div class="pf-deal">
+        <div>
+          <h2 class="pf-deal-h"><span class="pf-deal-n">$99</span> New Patient Consultation &amp; First Session</h2>
+          <ul class="pf-deal-list">
+            <li>A one-on-one talk with Dr. Olsen about what’s going on</li>
+            <li>Your health history and an exam</li>
+            <li>An honest answer on whether the chair is a good fit</li>
+            <li>If it is, your first chair session at the same visit</li>
+          </ul>
+        </div>
+        <div class="pf-deal-act">
+          <a class="btn pf-btn-white" href={site.phoneHref}><span class="pf-tab-in">Call {site.phone}</span><span class="pf-desk-in">Call or text {site.phone}</span></a>
+          <a class="btn pf-btn-ghost pf-to-tab pf-deal-text" href={site.smsGazelleHref}>Text us</a>
+          <p>Sessions after the first are self-pay. We go over the full cost before you begin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- What it's like -->
   <section class="section bg-sky">
     <div class="wrap">
@@ -265,6 +287,17 @@ const faqs = [
     mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
   }
 
+  /* The $99 offer card */
+  .pf-deal-sec.pf-deal-sec { padding-top: 0; }
+  .pf-deal { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr); gap: 28px clamp(32px, 5vw, 72px); align-items: center; background: #15191c; color: #fff; border-radius: 22px; padding: clamp(26px, 3.6vw, 48px); }
+  .pf-deal-h { font-weight: 500; font-size: clamp(23px, 2.1vw, 30px); line-height: 1.2; letter-spacing: -0.02em; color: #fff; text-wrap: balance; }
+  .pf-deal-n { display: block; margin-bottom: 12px; font-size: clamp(50px, 4.6vw, 66px); line-height: 1; letter-spacing: -0.035em; color: #8fd3dd; }
+  .pf-deal-list { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 10px; }
+  .pf-deal-list li { position: relative; padding-left: 32px; font-size: 17px; line-height: 1.45; color: #e3e6e8; }
+  .pf-deal-list li::before { content: ''; position: absolute; left: 2px; top: 6px; width: 15px; height: 8px; border: solid #8fd3dd; border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+  .pf-deal-act { display: grid; gap: 12px; }
+  .pf-deal-act p { margin-top: 4px; font-size: 15px; line-height: 1.5; color: #c3c8cc; }
+
   .pf-cards { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; }
   .pf-cards--3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
   .pf-cards li { background: #fff; border-radius: 22px; padding: 24px; border: 1px solid #dbe4e6; }
@@ -327,14 +360,16 @@ const faqs = [
   .pf-legal { margin-top: 36px; font-size: 13.5px; line-height: 1.5; color: #b6bbc0; }
 
   @media (max-width: 900px) {
-    .pf-two, .pf-doctor, .pf-options, .pf-familiar { grid-template-columns: minmax(0, 1fr); }
+    .pf-two, .pf-doctor, .pf-options, .pf-familiar, .pf-deal { grid-template-columns: minmax(0, 1fr); }
+    .pf-deal-act { grid-template-columns: 1fr 1fr; } .pf-deal-act p { grid-column: 1 / -1; }
     .pf-start { grid-template-areas: "intro" "chat" "steps"; } .pf-chat { justify-self: start; }
     .pf-life { order: 2; max-width: 340px; }
     .pf-doc-img { max-width: 280px; }
   }
   @media (max-width: 760px) {
     .pf-btns .btn { width: 100%; }
-    .pf-hero-text.pf-hero-text { display: none; } /* the bottom bar has Text */
+    .pf-hero-text.pf-hero-text, .pf-deal-text { display: none; } /* the bottom bar has Text */
+    .pf-deal-act { grid-template-columns: minmax(0, 1fr); }
     /* Owner, Dec 22: not shown on phones. Kept for screen readers, since it is the page's h1 */
     .pf-h1.pf-h1.pf-h1 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     .pf-big.pf-big.pf-big { max-width: none; font-size: clamp(29px, 8.4vw, 40px); margin-bottom: 14px; text-wrap: balance; }
