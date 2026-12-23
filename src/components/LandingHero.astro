@@ -2,10 +2,10 @@
 // Hero for the Gazelle landing pages (owner, Dec 22 2026: match the new Home look). Same idea as ClinicalHero.astro:
 // charcoal, white words on the left, the photo on the right fading into the dark; on phones the photo is on top.
 // Needs sleek-neutral.css + landing-home.css. Keep the words few: small line, headline, one sentence, offer, buttons, rating.
-// `narrow`: line the words up with the article column. `pos`: the part of the photo to keep. `credit`: photo credit, if owed. `tall`: another crop for upright tablets. `phone`: a smaller crop for phones.
+// `narrow`: line the words up with the article column. `pos`: the part of the photo to keep. `credit`: photo credit, if owed. `tall`: another crop for upright tablets. `phone`: a smaller crop for phones. `inset`: a small labelled photo in the corner of the big one.
 // `light`: light gray instead of charcoal. Colour the words with --ch-ink, --ch-soft, --ch-quiet and --ch-key.
-interface Props { src: string; alt: string; width: number; height: number; pos?: string; credit?: string; tall?: string; phone?: string; narrow?: boolean; light?: boolean }
-const { src, alt, width, height, pos = '50% 50%', credit, tall, phone, narrow = false, light = false } = Astro.props;
+interface Props { src: string; alt: string; width: number; height: number; pos?: string; credit?: string; tall?: string; phone?: string; inset?: { src: string; label: string }; narrow?: boolean; light?: boolean }
+const { src, alt, width, height, pos = '50% 50%', credit, tall, phone, inset, narrow = false, light = false } = Astro.props;
 ---
 <section class:list={['ch', { 'ch--narrow': narrow, 'ch--light': light }]}>
   <div class="ch-pic">
@@ -14,6 +14,7 @@ const { src, alt, width, height, pos = '50% 50%', credit, tall, phone, narrow = 
       {tall && <source media="(min-width: 761px) and (max-width: 960px)" srcset={tall} />}
       <img src={src} alt={alt} width={width} height={height} style={`object-position:${pos}`} fetchpriority="high" />
     </picture>
+    {inset && <figure class="ch-inset"><img src={inset.src} alt="" width="1000" height="732" /><figcaption>{inset.label}</figcaption></figure>}
   </div>
   <div class:list={['wrap', narrow ? 'ch-col' : 'wrap--wide', 'ch-in']}><slot /></div>
   {credit && <p class="ch-credit">{credit}</p>}
@@ -25,6 +26,9 @@ const { src, alt, width, height, pos = '50% 50%', credit, tall, phone, narrow = 
   .ch-pic { position: absolute; z-index: -1; inset: 0 0 0 auto; width: 47%; }
   .ch-pic img { width: 100%; height: 100%; object-fit: cover; }
   .ch-pic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(var(--ch-bg)) 0, rgb(var(--ch-bg) / 0.72) 16%, rgb(var(--ch-bg) / 0.2) 42%, rgb(var(--ch-bg) / 0) 62%), linear-gradient(0deg, rgb(var(--ch-bg) / 0.55) 0, rgb(var(--ch-bg) / 0) 16%); }
+  .ch-inset { position: absolute; z-index: 1; right: 28px; bottom: 28px; width: clamp(170px, 15vw, 250px); margin: 0; padding: 6px; border-radius: 18px; background: #fff; box-shadow: 0 10px 30px rgba(21, 25, 28, 0.28); }
+  .ch-pic .ch-inset img { display: block; height: auto; aspect-ratio: 10 / 7; border-radius: 13px; object-position: 50% 45% !important; }
+  .ch-inset figcaption { padding: 7px 4px 3px; font-size: 14px; font-weight: 600; line-height: 1.3; text-align: center; color: #1b2529; }
   .ch-in { display: flex; flex-direction: column; justify-content: center; min-height: 34vw; padding-block: clamp(34px, 2.5vw, 60px); }
   .ch-in > :global(*) { max-width: min(640px, 50vw); }
   .ch-col { max-width: 760px; }
@@ -36,6 +40,9 @@ const { src, alt, width, height, pos = '50% 50%', credit, tall, phone, narrow = 
     .ch-pic::after { background: linear-gradient(180deg, rgb(var(--ch-bg) / 0) 0, rgb(var(--ch-bg) / 0) 40%, rgb(var(--ch-bg) / 0.88) 72%, rgb(var(--ch-bg)) 100%); }
     .ch-in { min-height: 0; padding-block: clamp(160px, 44.5vw, 330px) 44px; }
     .ch-in > :global(*) { max-width: 560px; }
+    .ch-inset { right: 10px; bottom: 10px; width: clamp(108px, 30vw, 170px); padding: 4px; border-radius: 14px; }
+    .ch-pic .ch-inset img { border-radius: 10px; }
+    .ch-inset figcaption { padding: 4px 0 2px; font-size: 12px; }
     .ch-credit { left: var(--space-gutter); right: auto; bottom: 12px; color: rgba(255, 255, 255, 0.7); text-shadow: none; }
   }
   /* Light: the fade stops before the subject, so it doesn't look foggy. On phones the photo is a rounded card that shows

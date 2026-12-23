@@ -67,10 +67,10 @@ const faqs = [
 <Base title="Bladder Leakage Treatment in Lake Forest, CA | Gazelle Chair | OC Integrative Health" description="Non-surgical bladder leakage treatment in Lake Forest, CA with the Gazelle chair: sit fully clothed for about 22 minutes. $99 covers your consultation, exam and, if it’s a good fit, your first session." theme="clinical" landing callText={site.smsGazelleHref} noindex>
 
   <!-- Hero -->
-  <LandingHero src="/images/couple-walking-park-autumn-hero.webp" phone="/images/couple-walking-park-autumn-phone.webp" alt="A man and a woman in their sixties walking hand in hand on a park path in autumn" width={1500} height={1200} pos="62% 40%" light>
+  <LandingHero src="/images/couple-walking-park-autumn-hero.webp" phone="/images/couple-walking-park-autumn-phone.webp" alt="A man and a woman in their sixties walking hand in hand on a park path in autumn" width={1500} height={1200} pos="62% 40%" inset={{ src: '/images/pelvic-floor-gazelle-chair-close.webp', label: 'The Gazelle chair' }} light>
     <h1 class="pf-h1">Bladder leakage treatment in Lake Forest, with the Gazelle chair</h1>
     <p class="pf-big">Bladder leakage. It’s common. <span class="pf-line">It’s awkward to bring up.</span> <span class="pf-easy">We make it easy.</span></p>
-    <p class="pf-lede">You don’t have to live with leaks. At OC Integrative Health, we specialize in bladder leaks and pelvic floor dysfunction.</p>
+    <p class="pf-lede">You don’t have to live with leaks. <span class="pf-at">At OC Integrative Health, we</span><span class="pf-we">We</span> specialize in bladder leaks and pelvic floor dysfunction. Our Gazelle chair sessions take 22 minutes, fully clothed.</p>
     <div class="pf-doc">
       <img src="/images/dr-olsen-face-small.webp" alt="" width="224" height="224" />
       <div>
@@ -275,6 +275,7 @@ const faqs = [
   .pf-u { text-decoration: underline; text-decoration-color: #9fb9be; text-underline-offset: 3px; }
   .pf-doc-rate:hover .pf-u { color: #00778c; text-decoration-color: currentColor; }
 
+  .pf-we { display: none; } /* phones: the logo right above already says the name, and the text stays at four lines */
   .pf-nb { white-space: nowrap; }
   .pf-mobile { display: block; }
   .pf-desktop, .pf-desk-in { display: none; }
@@ -389,6 +390,7 @@ const faqs = [
     .pf-big.pf-big.pf-big { max-width: none; font-size: clamp(29px, 8.4vw, 40px); margin-bottom: 14px; text-wrap: balance; }
     .pf-big .pf-line { display: inline; }
     .pf-lede.pf-lede.pf-lede { max-width: none; line-height: 1.5; margin-bottom: 22px; }
+    .pf-at { display: none; } .pf-we { display: inline; }
     .pf-doc { gap: 12px; margin-bottom: 22px; }
     .pf-doc img { width: 52px; height: 52px; }
     .pf-doc-city { display: inline; } .pf-doc-name { font-size: clamp(15px, 4.3vw, 17px); letter-spacing: -0.01em; }
