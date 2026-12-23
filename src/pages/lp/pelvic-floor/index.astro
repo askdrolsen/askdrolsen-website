@@ -9,6 +9,8 @@
 // DECISIONS.md for him to approve); staff's real reply to the text (the one shown is the owner's, labelled "Example reply"; front office to confirm).
 // Photo beside "Sound familiar?": the owner's AI-generated image of a couple walking (Dec 17). Models, not patients:
 // never present them as patients. A new image, not a recreation of a stock photo (an earlier try copied one; not used).
+// Offer (owner, Dec 23 2026): the $99 New Patient Consultation & Exam, then a free first chair session. No online booking on
+// this page: call first, text second. Never "no explaining needed": the front office does ask questions.
 // Look: the new Home's colours with a light hero (owner, Dec 22 2026: the black chair looked heavy on charcoal).
 import '../../../styles/concepts/clinical-modern.css';
 import '../../../styles/concepts/sleek-neutral.css';
@@ -56,12 +58,12 @@ const faqs = [
   pick('Is it FDA-cleared?'),
   {
     q: 'What does it cost? Do you take insurance?',
-    a: 'Your first visit is the $99 New Patient Consultation & Exam. Chair sessions are separate and self-pay, and we go over the full cost with you before you begin. We accept most FSA and HSA cards and offer financing.',
+    a: 'You start with the $99 New Patient Consultation & Exam. If the chair is a good fit, your first chair session is free. Sessions after that are self-pay, and we go over the full cost with you before you begin. We accept most FSA and HSA cards and offer financing.',
   },
   pick('Is it right for me?'),
 ];
 ---
-<Base title="Bladder Leakage Treatment in Lake Forest, CA | Gazelle Chair | OC Integrative Health" description="Non-surgical bladder leakage treatment in Lake Forest, CA with the Gazelle chair: sit fully clothed for about 22 minutes. Start with a $99 New Patient Consultation & Exam with Dr. Greg Olsen, D.C." theme="clinical" landing noindex>
+<Base title="Bladder Leakage Treatment in Lake Forest, CA | Gazelle Chair | OC Integrative Health" description="Non-surgical bladder leakage treatment in Lake Forest, CA with the Gazelle chair: sit fully clothed for about 22 minutes. $99 New Patient Consultation & Exam, then a free first chair session if it’s a good fit." theme="clinical" landing callText={site.smsGazelleHref} noindex>
 
   <!-- Hero -->
   <LandingHero src="/images/pelvic-floor-gazelle-chair-close.webp" tall="/images/pelvic-floor-gazelle-chair-front.webp" alt="The Gazelle pelvic floor chair, an upholstered black armchair" width={1000} height={732} credit="Photo © Bedrock Bioscience" light>
@@ -72,13 +74,18 @@ const faqs = [
       <img src="/images/dr-olsen-face-small.webp" alt="" width="224" height="224" />
       <div>
         <p class="pf-doc-name">{site.doctor}</p>
+        <p class="pf-doc-only">Orange County’s only Gazelle provider</p>
         <a class="pf-doc-rate" href={site.googleProfileUrl} rel="noopener"><span class="pf-star" aria-hidden="true">★</span> {site.googleRating.value} from <span class="pf-u">{site.googleRating.count} Google reviews</span><span class="sr-only"> (opens our Google profile)</span></a>
       </div>
     </div>
-    <p class="pf-offer"><strong>$99</strong> New Patient Consultation &amp; Exam</p>
+    <ul class="pf-offer">
+      <li><strong>$99</strong> <span>New Patient Consultation &amp; Exam</span></li>
+      <li><strong>Free</strong> <span>First chair session, if it’s a good fit</span></li>
+    </ul>
     <div class="pf-btns">
       <a class="btn pf-btn-teal" href={site.phoneHref}>Call {site.phone}</a>
-      <a class="btn btn--outline pf-hero-book" href={site.bookingUrl}>Book online</a>
+      <a class="btn btn--outline pf-hero-text" href={site.smsGazelleHref}>Text us</a>
+      <p class="pf-same pf-desktop">Prefer to text? Same number.</p>
     </div>
   </LandingHero>
 
@@ -115,7 +122,6 @@ const faqs = [
         <h2 class="h2">It works the muscles you can’t easily exercise on your own</h2>
         <p class="body-2">Your pelvic floor is a hammock of muscles that supports your bladder. Pregnancy, childbirth, aging, hormonal changes, heavy lifting or past surgery can weaken it.</p>
         <p class="body-2">The chair sends magnetic pulses through your clothing to the nerves that control those muscles, so they contract thousands of times in one session, far more than you could do on your own. Control also depends on timing: the muscles have to fire in a split second when you cough, laugh or lift. The chair is designed to work on both.</p>
-        <p class="body-2">Dr. Olsen’s extensive postgraduate training in functional neurology means your care looks at the nervous system side too, not only the muscle.</p>
       </div>
       <img class="pf-field" src="/images/pelvic-floor-gazelle-chair-field.webp" alt="Illustration of the Gazelle chair, with a glowing field rising from the seat to show where the stimulation works" width="1366" height="768" loading="lazy" />
     </div>
@@ -125,8 +131,8 @@ const faqs = [
   <section class="section bg-sky">
     <div class="wrap pf-two pf-start">
       <div>
-        <h2 class="h2">No explaining needed. Just say “Gazelle.”</h2>
-        <p class="body-2">Text us, call or book online, whichever feels easiest. You don’t need to describe your symptoms to get started. Our front office team answers your texts.</p>
+        <h2 class="h2">Hard to bring up? Just say “Gazelle.”</h2>
+        <p class="body-2">Call or text and ask about the chair. Our front office team will ask you a few questions and set up your first visit.</p>
       </div>
       <div class="pf-chat">
         <p class="pf-chat-label">Start with this message</p>
@@ -137,13 +143,14 @@ const faqs = [
         <p class="pf-chat-hint pf-mobile" aria-hidden="true">Tap to send this text ↑</p>
         <p class="pf-bubble pf-desktop">Hi, I’d like to ask about the Gazelle chair.</p>
         <p class="pf-chat-label pf-chat-label--reply">Example reply</p>
-        <p class="pf-reply">Happy to help! The first step is a $99 consultation with Dr. Olsen. What day works for you?</p>
+        <p class="pf-reply">Happy to help! The first step is a $99 consultation with Dr. Olsen. If the chair is a good fit, your first session is free. What day works for you?</p>
         <p class="pf-chat-foot pf-desktop">Text it from your phone to <strong>{site.phone}</strong></p>
       </div>
       <ol class="pf-steps">
-        <li><span class="pf-num" aria-hidden="true">1</span><div><h3 class="pf-card-t">You text, call or book</h3><p>No health details needed by text or form.</p></div></li>
-        <li><span class="pf-num" aria-hidden="true">2</span><div><h3 class="pf-card-t">We find a time</h3><p>For your $99 New Patient Consultation &amp; Exam.</p></div></li>
+        <li><span class="pf-num" aria-hidden="true">1</span><div><h3 class="pf-card-t">You call or text</h3><p>Tell us you’re asking about the Gazelle chair.</p></div></li>
+        <li><span class="pf-num" aria-hidden="true">2</span><div><h3 class="pf-card-t">We ask a few questions and find a time</h3><p>For your $99 New Patient Consultation &amp; Exam.</p></div></li>
         <li><span class="pf-num" aria-hidden="true">3</span><div><h3 class="pf-card-t">You talk <span class="pf-nb">one-on-one</span> with Dr. Olsen</h3><p>He’ll go over your health history, examine you, and tell you honestly whether the chair is a good fit.</p></div></li>
+        <li><span class="pf-num" aria-hidden="true">4</span><div><h3 class="pf-card-t">You try the chair</h3><p>If it’s a good fit, your first session is free.</p></div></li>
       </ol>
     </div>
   </section>
@@ -167,9 +174,9 @@ const faqs = [
     <div class="wrap">
       <h2 class="h2">Know what you’re signing up for</h2>
       <ul class="pf-cards pf-cards--3">
-        <li><p class="pf-stat">$99</p><h3 class="pf-card-t">Your first visit</h3><p>A New Patient Consultation &amp; Exam with Dr. Olsen.</p></li>
-        <li><p class="pf-stat">22 min</p><h3 class="pf-card-t">A series of sessions</h3><p>How many depends on your symptoms and how you respond. Dr. Olsen recommends a plan after your exam.</p></li>
-        <li><p class="pf-stat">Up front</p><h3 class="pf-card-t">No surprises on cost</h3><p>Sessions are self-pay, and we go over the full cost before you begin. Most FSA and HSA cards accepted; financing available.</p></li>
+        <li><p class="pf-stat">$99</p><h3 class="pf-card-t">Consultation and exam</h3><p>Your New Patient Consultation &amp; Exam with Dr. Olsen.</p></li>
+        <li><p class="pf-stat">Free</p><h3 class="pf-card-t">Your first chair session</h3><p>If Dr. Olsen finds the chair is a good fit, you try one session, about 22 minutes, at no charge.</p></li>
+        <li><p class="pf-stat">Up front</p><h3 class="pf-card-t">No surprises on cost</h3><p>After that, sessions are self-pay, and we go over the full cost before you begin. Most FSA and HSA cards accepted; financing available.</p></li>
       </ul>
     </div>
   </section>
@@ -194,10 +201,10 @@ const faqs = [
   <section class="section bg-white" id="call-back">
     <div class="wrap two-col pf-form-row">
       <div>
-        <h2 class="h2">Take the first step, your way</h2>
-        <p class="body-2">Leave your name and number and we’ll call you to set up your $99 New Patient Consultation &amp; Exam. Or book online, or call <a class="pf-strong" href={site.phoneHref}>{site.phone}</a>.</p>
+        <h2 class="h2">Rather have us call you?</h2>
+        <p class="body-2">Leave your name and number and we’ll call you to set up your $99 New Patient Consultation &amp; Exam. Or call or text us at <a class="pf-strong" href={site.phoneHref}>{site.phone}</a>.</p>
         <div class="pf-mobile pf-text"><TextUs href={site.smsGazelleHref} label="Text “Gazelle”" /></div>
-        <p class="pf-small">Please don’t include health details in the form. We’ll talk about them in private. Not for medical emergencies: call 911.</p>
+        <p class="pf-small">Please don’t include health details in the form. We’ll go over those with you directly. Not for medical emergencies: call 911.</p>
       </div>
       <div class="pf-form-card">
         <AditForm />
@@ -213,7 +220,8 @@ const faqs = [
       <h2 class="h2">Whenever you’re ready, we’ll keep it simple.</h2>
       <div class="pf-btns">
         <a class="btn pf-btn-white" href={site.phoneHref}>Call {site.phone}</a>
-        <a class="btn pf-btn-ghost" href={site.bookingUrl}>Book online</a>
+        <a class="btn pf-btn-ghost pf-to-tab" href={site.smsGazelleHref}>Text us</a>
+        <p class="pf-same pf-desktop">Or text the same number.</p>
       </div>
     </div>
     <p class="wrap pf-legal">Gazelle™ is a trademark of Bedrock Bioscience. Chair images © Bedrock Bioscience. Individual results vary. Your consultation determines whether treatment is appropriate for you.</p>
@@ -229,15 +237,18 @@ const faqs = [
   .pf-easy { color: var(--ch-key); }
   .pf-lede.pf-lede.pf-lede { max-width: min(560px, 46vw); }
   .pf-lede { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.55; color: var(--ch-soft); margin-bottom: 24px; }
-  .pf-offer { font-size: clamp(16.5px, 1.2vw, 18px); line-height: 1.4; color: var(--ch-soft); margin-bottom: 18px; }
-  .pf-offer strong { font-size: 1.5em; line-height: 1; letter-spacing: -0.02em; color: var(--ch-key); margin-right: 6px; }
-  .pf-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .pf-offer { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 6px; font-size: clamp(16.5px, 1.2vw, 18px); line-height: 1.35; color: var(--ch-soft); }
+  .pf-offer li { display: grid; grid-template-columns: 3.1em minmax(0, 1fr); column-gap: 10px; align-items: baseline; }
+  .pf-offer strong { font-size: 1.4em; line-height: 1.1; letter-spacing: -0.02em; color: var(--ch-key); }
+  .pf-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+  .pf-same { font-size: 16px; line-height: 1.4; color: var(--ch-soft, #d9dcdf); }
   .pf-soft { color: #47535a; font-size: 16px; } .pf-soft a { font-weight: 700; color: #00778c; text-underline-offset: 4px; }
   /* Who you'll see: face, name, Google rating (from the owner's earlier version 5) */
   .pf-doc { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
   .pf-doc img { flex: none; width: 60px; height: 60px; border-radius: 50%; object-fit: cover; }
   .pf-doc-name { font-weight: 700; font-size: 17px; line-height: 1.3; color: var(--ch-ink); }
-  .pf-doc-rate { display: inline-block; padding: 3px 0; font-size: 15.5px; line-height: 1.4; color: var(--ch-soft); text-decoration: none; }
+  .pf-doc-only { font-size: 15.5px; line-height: 1.35; font-weight: 600; color: var(--ch-key); }
+  .pf-doc-rate { display: inline-block; padding: 2px 0; font-size: 15.5px; line-height: 1.4; color: var(--ch-soft); text-decoration: none; }
   .pf-star { color: #b86e00; }
   .pf-u { text-decoration: underline; text-decoration-color: #9fb9be; text-underline-offset: 3px; }
   .pf-doc-rate:hover .pf-u { color: #00778c; text-decoration-color: currentColor; }
@@ -245,7 +256,7 @@ const faqs = [
   .pf-nb { white-space: nowrap; }
   .pf-mobile { display: block; }
   .pf-desktop { display: none; }
-  @media (min-width: 1100px) { .pf-mobile { display: none; } .pf-desktop { display: block; } }
+  @media (min-width: 1100px) { .pf-mobile, .pf-hero-text.pf-hero-text, .pf-to-tab { display: none; } .pf-desktop { display: block; } }
 
   .pf-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
   .pf-familiar { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
@@ -330,7 +341,7 @@ const faqs = [
   }
   @media (max-width: 760px) {
     .pf-btns .btn { width: 100%; }
-    .pf-hero-book.pf-hero-book { display: none; } /* the bottom bar has Book online */
+    .pf-hero-text.pf-hero-text { display: none; } /* the bottom bar has Text */
     /* Owner, Dec 22: not shown on phones. Kept for screen readers, since it is the page's h1 */
     .pf-h1.pf-h1.pf-h1 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     .pf-big.pf-big.pf-big { max-width: none; font-size: clamp(29px, 8.4vw, 40px); margin-bottom: 14px; text-wrap: balance; }
@@ -338,5 +349,8 @@ const faqs = [
     .pf-lede.pf-lede.pf-lede { max-width: none; line-height: 1.5; margin-bottom: 18px; }
     .pf-doc { gap: 12px; margin-bottom: 14px; }
     .pf-doc img { width: 52px; height: 52px; }
+    .pf-doc-only { font-size: clamp(14px, 3.8vw, 15.5px); letter-spacing: -0.01em; }
+    .pf-offer { margin-bottom: 16px; }
   }
+  @media (max-width: 380px) { .pf-doc { gap: 9px; } .pf-doc img { width: 46px; height: 46px; } }
 </style>

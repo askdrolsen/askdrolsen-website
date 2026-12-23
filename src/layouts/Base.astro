@@ -25,8 +25,11 @@ interface Props {
   theme?: 'clinical';
   /** Ad landing page: slim header (logo, phone, Schedule) and slim footer, no menus. */
   landing?: boolean;
+  /** Landing pages where we want a call or a text, not an online booking: no booking button in the header or the bottom
+      bar. The value is the starter-text link (site.sms…Href). */
+  callText?: string;
 }
-const { title, description, graph = [], ogImage = '/images/og-default.jpg', pageType = 'WebPage', noindex = false, webPage = {}, theme, landing = false } = Astro.props;
+const { title, description, graph = [], ogImage = '/images/og-default.jpg', pageType = 'WebPage', noindex = false, webPage = {}, theme, landing = false, callText } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImageUrl = new URL(ogImage, Astro.site).href;
 
@@ -82,11 +85,11 @@ const schema = {
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  {landing ? <LandingHeader /> : <Header />}
+  {landing ? <LandingHeader callOnly={!!callText} /> : <Header />}
   <main id="main">
     <slot />
   </main>
   {landing ? <LandingFooter /> : <Footer />}
-  <CallBar />
+  <CallBar callText={callText} />
 </body>
 </html>

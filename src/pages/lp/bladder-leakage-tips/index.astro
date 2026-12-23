@@ -25,7 +25,7 @@ const sources = [
   { label: 'National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Treatment for bladder control problems.', href: 'https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-control-problems/treatment' },
 ];
 ---
-<Base title="5 Ways to Reduce Bladder Leakage | OC Integrative Health, Lake Forest" description="Five practical steps for bladder leakage, from doing Kegels the right way to bladder training, and when it's time for more help. From OC Integrative Health in Lake Forest, CA." theme="clinical" landing noindex>
+<Base title="5 Ways to Reduce Bladder Leakage | OC Integrative Health, Lake Forest" description="Five practical steps for bladder leakage, from doing Kegels the right way to bladder training, and when it's time for more help. From OC Integrative Health in Lake Forest, CA." theme="clinical" landing callText={site.smsGazelleHref} noindex>
 
   <article>
     <!-- Header -->
@@ -110,14 +110,13 @@ const sources = [
       <div>
         <h2 class="h2">Start with an honest answer</h2>
         <p class="body-2">Your first visit is a one-on-one consultation and exam with {site.doctor} He’ll go over your health history, examine you, and tell you honestly whether the Gazelle chair is right for you.</p>
-        <p class="body-2">Rather not call? Text the word “Gazelle” to {site.phone}. No explaining needed; our front office team answers your texts.</p>
+        <p class="body-2">Rather not call? Text the word “Gazelle” to {site.phone}. Our front office team will ask you a few questions and set up your visit.</p>
       </div>
       <div class="ar-card">
         <p class="ar-price">$99</p>
         <p class="ar-card-t">New Patient Consultation &amp; Exam</p>
-        <p class="ar-card-s">Chair sessions are separate and self-pay. We go over the full cost before you begin.</p>
+        <p class="ar-card-s">If the chair is a good fit, <strong>your first chair session is free.</strong> Sessions after that are self-pay, and we go over the full cost before you begin.</p>
         <a class="btn btn--primary ar-btn" href={site.phoneHref}>Call {site.phone}</a>
-        <a class="btn btn--outline ar-btn" href={site.bookingUrl}>Book online</a>
         <div class="ar-mobile"><TextUs href={site.smsGazelleHref} label="Text “Gazelle”" /></div>
         <div class="ar-rating"><RatingBadge /></div>
       </div>
