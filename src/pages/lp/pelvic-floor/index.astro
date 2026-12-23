@@ -361,13 +361,17 @@ const faqs = [
   .pf-legal { margin-top: 36px; font-size: 13.5px; line-height: 1.5; color: #b6bbc0; }
 
   @media (max-width: 900px) {
-    .pf-two, .pf-doctor, .pf-options, .pf-familiar, .pf-deal { grid-template-columns: minmax(0, 1fr); }
+    .pf-two:not(.pf-familiar), .pf-doctor, .pf-options, .pf-deal { grid-template-columns: minmax(0, 1fr); }
     .pf-deal-act { grid-template-columns: 1fr 1fr; } .pf-deal-act p { grid-column: 1 / -1; }
     .pf-start { grid-template-areas: "intro" "chat" "steps"; } .pf-chat { justify-self: start; }
-    .pf-life { order: 2; max-width: 340px; }
     .pf-doc-img { max-width: 280px; }
   }
   @media (max-width: 760px) {
+    /* The couple sits between the paragraph and the checklist, cropped wide, so the closing line leads into the $99 card (owner, Dec 23) */
+    .pf-familiar { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+    .pf-familiar > div { display: contents; }
+    .pf-familiar .pf-life { order: 1; max-width: none; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 46%; margin-top: 26px; }
+    .pf-familiar .pf-checks, .pf-familiar .pf-quiet { order: 2; }
     .pf-btns .btn { width: 100%; }
     .pf-hero-text.pf-hero-text, .pf-deal-text { display: none; } /* the bottom bar has Text */
     .pf-deal-act { grid-template-columns: minmax(0, 1fr); }
