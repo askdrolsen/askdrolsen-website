@@ -6,7 +6,7 @@
 // docs/landing-pages/research.md and emotion-research.md.
 // Left out on purpose: outcome promises; "getting up at night" (nocturia, not leakage; check the clearance first);
 // a fixed plan length (owner: plans vary); "private room" (owner: sessions are not in a private room, so never mention it); Dr. Olsen's first-person note (draft is in
-// DECISIONS.md for him to approve); a sample staff reply to the text (staff wording not confirmed).
+// DECISIONS.md for him to approve); staff's real reply to the text (the one shown is the owner's, labelled "Example reply"; front office to confirm).
 // Photo beside "Sound familiar?": the owner's AI-generated image of a couple walking (Dec 17). Models, not patients:
 // never present them as patients. A new image, not a recreation of a stock photo (an earlier try copied one; not used).
 // Look: the new Home's colours with a light hero (owner, Dec 22 2026: the black chair looked heavy on charcoal).
@@ -15,7 +15,6 @@ import '../../../styles/concepts/sleek-neutral.css';
 import '../../../styles/concepts/landing-home.css';
 import Base from '../../../layouts/Base.astro';
 import LandingHero from '../../../components/LandingHero.astro';
-import RatingBadge from '../../../components/RatingBadge.astro';
 import Reviews from '../../../components/Reviews.astro';
 import Faq from '../../../components/Faq.astro';
 import AditForm from '../../../components/AditForm.astro';
@@ -69,12 +68,18 @@ const faqs = [
     <h1 class="pf-h1">Bladder leakage treatment in Lake Forest, with the Gazelle chair</h1>
     <p class="pf-big">Bladder leakage. It’s common. <span class="pf-line">It’s awkward to bring up.</span> <span class="pf-easy">We make it easy.</span></p>
     <p class="pf-lede">You sit fully clothed for about 22 minutes while the chair works the muscles behind bladder control. Nothing internal, no surgery.</p>
-    <p class="pf-offer"><strong>$99</strong> New Patient Consultation &amp; Exam with Dr. Olsen</p>
+    <div class="pf-doc">
+      <img src="/images/dr-olsen-face-small.webp" alt="" width="224" height="224" />
+      <div>
+        <p class="pf-doc-name">{site.doctor}</p>
+        <a class="pf-doc-rate" href={site.googleProfileUrl} rel="noopener"><span class="pf-star" aria-hidden="true">★</span> {site.googleRating.value} from <span class="pf-u">{site.googleRating.count} Google reviews</span><span class="sr-only"> (opens our Google profile)</span></a>
+      </div>
+    </div>
+    <p class="pf-offer"><strong>$99</strong> New Patient Consultation &amp; Exam</p>
     <div class="pf-btns">
       <a class="btn pf-btn-teal" href={site.phoneHref}>Call {site.phone}</a>
       <a class="btn btn--outline pf-hero-book" href={site.bookingUrl}>Book online</a>
     </div>
-    <div class="pf-proof"><RatingBadge /></div>
   </LandingHero>
 
   <!-- Sound familiar? -->
@@ -122,12 +127,18 @@ const faqs = [
       <div>
         <h2 class="h2">No explaining needed. Just say “Gazelle.”</h2>
         <p class="body-2">Text us, call or book online, whichever feels easiest. You don’t need to describe your symptoms to get started. Our front office team answers your texts.</p>
-        <div class="pf-bubble-wrap">
-          <p class="pf-bubble-label">Start with this message</p>
-          <p class="pf-bubble">Hi, I’d like to ask about the Gazelle chair.</p>
-          <div class="pf-mobile"><TextUs href={site.smsGazelleHref} label="Send this text" /></div>
-          <p class="pf-soft pf-desktop">Text it from your phone to <a href={site.phoneHref}>{site.phone}</a>.</p>
-        </div>
+      </div>
+      <div class="pf-chat">
+        <p class="pf-chat-label">Start with this message</p>
+        <a class="pf-bubble pf-mobile" href={site.smsGazelleHref}>
+          <span class="pf-bubble-in">Hi, I’d like to ask about the Gazelle chair.<span class="sr-only"> (opens a text to {site.phone})</span>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13" /><path d="M22 2 15 22l-4-9-9-4 20-7z" /></svg></span>
+        </a>
+        <p class="pf-chat-hint pf-mobile" aria-hidden="true">Tap to send this text ↑</p>
+        <p class="pf-bubble pf-desktop">Hi, I’d like to ask about the Gazelle chair.</p>
+        <p class="pf-chat-label pf-chat-label--reply">Example reply</p>
+        <p class="pf-reply">Happy to help! The first step is a $99 consultation with Dr. Olsen. What day works for you?</p>
+        <p class="pf-chat-foot pf-desktop">Text it from your phone to <strong>{site.phone}</strong></p>
       </div>
       <ol class="pf-steps">
         <li><span class="pf-num" aria-hidden="true">1</span><div><h3 class="pf-card-t">You text, call or book</h3><p>No health details needed by text or form.</p></div></li>
@@ -222,7 +233,14 @@ const faqs = [
   .pf-offer strong { font-size: 1.5em; line-height: 1; letter-spacing: -0.02em; color: var(--ch-key); margin-right: 6px; }
   .pf-btns { display: flex; flex-wrap: wrap; gap: 12px; }
   .pf-soft { color: #47535a; font-size: 16px; } .pf-soft a { font-weight: 700; color: #00778c; text-underline-offset: 4px; }
-  .pf-proof { margin-top: 22px; }
+  /* Who you'll see: face, name, Google rating (from the owner's earlier version 5) */
+  .pf-doc { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+  .pf-doc img { flex: none; width: 60px; height: 60px; border-radius: 50%; object-fit: cover; }
+  .pf-doc-name { font-weight: 700; font-size: 17px; line-height: 1.3; color: var(--ch-ink); }
+  .pf-doc-rate { display: inline-block; padding: 3px 0; font-size: 15.5px; line-height: 1.4; color: var(--ch-soft); text-decoration: none; }
+  .pf-star { color: #b86e00; }
+  .pf-u { text-decoration: underline; text-decoration-color: #9fb9be; text-underline-offset: 3px; }
+  .pf-doc-rate:hover .pf-u { color: #00778c; text-decoration-color: currentColor; }
 
   .pf-nb { white-space: nowrap; }
   .pf-mobile { display: block; }
@@ -253,9 +271,21 @@ const faqs = [
 
   .pf-field { width: 100%; height: auto; border-radius: 22px; }
 
-  .pf-bubble-wrap { margin-top: 22px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
-  .pf-bubble-label { font-size: 14px; font-weight: 700; color: #47535a; }
-  .pf-bubble { background: #00778c; color: #fff; padding: 14px 18px; border-radius: 20px 20px 6px 20px; font-size: 17px; line-height: 1.4; max-width: 22em; }
+  /* The text conversation (the owner's design, from version 6). Phones and tablets: the message is a link that opens
+     the texting app. Computers: a plain message, with the number to text. */
+  .pf-start { grid-template-areas: "intro chat" "steps chat"; row-gap: 26px; }
+  .pf-start > div:first-child { grid-area: intro; } .pf-start .pf-steps { grid-area: steps; }
+  .pf-chat { grid-area: chat; display: flex; flex-direction: column; width: 100%; max-width: 480px; justify-self: end; background: #fff; border-radius: 22px; padding: clamp(20px, 2.2vw, 30px); box-shadow: 0 18px 50px rgba(24, 40, 46, 0.1); }
+  .pf-chat-label { align-self: center; font-size: 14px; line-height: 1.4; color: #5a666d; margin-bottom: 12px; }
+  .pf-chat-label--reply { align-self: flex-start; margin: 20px 0 6px 4px; }
+  .pf-bubble, .pf-reply { max-width: 88%; padding: 13px 18px; font-size: 17px; line-height: 1.42; }
+  .pf-bubble { align-self: flex-end; background: #00778c; color: #fff; border-radius: 22px 22px 6px 22px; text-decoration: none; }
+  a.pf-bubble { box-shadow: 0 8px 22px rgba(0, 119, 140, 0.28); } a.pf-bubble:hover { background: #14606f; color: #fff; }
+  .pf-bubble-in { display: flex; align-items: center; gap: 12px; } .pf-bubble-in svg { flex: none; }
+  .pf-reply { align-self: flex-start; background: #eef1f2; color: #1b2529; border-radius: 22px 22px 22px 6px; }
+  .pf-chat-hint { align-self: flex-end; margin-top: 8px; font-size: 14px; font-weight: 700; color: #00778c; }
+  .pf-chat-foot { margin-top: 22px; padding-top: 16px; border-top: 1px solid #dbe4e6; text-align: center; font-size: 16px; color: #47535a; } .pf-chat-foot strong { color: #1b2529; white-space: nowrap; }
+
   /* Steps: large teal numbers between hairlines, as on the Home */
   .pf-steps { list-style: none; margin: 0; padding: 0; }
   .pf-steps li { display: flex; gap: 22px; align-items: flex-start; padding: 20px 0; border-top: 1px solid #d3dddf; }
@@ -294,6 +324,7 @@ const faqs = [
 
   @media (max-width: 900px) {
     .pf-two, .pf-doctor, .pf-options, .pf-familiar { grid-template-columns: minmax(0, 1fr); }
+    .pf-start { grid-template-areas: "intro" "chat" "steps"; } .pf-chat { justify-self: start; }
     .pf-life { order: 2; max-width: 340px; }
     .pf-doc-img { max-width: 280px; }
   }
@@ -305,6 +336,7 @@ const faqs = [
     .pf-big.pf-big.pf-big { max-width: none; font-size: clamp(29px, 8.4vw, 40px); margin-bottom: 14px; text-wrap: balance; }
     .pf-big .pf-line { display: inline; }
     .pf-lede.pf-lede.pf-lede { max-width: none; line-height: 1.5; margin-bottom: 18px; }
-    .pf-proof { margin-top: 18px; }
+    .pf-doc { gap: 12px; margin-bottom: 14px; }
+    .pf-doc img { width: 52px; height: 52px; }
   }
 </style>
