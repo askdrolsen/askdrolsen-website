@@ -37,16 +37,17 @@ const { src, alt, width, height, pos = '50% 50%', credit, tall, narrow = false, 
     .ch-in > :global(*) { max-width: 560px; }
     .ch-credit { left: var(--space-gutter); right: auto; bottom: 12px; color: rgba(255, 255, 255, 0.7); text-shadow: none; }
   }
-  /* Light: the fade stops before the subject, so it doesn't look foggy. On phones the photo has a clean edge and the
-     words start below it, since dark words can't be read on a black chair. */
+  /* Light: the fade stops before the subject, so it doesn't look foggy. On phones the photo is a rounded card that shows
+     the whole chair (owner, Dec 23: no hard cut between the chair and the words), and the words start below it. */
   .ch--light .ch-pic::after { background: linear-gradient(90deg, rgb(var(--ch-bg)) 0, rgb(var(--ch-bg) / 0.6) 6%, rgb(var(--ch-bg) / 0) 14%); }
   @media (min-width: 761px) { .ch--light .ch-pic { width: 46%; } }
   @media (max-width: 1299px) { .ch--light .ch-pic::after { content: none; } }
   .ch--light .ch-credit { padding: 3px 8px; border-radius: 6px; background: rgba(21, 25, 28, 0.66); text-shadow: none; }
   @media (max-width: 760px) {
-    .ch--light .ch-pic { height: clamp(165px, 46vw, 390px); }
-    .ch--light .ch-pic img { object-position: 50% 4% !important; }
-    .ch--light .ch-in { padding-top: calc(clamp(165px, 46vw, 390px) + 18px); }
+    .ch--light { --ch-w: min(100vw - 2 * var(--space-gutter), 560px); }
+    .ch--light .ch-pic { inset: 12px auto auto var(--space-gutter); width: var(--ch-w); height: calc(var(--ch-w) * 0.7); border-radius: 18px; overflow: hidden; }
+    .ch--light .ch-pic img { object-position: 50% 45% !important; }
+    .ch--light .ch-in { padding-top: calc(var(--ch-w) * 0.7 + 30px); }
     .ch--light .ch-credit { padding: 0; background: none; color: #5a666d; }
   }
 </style>

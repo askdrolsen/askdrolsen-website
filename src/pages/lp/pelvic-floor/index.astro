@@ -74,7 +74,7 @@ const faqs = [
     <div class="pf-doc">
       <img src="/images/dr-olsen-face-small.webp" alt="" width="224" height="224" />
       <div>
-        <p class="pf-doc-name">{site.doctor}</p>
+        <p class="pf-doc-name">{site.doctor}<span class="pf-doc-city"> ·&nbsp;Lake&nbsp;Forest</span></p>
         <p class="pf-doc-only">Orange County’s only Gazelle provider</p>
         <a class="pf-doc-rate" href={site.googleProfileUrl} rel="noopener"><span class="pf-star" aria-hidden="true">★</span> {site.googleRating.value} from <span class="pf-u">{site.googleRating.count} Google reviews</span><span class="sr-only"> (opens our Google profile)</span></a>
       </div>
@@ -262,6 +262,7 @@ const faqs = [
   .pf-doc { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
   .pf-doc img { flex: none; width: 60px; height: 60px; border-radius: 50%; object-fit: cover; }
   .pf-doc-name { font-weight: 700; font-size: 17px; line-height: 1.3; color: var(--ch-ink); }
+  .pf-doc-city { display: none; font-weight: 500; } /* phones only: the small line that says Lake Forest is hidden there */
   .pf-doc-only { font-size: 15.5px; line-height: 1.35; font-weight: 600; color: var(--ch-soft); }
   .pf-doc-rate { display: inline-block; padding: 3px 0; font-size: 15.5px; line-height: 1.4; color: var(--ch-soft); text-decoration: none; }
   .pf-star { color: #b86e00; }
@@ -377,6 +378,7 @@ const faqs = [
     .pf-lede.pf-lede.pf-lede { max-width: none; line-height: 1.5; margin-bottom: 22px; }
     .pf-doc { gap: 12px; margin-bottom: 22px; }
     .pf-doc img { width: 52px; height: 52px; }
+    .pf-doc-city { display: inline; } .pf-doc-name { font-size: clamp(15px, 4.3vw, 17px); letter-spacing: -0.01em; }
     .pf-doc-only { font-size: clamp(14px, 3.8vw, 15.5px); letter-spacing: -0.01em; }
         }
   @media (max-width: 380px) { .pf-doc { gap: 9px; } .pf-doc img { width: 46px; height: 46px; } }
